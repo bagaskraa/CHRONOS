@@ -1,0 +1,378 @@
+# CHRONOS — Product Requirements Document (PRD)
+
+*Test tomorrow before changing today.*
+
+**Tech League 2026 • Software Development • Versi 1.0 (draf untuk tim) • 22 Desember 2026**
+
+| Item | Keterangan |
+|---|---|
+| Status | Draf. Keputusan produk di bagian 3 sudah disetujui Ghufron. Stack dan pembagian tim masih terbuka (bagian 17). |
+| Dasar dokumen | `docs/OVERVIEW.md` (konsep tim, 21 Desember 2026), guidebook Software Development (`docs/software-development-rules.pdf`), dan sesi brainstorming 22 Desember 2026 |
+| Batas waktu | Submission dan pembekuan kode, arsitektur, serta fitur inti: **6 Januari 2027 pukul 23.59 WIB** |
+| Penanda | **[ASUMSI]** menandai hal yang ditetapkan penyusun dokumen dan belum dikonfirmasi tim |
+
+Seluruh angka usaha, harga, dan hasil simulasi dalam dokumen ini bersifat ilustratif. Belum ada klaim akurasi, penghematan aktual, atau validasi pasar.
+
+---
+
+## 1. Ringkasan produk
+
+CHRONOS adalah aplikasi web berbasis agen AI yang membantu pelaku usaha menyusun, menguji, dan menjalankan strategi bisnis. Pemilik menetapkan tujuan, batas risiko, dan aturan. Agen memecah tujuan itu menjadi langkah kerja, menelusuri data, mencari alternatif pemasok di web, menguji beberapa strategi pada salinan digital usaha, lalu menyiapkan tindakan yang hanya dijalankan setelah pemilik menyetujuinya.
+
+CHRONOS melayani dua kondisi usaha:
+
+- **Usaha yang sudah berjalan.** Agen menyelidiki mengapa laba berubah, lalu menguji strategi perbaikan.
+- **Usaha yang baru akan dibuka.** Agen mewawancarai pemilik tentang rencananya, melengkapi data lewat form, lalu menguji strategi awal sebelum uang dibelanjakan.
+
+CHRONOS merupakan gabungan konsep CHRONOS (simulasi bercabang ala Git) dan Untungin (agen pengelola laba untuk usaha kecil). Dari Untungin, CHRONOS mengambil fokus pada laba harian dan bahasa yang mudah dipahami pemilik usaha kecil.
+
+## 2. Masalah dan nilai solusi
+
+Pelaku usaha sering mengambil keputusan harga, pembelian, dan promosi berdasarkan perkiraan. Saat margin turun, mereka harus menjawab beberapa pertanyaan sekaligus: biaya bahan mana yang naik, apakah ada pemasok lebih murah, berapa pelanggan yang mungkin pergi jika bahan diganti, dan apakah tenaga kerja sanggup menangani tambahan pesanan. Pemilik usaha baru menghadapi pertanyaan yang sama tanpa data riwayat.
+
+CHRONOS menyatukan pertanyaan tersebut dalam satu keputusan yang dapat ditelusuri. Setiap rekomendasi menunjukkan data pendukung, asumsi yang belum diuji, kemungkinan gagal, serta tindakan yang akan terjadi jika disetujui.
+
+### Cara kerja yang terinspirasi dari Git
+
+| Konsep | Padanan dalam bisnis |
+|---|---|
+| Snapshot | Salinan kondisi usaha pada waktu tertentu, termasuk harga, stok, dan biaya |
+| Branch | Satu alternatif strategi yang diuji terpisah dari operasi nyata |
+| Test | Uji laba, kapasitas, aturan pemilik, dan ketahanan terhadap gangguan |
+| Diff | Perbandingan perubahan omzet, biaya, risiko, dan tindakan |
+| Merge | Penerapan bagian rencana yang disetujui pemilik secara spesifik |
+| Rollback | Pemulihan pengaturan yang memang bisa dibalik, atau usulan tindakan korektif |
+
+Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus seperti perubahan kode. CHRONOS wajib menjelaskan batas ini sebelum meminta persetujuan.
+
+## 3. Keputusan produk yang sudah dikunci
+
+| No | Keputusan | Diputuskan |
+|---|---|---|
+| K1 | CHRONOS digabung dengan Untungin menjadi satu produk bernama CHRONOS | 22 Des 2026 |
+| K2 | Bentuk produk: **aplikasi web saja**. Bot Telegram ditunda ke versi berikutnya. Guidebook mewajibkan aplikasi web, ponsel, atau desktop yang utuh | 22 Des 2026 |
+| K3 | Kesembilan modul masuk versi pertama, masing-masing dalam bentuk MVP dengan batas di bagian 6 | 22 Des 2026 |
+| K4 | Target produk: **pelaku usaha secara umum**. Kedai kopi dan warung kelontong hanya dipakai sebagai studi kasus demo, bukan target produk | 22 Des 2026 |
+| K5 | CHRONOS melayani usaha baru dan usaha yang sudah berjalan | 22 Des 2026 |
+| K6 | Sumber data usaha berjalan: data dummy siap pakai ditambah unggah CSV | 22 Des 2026 |
+| K7 | Usaha baru dimulai dari form rencana usaha ditambah wawancara oleh agen | 22 Des 2026 |
+| K8 | Setelah disetujui, agen menjalankan aksi lewat **API pemasok tiruan** dan **API katalog demo** di dalam aplikasi. Setiap aksi menghasilkan ID dan status, dan data demo bisa di-reset | 22 Des 2026 |
+| K9 | DOPPELGANGER mencari pemasok alternatif lewat **pencarian web sungguhan**. Katalog dummy hanya cadangan saat pencarian gagal dan tidak ditawarkan sebagai pilihan utama | 22 Des 2026 |
+| K10 | Batas MVP sembilan modul di bagian 6 disetujui | 22 Des 2026 |
+
+## 4. Tujuan dan non-tujuan
+
+### Tujuan versi pertama
+
+1. Satu alur lengkap untuk usaha berjalan, dari tujuan laba sampai pesanan sampel yang terverifikasi di pemasok tiruan.
+2. Satu alur lengkap untuk usaha baru, dari wawancara sampai rencana bertahap yang sudah diuji.
+3. Agen benar-benar memanggil alat (database, mesin hitung, pencarian web, API pemasok tiruan, API katalog demo) dan mengubah langkah sesuai hasilnya.
+4. Gerbang persetujuan yang benar-benar membatasi eksekusi di backend, bukan sekadar tombol di antarmuka.
+5. Aplikasi ter-deploy dan dapat diakses juri tanpa hambatan otorisasi.
+
+### Non-tujuan versi pertama
+
+- Bot Telegram atau kanal chat di luar aplikasi web.
+- Integrasi dengan aplikasi kasir, marketplace, atau sistem akuntansi.
+- Pemesanan, pembayaran, atau pengiriman pesan ke pemasok sungguhan.
+- Klaim akurasi prediksi atau penghematan nyata.
+- Simulasi Monte Carlo. Versi pertama memakai skenario rendah, dasar, dan tinggi dengan asumsi terbuka.
+- Pembelajaran preferensi pemilik secara otomatis.
+
+## 5. Pengguna
+
+### Pengguna utama
+
+**Pemilik atau pengelola usaha** yang memegang keputusan harga, pembelian, dan promosi. Produk dirancang umum, sehingga satu struktur data (produk, bahan atau barang, pemasok, penjualan, biaya) berlaku untuk berbagai jenis usaha.
+
+| Mode | Kondisi | Titik masuk | Modul yang aktif |
+|---|---|---|---|
+| Usaha berjalan | Punya riwayat penjualan dan biaya | Data dummy atau unggah CSV | Kesembilan modul |
+| Usaha baru | Belum punya riwayat penjualan | Wawancara agen dan form rencana | Semua modul kecuali BLACKBOX dan REWIND, yang aktif setelah ada data penjualan |
+
+### Studi kasus demo
+
+| Studi kasus | Mode | Kegunaan dalam demo |
+|---|---|---|
+| Kedai kopi independen | Usaha berjalan | Memakai studi kasus OVERVIEW: laba Rp15 juta per bulan, target Rp25 juta, kenaikan biaya susu, resep yang membuat efek berantai terlihat jelas |
+| Warung kelontong | Usaha baru **[ASUMSI]** | Menunjukkan alur wawancara dan rencana awal: modal, sewa, barang dagangan, pemasok grosir |
+
+Pembagian mode per studi kasus di atas adalah usulan penyusun agar kedua alur tampil dalam demo. Tim dapat menukarnya.
+
+## 6. Lingkup MVP per modul
+
+Semua modul memakai keadaan usaha yang sama. Agen memilih modul sesuai pertanyaan dan bukti yang tersedia. Modul diimplementasikan sebagai alat (fungsi atau layanan) yang dipanggil satu agen.
+
+| Modul | Pertanyaan utama | Lingkup MVP | Di luar MVP |
+|---|---|---|---|
+| **BLACKBOX** | Apa yang berubah sebelum laba turun? | Khusus usaha berjalan. Membandingkan dua periode yang setara dan menampilkan maksimal 3 dugaan penyebab, masing-masing dengan angka pendukung dan data yang masih kurang | Kronologi otomatis lintas banyak periode, deteksi anomali statistik |
+| **DOPPELGANGER** | Adakah pemasok pengganti yang lebih murah? | Satu bahan atau barang per pencarian. Pencarian web sungguhan menghasilkan 3 kandidat dengan sumber, harga, satuan, minimum order, ongkos kirim, dan biaya sampai toko. Kolom yang tidak ditemukan ditandai belum terverifikasi | Pencarian banyak bahan sekaligus, negosiasi, verifikasi pemasok otomatis |
+| **CHRONOS** | Apa yang terjadi jika strategi diubah? | Maksimal 4 cabang per sesi. Laba dihitung mesin hitung dengan rumus tetap. Setiap cabang menyimpan asumsi dan dibandingkan dengan kondisi awal | Lebih dari 4 cabang, optimasi kombinasi otomatis, Monte Carlo |
+| **DOMINO** | Apa efek berantai perubahan ini? | Tiga gangguan siap pakai: pemasok mundur, harga bahan naik, dan permintaan melampaui kapasitas. Pengguna juga dapat mengubah satu asumsi secara manual lalu menghitung ulang | Gangguan bebas tanpa batas, peta dependensi interaktif penuh |
+| **ECHO** | Batas apa yang dipegang pemilik? | Pemilik mengisi aturan secara eksplisit (contoh: harga jual tetap, wajib uji rasa, batas belanja). Setiap usulan dicek terhadap aturan tersebut. Riwayat persetujuan tidak memberi izin otomatis | Mengenali pola keputusan dan mengusulkan aturan baru |
+| **MIRROR** | Pelanggan mana yang mungkin terdampak? | 3–4 persona dari pola agregat data penjualan, atau dari jawaban wawancara untuk usaha baru. Ditandai sebagai hipotesis dan hanya dipakai untuk merancang uji | Survei ke pelanggan nyata, prediksi respons |
+| **MORPH** | Apa alternatif paket, segmen, atau waktu penjualan? | Maksimal 3 usulan paket atau promo yang dapat dikirim ke katalog demo setelah disetujui | Draf katalog lengkap, pengujian banyak segmen |
+| **PHOENIX** | Bagaimana pulih jika semua strategi gagal? | Jika semua cabang gagal mencapai target atau melanggar aturan, agen menyusun rencana 3 langkah dan mengusulkan target sementara | Rencana pemulihan multi-bulan, analisis likuiditas mendalam |
+| **REWIND** | Apa yang bisa dikembalikan jika hasilnya buruk? | Khusus usaha berjalan. Menyimpan versi katalog demo dan mengembalikannya. Pesanan yang sudah dibuat hanya bisa diajukan pembatalan ke pemasok tiruan. Transaksi yang sudah terjadi tetap tercatat | Pemulihan otomatis berbasis pemantauan |
+
+## 7. Alur pengguna utama
+
+### 7.1 Usaha berjalan
+
+1. Pemilik memilih studi kasus dummy atau mengunggah CSV penjualan, bahan, pemasok, dan biaya.
+2. Sistem membuat snapshot dan menampilkan data yang kosong, duplikat, atau satuannya tidak konsisten.
+3. Pemilik menulis tujuan dalam bahasa sehari-hari, misalnya "naikkan laba dari 15 juta ke 25 juta tanpa mengurangi karyawan", lalu mengisi atau mengonfirmasi aturan di ECHO.
+4. Agen menerjemahkan tujuan menjadi metrik, periode, dan batasan, lalu memecahnya menjadi langkah kerja.
+5. BLACKBOX menampilkan dugaan penyebab beserta buktinya.
+6. Jika biaya bahan dominan, DOPPELGANGER mencari pemasok alternatif di web.
+7. MIRROR dan MORPH menyusun hipotesis pelanggan dan usulan paket atau promo.
+8. CHRONOS membuat hingga 4 cabang dan mesin hitung mengeluarkan laba tiap cabang.
+9. DOMINO menguji ketahanan cabang terbaik. Jika semua gagal, PHOENIX mengusulkan rencana bertahap.
+10. Agen menyajikan kartu keputusan. Pemilik menyetujui, merevisi, atau menolak.
+11. Setelah disetujui, agen memanggil API pemasok tiruan atau API katalog demo, mencatat ID, lalu membaca kembali statusnya.
+12. Reality Monitor membandingkan hasil dengan simulasi. REWIND tersedia untuk perubahan katalog.
+
+### 7.2 Usaha baru
+
+1. Pemilik memilih "usaha baru" dan menjawab wawancara agen, misalnya jenis usaha, lokasi, modal, target pembeli, dan produk yang ingin dijual. Agen bertanya satu per satu dan menyesuaikan pertanyaan berikutnya dengan jawaban sebelumnya.
+2. Agen mengisi form rencana dari jawaban wawancara. Pemilik memeriksa dan melengkapi form: produk, harga jual, modal, sewa, dan biaya tetap.
+3. Kolom yang masih kosong diisi angka acuan per jenis usaha dan ditandai sebagai asumsi **[ASUMSI: sumber angka acuan ditentukan tim, lihat bagian 17]**.
+4. DOPPELGANGER mencari pemasok untuk bahan atau barang utama.
+5. CHRONOS menguji hingga 4 strategi awal, misalnya variasi harga, ukuran modal stok, dan jam buka. DOMINO menguji gangguan.
+6. PHOENIX menyusun rencana bertahap jika target awal tidak realistis.
+7. Pemilik menyetujui langkah pertama, misalnya pesanan sampel ke pemasok tiruan.
+
+## 8. Kebutuhan fungsional
+
+### Data dan onboarding
+
+| ID | Kebutuhan |
+|---|---|
+| FR-01 | Pengguna dapat memilih mode usaha berjalan atau usaha baru |
+| FR-02 | Pengguna dapat memuat studi kasus dummy dengan satu klik dan me-reset data demo |
+| FR-03 | Pengguna dapat mengunggah CSV sesuai format di bagian 12. Sistem memvalidasi kolom, satuan, tanggal, dan duplikat, lalu menampilkan baris yang ditolak |
+| FR-04 | Sistem membuat snapshot dengan ID versi setiap kali data berubah |
+| FR-05 | Agen melakukan wawancara usaha baru dan mengisi form rencana dari jawabannya. Pemilik dapat mengubah setiap kolom |
+| FR-06 | Setiap angka di layar diberi label: data observasi, asumsi pengguna, angka acuan, hasil simulasi, atau hasil eksekusi |
+
+### Agen dan modul
+
+| ID | Kebutuhan |
+|---|---|
+| FR-10 | Agen menerima tujuan tingkat tinggi dan menampilkan rencana langkah kerja sebelum menjalankannya |
+| FR-11 | Agen memilih modul berdasarkan hasil langkah sebelumnya dan dapat mengubah rencana jika hasil alat berbeda dari dugaan |
+| FR-12 | Setiap pemanggilan alat dicatat dengan masukan, keluaran, waktu, dan ID snapshot, lalu ditampilkan di Agent Control Center |
+| FR-13 | Hasil DOPPELGANGER menampilkan tautan sumber, waktu pencarian, dan kolom yang belum terverifikasi |
+| FR-14 | Jika pencarian web gagal atau tidak menemukan kandidat valid, agen menyatakannya. Katalog cadangan hanya dipakai bila pencarian gagal dan hasilnya diberi label "data contoh" |
+| FR-15 | Semua angka laba, biaya per unit, dan titik impas berasal dari mesin hitung, bukan dari teks LLM |
+| FR-16 | Pengguna dapat mengubah satu asumsi cabang dan melihat hasil dihitung ulang |
+| FR-17 | Usulan yang melanggar aturan ECHO ditandai dan tidak bisa diajukan untuk persetujuan tanpa revisi |
+
+### Persetujuan dan eksekusi
+
+| ID | Kebutuhan |
+|---|---|
+| FR-20 | Setiap tindakan tingkat komitmen membutuhkan kartu keputusan berisi tindakan, versi rencana, batas biaya, periode, alasan, dan batas kewenangan |
+| FR-21 | Backend menolak eksekusi tanpa ID persetujuan yang valid dan cocok dengan versi rencana |
+| FR-22 | Jika harga atau stok berubah sebelum eksekusi, agen memvalidasi ulang dan meminta persetujuan baru untuk perubahan material |
+| FR-23 | Eksekusi bersifat idempoten. Klik ganda atau percobaan ulang tidak membuat pesanan kedua |
+| FR-24 | Jika status eksekusi tidak diketahui, agen memeriksa status dahulu, lalu eskalasi ke pemilik |
+| FR-25 | Penolakan dari pemilik tidak menghasilkan pesanan atau perubahan katalog apa pun |
+| FR-26 | Riwayat keputusan menyimpan siapa menyetujui apa, kapan, dan hasil tindakannya |
+
+## 9. Peran agen dan mesin hitung
+
+LLM tidak menghitung laba sendiri. Pembagian ini disengaja dan menjadi bagian inti arsitektur.
+
+| Dikerjakan agen (LLM) | Dikerjakan alat deterministik |
+|---|---|
+| Memahami tujuan dan batasan pemilik | Menghitung laba, biaya per unit, kebutuhan bahan, dan titik impas |
+| Memecah tujuan menjadi langkah kerja | Menjalankan query ke database |
+| Memilih modul dan urutan pemanggilan alat | Menyamakan satuan dan menghitung biaya sampai toko |
+| Menentukan cabang yang layak diuji dan asumsinya | Menjalankan skenario gangguan |
+| Membaca hasil pencarian web dan mengekstrak spesifikasi | Memvalidasi persetujuan dan mencegah duplikasi eksekusi |
+| Menjelaskan hasil, ketidakpastian, dan menyusun kartu keputusan | Menyimpan versi katalog dan memulihkannya |
+| Mengubah rencana jika hasil alat berbeda dari dugaan | |
+
+### Jawaban jika juri bertanya
+
+> **"Kalau simulasinya tidak memakai LLM, apakah CHRONOS masih AI agent?"**
+> Ya. Agen yang memutuskan strategi mana yang diuji, asumsi apa yang dipakai, alat mana yang dipanggil, dan apa langkah berikutnya berdasarkan hasilnya. Mesin hitung adalah salah satu alat yang dipanggil agen. Kami sengaja tidak membiarkan LLM menghitung angka karena LLM bisa salah hitung, sedangkan pemilik usaha dan juri perlu angka yang bisa dihitung ulang sampai ke rumusnya.
+
+## 10. Kendali manusia
+
+| Tingkat | Contoh tindakan | Kendali |
+|---|---|---|
+| Analisis | Membaca data, menghitung margin, menguji skenario, mencari pemasok di web | Agen menjalankan secara mandiri |
+| Persiapan | Membuat draf pesanan, draf promo, atau jadwal | Draf terpisah dari operasi aktif |
+| Komitmen | Membuat pesanan sampel ke pemasok tiruan, mengaktifkan promo di katalog demo | Wajib persetujuan pemilik per tindakan |
+| Pemulihan | Menonaktifkan promo, mengembalikan versi katalog, mengajukan pembatalan pesanan | Agen menampilkan dampak, lalu meminta persetujuan |
+
+### Contoh kartu keputusan
+
+> **Uji sampel pemasok B**
+> Pesan 2 L susu dengan harga Rp20.000/L. Batas total Rp50.000 termasuk ongkir. Pesanan rutin pemasok A tetap aktif.
+> **Alasan:** potensi hemat Rp2 juta per bulan pada volume penuh. Kualitas rasa belum terverifikasi. Harga diambil dari [sumber web], dicek 22 Des 2026.
+> **Pilihan:** setujui, ubah batas biaya, atau tolak.
+> **Batas kewenangan:** persetujuan sampel tidak mengizinkan perpindahan pemasok.
+
+## 11. Integrasi
+
+| Integrasi | Fungsi | Ketentuan |
+|---|---|---|
+| Pencarian web | Mencari pemasok, harga, dan spesifikasi untuk DOPPELGANGER | Wajib menyimpan URL sumber dan waktu pencarian. Agen tidak menghubungi pemasok sungguhan. Penyedia API pencarian ditentukan bersama stack (bagian 17) |
+| API pemasok tiruan | Menerima pesanan sampel atau rutin dari agen | Endpoint buat pesanan, cek status, dan ajukan pembatalan. Mengembalikan ID (contoh: `PO-0012`) dan status (`diproses`, `dikirim`, `dibatalkan`). Mendukung kunci idempotensi dan reset data |
+| API katalog demo | Menerima perubahan menu, harga paket, dan promo dari agen | Endpoint buat promo, nonaktifkan promo, dan pulihkan versi. Setiap perubahan menghasilkan ID versi. Tampil di halaman etalase demo |
+| LLM | Perencanaan, pemilihan alat, ekstraksi, dan penjelasan | Dipanggil dengan function calling. Penyedia ditentukan bersama stack (bagian 17) |
+
+Pemasok tiruan boleh memakai nama dan harga dari hasil pencarian web agar demo terasa nyata, tetapi pesanan tidak pernah dikirim ke pemasok sungguhan.
+
+## 12. Data
+
+### Format CSV minimum
+
+| Berkas | Kolom wajib |
+|---|---|
+| `penjualan.csv` | `tanggal`, `jam`, `produk`, `jumlah`, `harga_satuan`, `diskon`, `status` (selesai atau batal) |
+| `produk_bahan.csv` | `produk`, `bahan`, `jumlah_per_porsi`, `satuan` (untuk usaha dagang, satu produk berisi satu barang dengan jumlah 1) |
+| `pembelian.csv` | `tanggal`, `bahan`, `pemasok`, `jumlah`, `satuan`, `harga_satuan`, `ongkir` |
+| `biaya.csv` | `periode`, `jenis_biaya`, `nilai` |
+| `limbah.csv` (opsional) | `tanggal`, `bahan`, `jumlah`, `satuan`, `alasan` |
+
+Sistem menyediakan template CSV yang dapat diunduh **[ASUMSI: nama dan susunan kolom final ditentukan anggota yang memegang backend]**.
+
+### Entitas data
+
+Usaha, snapshot, produk, bahan atau barang, resep atau komposisi produk, transaksi penjualan, pembelian, biaya, pemasok, hasil pencarian pemasok (beserta sumber), aturan pemilik, sesi wawancara, rencana usaha, cabang simulasi dan asumsinya, hasil simulasi, persetujuan, eksekusi, versi katalog, dan log pemanggilan alat.
+
+## 13. Layar
+
+| Layar | Pertanyaan yang dijawab |
+|---|---|
+| **Onboarding** | Usaha baru atau berjalan? Muat studi kasus, unggah CSV, atau mulai wawancara |
+| **Business DNA** | Berapa laba saat ini, sumber biayanya apa, dan data mana yang belum tersedia? Untuk usaha baru: ringkasan rencana dan asumsi |
+| **Investigation Room** | Bukti apa yang mendukung dugaan penyebab, dan apa saja kandidat pemasok dari web beserta sumbernya? |
+| **Parallel Universe** | Bagaimana perbandingan cabang, dan apa yang terjadi saat gangguan diterapkan atau asumsi diubah? |
+| **Agent Control Center** | Rencana langkah agen, alat yang dipanggil, hasilnya, dan tindakan yang menunggu persetujuan |
+| **Reality Monitor** | Status pesanan dan promo, perbandingan hasil dengan simulasi, serta opsi pemulihan |
+| **Etalase demo** | Tampilan katalog atau menu tiruan yang berubah setelah agen menjalankan aksi |
+
+Setiap layar membedakan data observasi, asumsi, hasil simulasi, dan hasil eksekusi. Pengguna dapat membuka sumber angka dan waktu pembaruannya.
+
+## 14. Kebutuhan non-fungsional
+
+| Aspek | Kebutuhan |
+|---|---|
+| Deployment | Aplikasi web ter-deploy (Vercel, Railway, Render, Cloud Run, atau sejenis), dapat diakses tanpa hambatan otorisasi atau dengan akun demo, aktif minimal sampai 19 Januari 2027 pukul 23.59 WIB, dan sebaiknya sampai awarding 30 Januari 2027 |
+| Stabilitas demo | Data demo dapat di-reset. Alur utama tetap berjalan bila pencarian web lambat, dengan batas waktu dan pesan yang jelas |
+| Waktu respons | **[ASUMSI]** Perhitungan cabang di bawah 2 detik. Satu langkah agen yang memanggil LLM di bawah 15 detik, dengan indikator progres |
+| Keamanan | Kunci API hanya di server. Eksekusi divalidasi di backend. Data unggahan pengguna tidak dibagikan ke pihak lain |
+| Keterlacakan | Semua pemanggilan alat, persetujuan, dan eksekusi tercatat |
+| Kepatuhan lomba | Deklarasi penggunaan AI, daftar dependensi beserta lisensi, dan versi yang dikumpulkan sama dengan versi yang ter-deploy |
+| Bahasa | Antarmuka dan penjelasan agen dalam Bahasa Indonesia |
+
+## 15. Pengujian dan metrik
+
+### Uji wajib
+
+| Uji | Hasil yang diharapkan |
+|---|---|
+| Hitung ulang studi kasus kedai kopi | Laba awal Rp15 juta. Cabang A, B, C, D masing-masing Rp17, Rp19, Rp18, dan Rp26 juta |
+| Asumsi limbah diubah dari Rp3 juta ke Rp1 juta | Laba cabang D turun menjadi Rp24 juta dan agen merevisi usulan |
+| Catatan limbah kosong | Sistem meminta data atau menampilkan rentang, bukan angka pasti |
+| Pencarian web tidak menemukan kandidat valid | Agen menyatakannya dan tidak mengarang pemasok |
+| Kandidat murah dengan spesifikasi tidak sesuai | Ditandai tidak memenuhi syarat |
+| Usulan melanggar aturan ECHO | Tidak bisa diajukan tanpa revisi |
+| Pemilik menolak | Tidak ada pesanan atau perubahan katalog |
+| Tombol setujui ditekan dua kali | Hanya satu pesanan tercatat |
+| Harga berubah setelah persetujuan | Transaksi ditahan dan agen meminta persetujuan baru |
+| Promo dipulihkan | Katalog kembali ke versi sebelumnya, transaksi lama tetap tercatat |
+| Usaha baru tanpa data penjualan | BLACKBOX dan REWIND tidak tampil sebagai pilihan |
+
+### Metrik
+
+- **Teknis:** persentase tugas yang selesai, selisih hitungan terhadap hitungan manual (target nol), waktu respons, dan jumlah tindakan tanpa izin (target nol).
+- **Pengguna:** waktu menyusun keputusan secara manual dibanding dengan CHRONOS, serta kemampuan pemilik menjelaskan risiko pilihan yang baru disetujui. Diukur lewat wawancara pelaku usaha **[ASUMSI: minimal 2 pelaku usaha sebelum submission]**.
+
+## 16. Rencana demo dan jadwal
+
+### Naskah demo 150 detik (usaha berjalan, studi kasus kedai kopi)
+
+| Waktu | Aksi | Bukti untuk juri |
+|---|---|---|
+| 0–15 detik | Pemilik memasukkan target dan aturan | Agen memecah tujuan menjadi langkah kerja |
+| 15–40 detik | BLACKBOX menemukan kenaikan biaya bahan | Query dan sumber angka terlihat |
+| 40–65 detik | DOPPELGANGER mencari pemasok di web | Tautan sumber dan minimum order terlihat |
+| 65–90 detik | CHRONOS membandingkan 4 cabang | Angka dapat ditelusuri sampai rumus |
+| 90–115 detik | Juri atau pengguna mengubah satu asumsi | Agen menghitung ulang dan merevisi usulan |
+| 115–140 detik | Pemilik menyetujui sampel, agen memanggil API pemasok tiruan | ID dan status pesanan tersimpan |
+| 140–150 detik | Buka riwayat keputusan | Agen hanya menjalankan tindakan yang disetujui |
+
+Jika waktu presentasi memungkinkan, tampilkan cuplikan alur usaha baru (wawancara dan rencana) dengan studi kasus warung kelontong.
+
+### Jadwal **[ASUMSI]**
+
+| Periode | Target |
+|---|---|
+| 22–24 Des 2026 | Stack diputuskan, skema data, data dummy dua studi kasus, kerangka aplikasi ter-deploy |
+| 25–28 Des 2026 | Mesin hitung, BLACKBOX, CHRONOS, API pemasok tiruan dan katalog demo |
+| 29 Des 2026–1 Jan 2027 | Agen dan pemanggilan alat, DOPPELGANGER dengan pencarian web, ECHO, alur persetujuan |
+| 2–3 Jan 2027 | DOMINO, MIRROR, MORPH, PHOENIX, REWIND versi MVP, wawancara usaha baru |
+| 4 Jan 2027 | Pengujian bagian 15, perbaikan, batas akhir registrasi tim |
+| 5–6 Jan 2027 | Video demo, proposal, poster, dokumentasi, submission sebelum 23.59 WIB |
+
+## 17. Pertanyaan terbuka
+
+Bagian ini diputuskan Ghufron bersama tim.
+
+### Q1. Stack teknologi
+
+| Pilihan | Kelebihan | Kekurangan |
+|---|---|---|
+| Next.js + Supabase (Postgres) + Gemini | Database relasional cocok untuk transaksi, snapshot, dan query yang ditunjukkan ke juri. Gemini memiliki fitur pencarian Google bawaan yang dapat dipakai DOPPELGANGER | Perlu menulis skema dan migrasi SQL |
+| Next.js + Convex + Gemini | Sudah pernah dipakai tim di proyek lain, realtime bawaan | Bukan database relasional, query untuk juri kurang terlihat |
+| FastAPI (Python) + React | Python nyaman untuk simulasi dan library agen | Dua codebase, waktu integrasi bertambah |
+
+Keputusan ini juga menentukan penyedia LLM dan penyedia API pencarian web.
+
+### Q2. Pembagian tim
+
+Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
+
+| Peran | Tanggung jawab | Bukti selesai |
+|---|---|---|
+| Anggota 1 | Alur agen, pemilihan alat, ECHO, wawancara usaha baru | Agen mengubah langkah sesuai hasil alat |
+| Anggota 2 | Model data, backend, API pemasok tiruan dan katalog demo, deployment | Pesanan terverifikasi dan aman dari duplikasi |
+| Anggota 3 | Mesin hitung, CHRONOS, DOMINO, DOPPELGANGER, PHOENIX | Angka cocok dengan hitungan manual |
+| Anggota 4 | Antarmuka, wawancara pelaku usaha, pengujian alur, koordinasi demo | Pengguna memahami perbandingan dan konsekuensi persetujuan |
+
+### Q3. Lainnya
+
+1. Dari mana angka acuan untuk usaha baru diambil (data publik, wawancara pelaku usaha, atau perkiraan tim yang ditandai jelas)?
+2. Pelaku usaha mana yang bisa diwawancarai sebelum 6 Januari untuk bukti nilai solusi?
+3. Data apa yang biasanya sudah dicatat pelaku usaha secara konsisten (penjualan, harga beli, limbah)?
+4. Apakah bot Telegram masuk rencana pengembangan di proposal sebagai fitur lanjutan?
+
+## 18. Risiko dan mitigasi
+
+| Risiko | Mitigasi |
+|---|---|
+| Sembilan modul terlalu banyak untuk dua minggu | Kerjakan alur utama lebih dulu (BLACKBOX, DOPPELGANGER, CHRONOS, persetujuan, eksekusi). Modul lain mengikuti batas MVP paling kecil |
+| Hasil pencarian web berubah atau gagal saat demo | Simpan hasil pencarian terakhir dengan waktu pencarian, batas waktu permintaan, dan katalog cadangan berlabel "data contoh" |
+| LLM salah hitung atau mengarang angka | Semua angka dari mesin hitung, LLM hanya menjelaskan |
+| Agen menjalankan tindakan tanpa izin | Validasi persetujuan di backend dan uji tindakan tanpa izin harus nol |
+| Ide serupa dari peserta lain (agen UMKM) | Tonjolkan simulasi bercabang, uji gangguan, pencarian pemasok sungguhan, dan dukungan usaha baru |
+| Kuota API LLM atau pencarian habis saat penjurian | Pantau pemakaian dan siapkan kuota sampai 19 Januari 2027 |
+
+## 19. Kaitan dengan rubrik Tech League
+
+| Penilaian preliminary | Bobot | Bukti di CHRONOS |
+|---|---:|---|
+| Implementasi agen dan kolaborasi manusia | 25% | Pemecahan tujuan, pemilihan alat, perubahan rencana, dan persetujuan yang membatasi eksekusi |
+| Fungsionalitas dan kualitas teknis | 20% | Aplikasi berjalan, pengujian bagian 15, transaksi tersimpan |
+| Identifikasi masalah dan nilai solusi | 20% | Dua mode usaha, wawancara pelaku usaha, perbandingan dengan proses manual |
+| Arsitektur dan rekayasa teknis | 15% | Pemisahan agen, mesin hitung, database, pencarian web, dan layanan eksekusi |
+| UI/UX dan poster | 10% | Perbandingan cabang yang terbaca, label sumber angka, QR preview |
+| Dampak dan keberlanjutan | 10% | Hasil wawancara, batas bukti, rencana pilot, dan fitur lanjutan |
+
+Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas 20%, presentasi 15%, dan UI/UX 10%.
