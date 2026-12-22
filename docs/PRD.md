@@ -2,11 +2,11 @@
 
 *Test tomorrow before changing today.*
 
-**Tech League 2026 • Software Development • Versi 1.4 (draf untuk tim, revisi Pass 1–4) • 22 Desember 2026**
+**Tech League 2026 • Software Development • Versi 1.5 (draf untuk tim, revisi Pass 1–4) • 22 Desember 2026**
 
 | Item | Keterangan |
 |---|---|
-| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. **Pass 4 (eksekusi)** menambah aksi nyata: email via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia. Stack dan pembagian tim masih terbuka (bagian 17). |
+| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. **Pass 4 (eksekusi)** menambah aksi nyata: email via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; **Pass 4b** mengunci rantai pencarian web + batas kuota/cache (§11.1). Stack dan pembagian tim masih terbuka (bagian 17). |
 | Dasar dokumen | `docs/OVERVIEW.md` (konsep tim, 21 Desember 2026), guidebook Software Development (`docs/software-development-rules.pdf`), dan sesi brainstorming 22 Desember 2026 |
 | Batas waktu | Submission dan pembekuan kode, arsitektur, serta fitur inti: **6 Januari 2027 pukul 23.59 WIB** |
 | Penanda | **[ASUMSI]** menandai hal yang ditetapkan penyusun dokumen dan belum dikonfirmasi tim |
@@ -54,10 +54,11 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 | K6 | Sumber data versi pertama: **data sintetis berlabel** — generator ber-*seed* dengan ≥3 skenario kedai kopi — ditambah unggah CSV. Tidak ada data nyata; wawancara pelaku usaha opsional (bukan syarat) | 22 Des 2026 (Pass 3) |
 | K7 | Usaha baru (roadmap, tidak dibangun di MVP): form rencana usaha ditambah wawancara oleh agen | 22 Des 2026 (Pass 1) |
 | K8 | Setelah disetujui, agen menjalankan aksi lewat **API pemasok tiruan** dan **API katalog demo** di dalam aplikasi, ditambah **email permintaan sampel via Resend** (mode demo → inbox tim; mode nyata → alamat dari sumber) dan **tautan `wa.me`** yang dibuka & dikirim manusia. Setiap aksi menghasilkan ID dan status; tidak ada otomasi WhatsApp Web; data demo bisa di-reset | 22 Des 2026 (Pass 4) |
-| K9 | DOPPELGANGER mencari pemasok alternatif lewat **pencarian web sungguhan**. Katalog dummy hanya cadangan saat pencarian gagal dan tidak ditawarkan sebagai pilihan utama | 22 Des 2026 |
+| K9 | DOPPELGANGER mencari pemasok alternatif lewat **pencarian web sungguhan** dengan urutan: **Gemini Flash/Flash-Lite + Google Search grounding** → **Tavily** → cache → katalog dummy berlabel "data contoh" hanya bila semua gagal. Per 22 Des 2026: grounding gratis 500 permintaan/hari (berbagi Flash & Flash-Lite; bukan Pro); Tavily gratis 1.000 kredit/bulan. Katalog dummy tidak ditawarkan sebagai pilihan utama | 22 Des 2026 (Pass 4) |
 | K10 | Batas MVP sembilan modul di bagian 6 disetujui; urutan pengerjaan mengikuti §6.0 (inti → tambahan → roadmap) | 22 Des 2026 (Pass 2) |
 | K11 | Permukaan UI versi 1: **Twin, Decision Room, Control Center, Etalase demo** (7 layar v1.0 digabung ke 4 permukaan; tidak ada fitur yang dihapus karena penggabungan) | 22 Des 2026 (Pass 2) |
 | K12 | Kontak pemasok hasil pencarian: kartu kandidat menampilkan tombol `wa.me` (pesan terisi; dikirim manusia) dan tombol email (dikirim agen setelah approval via Resend). Tidak ada pengiriman otomatis WhatsApp; email mode demo dialihkan ke inbox tim | 22 Des 2026 (Pass 4) |
+| K13 | Anggaran & kuota: cache pencarian 24 jam; maks 1 pencarian per bahan per sesi; maks 8 panggilan alat per turn; maks output LLM 800 token/langkah; batas harian + fallback otomatis; tidak ada kunci API di klien | 22 Des 2026 (Pass 4) |
 
 ## 4. Tujuan dan non-tujuan
 
@@ -264,6 +265,18 @@ LLM tidak menghitung laba sendiri. Pembagian ini disengaja dan menjadi bagian in
 
 Pemasok tiruan boleh memakai nama dan harga dari hasil pencarian web agar demo terasa nyata, tetapi pesanan tidak pernah dikirim ke pemasok sungguhan.
 
+### 11.1 Anggaran, cache, dan fallback
+
+Tujuan: demo tetap hidup walau kuota habis, dan biaya API tetap kecil.
+
+- **Pencarian (K9):** urutan penyedia: Gemini Flash/Flash-Lite + Google Search grounding → Tavily → cache → katalog berlabel. Per 22 Des 2026: grounding gratis 500 permintaan/hari (dipakai bersama Flash & Flash-Lite; tidak untuk Pro); Tavily gratis 1.000 kredit/bulan (PAYG $0,008/kredit). Cek ulang harga/kuota sebelum implementasi.
+- **Cache:** kunci `hash(query ternormalisasi + locale + tanggal)`; TTL 24 jam (boleh 7 hari untuk skenario demo); hasil menampilkan "dicek pada <waktu>". Cache tidak dihapus oleh tombol reset demo.
+- **Batas pemakaian:** maks 1 pencarian per bahan per sesi; 3 kandidat; hanya ambil snippet/halaman teratas; timeout 10–15 dtk; retry maks 1; maks 8 panggilan alat per turn pengguna; maks output LLM 800 token per langkah; konteks dipotong ke ringkasan + 8 pesan terakhir; data tabel dikirim sebagai ringkasan (≤ 20 baris) bukan CSV penuh.
+- **Model:** Gemini Flash/Flash-Lite untuk planner & ekstraksi; mesin hitung untuk angka (nol token); jangan pakai model Pro untuk grounding.
+- **Kunci & monitoring:** kunci dev dan kunci demo terpisah; kunci hanya di server; hitung permintaan/hari, token, dan email; tampilkan sisa kuota di halaman internal; alarm saat 80% batas; kill switch.
+- **Fallback:** bila kuota habis/timeout → jawaban deterministik dari data tersimpan + pemberitahuan "mode terbatas (pencarian langsung tidak tersedia)"; tidak menampilkan kandidat karangan.
+- **Email:** Resend gratis 3.000 email/bulan, 100/hari; mode demo hanya ke inbox tim; 1 email per approval; rate limit.
+
 ## 12. Data
 
 ### 12.1 Data sintetis, data card, dan skenario
@@ -418,7 +431,7 @@ Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
 | Agen menjalankan tindakan tanpa izin | Validasi persetujuan di backend dan uji tindakan tanpa izin harus nol |
 | Email/WA ke pemasok asli saat demo (spam, nomor salah) | Mode demo mengalihkan email ke inbox tim; `wa.me` hanya dibuka setelah klik manusia; satu kirim per approval; alamat asli & sumber ditampilkan di kartu |
 | Ide serupa dari peserta lain (agen UMKM) | Tonjolkan simulasi bercabang, uji gangguan, pencarian pemasok sungguhan, dan alur persetujuan–eksekusi |
-| Kuota API LLM atau pencarian habis saat penjurian | Pantau pemakaian dan siapkan kuota sampai 19 Januari 2027 |
+| Kuota API LLM atau pencarian habis saat penjurian | §11.1: cache 24 jam + fallback berantai (Gemini grounding → Tavily → cache → katalog berlabel) + batas per sesi/hari + kunci terpisah; pantau sisa kuota sampai 19 Januari 2027 |
 
 ## 19. Kaitan dengan rubrik Tech League
 
@@ -441,3 +454,4 @@ Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas
 - **v1.2 — Pass 2 (scope, 22 Des 2026):** menetapkan tier **inti vs tambahan** (K3/K10), Gate 1 (2 Jan) & Gate 2 (4 Jan), 4 permukaan UI (K11); penyesuaian §6, §7, §13, §16, §18.
 - **v1.3 — Pass 3 (data, 22 Des 2026):** K6 dikunci ke data sintetis berlabel (generator ber-seed, ≥3 skenario, data card), tanpa klaim validasi pasar; wawancara opsional; §4, §6.0, §7, §8, §12, §15–§18 disesuaikan.
 - **v1.4 — Pass 4 (eksekusi, 22 Des 2026):** K8/K12 — aksi nyata: email permintaan sampel via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; FR-27–FR-30, §10, §11, §14, §15, §18 disesuaikan.
+- **v1.5 — Pass 4b (pencarian & kuota, 22 Des 2026):** K9 dikunci ke rantai Gemini Search grounding → Tavily → cache → katalog berlabel; K13 + §11.1 (anggaran, cache, batas, fallback, kunci); §18 disesuaikan.
