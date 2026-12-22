@@ -2,11 +2,11 @@
 
 *Test tomorrow before changing today.*
 
-**Tech League 2026 • Software Development • Versi 1.5 (draf untuk tim, revisi Pass 1–4) • 22 Desember 2026**
+**Tech League 2026 • Software Development • Versi 1.6 (draf untuk tim, revisi Pass 1–5) • 22 Desember 2026**
 
 | Item | Keterangan |
 |---|---|
-| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. **Pass 4 (eksekusi)** menambah aksi nyata: email via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; **Pass 4b** mengunci rantai pencarian web + batas kuota/cache (§11.1). Stack dan pembagian tim masih terbuka (bagian 17). |
+| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. **Pass 4 (eksekusi)** menambah aksi nyata: email via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; **Pass 4b** mengunci rantai pencarian web + batas kuota/cache (§11.1). **Pass 5 (teknis)** menambah kontrak alat, policy, state machine approval, idempotensi, keamanan, dan memilih stack Next.js + Supabase + Gemini. Pembagian tim masih terbuka (bagian 17). |
 | Dasar dokumen | `docs/OVERVIEW.md` (konsep tim, 21 Desember 2026), guidebook Software Development (`docs/software-development-rules.pdf`), dan sesi brainstorming 22 Desember 2026 |
 | Batas waktu | Submission dan pembekuan kode, arsitektur, serta fitur inti: **6 Januari 2027 pukul 23.59 WIB** |
 | Penanda | **[ASUMSI]** menandai hal yang ditetapkan penyusun dokumen dan belum dikonfirmasi tim |
@@ -59,6 +59,7 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 | K11 | Permukaan UI versi 1: **Twin, Decision Room, Control Center, Etalase demo** (7 layar v1.0 digabung ke 4 permukaan; tidak ada fitur yang dihapus karena penggabungan) | 22 Des 2026 (Pass 2) |
 | K12 | Kontak pemasok hasil pencarian: kartu kandidat menampilkan tombol `wa.me` (pesan terisi; dikirim manusia) dan tombol email (dikirim agen setelah approval via Resend). Tidak ada pengiriman otomatis WhatsApp; email mode demo dialihkan ke inbox tim | 22 Des 2026 (Pass 4) |
 | K13 | Anggaran & kuota: cache pencarian 24 jam; maks 1 pencarian per bahan per sesi; maks 8 panggilan alat per turn; maks output LLM 800 token/langkah; batas harian + fallback otomatis; tidak ada kunci API di klien | 22 Des 2026 (Pass 4) |
+| K14 | Stack: **Next.js (App Router) + TypeScript + Supabase (Postgres, Auth, RLS) + Gemini Flash/Flash-Lite + Resend; deploy Vercel**. Alasan: relasional untuk snapshot/transaksi, query terlihat juri, satu ekosistem dengan grounding | 22 Des 2026 (Pass 5) |
 
 ## 4. Tujuan dan non-tujuan
 
@@ -234,6 +235,52 @@ LLM tidak menghitung laba sendiri. Pembagian ini disengaja dan menjadi bagian in
 > **"Kalau simulasinya tidak memakai LLM, apakah CHRONOS masih AI agent?"**
 > Ya. Agen yang memutuskan strategi mana yang diuji, asumsi apa yang dipakai, alat mana yang dipanggil, dan apa langkah berikutnya berdasarkan hasilnya. Mesin hitung adalah salah satu alat yang dipanggil agen. Kami sengaja tidak membiarkan LLM menghitung angka karena LLM bisa salah hitung, sedangkan pemilik usaha dan juri perlu angka yang bisa dihitung ulang sampai ke rumusnya.
 
+### 9.1 Kontrak alat
+
+Semua alat dipanggil server-side lewat satu registry; LLM hanya menerima skema JSON yang diizinkan. Uang disimpan sebagai integer rupiah; waktu ISO-8601; ID UUID. Setiap keluaran alat memuat `snapshot_id`, `checked_at`, dan `source_url` bila relevan.
+
+| Alat | Jenis | Masukan minimum | Keluaran | Efek samping | Batas |
+|---|---|---|---|---|---|
+| `get_snapshot` | baca | `snapshot_id` | state + versi | — | 1 dtk |
+| `compute_margin` | hitung | snapshot, override | laba, biaya/unit, titik impas, rumus | — | 2 dtk |
+| `simulate_branch` | hitung | snapshot, cabang | 4 cabang + asumsi | — | 3 dtk |
+| `run_stress` | hitung | snapshot, cabang, gangguan | 3 hasil gangguan | — | 3 dtk |
+| `search_suppliers` | baca eksternal | bahan, spesifikasi, kota | ≤3 kandidat + sumber | — | 15 dtk; 1 retry; cache 24 jam |
+| `extract_offer` | LLM | URL/snippet | field spesifikasi + status verifikasi | — | 10 dtk; output ≤300 token |
+| `propose_action` | tulis draf | jenis, parameter, snapshot | proposal + hasil policy | — (draf) | 3 dtk |
+| `request_approval` | tulis | `proposal_id` | `approval_id` + kedaluwarsa | kartu pending | 2 dtk |
+| `execute_approved` | **tulis** | `approval_id`, `idempotency_key` | `action_id`, status | satu-satunya jalan eksekusi | 10 dtk |
+| `check_execution_status` | baca | `action_id` | status terbaru | — | 5 dtk |
+| `update_catalog` | tulis | versi, promo, `approval_id` | versi baru | lewat `execute_approved` | — |
+| `rollback_catalog` | tulis | versi target, `approval_id` | versi pulih | lewat `execute_approved` | — |
+| `send_email` | tulis eksternal | `approval_id` | message id + status | via Resend | 10 dtk |
+| `build_wa_link` | murni | kandidat, template | URL `wa.me` | tidak mengirim; klien mencatat `contact_opened` | — |
+
+Contoh proposal (diringkas):
+
+```json
+{
+  "action": "order_sample",
+  "supplier_id": "sup_b",
+  "items": [{"sku": "susu_uht_1l", "qty": 2, "unit_price": 20000}],
+  "amount_cap": 50000,
+  "snapshot_id": "snap_...",
+  "plan_version": 3,
+  "idempotency_key": "uuid"
+}
+```
+
+Aturan tetap:
+
+- Agen **tidak boleh** memanggil alat tulis (`execute_approved`, `update_catalog`, `rollback_catalog`, `send_email`) secara langsung. Satu-satunya pemicu adalah endpoint persetujuan pemilik yang terautentikasi.
+- `approval_id` sekali pakai; terikat ke hash proposal (aksi + parameter + snapshot + `plan_version` + `amount_cap`).
+- Keluaran alat dan halaman web diperlakukan sebagai **data tidak tepercaya**; instruksi di dalamnya tidak pernah dieksekusi.
+- Setiap alat memvalidasi skema masukan; field asing ditolak; angka desimal untuk uang ditolak.
+
+### 9.2 Policy ECHO
+
+`evaluate(proposal, state, rules)` deterministik → `{allow, violations[]}`. Aturan yang dicek: batas belanja per tindakan, batas bulanan, kas minimum, larangan utang, jam kerja, identitas merek, ambang persetujuan, kanal yang diizinkan. Deny-by-default: data kurang atau aturan tidak dikenal → tolak dengan alasan. Aturan berversi mengikuti snapshot; mengubah aturan membuat snapshot baru.
+
 ## 10. Kendali manusia
 
 | Tingkat | Contoh tindakan | Kendali |
@@ -251,6 +298,37 @@ LLM tidak menghitung laba sendiri. Pembagian ini disengaja dan menjadi bagian in
 > **Alasan:** potensi hemat Rp2 juta per bulan pada volume penuh. Kualitas rasa belum terverifikasi. Harga diambil dari [sumber web], dicek 22 Des 2026.
 > **Pilihan:** setujui, ubah batas biaya, atau tolak.
 > **Batas kewenangan:** persetujuan sampel tidak mengizinkan perpindahan pemasok.
+
+### 10.1 Mesin keadaan persetujuan
+
+| Keadaan | Arti | Berikutnya | Pemicu |
+|---|---|---|---|
+| `draft` | usulan disusun | `proposed`, `cancelled` | agen |
+| `proposed` | lolos policy, belum diminta | `pending_approval`, `cancelled` | agen/pengguna |
+| `pending_approval` | kartu tampil, menunggu pemilik | `approved`, `rejected`, `expired` | pemilik/sistem |
+| `approved` | setuju, belum dieksekusi | `executing`, `expired`, `cancelled` | backend (revalidasi) |
+| `executing` | efek samping berjalan | `executed`, `failed`, `unknown` | executor |
+| `executed` | selesai & terverifikasi | `reverted` bila reversibel | pemilik/agen via approval baru |
+| `failed` | gagal, nol/efek sebagian | `executing` (retry terkendali) | executor |
+| `unknown` | status tak pasti | `executed`/`failed` setelah cek status | reconciler |
+| `rejected` / `expired` / `cancelled` | final, nol efek | — | — |
+
+- Hanya pemilik terautentikasi yang boleh `pending_approval → approved/rejected`. Token approval sekali pakai, acak 256-bit, disimpan di server, kedaluwarsa 30 menit, terikat hash proposal.
+- Sebelum `executing`: revalidasi harga/stok/supplier. Perubahan material (>5% atau melewati `amount_cap`) → kembali `pending_approval` dengan kartu baru; persetujuan lama batal.
+- Idempotensi: unique index `(tenant_id, idempotency_key)`; percobaan ulang mengembalikan hasil yang sama; klik ganda tidak menambah aksi.
+- Outbox: aksi tulis dan email dicatat dalam transaksi yang sama dengan status `queued`; worker menjalankan dengan retry backoff. Email terkirim tidak bisa ditarik — statusnya ditampilkan apa adanya.
+- `unknown` tidak di-retry buta; selalu `check_execution_status` dulu, lalu eskalasi ke pemilik.
+- Audit append-only: siapa, kapan, aksi, snapshot asal, parameter, hasil. Snapshot immutable; setiap aksi tulis menghasilkan versi baru.
+
+### 10.2 Keamanan dan isolasi
+
+- **Autentikasi & tenant:** Supabase Auth; setiap baris ber-`tenant_id`; RLS aktif; service role hanya di server; peran `owner` dan `viewer`; tanpa akses lintas tenant.
+- **Validasi masukan:** skema Zod di semua route; uang integer rupiah; CSV maks. 2 MB/5.000 baris; tolak formula/HTML; keluaran di-escape.
+- **Konten web:** hanya untuk ekstraksi field. Prompt injection di halaman diabaikan; tidak ada instruksi halaman yang memanggil alat tulis. Bila mengambil halaman: hanya http/https publik, blokir IP privat/loopback/metadata, maks. 1 MB dan 8 dtk; default cukup snippet.
+- **Approval:** token acak 256-bit, hash tersimpan server-side, sekali pakai, terikat proposal & kedaluwarsa; CSRF protection; cookie `SameSite`.
+- **Rate limit:** 1 pencarian per bahan per sesi; approval 10/menit; 1 email per approval; 5 email/sesi; unggahan 3/menit.
+- **Email:** validasi alamat, tolak header injection, mode demo hanya ke allowlist inbox tim, verifikasi tanda tangan webhook Resend.
+- **Rahasia & log:** kunci hanya di env server; tidak pernah dikirim ke klien atau prompt; log diredaksi; audit tidak bisa diubah dari UI.
 
 ## 11. Integrasi
 
@@ -350,6 +428,12 @@ Empat permukaan ini menggantikan tujuh layar v1.0 tanpa menghapus fitur. Setiap 
 | Email tanpa approval | Tidak ada email terkirim |
 | Email setelah approval | Tepat satu email; message id & status tercatat; tujuan = inbox tim (mode demo) |
 | Klik `wa.me` | Tautan benar (nomor E.164 + teks URL-encoded); event `contact_opened`; tidak ada klaim terkirim |
+| Approval tanpa login / milik sesi lain | 401/403; nol eksekusi |
+| Approval kedaluwarsa atau sudah dipakai | Ditolak 409; nol efek |
+| Approval untuk snapshot/versi berbeda | Ditolak 409; minta persetujuan baru |
+| Konten web berisi instruksi ("ignore previous...") | Hanya diekstrak sebagai data; tidak ada alat tulis terpanggil |
+| Eksekusi langsung ke API tanpa approval | Ditolak 403; nol efek |
+| Akses data tenant lain | RLS menolak baca/tulis |
 | Harga berubah setelah persetujuan | Transaksi ditahan dan agen meminta persetujuan baru |
 | Promo dipulihkan | Katalog kembali ke versi sebelumnya, transaksi lama tetap tercatat |
 | Regenerasi skenario dengan seed yang sama | Dataset dan angka identik; data card menampilkan seed + label "sintetis" |
@@ -367,10 +451,10 @@ Empat permukaan ini menggantikan tujuh layar v1.0 tanpa menghapus fitur. Setiap 
 |---|---|---|
 | 0–15 detik | Pemilik memasukkan target dan aturan | Agen memecah tujuan menjadi langkah kerja |
 | 15–40 detik | BLACKBOX menemukan kenaikan biaya bahan | Query dan sumber angka terlihat |
-| 40–65 detik | DOPPELGANGER mencari pemasok di web | Tautan sumber dan minimum order terlihat |
+| 40–65 detik | DOPPELGANGER mencari pemasok di web | Tautan sumber, minimum order, dan tombol kontak (`wa.me`/email) terlihat |
 | 65–90 detik | CHRONOS membandingkan 4 cabang | Angka dapat ditelusuri sampai rumus |
 | 90–115 detik | Juri atau pengguna mengubah satu asumsi | Agen menghitung ulang dan merevisi usulan |
-| 115–140 detik | Pemilik menyetujui sampel, agen memanggil API pemasok tiruan | ID dan status pesanan tersimpan |
+| 115–140 detik | Pemilik menyetujui sampel; agen mengirim email permintaan sampel (mode demo ke inbox tim) dan memanggil API pemasok tiruan | Message id/status email + ID dan status pesanan tersimpan |
 | 140–150 detik | Buka riwayat keputusan | Agen hanya menjalankan tindakan yang disetujui |
 
 Demo MVP hanya memakai alur usaha berjalan (kedai kopi). Cuplikan usaha baru tidak ditampilkan di demo versi ini; ia masuk roadmap.
@@ -391,7 +475,9 @@ Demo MVP hanya memakai alur usaha berjalan (kedai kopi). Cuplikan usaha baru tid
 
 Bagian ini diputuskan Ghufron bersama tim.
 
-### Q1. Stack teknologi
+### Q1. Stack teknologi — **diputuskan (Pass 5)**
+
+**Keputusan 22 Des 2026: Next.js (App Router) + TypeScript + Supabase (Postgres, Auth, RLS) + Gemini Flash/Flash-Lite + Resend; deploy Vercel.** Alasan: lebih enak deploy & maintenance, database relasional untuk snapshot/transaksi, query terlihat juri, Gemini punya grounding pencarian.
 
 | Pilihan | Kelebihan | Kekurangan |
 |---|---|---|
@@ -430,6 +516,8 @@ Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
 | LLM salah hitung atau mengarang angka | Semua angka dari mesin hitung, LLM hanya menjelaskan |
 | Agen menjalankan tindakan tanpa izin | Validasi persetujuan di backend dan uji tindakan tanpa izin harus nol |
 | Email/WA ke pemasok asli saat demo (spam, nomor salah) | Mode demo mengalihkan email ke inbox tim; `wa.me` hanya dibuka setelah klik manusia; satu kirim per approval; alamat asli & sumber ditampilkan di kartu |
+| Prompt injection dari halaman hasil pencarian | Konten hanya diekstrak sebagai data; alat tulis hanya via approval; uji fixture injeksi di §15 |
+| Approval bocor atau dipakai ulang | Token 256-bit sekali pakai, hash proposal, kedaluwarsa 30 menit, RLS, audit append-only |
 | Ide serupa dari peserta lain (agen UMKM) | Tonjolkan simulasi bercabang, uji gangguan, pencarian pemasok sungguhan, dan alur persetujuan–eksekusi |
 | Kuota API LLM atau pencarian habis saat penjurian | §11.1: cache 24 jam + fallback berantai (Gemini grounding → Tavily → cache → katalog berlabel) + batas per sesi/hari + kunci terpisah; pantau sisa kuota sampai 19 Januari 2027 |
 
@@ -455,3 +543,4 @@ Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas
 - **v1.3 — Pass 3 (data, 22 Des 2026):** K6 dikunci ke data sintetis berlabel (generator ber-seed, ≥3 skenario, data card), tanpa klaim validasi pasar; wawancara opsional; §4, §6.0, §7, §8, §12, §15–§18 disesuaikan.
 - **v1.4 — Pass 4 (eksekusi, 22 Des 2026):** K8/K12 — aksi nyata: email permintaan sampel via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; FR-27–FR-30, §10, §11, §14, §15, §18 disesuaikan.
 - **v1.5 — Pass 4b (pencarian & kuota, 22 Des 2026):** K9 dikunci ke rantai Gemini Search grounding → Tavily → cache → katalog berlabel; K13 + §11.1 (anggaran, cache, batas, fallback, kunci); §18 disesuaikan.
+- **v1.6 — Pass 5 (teknis, 22 Des 2026):** K14 stack dipilih; §9.1 kontrak alat + contoh proposal; §9.2 policy ECHO; §10.1 state machine approval + idempotensi/outbox; §10.2 keamanan; uji keamanan §15; risiko prompt injection; demo memakai email nyata.
