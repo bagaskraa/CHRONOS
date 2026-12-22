@@ -2,11 +2,11 @@
 
 *Test tomorrow before changing today.*
 
-**Tech League 2026 • Software Development • Versi 1.1 (draf untuk tim, revisi Pass 1) • 22 Desember 2026**
+**Tech League 2026 • Software Development • Versi 1.2 (draf untuk tim, revisi Pass 1–2) • 22 Desember 2026**
 
 | Item | Keterangan |
 |---|---|
-| Status | Draf v1.1. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning, 22 Des)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. Stack dan pembagian tim masih terbuka (bagian 17). |
+| Status | Draf v1.2. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning, 22 Des)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope, 22 Des)** menetapkan tier inti/tambahan + Gate 2 Jan. Stack dan pembagian tim masih terbuka (bagian 17). |
 | Dasar dokumen | `docs/OVERVIEW.md` (konsep tim, 21 Desember 2026), guidebook Software Development (`docs/software-development-rules.pdf`), dan sesi brainstorming 22 Desember 2026 |
 | Batas waktu | Submission dan pembekuan kode, arsitektur, serta fitur inti: **6 Januari 2027 pukul 23.59 WIB** |
 | Penanda | **[ASUMSI]** menandai hal yang ditetapkan penyusun dokumen dan belum dikonfirmasi tim |
@@ -48,14 +48,15 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 |---|---|---|
 | K1 | CHRONOS digabung dengan Untungin menjadi satu produk bernama CHRONOS | 22 Des 2026 |
 | K2 | Bentuk produk: **aplikasi web saja**. Bot Telegram ditunda ke versi berikutnya. Guidebook mewajibkan aplikasi web, ponsel, atau desktop yang utuh | 22 Des 2026 |
-| K3 | Kesembilan modul masuk versi pertama, masing-masing dalam bentuk MVP dengan batas di bagian 6 — **ditinjau ulang pada Pass 2 (scope)** | 22 Des 2026 |
+| K3 | Kesembilan modul tetap masuk cakupan versi pertama, dikerjakan bertingkat: **6 modul inti dulu, MIRROR/MORPH/PHOENIX sebagai tambahan** yang hanya dibangun bila Gate 2 Jan lolos (§6.0) | 22 Des 2026 (Pass 2) |
 | K4 | Pelanggan utama versi pertama: **pemilik kedai kopi independen** (1 outlet). Struktur data tetap generik; segmen lain (warung, toko, katering) masuk roadmap | 22 Des 2026 (Pass 1) |
 | K5 | MVP melayani **usaha yang sudah berjalan**; mode usaha baru ditunda ke versi berikutnya (roadmap) | 22 Des 2026 (Pass 1) |
 | K6 | Sumber data usaha berjalan: data dummy siap pakai ditambah unggah CSV | 22 Des 2026 |
 | K7 | Usaha baru (roadmap, tidak dibangun di MVP): form rencana usaha ditambah wawancara oleh agen | 22 Des 2026 (Pass 1) |
 | K8 | Setelah disetujui, agen menjalankan aksi lewat **API pemasok tiruan** dan **API katalog demo** di dalam aplikasi. Setiap aksi menghasilkan ID dan status, dan data demo bisa di-reset | 22 Des 2026 |
 | K9 | DOPPELGANGER mencari pemasok alternatif lewat **pencarian web sungguhan**. Katalog dummy hanya cadangan saat pencarian gagal dan tidak ditawarkan sebagai pilihan utama | 22 Des 2026 |
-| K10 | Batas MVP sembilan modul di bagian 6 disetujui | 22 Des 2026 |
+| K10 | Batas MVP sembilan modul di bagian 6 disetujui; urutan pengerjaan mengikuti §6.0 (inti → tambahan → roadmap) | 22 Des 2026 (Pass 2) |
+| K11 | Permukaan UI versi 1: **Twin, Decision Room, Control Center, Etalase demo** (7 layar v1.0 digabung ke 4 permukaan; tidak ada fitur yang dihapus karena penggabungan) | 22 Des 2026 (Pass 2) |
 
 ## 4. Tujuan dan non-tujuan
 
@@ -101,6 +102,31 @@ Demo versi ini hanya memakai kedai kopi. Studi kasus warung kelontong (usaha bar
 
 Semua modul memakai keadaan usaha yang sama. Agen memilih modul sesuai pertanyaan dan bukti yang tersedia. Modul diimplementasikan sebagai alat (fungsi atau layanan) yang dipanggil satu agen.
 
+### 6.0 Fitur utama dan fitur tambahan
+
+Semua sembilan modul tetap masuk cakupan versi pertama, tetapi dibangun **bertingkat**. Fitur utama (inti) adalah alur yang muncul di skrip demo 150 detik dan menopang persetujuan–eksekusi; fitur tambahan adalah modul yang memperkaya analisis tetapi tidak boleh menunda inti.
+
+| Tingkat | Modul / fitur | Kriteria lulus minimum | Tenggat |
+|---|---|---|---|
+| **Inti (P0)** | Data: dummy + unggah CSV, snapshot, data-gaps | data uji masuk; data kurang ditandai | 24 Des 2026 |
+| **Inti** | BLACKBOX | maks. 3 dugaan + bukti | 28 Des 2026 |
+| **Inti** | CHRONOS | 4 cabang; asumsi bisa diubah; hitung ulang | 30 Des 2026 |
+| **Inti** | DOPPELGANGER | 3 kandidat + sumber; kolom belum terverifikasi; fallback berlabel | 31 Des 2026 |
+| **Inti** | ECHO + approval + eksekusi + audit + idempotensi | tolak = nol aksi; klik ganda = satu order; revalidasi | 1 Jan 2027 |
+| **Inti** | DOMINO | 3 gangguan | 2 Jan 2027 |
+| **Inti** | REWIND | pulihkan katalog; transaksi tetap | 2 Jan 2027 |
+| **Inti** | 4 permukaan UI | Twin, Decision Room, Control Center, Etalase | 2 Jan 2027 |
+| **Tambahan (P1)** | MORPH | 1 jenis paket + 1 promo, memakai mesin CHRONOS | mulai 3 Jan 2027 |
+| **Tambahan (P1)** | MIRROR | 3 kartu persona dari data agregat; label hipotesis; tanpa prediksi | mulai 3 Jan 2027 |
+| **Tambahan (P1)** | PHOENIX | rencana 3 langkah saat semua cabang gagal target | mulai 3 Jan 2027 |
+| **Roadmap (P2)** | usaha baru, Telegram, integrasi POS, dst. | — | — |
+
+**Gate:**
+
+- **Gate 1 — 2 Jan 2027, 20.00 WIB:** keenam modul inti + approval/eksekusi + REWIND + 4 permukaan lulus uji inti dan URL live. Kalau belum, fitur tambahan **tidak dibangun**; sisa waktu untuk perbaikan inti dan deliverable.
+- **Gate 2 — 4 Jan 2027, 20.00 WIB:** fitur tambahan yang stabil dan teruji masuk demo; yang belum, dimatikan lewat *feature flag* dan dicatat di roadmap.
+- Setelah 4 Jan 2027: tidak ada fitur baru. Hanya stabilisasi, video, proposal, poster, dokumentasi.
+
 | Modul | Pertanyaan utama | Lingkup MVP | Di luar MVP |
 |---|---|---|---|
 | **BLACKBOX** | Apa yang berubah sebelum laba turun? | Khusus usaha berjalan. Membandingkan dua periode yang setara dan menampilkan maksimal 3 dugaan penyebab, masing-masing dengan angka pendukung dan data yang masih kurang | Kronologi otomatis lintas banyak periode, deteksi anomali statistik |
@@ -113,6 +139,8 @@ Semua modul memakai keadaan usaha yang sama. Agen memilih modul sesuai pertanyaa
 | **PHOENIX** | Bagaimana pulih jika semua strategi gagal? | Jika semua cabang gagal mencapai target atau melanggar aturan, agen menyusun rencana 3 langkah dan mengusulkan target sementara | Rencana pemulihan multi-bulan, analisis likuiditas mendalam |
 | **REWIND** | Apa yang bisa dikembalikan jika hasilnya buruk? | Khusus usaha berjalan. Menyimpan versi katalog demo dan mengembalikannya. Pesanan yang sudah dibuat hanya bisa diajukan pembatalan ke pemasok tiruan. Transaksi yang sudah terjadi tetap tercatat | Pemulihan otomatis berbasis pemantauan |
 
+**Tingkat pengiriman:** inti = BLACKBOX, DOPPELGANGER, CHRONOS, DOMINO, ECHO, REWIND; tambahan = MIRROR, MORPH, PHOENIX (§6.0).
+
 ## 7. Alur pengguna utama
 
 ### 7.1 Usaha berjalan
@@ -123,9 +151,9 @@ Semua modul memakai keadaan usaha yang sama. Agen memilih modul sesuai pertanyaa
 4. Agen menerjemahkan tujuan menjadi metrik, periode, dan batasan, lalu memecahnya menjadi langkah kerja.
 5. BLACKBOX menampilkan dugaan penyebab beserta buktinya.
 6. Jika biaya bahan dominan, DOPPELGANGER mencari pemasok alternatif di web.
-7. MIRROR dan MORPH menyusun hipotesis pelanggan dan usulan paket atau promo.
+7. **Jika fitur tambahan aktif (lolos Gate 2):** MIRROR menyusun hipotesis pelanggan dan MORPH mengusulkan paket atau promo.
 8. CHRONOS membuat hingga 4 cabang dan mesin hitung mengeluarkan laba tiap cabang.
-9. DOMINO menguji ketahanan cabang terbaik. Jika semua gagal, PHOENIX mengusulkan rencana bertahap.
+9. DOMINO menguji ketahanan cabang terbaik. Jika semua gagal: PHOENIX (fitur tambahan) mengusulkan rencana bertahap; bila belum aktif, agen menyatakan target belum tercapai dan meminta data/eksperimen.
 10. Agen menyajikan kartu keputusan. Pemilik menyetujui, merevisi, atau menolak.
 11. Setelah disetujui, agen memanggil API pemasok tiruan atau API katalog demo, mencatat ID, lalu membaca kembali statusnya.
 12. Reality Monitor membandingkan hasil dengan simulasi. REWIND tersedia untuk perubahan katalog.
@@ -146,11 +174,11 @@ Semua modul memakai keadaan usaha yang sama. Agen memilih modul sesuai pertanyaa
 
 | ID | Kebutuhan |
 |---|---|
-| FR-01 | Pengguna dapat memilih mode usaha berjalan atau usaha baru |
+| FR-01 | Pengguna dapat memilih mode usaha berjalan (MVP); mode usaha baru ditandai roadmap dan tidak dibangun di MVP |
 | FR-02 | Pengguna dapat memuat studi kasus dummy dengan satu klik dan me-reset data demo |
 | FR-03 | Pengguna dapat mengunggah CSV sesuai format di bagian 12. Sistem memvalidasi kolom, satuan, tanggal, dan duplikat, lalu menampilkan baris yang ditolak |
 | FR-04 | Sistem membuat snapshot dengan ID versi setiap kali data berubah |
-| FR-05 | Agen melakukan wawancara usaha baru dan mengisi form rencana dari jawabannya. Pemilik dapat mengubah setiap kolom |
+| FR-05 | **Roadmap (tidak dibangun di MVP):** agen melakukan wawancara usaha baru dan mengisi form rencana dari jawabannya. Pemilik dapat mengubah setiap kolom |
 | FR-06 | Setiap angka di layar diberi label: data observasi, asumsi pengguna, angka acuan, hasil simulasi, atau hasil eksekusi |
 
 ### Agen dan modul
@@ -245,17 +273,14 @@ Usaha, snapshot, produk, bahan atau barang, resep atau komposisi produk, transak
 
 ## 13. Layar
 
-| Layar | Pertanyaan yang dijawab |
-|---|---|
-| **Onboarding** | Usaha baru atau berjalan? Muat studi kasus, unggah CSV, atau mulai wawancara |
-| **Business DNA** | Berapa laba saat ini, sumber biayanya apa, dan data mana yang belum tersedia? Untuk usaha baru: ringkasan rencana dan asumsi |
-| **Investigation Room** | Bukti apa yang mendukung dugaan penyebab, dan apa saja kandidat pemasok dari web beserta sumbernya? |
-| **Parallel Universe** | Bagaimana perbandingan cabang, dan apa yang terjadi saat gangguan diterapkan atau asumsi diubah? |
-| **Agent Control Center** | Rencana langkah agen, alat yang dipanggil, hasilnya, dan tindakan yang menunggu persetujuan |
-| **Reality Monitor** | Status pesanan dan promo, perbandingan hasil dengan simulasi, serta opsi pemulihan |
-| **Etalase demo** | Tampilan katalog atau menu tiruan yang berubah setelah agen menjalankan aksi |
+| Permukaan | Menggabungkan (layar v1.0) | Pertanyaan yang dijawab |
+|---|---|---|
+| **Twin** | Onboarding + Business DNA + panel aturan ECHO | Mode apa? Muat studi kasus/unggah CSV. Berapa laba, dari mana biayanya, data mana yang belum ada? Aturan apa yang dipegang pemilik? |
+| **Decision Room** | Investigation Room + Parallel Universe + kartu MIRROR/MORPH (bila aktif) | Bukti apa untuk dugaan penyebab; kandidat pemasok dari web; bagaimana perbandingan cabang saat gangguan/asumsi diubah? |
+| **Control Center** | Agent Control Center + Reality Monitor + audit + REWIND | Rencana dan alat apa yang dijalankan agen; tindakan apa menunggu persetujuan; apa hasilnya vs simulasi; apa yang bisa dipulihkan? |
+| **Etalase demo** | Etalase demo | Apakah katalog/menu publik berubah setelah aksi yang disetujui? |
 
-Setiap layar membedakan data observasi, asumsi, hasil simulasi, dan hasil eksekusi. Pengguna dapat membuka sumber angka dan waktu pembaruannya.
+Empat permukaan ini menggantikan tujuh layar v1.0 tanpa menghapus fitur. Setiap permukaan membedakan data observasi, asumsi, hasil simulasi, dan hasil eksekusi; pengguna dapat membuka sumber angka dan waktu pembaruannya.
 
 ## 14. Kebutuhan non-fungsional
 
@@ -312,11 +337,12 @@ Demo MVP hanya memakai alur usaha berjalan (kedai kopi). Cuplikan usaha baru tid
 
 | Periode | Target |
 |---|---|
-| 22–24 Des 2026 | Stack diputuskan, skema data, data dummy satu studi kasus (kedai kopi), kerangka aplikasi ter-deploy |
+| 22–24 Des 2026 | Stack diputuskan, skema data, data dummy satu studi kasus (kedai kopi), kerangka aplikasi ter-deploy; mulai wawancara kedai |
 | 25–28 Des 2026 | Mesin hitung, BLACKBOX, CHRONOS, API pemasok tiruan dan katalog demo |
-| 29 Des 2026–1 Jan 2027 | Agen dan pemanggilan alat, DOPPELGANGER dengan pencarian web, ECHO, alur persetujuan |
-| 2–3 Jan 2027 | DOMINO, MIRROR, MORPH, PHOENIX, REWIND versi MVP, wawancara pemilik kedai |
-| 4 Jan 2027 | Pengujian bagian 15, perbaikan, batas akhir registrasi tim |
+| 29 Des 2026–1 Jan 2027 | Agen dan pemanggilan alat, DOPPELGANGER dengan pencarian web, ECHO, alur persetujuan, eksekusi, audit |
+| 2 Jan 2027 | **Gate 1 (20.00 WIB):** DOMINO, REWIND, 4 permukaan UI inti, uji inti — tambahan ikut hanya bila inti hijau |
+| 3 Jan 2027 | Fitur tambahan (MIRROR, MORPH, PHOENIX) + uji; perbaikan inti |
+| 4 Jan 2027 | **Gate 2 (20.00 WIB):** uji bagian 15, perbaikan; batas akhir registrasi tim |
 | 5–6 Jan 2027 | Video demo, proposal, poster, dokumentasi, submission sebelum 23.59 WIB |
 
 ## 17. Pertanyaan terbuka
@@ -356,7 +382,7 @@ Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
 
 | Risiko | Mitigasi |
 |---|---|
-| Sembilan modul terlalu banyak untuk dua minggu | Kerjakan alur utama lebih dulu (BLACKBOX, DOPPELGANGER, CHRONOS, persetujuan, eksekusi). Modul lain mengikuti batas MVP paling kecil |
+| Sembilan modul terlalu banyak untuk dua minggu | Bertingkat (§6.0): 6 modul inti dulu; Gate 1 2 Jan; MIRROR/MORPH/PHOENIX hanya bila inti hijau; yang belum stabil dimatikan lewat feature flag |
 | Hasil pencarian web berubah atau gagal saat demo | Simpan hasil pencarian terakhir dengan waktu pencarian, batas waktu permintaan, dan katalog cadangan berlabel "data contoh" |
 | LLM salah hitung atau mengarang angka | Semua angka dari mesin hitung, LLM hanya menjelaskan |
 | Agen menjalankan tindakan tanpa izin | Validasi persetujuan di backend dan uji tindakan tanpa izin harus nol |
@@ -381,3 +407,4 @@ Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas
 ## 20. Catatan revisi
 
 - **v1.1 — Pass 1 (positioning, 22 Des 2026):** pelanggan utama dikunci ke pemilik kedai kopi independen; mode usaha baru dan studi kasus warung kelontong ditunda ke roadmap; tujuan, pengguna, demo, dan pemetaan rubrik disesuaikan. Scope modul (K3/K10) ditinjau pada Pass 2.
+- **v1.2 — Pass 2 (scope, 22 Des 2026):** menetapkan tier **inti vs tambahan** (K3/K10), Gate 1 (2 Jan) & Gate 2 (4 Jan), 4 permukaan UI (K11); penyesuaian §6, §7, §13, §16, §18.
