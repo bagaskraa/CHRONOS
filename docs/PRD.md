@@ -2,11 +2,11 @@
 
 *Test tomorrow before changing today.*
 
-**Tech League 2026 • Software Development • Versi 1.6 (draf untuk tim, revisi Pass 1–5) • 22 Desember 2026**
+**Tech League 2026 • Software Development • Versi 1.7 (draf untuk tim, revisi Pass 1–6) • 22 Desember 2026**
 
 | Item | Keterangan |
 |---|---|
-| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. **Pass 4 (eksekusi)** menambah aksi nyata: email via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; **Pass 4b** mengunci rantai pencarian web + batas kuota/cache (§11.1). **Pass 5 (teknis)** menambah kontrak alat, policy, state machine approval, idempotensi, keamanan, dan memilih stack Next.js + Supabase + Gemini. Pembagian tim masih terbuka (bagian 17). |
+| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. **Pass 4 (eksekusi)** menambah aksi nyata: email via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; **Pass 4b** mengunci rantai pencarian web + batas kuota/cache (§11.1). **Pass 5 (teknis)** menambah kontrak alat, policy, state machine approval, idempotensi, keamanan, dan memilih stack Next.js + Supabase + Gemini. **Pass 6 (tim)** menetapkan 3 pengembang + 1 dokumen dan kapasitas jam; skenario 3 orang disiapkan. |
 | Dasar dokumen | `docs/OVERVIEW.md` (konsep tim, 21 Desember 2026), guidebook Software Development (`docs/software-development-rules.pdf`), dan sesi brainstorming 22 Desember 2026 |
 | Batas waktu | Submission dan pembekuan kode, arsitektur, serta fitur inti: **6 Januari 2027 pukul 23.59 WIB** |
 | Penanda | **[ASUMSI]** menandai hal yang ditetapkan penyusun dokumen dan belum dikonfirmasi tim |
@@ -60,6 +60,7 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 | K12 | Kontak pemasok hasil pencarian: kartu kandidat menampilkan tombol `wa.me` (pesan terisi; dikirim manusia) dan tombol email (dikirim agen setelah approval via Resend). Tidak ada pengiriman otomatis WhatsApp; email mode demo dialihkan ke inbox tim | 22 Des 2026 (Pass 4) |
 | K13 | Anggaran & kuota: cache pencarian 24 jam; maks 1 pencarian per bahan per sesi; maks 8 panggilan alat per turn; maks output LLM 800 token/langkah; batas harian + fallback otomatis; tidak ada kunci API di klien | 22 Des 2026 (Pass 4) |
 | K14 | Stack: **Next.js (App Router) + TypeScript + Supabase (Postgres, Auth, RLS) + Gemini Flash/Flash-Lite + Resend; deploy Vercel**. Alasan: relasional untuk snapshot/transaksi, query terlihat juri, satu ekosistem dengan grounding | 22 Des 2026 (Pass 5) |
+| K15 | Tim: **4 orang — 3 pengembang + 1 dokumen**; bila tinggal 3 orang → 2 pengembang + 1 dokumen dan fitur tambahan otomatis masuk roadmap. Ghufron ≥10 jam/hari; pengembang lain [ASUMSI] 4–6 jam/hari; dokumen 3–4 jam/hari | 22 Des 2026 (Pass 6) |
 
 ## 4. Tujuan dan non-tujuan
 
@@ -463,7 +464,7 @@ Demo MVP hanya memakai alur usaha berjalan (kedai kopi). Cuplikan usaha baru tid
 
 | Periode | Target |
 |---|---|
-| 22–24 Des 2026 | Stack diputuskan, skema data, data dummy satu studi kasus (kedai kopi), kerangka aplikasi ter-deploy; mulai wawancara kedai |
+| 22–24 Des 2026 | Stack diputuskan, skema data, generator 3 skenario sintetis, kerangka aplikasi ter-deploy, UI Twin mulai |
 | 25–28 Des 2026 | Mesin hitung, BLACKBOX, CHRONOS, API pemasok tiruan dan katalog demo |
 | 29 Des 2026–1 Jan 2027 | Agen dan pemanggilan alat, DOPPELGANGER dengan pencarian web, ECHO, alur persetujuan, eksekusi, audit |
 | 2 Jan 2027 | **Gate 1 (20.00 WIB):** DOMINO, REWIND, 4 permukaan UI inti, uji inti — tambahan ikut hanya bila inti hijau |
@@ -487,16 +488,18 @@ Bagian ini diputuskan Ghufron bersama tim.
 
 Keputusan ini juga menentukan penyedia LLM dan penyedia API pencarian web.
 
-### Q2. Pembagian tim
+### Q2. Pembagian tim — **diputuskan (Pass 6)**
 
-Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
+**Susunan (22 Des 2026): 4 orang — 3 pengembang + 1 dokumen.** Bila tinggal 3 orang: 2 pengembang + 1 dokumen; MIRROR/MORPH/PHOENIX otomatis dimatikan dan masuk roadmap.
 
 | Peran | Tanggung jawab | Bukti selesai |
 |---|---|---|
-| Anggota 1 | Alur agen, pemilihan alat, ECHO, wawancara usaha baru | Agen mengubah langkah sesuai hasil alat |
-| Anggota 2 | Model data, backend, API pemasok tiruan dan katalog demo, deployment | Pesanan terverifikasi dan aman dari duplikasi |
-| Anggota 3 | Mesin hitung, CHRONOS, DOMINO, DOPPELGANGER, PHOENIX | Angka cocok dengan hitungan manual |
-| Anggota 4 | Antarmuka, wawancara pelaku usaha, pengujian alur, koordinasi demo | Pengguna memahami perbandingan dan konsekuensi persetujuan |
+| Pengembang 1 | Agen, kontrak alat, ECHO, mesin hitung (BLACKBOX, CHRONOS, DOMINO) | Agen mengganti langkah sesuai hasil alat; angka cocok hitungan manual |
+| Pengembang 2 | Backend, Supabase (skema, Auth, RLS), API pemasok tiruan, katalog demo, Resend, deploy | Snapshot/versi benar; idempotensi; URL live |
+| Pengembang 3 | UI 4 permukaan, grafik, state UI, uji alur | Juri dapat menjalankan 4 permukaan tanpa bantuan |
+| Dokumen | Proposal, README 9 bagian, video, poster, compliance, checklist submission | Semua file siap sebelum 6 Jan |
+
+**Kapasitas (per 22 Des):** Ghufron ≥10 jam/hari; pengembang lain **[ASUMSI]** 4–6 jam/hari; dokumen 3–4 jam/hari. Total 4 orang ≈ 21–26 jam/hari; skenario 3 orang ≈ 17–20 jam/hari. Kalau jam anggota lain berbeda, yang digeser adalah jadwal/fitur tambahan, bukan modul inti.
 
 ### Q3. Lainnya
 
@@ -519,6 +522,7 @@ Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
 | Prompt injection dari halaman hasil pencarian | Konten hanya diekstrak sebagai data; alat tulis hanya via approval; uji fixture injeksi di §15 |
 | Approval bocor atau dipakai ulang | Token 256-bit sekali pakai, hash proposal, kedaluwarsa 30 menit, RLS, audit append-only |
 | Ide serupa dari peserta lain (agen UMKM) | Tonjolkan simulasi bercabang, uji gangguan, pencarian pemasok sungguhan, dan alur persetujuan–eksekusi |
+| Anggota sibuk atau keluar (tersisa 3 orang) | 3 pengembang + 1 dokumen (§17 Q2); bila 3 orang: 2 pengembang + 1 dokumen; fitur tambahan otomatis mati; dokumen tetap jalan paralel |
 | Kuota API LLM atau pencarian habis saat penjurian | §11.1: cache 24 jam + fallback berantai (Gemini grounding → Tavily → cache → katalog berlabel) + batas per sesi/hari + kunci terpisah; pantau sisa kuota sampai 19 Januari 2027 |
 
 ## 19. Kaitan dengan rubrik Tech League
@@ -544,3 +548,4 @@ Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas
 - **v1.4 — Pass 4 (eksekusi, 22 Des 2026):** K8/K12 — aksi nyata: email permintaan sampel via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; FR-27–FR-30, §10, §11, §14, §15, §18 disesuaikan.
 - **v1.5 — Pass 4b (pencarian & kuota, 22 Des 2026):** K9 dikunci ke rantai Gemini Search grounding → Tavily → cache → katalog berlabel; K13 + §11.1 (anggaran, cache, batas, fallback, kunci); §18 disesuaikan.
 - **v1.6 — Pass 5 (teknis, 22 Des 2026):** K14 stack dipilih; §9.1 kontrak alat + contoh proposal; §9.2 policy ECHO; §10.1 state machine approval + idempotensi/outbox; §10.2 keamanan; uji keamanan §15; risiko prompt injection; demo memakai email nyata.
+- **v1.7 — Pass 6 (tim, 22 Des 2026):** K15 tim 3 pengembang + 1 dokumen (skenario 3 orang: 2 + 1) dan kapasitas jam; peran §17 Q2 ditulis ulang; risiko anggota keluar; jadwal mulai tanpa wawancara kedai.
