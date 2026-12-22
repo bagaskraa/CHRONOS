@@ -2,11 +2,12 @@
 
 *Test tomorrow before changing today.*
 
-**Tech League 2026 • Software Development • Versi 1.8 (draf untuk tim, revisi Pass 1–7) • 22 Desember 2026**
+**Tech League 2026 • Software Development • Versi 1.9 (final draf untuk tim, revisi Pass 1–8) • 22 Desember 2026**
 
 | Item | Keterangan |
 |---|---|
-| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. **Pass 4 (eksekusi)** menambah aksi nyata: email via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; **Pass 4b** mengunci rantai pencarian web + batas kuota/cache (§11.1). **Pass 5 (teknis)** menambah kontrak alat, policy, state machine approval, idempotensi, keamanan, dan memilih stack Next.js + Supabase + Gemini. **Pass 6 (tim)** menetapkan 3 pengembang + 1 dokumen dan kapasitas jam; skenario 3 orang disiapkan. **Pass 7 (jadwal & deliverable)** menetapkan jadwal harian, Gate 1/2, checklist 3 dokumen + 3 tautan, dan aturan final. |
+| Status | **Draf final v1.9** (22 Des 2026). Semua keputusan produk di bagian 3 disetujui Ghufron. Delapan pass revisi selesai: (1) positioning kedai kopi, (2) scope inti/tambahan + Gate, (3) data sintetis berlabel, (4) aksi nyata email + `wa.me`, (4b) rantai pencarian + kuota, (5) kontrak alat + state machine + keamanan + stack, (6) tim, (7) jadwal & deliverable, (8) finalisasi & konsistensi. Sisa pertanyaan non-teknis ada di §17 Q3. |
+| Tim | **GEMINI MAKE NO MISTAKE** — Ketua: Paulus Ale Kristiawan; Anggota: Cezar Nareswara Respati, Bagaskara, Ghufron Ainun Najib |
 | Dasar dokumen | `docs/OVERVIEW.md` (konsep tim, 21 Desember 2026), guidebook Software Development (`docs/software-development-rules.pdf`), dan sesi brainstorming 22 Desember 2026 |
 | Batas waktu | Submission dan pembekuan kode, arsitektur, serta fitur inti: **6 Januari 2027 pukul 23.59 WIB** |
 | Penanda | **[ASUMSI]** menandai hal yang ditetapkan penyusun dokumen dan belum dikonfirmasi tim |
@@ -60,7 +61,7 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 | K12 | Kontak pemasok hasil pencarian: kartu kandidat menampilkan tombol `wa.me` (pesan terisi; dikirim manusia) dan tombol email (dikirim agen setelah approval via Resend). Tidak ada pengiriman otomatis WhatsApp; email mode demo dialihkan ke inbox tim | 22 Des 2026 (Pass 4) |
 | K13 | Anggaran & kuota: cache pencarian 24 jam; maks 1 pencarian per bahan per sesi; maks 8 panggilan alat per turn; maks output LLM 800 token/langkah; batas harian + fallback otomatis; tidak ada kunci API di klien | 22 Des 2026 (Pass 4) |
 | K14 | Stack: **Next.js (App Router) + TypeScript + Supabase (Postgres, Auth, RLS) + Gemini Flash/Flash-Lite + Resend; deploy Vercel**. Alasan: relasional untuk snapshot/transaksi, query terlihat juri, satu ekosistem dengan grounding | 22 Des 2026 (Pass 5) |
-| K15 | Tim: **4 orang — 3 pengembang + 1 dokumen**; bila tinggal 3 orang → 2 pengembang + 1 dokumen dan fitur tambahan otomatis masuk roadmap. Ghufron ≥10 jam/hari; pengembang lain [ASUMSI] 4–6 jam/hari; dokumen 3–4 jam/hari | 22 Des 2026 (Pass 6) |
+| K15 | Tim **GEMINI MAKE NO MISTAKE** (4 orang): ketua Paulus Ale Kristiawan; anggota Cezar Nareswara Respati, Bagaskara, Ghufron Ainun Najib. **3 pengembang + 1 dokumen**; bila tinggal 3 orang → 2 pengembang + 1 dokumen dan fitur tambahan otomatis masuk roadmap. Ghufron ≥10 jam/hari; pengembang lain [ASUMSI] 4–6 jam/hari; dokumen 3–4 jam/hari | 22 Des 2026 (Pass 6) |
 | K16 | Deliverable preliminary: **3 dokumen** (proposal, poster, surat orisinalitas) + **3 tautan** (repo publik, aplikasi berjalan, video) via Dashboard Peserta ≤6 Jan 23.59 WIB. Format §16.1; README 9 bagian; aplikasi hidup ≥19 Jan | 22 Des 2026 (Pass 7) |
 
 ## 4. Tujuan dan non-tujuan
@@ -90,11 +91,11 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 
 ### Pengguna utama
 
-**Pemilik kedai kopi independen** (1 outlet, 4–8 karyawan, 100–250 cup/hari) yang memegang keputusan harga, pembelian bahan, dan promosi. Struktur data (produk, bahan, pemasok, penjualan, biaya) dirancang generik agar bisa diperluas ke segmen lain, tetapi problem statement, wawancara, dan demo versi ini diarahkan ke segmen ini.
+**Pemilik kedai kopi independen** (1 outlet, 4–8 karyawan, 100–250 cup/hari) yang memegang keputusan harga, pembelian bahan, dan promosi. Struktur data (produk, bahan, pemasok, penjualan, biaya) dirancang generik agar bisa diperluas ke segmen lain, tetapi problem statement dan demo versi ini diarahkan ke segmen ini.
 
 | Mode | Kondisi | Titik masuk | Modul yang aktif |
 |---|---|---|---|
-| Usaha berjalan **(MVP)** | Punya riwayat penjualan dan biaya | Data dummy atau unggah CSV | Modul yang dibangun di MVP (lihat §6; ditinjau Pass 2) |
+| Usaha berjalan **(MVP)** | Punya riwayat penjualan dan biaya | Data sintetis atau unggah CSV | Modul yang dibangun di MVP (lihat §6; tier di §6.0) |
 | Usaha baru (roadmap) | Belum punya riwayat penjualan | Wawancara agen dan form rencana | Tidak dibangun di MVP |
 
 ### Studi kasus demo
@@ -141,7 +142,7 @@ Semua sembilan modul tetap masuk cakupan versi pertama, tetapi dibangun **bertin
 | **CHRONOS** | Apa yang terjadi jika strategi diubah? | Maksimal 4 cabang per sesi. Laba dihitung mesin hitung dengan rumus tetap. Setiap cabang menyimpan asumsi dan dibandingkan dengan kondisi awal | Lebih dari 4 cabang, optimasi kombinasi otomatis, Monte Carlo |
 | **DOMINO** | Apa efek berantai perubahan ini? | Tiga gangguan siap pakai: pemasok mundur, harga bahan naik, dan permintaan melampaui kapasitas. Pengguna juga dapat mengubah satu asumsi secara manual lalu menghitung ulang | Gangguan bebas tanpa batas, peta dependensi interaktif penuh |
 | **ECHO** | Batas apa yang dipegang pemilik? | Pemilik mengisi aturan secara eksplisit (contoh: harga jual tetap, wajib uji rasa, batas belanja). Setiap usulan dicek terhadap aturan tersebut. Riwayat persetujuan tidak memberi izin otomatis | Mengenali pola keputusan dan mengusulkan aturan baru |
-| **MIRROR** | Pelanggan mana yang mungkin terdampak? | 3–4 persona dari pola agregat data penjualan, atau dari jawaban wawancara untuk usaha baru. Ditandai sebagai hipotesis dan hanya dipakai untuk merancang uji | Survei ke pelanggan nyata, prediksi respons |
+| **MIRROR** | Pelanggan mana yang mungkin terdampak? | 3–4 persona dari pola agregat data penjualan; untuk usaha baru (roadmap) dari jawaban wawancara. Ditandai sebagai hipotesis dan hanya dipakai untuk merancang uji | Survei ke pelanggan nyata, prediksi respons |
 | **MORPH** | Apa alternatif paket, segmen, atau waktu penjualan? | Maksimal 3 usulan paket atau promo yang dapat dikirim ke katalog demo setelah disetujui | Draf katalog lengkap, pengujian banyak segmen |
 | **PHOENIX** | Bagaimana pulih jika semua strategi gagal? | Jika semua cabang gagal mencapai target atau melanggar aturan, agen menyusun rencana 3 langkah dan mengusulkan target sementara | Rencana pemulihan multi-bulan, analisis likuiditas mendalam |
 | **REWIND** | Apa yang bisa dikembalikan jika hasilnya buruk? | Khusus usaha berjalan. Menyimpan versi katalog demo dan mengembalikannya. Pesanan yang sudah dibuat hanya bisa diajukan pembatalan ke pemasok tiruan. Transaksi yang sudah terjadi tetap tercatat | Pemulihan otomatis berbasis pemantauan |
@@ -336,12 +337,12 @@ Aturan tetap:
 
 | Integrasi | Fungsi | Ketentuan |
 |---|---|---|
-| Pencarian web | Mencari pemasok, harga, dan spesifikasi untuk DOPPELGANGER | Wajib menyimpan URL sumber, waktu pencarian, dan status verifikasi tiap kolom. Agen tidak mengirim pesan otomatis ke pemasok sungguhan. Penyedia API pencarian ditentukan bersama stack (bagian 17) |
+| Pencarian web | Mencari pemasok, harga, dan spesifikasi untuk DOPPELGANGER | Wajib menyimpan URL sumber, waktu pencarian, dan status verifikasi tiap kolom. Agen tidak mengirim pesan otomatis ke pemasok sungguhan. Rantai penyedia: Gemini grounding → Tavily → cache → katalog berlabel (§11.1, K9) |
 | API pemasok tiruan | Menerima pesanan sampel atau rutin dari agen | Endpoint buat pesanan, cek status, dan ajukan pembatalan. Mengembalikan ID (contoh: `PO-0012`) dan status (`diproses`, `dikirim`, `dibatalkan`). Mendukung kunci idempotensi dan reset data |
 | API katalog demo | Menerima perubahan menu, harga paket, dan promo dari agen | Endpoint buat promo, nonaktifkan promo, dan pulihkan versi. Setiap perubahan menghasilkan ID versi. Tampil di halaman etalase demo |
 | Email (Resend) | Mengirim permintaan sampel setelah persetujuan; mode demo ke inbox tim | API key hanya di server; satu email per approval; simpan message id & status; domain terverifikasi untuk mode nyata; rate limit |
 | WhatsApp (`wa.me`) | Membuka chat dengan pesan terisi dari nomor hasil pencarian | Tidak ada otomasi/WhatsApp Web; manusia yang menekan kirim; nomor E.164 divalidasi; log `contact_opened` |
-| LLM | Perencanaan, pemilihan alat, ekstraksi, dan penjelasan | Dipanggil dengan function calling. Penyedia ditentukan bersama stack (bagian 17) |
+| LLM | Perencanaan, pemilihan alat, ekstraksi, dan penjelasan | Gemini Flash/Flash-Lite dengan function calling (K14); batas token §11.1; kunci hanya di server |
 
 Pemasok tiruan boleh memakai nama dan harga dari hasil pencarian web agar demo terasa nyata, tetapi pesanan tidak pernah dikirim ke pemasok sungguhan.
 
@@ -490,8 +491,8 @@ Tiga berkas dokumen + tiga tautan karya, diunggah sebelum **6 Jan 2027 23.59 WIB
 
 | Deliverable | Ketentuan | Tenggat | Pemilik | Bukti |
 |---|---|---|---|---|
-| Proposal Teknis (PDF) | A4 portrait; TNR 14 judul / 12 isi; spasi 1,5 justified; margin kiri 4 cm, atas/kanan/bawah 3 cm; maks. 10 hlm isi + sampul (template cover) + daftar pustaka (maks. 1 hlm, IEEE) + lampiran (maks. 5 hlm, wajib 3–6 screenshot, kode ≤10 baris/blok Courier New 10 pt); ≤10 MB; nama `SoftDev_<NamaTim>_<NamaKetua>_Proposal.pdf` | 6 Jan 23.59 | Dokumen | PDF final + cek halaman/ukuran/nama |
-| Poster Karya (JPG/PNG) | Potret 4:5, 1080×1350 px, ≤5 MB; memuat identitas tim, judul, arsitektur/fitur utama, visual UI, QR ke preview tanpa login (aktif sampai 19 Jan); nama `SoftDev_<NamaTim>_<NamaKetua>_Poster` | 6 Jan 23.59 | Dokumen + Dev 3 | File + cek QR |
+| Proposal Teknis (PDF) | A4 portrait; TNR 14 judul / 12 isi; spasi 1,5 justified; margin kiri 4 cm, atas/kanan/bawah 3 cm; maks. 10 hlm isi + sampul (template cover) + daftar pustaka (maks. 1 hlm, IEEE) + lampiran (maks. 5 hlm, wajib 3–6 screenshot, kode ≤10 baris/blok Courier New 10 pt); ≤10 MB; nama `SoftDev_GEMINI MAKE NO MISTAKE_Paulus Ale Kristiawan_Proposal.pdf` | 6 Jan 23.59 | Dokumen | PDF final + cek halaman/ukuran/nama |
+| Poster Karya (JPG/PNG) | Potret 4:5, 1080×1350 px, ≤5 MB; memuat identitas tim, judul, arsitektur/fitur utama, visual UI, QR ke preview tanpa login (aktif sampai 19 Jan); nama `SoftDev_GEMINI MAKE NO MISTAKE_Paulus Ale Kristiawan_Poster` | 6 Jan 23.59 | Dokumen + Dev 3 | File + cek QR |
 | Surat Pernyataan Orisinalitas | Template resmi; ditandatangani ketua (digital + meterai diperbolehkan), nama lengkap, NIM/NISN, tanggal; berlaku sampai final | 6 Jan 23.59 | Ketua | PDF bertanda tangan |
 | Tautan Repositori Kode | GitHub/GitLab publik; README 9 bagian: (1) project header, (2) key features, (3) tech stack, (4) prerequisites, (5) environment variables, (6) getting started, (7) usage example, (8) demo credentials, (9) license & acknowledgments; lisensi jelas | 6 Jan (kode dibekukan) | Dev 2 + Dokumen | URL repo + README |
 | Tautan Aplikasi Berjalan | URL publik, akun demo bila perlu; aktif sampai 19 Jan 23.59 WIB (disarankan sampai awarding 30 Jan) | 6 Jan deploy; 19 Jan tetap hidup | Dev 2 | URL + health check |
@@ -501,7 +502,7 @@ Tiga berkas dokumen + tiga tautan karya, diunggah sebelum **6 Jan 2027 23.59 WIB
 
 ### 16.2 Kepatuhan submission
 
-- Registrasi reguler 10 Des 2026–4 Jan 2027 (Rp79.000/tim), tim 2–4 orang; susunan anggota dikunci saat registrasi ditutup. Cek status registrasi & nama tim/ketua **sekarang**, karena nama file memakai keduanya.
+- Registrasi tim sudah selesai: 4 orang (GEMINI MAKE NO MISTAKE; ketua Paulus Ale Kristiawan; anggota Cezar Nareswara Respati, Bagaskara, Ghufron Ainun Najib). Susunan anggota terkunci; tidak ada pergantian anggota.
 - Dilarang: plagiarisme, membeli konsep, dan klaim data/validasi yang tidak benar. Data sintetis wajib berlabel; sitasi data resmi memakai gaya IEEE.
 - Deklarasikan penggunaan AI, library, dan lisensi; kode yang dikumpulkan harus sama dengan yang ter-deploy.
 - Berkas dan tautan harus dapat diakses tanpa login (kecuali akun demo yang dicantumkan di README).
@@ -524,7 +525,7 @@ Keputusan ini juga menentukan penyedia LLM dan penyedia API pencarian web.
 
 ### Q2. Pembagian tim — **diputuskan (Pass 6)**
 
-**Susunan (22 Des 2026): 4 orang — 3 pengembang + 1 dokumen.** Bila tinggal 3 orang: 2 pengembang + 1 dokumen; MIRROR/MORPH/PHOENIX otomatis dimatikan dan masuk roadmap.
+**Tim (22 Des 2026): GEMINI MAKE NO MISTAKE — Ketua Paulus Ale Kristiawan; anggota Cezar Nareswara Respati, Bagaskara, Ghufron Ainun Najib.** Susunan kerja: **4 orang — 3 pengembang + 1 dokumen.** Bila tinggal 3 orang: 2 pengembang + 1 dokumen; MIRROR/MORPH/PHOENIX otomatis dimatikan dan masuk roadmap.
 
 | Peran | Tanggung jawab | Bukti selesai |
 |---|---|---|
@@ -542,7 +543,7 @@ Keputusan ini juga menentukan penyedia LLM dan penyedia API pencarian web.
 3. Data apa yang biasanya sudah dicatat pelaku usaha secara konsisten (penjualan, harga beli, limbah)?
 4. Apakah bot Telegram masuk rencana pengembangan di proposal sebagai fitur lanjutan?
 5. Asal-usul **Untungin**: proyek siapa, apakah ada kode/pengguna yang dipakai ulang, dan bagaimana deklarasinya di proposal serta surat orisinalitas?
-6. Status registrasi tim (sudah/belum) dan nama tim/ketua untuk penamaan berkas — harus terkunci sebelum 4 Jan 23.59.
+6. **Ditutup (Pass 8):** tim 4 orang terdaftar — GEMINI MAKE NO MISTAKE; ketua Paulus Ale Kristiawan; anggota Cezar Nareswara Respati, Bagaskara, Ghufron Ainun Najib.
 
 ## 18. Risiko dan mitigasi
 
@@ -567,10 +568,10 @@ Keputusan ini juga menentukan penyedia LLM dan penyedia API pencarian web.
 |---|---:|---|
 | Implementasi agen dan kolaborasi manusia | 25% | Pemecahan tujuan, pemilihan alat, perubahan rencana, dan persetujuan yang membatasi eksekusi |
 | Fungsionalitas dan kualitas teknis | 20% | Aplikasi berjalan, pengujian bagian 15, transaksi tersimpan |
-| Identifikasi masalah dan nilai solusi | 20% | Satu pelanggan utama (kedai kopi), wawancara pelaku usaha, perbandingan dengan proses manual |
+| Identifikasi masalah dan nilai solusi | 20% | Satu pelanggan utama (kedai kopi), sitasi data resmi (Kementerian UMKM/BPS), data card sintetis berlabel, perbandingan dengan proses manual |
 | Arsitektur dan rekayasa teknis | 15% | Pemisahan agen, mesin hitung, database, pencarian web, dan layanan eksekusi |
 | UI/UX dan poster | 10% | Perbandingan cabang yang terbaca, label sumber angka, QR preview |
-| Dampak dan keberlanjutan | 10% | Hasil wawancara, batas bukti, rencana pilot, dan fitur lanjutan |
+| Dampak dan keberlanjutan | 10% | Batas bukti yang jujur (data sintetis berlabel), rencana pilot, dan fitur lanjutan |
 
 Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas 20%, presentasi 15%, dan UI/UX 10%.
 
@@ -586,3 +587,4 @@ Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas
 - **v1.6 — Pass 5 (teknis, 22 Des 2026):** K14 stack dipilih; §9.1 kontrak alat + contoh proposal; §9.2 policy ECHO; §10.1 state machine approval + idempotensi/outbox; §10.2 keamanan; uji keamanan §15; risiko prompt injection; demo memakai email nyata.
 - **v1.7 — Pass 6 (tim, 22 Des 2026):** K15 tim 3 pengembang + 1 dokumen (skenario 3 orang: 2 + 1) dan kapasitas jam; peran §17 Q2 ditulis ulang; risiko anggota keluar; jadwal mulai tanpa wawancara kedai.
 - **v1.8 — Pass 7 (jadwal & deliverable, 22 Des 2026):** jadwal harian sampai 30 Jan; K16; §16.1 tiga dokumen + tiga tautan beserta format resmi (proposal, poster 4:5 1080×1350, video 90 dtk–3 mnt satu take, README 9 bagian); §16.2 kepatuhan; risiko submit; Q3 registrasi.
+- **v1.9 — Pass 8 (final, 22 Des 2026):** identitas tim (GEMINI MAKE NO MISTAKE, ketua Paulus Ale Kristiawan, 4 anggota) di header, K15, Q2, §16.1 nama file, §16.2; perbaikan konsistensi penyedia pencarian/LLM, sisa wawancara, rubrik §19; status final; siap PR.
