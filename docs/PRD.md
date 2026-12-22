@@ -2,11 +2,11 @@
 
 *Test tomorrow before changing today.*
 
-**Tech League 2026 • Software Development • Versi 1.7 (draf untuk tim, revisi Pass 1–6) • 22 Desember 2026**
+**Tech League 2026 • Software Development • Versi 1.8 (draf untuk tim, revisi Pass 1–7) • 22 Desember 2026**
 
 | Item | Keterangan |
 |---|---|
-| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. **Pass 4 (eksekusi)** menambah aksi nyata: email via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; **Pass 4b** mengunci rantai pencarian web + batas kuota/cache (§11.1). **Pass 5 (teknis)** menambah kontrak alat, policy, state machine approval, idempotensi, keamanan, dan memilih stack Next.js + Supabase + Gemini. **Pass 6 (tim)** menetapkan 3 pengembang + 1 dokumen dan kapasitas jam; skenario 3 orang disiapkan. |
+| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. **Pass 4 (eksekusi)** menambah aksi nyata: email via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; **Pass 4b** mengunci rantai pencarian web + batas kuota/cache (§11.1). **Pass 5 (teknis)** menambah kontrak alat, policy, state machine approval, idempotensi, keamanan, dan memilih stack Next.js + Supabase + Gemini. **Pass 6 (tim)** menetapkan 3 pengembang + 1 dokumen dan kapasitas jam; skenario 3 orang disiapkan. **Pass 7 (jadwal & deliverable)** menetapkan jadwal harian, Gate 1/2, checklist 3 dokumen + 3 tautan, dan aturan final. |
 | Dasar dokumen | `docs/OVERVIEW.md` (konsep tim, 21 Desember 2026), guidebook Software Development (`docs/software-development-rules.pdf`), dan sesi brainstorming 22 Desember 2026 |
 | Batas waktu | Submission dan pembekuan kode, arsitektur, serta fitur inti: **6 Januari 2027 pukul 23.59 WIB** |
 | Penanda | **[ASUMSI]** menandai hal yang ditetapkan penyusun dokumen dan belum dikonfirmasi tim |
@@ -61,6 +61,7 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 | K13 | Anggaran & kuota: cache pencarian 24 jam; maks 1 pencarian per bahan per sesi; maks 8 panggilan alat per turn; maks output LLM 800 token/langkah; batas harian + fallback otomatis; tidak ada kunci API di klien | 22 Des 2026 (Pass 4) |
 | K14 | Stack: **Next.js (App Router) + TypeScript + Supabase (Postgres, Auth, RLS) + Gemini Flash/Flash-Lite + Resend; deploy Vercel**. Alasan: relasional untuk snapshot/transaksi, query terlihat juri, satu ekosistem dengan grounding | 22 Des 2026 (Pass 5) |
 | K15 | Tim: **4 orang — 3 pengembang + 1 dokumen**; bila tinggal 3 orang → 2 pengembang + 1 dokumen dan fitur tambahan otomatis masuk roadmap. Ghufron ≥10 jam/hari; pengembang lain [ASUMSI] 4–6 jam/hari; dokumen 3–4 jam/hari | 22 Des 2026 (Pass 6) |
+| K16 | Deliverable preliminary: **3 dokumen** (proposal, poster, surat orisinalitas) + **3 tautan** (repo publik, aplikasi berjalan, video) via Dashboard Peserta ≤6 Jan 23.59 WIB. Format §16.1; README 9 bagian; aplikasi hidup ≥19 Jan | 22 Des 2026 (Pass 7) |
 
 ## 4. Tujuan dan non-tujuan
 
@@ -460,17 +461,50 @@ Empat permukaan ini menggantikan tujuh layar v1.0 tanpa menghapus fitur. Setiap 
 
 Demo MVP hanya memakai alur usaha berjalan (kedai kopi). Cuplikan usaha baru tidak ditampilkan di demo versi ini; ia masuk roadmap.
 
-### Jadwal **[ASUMSI]**
+### Jadwal (Pass 7; baseline 4 orang — 3 pengembang + 1 dokumen)
 
-| Periode | Target |
-|---|---|
-| 22–24 Des 2026 | Stack diputuskan, skema data, generator 3 skenario sintetis, kerangka aplikasi ter-deploy, UI Twin mulai |
-| 25–28 Des 2026 | Mesin hitung, BLACKBOX, CHRONOS, API pemasok tiruan dan katalog demo |
-| 29 Des 2026–1 Jan 2027 | Agen dan pemanggilan alat, DOPPELGANGER dengan pencarian web, ECHO, alur persetujuan, eksekusi, audit |
-| 2 Jan 2027 | **Gate 1 (20.00 WIB):** DOMINO, REWIND, 4 permukaan UI inti, uji inti — tambahan ikut hanya bila inti hijau |
-| 3 Jan 2027 | Fitur tambahan (MIRROR, MORPH, PHOENIX) + uji; perbaikan inti |
-| 4 Jan 2027 | **Gate 2 (20.00 WIB):** uji bagian 15, perbaikan; batas akhir registrasi tim |
-| 5–6 Jan 2027 | Video demo, proposal, poster, dokumentasi, submission sebelum 23.59 WIB |
+| Tanggal | Pengembang | Dokumen / deliverable |
+|---|---|---|
+| 22 Des (Sel) | PRD final, cek registrasi, repo publik, skema Supabase, kerangka Next.js + deploy Vercel, generator 3 skenario | Checklist §16.1; daftar dependensi & lisensi |
+| 23–24 Des | Twin: unggah CSV, snapshot, data-gap; mesin hitung mulai | Draft proposal §1–4; kerangka README 9 bagian |
+| 25–26 Des | Hitung laba/biaya/unit, BLACKBOX, CHRONOS 4 cabang; Decision Room | Draft proposal §5–7 (solusi & arsitektur) |
+| 27–28 Des | DOPPELGANGER + rantai search/cache (§11.1); ECHO policy; uji angka | Data card + 3 skenario; README key features/tech stack |
+| 29–30 Des | Agen + kontrak alat; state machine approval; audit; Control Center | Draft proposal §8 (agen & HITL); diagram arsitektur |
+| 31 Des–1 Jan | `execute_approved`, idempotensi, API pemasok tiruan, katalog, Resend (demo → inbox tim), `wa.me`; REWIND | Naskah demo 150 dtk; README getting started/env |
+| 2 Jan (Gate 1, 20.00) | **Inti hijau:** 4 permukaan + approval/eksekusi + REWIND; DOMINO; uji §15 | Proposal draft lengkap; poster draft |
+| 3 Jan | Hanya bila Gate 1 lolos: MIRROR, MORPH, PHOENIX; perbaikan | Proposal final (format §16.1); README usage/demo credentials |
+| 4 Jan (Gate 2, 20.00) | Uji §15 + keamanan; perbaikan; **registrasi tim ditutup 23.59** | Proposal final PDF; poster; video draft |
+| 5 Jan | Deploy final; uji URL publik; rekam video (satu take); bugfix ringan | **Submit dry-run 20.00**; video + poster final; lampiran 3–6 screenshot |
+| 6 Jan (≤23.59) | **Freeze** kode, arsitektur, fitur inti; submit final | Proposal PDF + repo + video + poster + surat orisinalitas; checklist submit |
+| 7–10 Jan | Preliminary (kode dikunci) | Siapkan pitch deck |
+| 11 Jan | Pengumuman finalis; voting 11–19 Jan | Konfirmasi kehadiran finalis ≤23.59; QR/video preview tanpa login |
+| 12 Jan | Technical meeting (Zoom) | Pitch deck draft |
+| 16 Jan (≤23.59) | — | **Pitch deck FINAL** |
+| 17 Jan | **Presentasi final:** 10 menit + 10 menit Q&A; telat >15 menit = mengundurkan diri; mentor tidak boleh masuk room | Latihan minimal 3× |
+| 19 Jan (≤23.59) | **Live URL, video, poster tetap hidup** | Cek uptime + akun demo |
+| 20 Jan / 30 Jan | Pengumuman juara / awarding offline | — |
+
+### 16.1 Deliverable preliminary (wajib, via Dashboard Peserta)
+
+Tiga berkas dokumen + tiga tautan karya, diunggah sebelum **6 Jan 2027 23.59 WIB**; Dashboard terkunci otomatis dan berkas lewat kanal lain tidak diakui.
+
+| Deliverable | Ketentuan | Tenggat | Pemilik | Bukti |
+|---|---|---|---|---|
+| Proposal Teknis (PDF) | A4 portrait; TNR 14 judul / 12 isi; spasi 1,5 justified; margin kiri 4 cm, atas/kanan/bawah 3 cm; maks. 10 hlm isi + sampul (template cover) + daftar pustaka (maks. 1 hlm, IEEE) + lampiran (maks. 5 hlm, wajib 3–6 screenshot, kode ≤10 baris/blok Courier New 10 pt); ≤10 MB; nama `SoftDev_<NamaTim>_<NamaKetua>_Proposal.pdf` | 6 Jan 23.59 | Dokumen | PDF final + cek halaman/ukuran/nama |
+| Poster Karya (JPG/PNG) | Potret 4:5, 1080×1350 px, ≤5 MB; memuat identitas tim, judul, arsitektur/fitur utama, visual UI, QR ke preview tanpa login (aktif sampai 19 Jan); nama `SoftDev_<NamaTim>_<NamaKetua>_Poster` | 6 Jan 23.59 | Dokumen + Dev 3 | File + cek QR |
+| Surat Pernyataan Orisinalitas | Template resmi; ditandatangani ketua (digital + meterai diperbolehkan), nama lengkap, NIM/NISN, tanggal; berlaku sampai final | 6 Jan 23.59 | Ketua | PDF bertanda tangan |
+| Tautan Repositori Kode | GitHub/GitLab publik; README 9 bagian: (1) project header, (2) key features, (3) tech stack, (4) prerequisites, (5) environment variables, (6) getting started, (7) usage example, (8) demo credentials, (9) license & acknowledgments; lisensi jelas | 6 Jan (kode dibekukan) | Dev 2 + Dokumen | URL repo + README |
+| Tautan Aplikasi Berjalan | URL publik, akun demo bila perlu; aktif sampai 19 Jan 23.59 WIB (disarankan sampai awarding 30 Jan) | 6 Jan deploy; 19 Jan tetap hidup | Dev 2 | URL + health check |
+| Video Demonstrasi | 90 detik–3 menit, ≥720p, satu take berkelanjutan, narasi opsional, data sintetis/dummy/open data; tampilkan alur inti, eksekusi agen nyata (tool calling/API/query), dan HITL; versi sama dengan deploy; YouTube unlisted atau Google Drive "anyone with link"; aktif sampai 19 Jan 23.59 | 6 Jan 23.59 | Dokumen + Dev 3 | URL video |
+
+**Setelah 6 Jan:** kode, arsitektur, dan fitur inti dikunci. Yang boleh berubah hanya pitch deck. Finalis (5 tim) mengonfirmasi kehadiran ≤11 Jan 23.59, technical meeting 12 Jan, pitch deck ≤16 Jan 23.59, presentasi 17 Jan (10 menit + 10 menit Q&A), juara 20 Jan, awarding 30 Jan.
+
+### 16.2 Kepatuhan submission
+
+- Registrasi reguler 10 Des 2026–4 Jan 2027 (Rp79.000/tim), tim 2–4 orang; susunan anggota dikunci saat registrasi ditutup. Cek status registrasi & nama tim/ketua **sekarang**, karena nama file memakai keduanya.
+- Dilarang: plagiarisme, membeli konsep, dan klaim data/validasi yang tidak benar. Data sintetis wajib berlabel; sitasi data resmi memakai gaya IEEE.
+- Deklarasikan penggunaan AI, library, dan lisensi; kode yang dikumpulkan harus sama dengan yang ter-deploy.
+- Berkas dan tautan harus dapat diakses tanpa login (kecuali akun demo yang dicantumkan di README).
 
 ## 17. Pertanyaan terbuka
 
@@ -508,6 +542,7 @@ Keputusan ini juga menentukan penyedia LLM dan penyedia API pencarian web.
 3. Data apa yang biasanya sudah dicatat pelaku usaha secara konsisten (penjualan, harga beli, limbah)?
 4. Apakah bot Telegram masuk rencana pengembangan di proposal sebagai fitur lanjutan?
 5. Asal-usul **Untungin**: proyek siapa, apakah ada kode/pengguna yang dipakai ulang, dan bagaimana deklarasinya di proposal serta surat orisinalitas?
+6. Status registrasi tim (sudah/belum) dan nama tim/ketua untuk penamaan berkas — harus terkunci sebelum 4 Jan 23.59.
 
 ## 18. Risiko dan mitigasi
 
@@ -523,6 +558,7 @@ Keputusan ini juga menentukan penyedia LLM dan penyedia API pencarian web.
 | Approval bocor atau dipakai ulang | Token 256-bit sekali pakai, hash proposal, kedaluwarsa 30 menit, RLS, audit append-only |
 | Ide serupa dari peserta lain (agen UMKM) | Tonjolkan simulasi bercabang, uji gangguan, pencarian pemasok sungguhan, dan alur persetujuan–eksekusi |
 | Anggota sibuk atau keluar (tersisa 3 orang) | 3 pengembang + 1 dokumen (§17 Q2); bila 3 orang: 2 pengembang + 1 dokumen; fitur tambahan otomatis mati; dokumen tetap jalan paralel |
+| Lupa/terlambat submit atau salah format | Checklist §16.1; submit dry-run 5 Jan 20.00; verifikasi di Dashboard (nama file, ukuran, jumlah halaman); target internal 5 Jan, bukan 6 Jan |
 | Kuota API LLM atau pencarian habis saat penjurian | §11.1: cache 24 jam + fallback berantai (Gemini grounding → Tavily → cache → katalog berlabel) + batas per sesi/hari + kunci terpisah; pantau sisa kuota sampai 19 Januari 2027 |
 
 ## 19. Kaitan dengan rubrik Tech League
@@ -549,3 +585,4 @@ Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas
 - **v1.5 — Pass 4b (pencarian & kuota, 22 Des 2026):** K9 dikunci ke rantai Gemini Search grounding → Tavily → cache → katalog berlabel; K13 + §11.1 (anggaran, cache, batas, fallback, kunci); §18 disesuaikan.
 - **v1.6 — Pass 5 (teknis, 22 Des 2026):** K14 stack dipilih; §9.1 kontrak alat + contoh proposal; §9.2 policy ECHO; §10.1 state machine approval + idempotensi/outbox; §10.2 keamanan; uji keamanan §15; risiko prompt injection; demo memakai email nyata.
 - **v1.7 — Pass 6 (tim, 22 Des 2026):** K15 tim 3 pengembang + 1 dokumen (skenario 3 orang: 2 + 1) dan kapasitas jam; peran §17 Q2 ditulis ulang; risiko anggota keluar; jadwal mulai tanpa wawancara kedai.
+- **v1.8 — Pass 7 (jadwal & deliverable, 22 Des 2026):** jadwal harian sampai 30 Jan; K16; §16.1 tiga dokumen + tiga tautan beserta format resmi (proposal, poster 4:5 1080×1350, video 90 dtk–3 mnt satu take, README 9 bagian); §16.2 kepatuhan; risiko submit; Q3 registrasi.
