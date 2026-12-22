@@ -2,11 +2,11 @@
 
 *Test tomorrow before changing today.*
 
-**Tech League 2026 • Software Development • Versi 1.2 (draf untuk tim, revisi Pass 1–2) • 22 Desember 2026**
+**Tech League 2026 • Software Development • Versi 1.3 (draf untuk tim, revisi Pass 1–3) • 22 Desember 2026**
 
 | Item | Keterangan |
 |---|---|
-| Status | Draf v1.2. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning, 22 Des)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope, 22 Des)** menetapkan tier inti/tambahan + Gate 2 Jan. Stack dan pembagian tim masih terbuka (bagian 17). |
+| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. Stack dan pembagian tim masih terbuka (bagian 17). |
 | Dasar dokumen | `docs/OVERVIEW.md` (konsep tim, 21 Desember 2026), guidebook Software Development (`docs/software-development-rules.pdf`), dan sesi brainstorming 22 Desember 2026 |
 | Batas waktu | Submission dan pembekuan kode, arsitektur, serta fitur inti: **6 Januari 2027 pukul 23.59 WIB** |
 | Penanda | **[ASUMSI]** menandai hal yang ditetapkan penyusun dokumen dan belum dikonfirmasi tim |
@@ -51,7 +51,7 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 | K3 | Kesembilan modul tetap masuk cakupan versi pertama, dikerjakan bertingkat: **6 modul inti dulu, MIRROR/MORPH/PHOENIX sebagai tambahan** yang hanya dibangun bila Gate 2 Jan lolos (§6.0) | 22 Des 2026 (Pass 2) |
 | K4 | Pelanggan utama versi pertama: **pemilik kedai kopi independen** (1 outlet). Struktur data tetap generik; segmen lain (warung, toko, katering) masuk roadmap | 22 Des 2026 (Pass 1) |
 | K5 | MVP melayani **usaha yang sudah berjalan**; mode usaha baru ditunda ke versi berikutnya (roadmap) | 22 Des 2026 (Pass 1) |
-| K6 | Sumber data usaha berjalan: data dummy siap pakai ditambah unggah CSV | 22 Des 2026 |
+| K6 | Sumber data versi pertama: **data sintetis berlabel** — generator ber-*seed* dengan ≥3 skenario kedai kopi — ditambah unggah CSV. Tidak ada data nyata; wawancara pelaku usaha opsional (bukan syarat) | 22 Des 2026 (Pass 3) |
 | K7 | Usaha baru (roadmap, tidak dibangun di MVP): form rencana usaha ditambah wawancara oleh agen | 22 Des 2026 (Pass 1) |
 | K8 | Setelah disetujui, agen menjalankan aksi lewat **API pemasok tiruan** dan **API katalog demo** di dalam aplikasi. Setiap aksi menghasilkan ID dan status, dan data demo bisa di-reset | 22 Des 2026 |
 | K9 | DOPPELGANGER mencari pemasok alternatif lewat **pencarian web sungguhan**. Katalog dummy hanya cadangan saat pencarian gagal dan tidak ditawarkan sebagai pilihan utama | 22 Des 2026 |
@@ -63,7 +63,7 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 ### Tujuan versi pertama
 
 1. Satu alur lengkap untuk usaha berjalan (kedai kopi), dari tujuan laba sampai pesanan sampel yang terverifikasi di pemasok tiruan.
-2. Bukti masalah dari lapangan: minimal 3 wawancara pemilik kedai dan 1 dataset nyata (atau sintetis berlabel) sebelum 23 Des.
+2. Data & bukti: generator data sintetis berlabel untuk ≥3 skenario kedai kopi (dapat direproduksi dari seed), ditambah observasi harga primer opsional dan sitasi data resmi; tanpa klaim validasi pasar.
 3. Agen benar-benar memanggil alat (database, mesin hitung, pencarian web, API pemasok tiruan, API katalog demo) dan mengubah langkah sesuai hasilnya.
 4. Gerbang persetujuan yang benar-benar membatasi eksekusi di backend, bukan sekadar tombol di antarmuka.
 5. Aplikasi ter-deploy dan dapat diakses juri tanpa hambatan otorisasi.
@@ -78,6 +78,7 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 - Pembelajaran preferensi pemilik secara otomatis.
 - Mode usaha baru (wawancara, angka acuan, rencana awal) — ditunda ke roadmap.
 - Segmen di luar kedai kopi (warung, toko, katering) — roadmap.
+- Mengklaim data sintetis mewakili bisnis nyata atau validasi pasar.
 
 ## 5. Pengguna
 
@@ -108,7 +109,7 @@ Semua sembilan modul tetap masuk cakupan versi pertama, tetapi dibangun **bertin
 
 | Tingkat | Modul / fitur | Kriteria lulus minimum | Tenggat |
 |---|---|---|---|
-| **Inti (P0)** | Data: dummy + unggah CSV, snapshot, data-gaps | data uji masuk; data kurang ditandai | 24 Des 2026 |
+| **Inti (P0)** | Data: generator sintetis ber-seed (≥3 skenario) + unggah CSV, snapshot, data-gaps | 3 skenario + seed yang sama → angka sama; label sintetis tampil | 24 Des 2026 |
 | **Inti** | BLACKBOX | maks. 3 dugaan + bukti | 28 Des 2026 |
 | **Inti** | CHRONOS | 4 cabang; asumsi bisa diubah; hitung ulang | 30 Des 2026 |
 | **Inti** | DOPPELGANGER | 3 kandidat + sumber; kolom belum terverifikasi; fallback berlabel | 31 Des 2026 |
@@ -145,7 +146,7 @@ Semua sembilan modul tetap masuk cakupan versi pertama, tetapi dibangun **bertin
 
 ### 7.1 Usaha berjalan
 
-1. Pemilik memilih studi kasus dummy atau mengunggah CSV penjualan, bahan, pemasok, dan biaya.
+1. Pemilik memilih skenario sintetis (mis. S1 Kedai Kopi Sehat) atau mengunggah CSV penjualan, bahan, pemasok, dan biaya.
 2. Sistem membuat snapshot dan menampilkan data yang kosong, duplikat, atau satuannya tidak konsisten.
 3. Pemilik menulis tujuan dalam bahasa sehari-hari, misalnya "naikkan laba dari 15 juta ke 25 juta tanpa mengurangi karyawan", lalu mengisi atau mengonfirmasi aturan di ECHO.
 4. Agen menerjemahkan tujuan menjadi metrik, periode, dan batasan, lalu memecahnya menjadi langkah kerja.
@@ -175,11 +176,12 @@ Semua sembilan modul tetap masuk cakupan versi pertama, tetapi dibangun **bertin
 | ID | Kebutuhan |
 |---|---|
 | FR-01 | Pengguna dapat memilih mode usaha berjalan (MVP); mode usaha baru ditandai roadmap dan tidak dibangun di MVP |
-| FR-02 | Pengguna dapat memuat studi kasus dummy dengan satu klik dan me-reset data demo |
+| FR-02 | Pengguna dapat memuat skenario sintetis berlabel dengan satu klik dan me-reset data demo |
 | FR-03 | Pengguna dapat mengunggah CSV sesuai format di bagian 12. Sistem memvalidasi kolom, satuan, tanggal, dan duplikat, lalu menampilkan baris yang ditolak |
 | FR-04 | Sistem membuat snapshot dengan ID versi setiap kali data berubah |
 | FR-05 | **Roadmap (tidak dibangun di MVP):** agen melakukan wawancara usaha baru dan mengisi form rencana dari jawabannya. Pemilik dapat mengubah setiap kolom |
 | FR-06 | Setiap angka di layar diberi label: data observasi, asumsi pengguna, angka acuan, hasil simulasi, atau hasil eksekusi |
+| FR-07 | Sistem menyediakan generator data sintetis ber-seed untuk ≥3 skenario kedai kopi; setiap dataset disertai data card (seed, versi generator, asumsi, tanggal, label "sintetis") |
 
 ### Agen dan modul
 
@@ -255,6 +257,20 @@ Pemasok tiruan boleh memakai nama dan harga dari hasil pencarian web agar demo t
 
 ## 12. Data
 
+### 12.1 Data sintetis, data card, dan skenario
+
+- **Keputusan (K6):** versi pertama memakai **data sintetis berlabel**; tidak ada data pelanggan nyata dan tidak ada klaim validasi pasar. Wawancara pelaku usaha opsional, bukan syarat.
+- **Generator:** skrip ber-seed (disimpan di repo, mis. `scripts/generate_data.py`) menghasilkan CSV sesuai §12, dengan aturan:
+  - penjualan harian 90 hari per item, pola weekday/weekend, jam sibuk, sedikit noise;
+  - resep per menu (takaran bahan, yield), harga bahan dari rentang wajar (observasi harga primer + sitasi);
+  - 3 pemasok susu dengan harga, minimum order, ongkir, masa simpan, lead time;
+  - biaya tetap (sewa, listrik, gaji), kapasitas barista (cup/jam), limbah 0–8% atau kosong (data-gap);
+  - skenario dapat di-*override* untuk uji: harga susu +40%, pemasok mundur, limbah tidak tercatat.
+- **Skenario minimum:** `S1 Kedai Kopi Sehat` (omzet Rp100 jt, laba Rp15 jt, target Rp25 jt), `S2 Kedai Kopi Tertekan` (margin 6–8%, limbah tinggi, jam sepi), `S3 Kedai Kopi Tumbuh` (omzet Rp150 jt, kapasitas barista mepet). S1 dipakai di skrip demo; S2–S3 untuk eval & stress.
+- **Data card (wajib di UI + repo):** nama skenario, seed, versi generator, tanggal, satuan, asal parameter (observasi/sitasi/asumsi), batas keberlakuan, label **"sintetis — bukan data bisnis nyata"**.
+- **Keterlacakan bukti:** angka parameter yang bukan observasi ditandai asumsi; sitasi resmi minimal: Kementerian UMKM (data makro UMKM 2020–2024). Jika memungkinkan, tim mengisi lembar observasi harga 10 item di 2–3 toko (30 menit) — opsional.
+- **Larangan:** jangan menamai skenario dengan merek/kedai nyata; jangan memakai logo; jangan menyebut hasil simulasi sebagai penghematan aktual.
+
 ### Format CSV minimum
 
 | Berkas | Kolom wajib |
@@ -310,16 +326,16 @@ Empat permukaan ini menggantikan tujuh layar v1.0 tanpa menghapus fitur. Setiap 
 | Tombol setujui ditekan dua kali | Hanya satu pesanan tercatat |
 | Harga berubah setelah persetujuan | Transaksi ditahan dan agen meminta persetujuan baru |
 | Promo dipulihkan | Katalog kembali ke versi sebelumnya, transaksi lama tetap tercatat |
-| Usaha baru tanpa data penjualan | BLACKBOX dan REWIND tidak tampil sebagai pilihan |
+| Regenerasi skenario dengan seed yang sama | Dataset dan angka identik; data card menampilkan seed + label "sintetis" |
 
 ### Metrik
 
 - **Teknis:** persentase tugas yang selesai, selisih hitungan terhadap hitungan manual (target nol), waktu respons, dan jumlah tindakan tanpa izin (target nol).
-- **Pengguna:** waktu menyusun keputusan secara manual dibanding dengan CHRONOS, serta kemampuan pemilik menjelaskan risiko pilihan yang baru disetujui. Diukur lewat wawancara pelaku usaha **[ASUMSI: minimal 2 pelaku usaha sebelum submission]**.
+- **Pengguna:** waktu menyusun keputusan secara manual dibanding dengan CHRONOS, serta kemampuan pemilik menjelaskan risiko pilihan yang baru disetujui. Diukur lewat uji pemahaman 5 calon pengguna (wawancara pemilik kedai opsional, bukan syarat).
 
 ## 16. Rencana demo dan jadwal
 
-### Naskah demo 150 detik (usaha berjalan, studi kasus kedai kopi)
+### Naskah demo 150 detik (usaha berjalan, skenario sintetis S1 Kedai Kopi Sehat)
 
 | Waktu | Aksi | Bukti untuk juri |
 |---|---|---|
@@ -373,7 +389,7 @@ Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
 ### Q3. Lainnya
 
 1. Dari mana angka acuan untuk usaha baru diambil (data publik, wawancara pelaku usaha, atau perkiraan tim yang ditandai jelas)?
-2. Pelaku usaha mana yang bisa diwawancarai sebelum 6 Januari untuk bukti nilai solusi?
+2. **Ditutup (Pass 3):** data utama sintetis; wawancara pelaku usaha opsional dan tidak dijadikan syarat.
 3. Data apa yang biasanya sudah dicatat pelaku usaha secara konsisten (penjualan, harga beli, limbah)?
 4. Apakah bot Telegram masuk rencana pengembangan di proposal sebagai fitur lanjutan?
 5. Asal-usul **Untungin**: proyek siapa, apakah ada kode/pengguna yang dipakai ulang, dan bagaimana deklarasinya di proposal serta surat orisinalitas?
@@ -384,6 +400,7 @@ Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
 |---|---|
 | Sembilan modul terlalu banyak untuk dua minggu | Bertingkat (§6.0): 6 modul inti dulu; Gate 1 2 Jan; MIRROR/MORPH/PHOENIX hanya bila inti hijau; yang belum stabil dimatikan lewat feature flag |
 | Hasil pencarian web berubah atau gagal saat demo | Simpan hasil pencarian terakhir dengan waktu pencarian, batas waktu permintaan, dan katalog cadangan berlabel "data contoh" |
+| Data sintetis dianggap tidak meyakinkan | Label "sintetis" di setiap layar + data card + generator ber-seed + sitasi data resmi + opsional observasi harga primer; posisikan sebagai alat uji keputusan, bukan validasi pasar |
 | LLM salah hitung atau mengarang angka | Semua angka dari mesin hitung, LLM hanya menjelaskan |
 | Agen menjalankan tindakan tanpa izin | Validasi persetujuan di backend dan uji tindakan tanpa izin harus nol |
 | Ide serupa dari peserta lain (agen UMKM) | Tonjolkan simulasi bercabang, uji gangguan, pencarian pemasok sungguhan, dan alur persetujuan–eksekusi |
@@ -408,3 +425,4 @@ Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas
 
 - **v1.1 — Pass 1 (positioning, 22 Des 2026):** pelanggan utama dikunci ke pemilik kedai kopi independen; mode usaha baru dan studi kasus warung kelontong ditunda ke roadmap; tujuan, pengguna, demo, dan pemetaan rubrik disesuaikan. Scope modul (K3/K10) ditinjau pada Pass 2.
 - **v1.2 — Pass 2 (scope, 22 Des 2026):** menetapkan tier **inti vs tambahan** (K3/K10), Gate 1 (2 Jan) & Gate 2 (4 Jan), 4 permukaan UI (K11); penyesuaian §6, §7, §13, §16, §18.
+- **v1.3 — Pass 3 (data, 22 Des 2026):** K6 dikunci ke data sintetis berlabel (generator ber-seed, ≥3 skenario, data card), tanpa klaim validasi pasar; wawancara opsional; §4, §6.0, §7, §8, §12, §15–§18 disesuaikan.
