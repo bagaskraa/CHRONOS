@@ -2,11 +2,11 @@
 
 *Test tomorrow before changing today.*
 
-**Tech League 2026 • Software Development • Versi 1.0 (draf untuk tim) • 22 Desember 2026**
+**Tech League 2026 • Software Development • Versi 1.1 (draf untuk tim, revisi Pass 1) • 22 Desember 2026**
 
 | Item | Keterangan |
 |---|---|
-| Status | Draf. Keputusan produk di bagian 3 sudah disetujui Ghufron. Stack dan pembagian tim masih terbuka (bagian 17). |
+| Status | Draf v1.1. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning, 22 Des)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. Stack dan pembagian tim masih terbuka (bagian 17). |
 | Dasar dokumen | `docs/OVERVIEW.md` (konsep tim, 21 Desember 2026), guidebook Software Development (`docs/software-development-rules.pdf`), dan sesi brainstorming 22 Desember 2026 |
 | Batas waktu | Submission dan pembekuan kode, arsitektur, serta fitur inti: **6 Januari 2027 pukul 23.59 WIB** |
 | Penanda | **[ASUMSI]** menandai hal yang ditetapkan penyusun dokumen dan belum dikonfirmasi tim |
@@ -19,16 +19,13 @@ Seluruh angka usaha, harga, dan hasil simulasi dalam dokumen ini bersifat ilustr
 
 CHRONOS adalah aplikasi web berbasis agen AI yang membantu pelaku usaha menyusun, menguji, dan menjalankan strategi bisnis. Pemilik menetapkan tujuan, batas risiko, dan aturan. Agen memecah tujuan itu menjadi langkah kerja, menelusuri data, mencari alternatif pemasok di web, menguji beberapa strategi pada salinan digital usaha, lalu menyiapkan tindakan yang hanya dijalankan setelah pemilik menyetujuinya.
 
-CHRONOS melayani dua kondisi usaha:
-
-- **Usaha yang sudah berjalan.** Agen menyelidiki mengapa laba berubah, lalu menguji strategi perbaikan.
-- **Usaha yang baru akan dibuka.** Agen mewawancarai pemilik tentang rencananya, melengkapi data lewat form, lalu menguji strategi awal sebelum uang dibelanjakan.
+CHRONOS versi pertama melayani **usaha yang sudah berjalan** untuk satu segmen pelanggan utama: **pemilik kedai kopi independen** (1 outlet). Struktur data dan mesin hitungnya dirancang generik (produk, bahan, pemasok, penjualan, biaya) sehingga segmen lain (warung, toko, katering) dan **usaha yang baru akan dibuka** dapat menyusul di versi berikutnya — keduanya bukan target MVP.
 
 CHRONOS merupakan gabungan konsep CHRONOS (simulasi bercabang ala Git) dan Untungin (agen pengelola laba untuk usaha kecil). Dari Untungin, CHRONOS mengambil fokus pada laba harian dan bahasa yang mudah dipahami pemilik usaha kecil.
 
 ## 2. Masalah dan nilai solusi
 
-Pelaku usaha sering mengambil keputusan harga, pembelian, dan promosi berdasarkan perkiraan. Saat margin turun, mereka harus menjawab beberapa pertanyaan sekaligus: biaya bahan mana yang naik, apakah ada pemasok lebih murah, berapa pelanggan yang mungkin pergi jika bahan diganti, dan apakah tenaga kerja sanggup menangani tambahan pesanan. Pemilik usaha baru menghadapi pertanyaan yang sama tanpa data riwayat.
+Pemilik kedai kopi independen memegang keputusan harga, pembelian bahan, dan promosi tanpa analis. Saat margin turun, ia harus menjawab beberapa pertanyaan sekaligus: bahan mana yang naik (mis. susu), berapa bahan terbuang, apakah bauran menu bergeser ke item bermargin kecil, dan apakah jam sepi bisa ditutup promo tanpa melebihi kapasitas barista. Ia mengambil keputusan berdasarkan perkiraan dan mencoba strategi langsung di bisnis nyata — tempat kesalahan berarti uang dan pelanggan hilang. Segmen lain dan usaha baru akan dilayani di versi berikutnya.
 
 CHRONOS menyatukan pertanyaan tersebut dalam satu keputusan yang dapat ditelusuri. Setiap rekomendasi menunjukkan data pendukung, asumsi yang belum diuji, kemungkinan gagal, serta tindakan yang akan terjadi jika disetujui.
 
@@ -51,11 +48,11 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 |---|---|---|
 | K1 | CHRONOS digabung dengan Untungin menjadi satu produk bernama CHRONOS | 22 Des 2026 |
 | K2 | Bentuk produk: **aplikasi web saja**. Bot Telegram ditunda ke versi berikutnya. Guidebook mewajibkan aplikasi web, ponsel, atau desktop yang utuh | 22 Des 2026 |
-| K3 | Kesembilan modul masuk versi pertama, masing-masing dalam bentuk MVP dengan batas di bagian 6 | 22 Des 2026 |
-| K4 | Target produk: **pelaku usaha secara umum**. Kedai kopi dan warung kelontong hanya dipakai sebagai studi kasus demo, bukan target produk | 22 Des 2026 |
-| K5 | CHRONOS melayani usaha baru dan usaha yang sudah berjalan | 22 Des 2026 |
+| K3 | Kesembilan modul masuk versi pertama, masing-masing dalam bentuk MVP dengan batas di bagian 6 — **ditinjau ulang pada Pass 2 (scope)** | 22 Des 2026 |
+| K4 | Pelanggan utama versi pertama: **pemilik kedai kopi independen** (1 outlet). Struktur data tetap generik; segmen lain (warung, toko, katering) masuk roadmap | 22 Des 2026 (Pass 1) |
+| K5 | MVP melayani **usaha yang sudah berjalan**; mode usaha baru ditunda ke versi berikutnya (roadmap) | 22 Des 2026 (Pass 1) |
 | K6 | Sumber data usaha berjalan: data dummy siap pakai ditambah unggah CSV | 22 Des 2026 |
-| K7 | Usaha baru dimulai dari form rencana usaha ditambah wawancara oleh agen | 22 Des 2026 |
+| K7 | Usaha baru (roadmap, tidak dibangun di MVP): form rencana usaha ditambah wawancara oleh agen | 22 Des 2026 (Pass 1) |
 | K8 | Setelah disetujui, agen menjalankan aksi lewat **API pemasok tiruan** dan **API katalog demo** di dalam aplikasi. Setiap aksi menghasilkan ID dan status, dan data demo bisa di-reset | 22 Des 2026 |
 | K9 | DOPPELGANGER mencari pemasok alternatif lewat **pencarian web sungguhan**. Katalog dummy hanya cadangan saat pencarian gagal dan tidak ditawarkan sebagai pilihan utama | 22 Des 2026 |
 | K10 | Batas MVP sembilan modul di bagian 6 disetujui | 22 Des 2026 |
@@ -64,8 +61,8 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 
 ### Tujuan versi pertama
 
-1. Satu alur lengkap untuk usaha berjalan, dari tujuan laba sampai pesanan sampel yang terverifikasi di pemasok tiruan.
-2. Satu alur lengkap untuk usaha baru, dari wawancara sampai rencana bertahap yang sudah diuji.
+1. Satu alur lengkap untuk usaha berjalan (kedai kopi), dari tujuan laba sampai pesanan sampel yang terverifikasi di pemasok tiruan.
+2. Bukti masalah dari lapangan: minimal 3 wawancara pemilik kedai dan 1 dataset nyata (atau sintetis berlabel) sebelum 23 Des.
 3. Agen benar-benar memanggil alat (database, mesin hitung, pencarian web, API pemasok tiruan, API katalog demo) dan mengubah langkah sesuai hasilnya.
 4. Gerbang persetujuan yang benar-benar membatasi eksekusi di backend, bukan sekadar tombol di antarmuka.
 5. Aplikasi ter-deploy dan dapat diakses juri tanpa hambatan otorisasi.
@@ -78,26 +75,27 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 - Klaim akurasi prediksi atau penghematan nyata.
 - Simulasi Monte Carlo. Versi pertama memakai skenario rendah, dasar, dan tinggi dengan asumsi terbuka.
 - Pembelajaran preferensi pemilik secara otomatis.
+- Mode usaha baru (wawancara, angka acuan, rencana awal) — ditunda ke roadmap.
+- Segmen di luar kedai kopi (warung, toko, katering) — roadmap.
 
 ## 5. Pengguna
 
 ### Pengguna utama
 
-**Pemilik atau pengelola usaha** yang memegang keputusan harga, pembelian, dan promosi. Produk dirancang umum, sehingga satu struktur data (produk, bahan atau barang, pemasok, penjualan, biaya) berlaku untuk berbagai jenis usaha.
+**Pemilik kedai kopi independen** (1 outlet, 4–8 karyawan, 100–250 cup/hari) yang memegang keputusan harga, pembelian bahan, dan promosi. Struktur data (produk, bahan, pemasok, penjualan, biaya) dirancang generik agar bisa diperluas ke segmen lain, tetapi problem statement, wawancara, dan demo versi ini diarahkan ke segmen ini.
 
 | Mode | Kondisi | Titik masuk | Modul yang aktif |
 |---|---|---|---|
-| Usaha berjalan | Punya riwayat penjualan dan biaya | Data dummy atau unggah CSV | Kesembilan modul |
-| Usaha baru | Belum punya riwayat penjualan | Wawancara agen dan form rencana | Semua modul kecuali BLACKBOX dan REWIND, yang aktif setelah ada data penjualan |
+| Usaha berjalan **(MVP)** | Punya riwayat penjualan dan biaya | Data dummy atau unggah CSV | Modul yang dibangun di MVP (lihat §6; ditinjau Pass 2) |
+| Usaha baru (roadmap) | Belum punya riwayat penjualan | Wawancara agen dan form rencana | Tidak dibangun di MVP |
 
 ### Studi kasus demo
 
 | Studi kasus | Mode | Kegunaan dalam demo |
 |---|---|---|
-| Kedai kopi independen | Usaha berjalan | Memakai studi kasus OVERVIEW: laba Rp15 juta per bulan, target Rp25 juta, kenaikan biaya susu, resep yang membuat efek berantai terlihat jelas |
-| Warung kelontong | Usaha baru **[ASUMSI]** | Menunjukkan alur wawancara dan rencana awal: modal, sewa, barang dagangan, pemasok grosir |
+| Kedai kopi independen | Usaha berjalan | Studi kasus utama: laba Rp15 juta per bulan, target Rp25 juta, kenaikan biaya susu, resep yang membuat efek berantai terlihat jelas |
 
-Pembagian mode per studi kasus di atas adalah usulan penyusun agar kedua alur tampil dalam demo. Tim dapat menukarnya.
+Demo versi ini hanya memakai kedai kopi. Studi kasus warung kelontong (usaha baru) ditunda ke roadmap dan tidak ditampilkan di demo MVP.
 
 ## 6. Lingkup MVP per modul
 
@@ -132,7 +130,7 @@ Semua modul memakai keadaan usaha yang sama. Agen memilih modul sesuai pertanyaa
 11. Setelah disetujui, agen memanggil API pemasok tiruan atau API katalog demo, mencatat ID, lalu membaca kembali statusnya.
 12. Reality Monitor membandingkan hasil dengan simulasi. REWIND tersedia untuk perubahan katalog.
 
-### 7.2 Usaha baru
+### 7.2 Usaha baru (roadmap — tidak dibangun di MVP)
 
 1. Pemilik memilih "usaha baru" dan menjawab wawancara agen, misalnya jenis usaha, lokasi, modal, target pembeli, dan produk yang ingin dijual. Agen bertanya satu per satu dan menyesuaikan pertanyaan berikutnya dengan jawaban sebelumnya.
 2. Agen mengisi form rencana dari jawaban wawancara. Pemilik memeriksa dan melengkapi form: produk, harga jual, modal, sewa, dan biaya tetap.
@@ -308,16 +306,16 @@ Setiap layar membedakan data observasi, asumsi, hasil simulasi, dan hasil ekseku
 | 115–140 detik | Pemilik menyetujui sampel, agen memanggil API pemasok tiruan | ID dan status pesanan tersimpan |
 | 140–150 detik | Buka riwayat keputusan | Agen hanya menjalankan tindakan yang disetujui |
 
-Jika waktu presentasi memungkinkan, tampilkan cuplikan alur usaha baru (wawancara dan rencana) dengan studi kasus warung kelontong.
+Demo MVP hanya memakai alur usaha berjalan (kedai kopi). Cuplikan usaha baru tidak ditampilkan di demo versi ini; ia masuk roadmap.
 
 ### Jadwal **[ASUMSI]**
 
 | Periode | Target |
 |---|---|
-| 22–24 Des 2026 | Stack diputuskan, skema data, data dummy dua studi kasus, kerangka aplikasi ter-deploy |
+| 22–24 Des 2026 | Stack diputuskan, skema data, data dummy satu studi kasus (kedai kopi), kerangka aplikasi ter-deploy |
 | 25–28 Des 2026 | Mesin hitung, BLACKBOX, CHRONOS, API pemasok tiruan dan katalog demo |
 | 29 Des 2026–1 Jan 2027 | Agen dan pemanggilan alat, DOPPELGANGER dengan pencarian web, ECHO, alur persetujuan |
-| 2–3 Jan 2027 | DOMINO, MIRROR, MORPH, PHOENIX, REWIND versi MVP, wawancara usaha baru |
+| 2–3 Jan 2027 | DOMINO, MIRROR, MORPH, PHOENIX, REWIND versi MVP, wawancara pemilik kedai |
 | 4 Jan 2027 | Pengujian bagian 15, perbaikan, batas akhir registrasi tim |
 | 5–6 Jan 2027 | Video demo, proposal, poster, dokumentasi, submission sebelum 23.59 WIB |
 
@@ -352,6 +350,7 @@ Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
 2. Pelaku usaha mana yang bisa diwawancarai sebelum 6 Januari untuk bukti nilai solusi?
 3. Data apa yang biasanya sudah dicatat pelaku usaha secara konsisten (penjualan, harga beli, limbah)?
 4. Apakah bot Telegram masuk rencana pengembangan di proposal sebagai fitur lanjutan?
+5. Asal-usul **Untungin**: proyek siapa, apakah ada kode/pengguna yang dipakai ulang, dan bagaimana deklarasinya di proposal serta surat orisinalitas?
 
 ## 18. Risiko dan mitigasi
 
@@ -361,7 +360,7 @@ Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
 | Hasil pencarian web berubah atau gagal saat demo | Simpan hasil pencarian terakhir dengan waktu pencarian, batas waktu permintaan, dan katalog cadangan berlabel "data contoh" |
 | LLM salah hitung atau mengarang angka | Semua angka dari mesin hitung, LLM hanya menjelaskan |
 | Agen menjalankan tindakan tanpa izin | Validasi persetujuan di backend dan uji tindakan tanpa izin harus nol |
-| Ide serupa dari peserta lain (agen UMKM) | Tonjolkan simulasi bercabang, uji gangguan, pencarian pemasok sungguhan, dan dukungan usaha baru |
+| Ide serupa dari peserta lain (agen UMKM) | Tonjolkan simulasi bercabang, uji gangguan, pencarian pemasok sungguhan, dan alur persetujuan–eksekusi |
 | Kuota API LLM atau pencarian habis saat penjurian | Pantau pemakaian dan siapkan kuota sampai 19 Januari 2027 |
 
 ## 19. Kaitan dengan rubrik Tech League
@@ -370,9 +369,15 @@ Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
 |---|---:|---|
 | Implementasi agen dan kolaborasi manusia | 25% | Pemecahan tujuan, pemilihan alat, perubahan rencana, dan persetujuan yang membatasi eksekusi |
 | Fungsionalitas dan kualitas teknis | 20% | Aplikasi berjalan, pengujian bagian 15, transaksi tersimpan |
-| Identifikasi masalah dan nilai solusi | 20% | Dua mode usaha, wawancara pelaku usaha, perbandingan dengan proses manual |
+| Identifikasi masalah dan nilai solusi | 20% | Satu pelanggan utama (kedai kopi), wawancara pelaku usaha, perbandingan dengan proses manual |
 | Arsitektur dan rekayasa teknis | 15% | Pemisahan agen, mesin hitung, database, pencarian web, dan layanan eksekusi |
 | UI/UX dan poster | 10% | Perbandingan cabang yang terbaca, label sumber angka, QR preview |
 | Dampak dan keberlanjutan | 10% | Hasil wawancara, batas bukti, rencana pilot, dan fitur lanjutan |
 
 Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas 20%, presentasi 15%, dan UI/UX 10%.
+
+---
+
+## 20. Catatan revisi
+
+- **v1.1 — Pass 1 (positioning, 22 Des 2026):** pelanggan utama dikunci ke pemilik kedai kopi independen; mode usaha baru dan studi kasus warung kelontong ditunda ke roadmap; tujuan, pengguna, demo, dan pemetaan rubrik disesuaikan. Scope modul (K3/K10) ditinjau pada Pass 2.
