@@ -2,11 +2,11 @@
 
 *Test tomorrow before changing today.*
 
-**Tech League 2026 • Software Development • Versi 1.3 (draf untuk tim, revisi Pass 1–3) • 22 Desember 2026**
+**Tech League 2026 • Software Development • Versi 1.4 (draf untuk tim, revisi Pass 1–4) • 22 Desember 2026**
 
 | Item | Keterangan |
 |---|---|
-| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. Stack dan pembagian tim masih terbuka (bagian 17). |
+| Status | Draf v1.3. Keputusan produk di bagian 3 sudah disetujui Ghufron. **Pass 1 (positioning)** mengunci pelanggan utama ke kedai kopi independen dan menunda mode usaha baru ke roadmap. **Pass 2 (scope)** menetapkan tier inti/tambahan + Gate 2 Jan. **Pass 3 (data)** mengunci data sintetis berlabel (generator ber-seed, ≥3 skenario, data card); wawancara opsional. **Pass 4 (eksekusi)** menambah aksi nyata: email via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia. Stack dan pembagian tim masih terbuka (bagian 17). |
 | Dasar dokumen | `docs/OVERVIEW.md` (konsep tim, 21 Desember 2026), guidebook Software Development (`docs/software-development-rules.pdf`), dan sesi brainstorming 22 Desember 2026 |
 | Batas waktu | Submission dan pembekuan kode, arsitektur, serta fitur inti: **6 Januari 2027 pukul 23.59 WIB** |
 | Penanda | **[ASUMSI]** menandai hal yang ditetapkan penyusun dokumen dan belum dikonfirmasi tim |
@@ -53,10 +53,11 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 | K5 | MVP melayani **usaha yang sudah berjalan**; mode usaha baru ditunda ke versi berikutnya (roadmap) | 22 Des 2026 (Pass 1) |
 | K6 | Sumber data versi pertama: **data sintetis berlabel** — generator ber-*seed* dengan ≥3 skenario kedai kopi — ditambah unggah CSV. Tidak ada data nyata; wawancara pelaku usaha opsional (bukan syarat) | 22 Des 2026 (Pass 3) |
 | K7 | Usaha baru (roadmap, tidak dibangun di MVP): form rencana usaha ditambah wawancara oleh agen | 22 Des 2026 (Pass 1) |
-| K8 | Setelah disetujui, agen menjalankan aksi lewat **API pemasok tiruan** dan **API katalog demo** di dalam aplikasi. Setiap aksi menghasilkan ID dan status, dan data demo bisa di-reset | 22 Des 2026 |
+| K8 | Setelah disetujui, agen menjalankan aksi lewat **API pemasok tiruan** dan **API katalog demo** di dalam aplikasi, ditambah **email permintaan sampel via Resend** (mode demo → inbox tim; mode nyata → alamat dari sumber) dan **tautan `wa.me`** yang dibuka & dikirim manusia. Setiap aksi menghasilkan ID dan status; tidak ada otomasi WhatsApp Web; data demo bisa di-reset | 22 Des 2026 (Pass 4) |
 | K9 | DOPPELGANGER mencari pemasok alternatif lewat **pencarian web sungguhan**. Katalog dummy hanya cadangan saat pencarian gagal dan tidak ditawarkan sebagai pilihan utama | 22 Des 2026 |
 | K10 | Batas MVP sembilan modul di bagian 6 disetujui; urutan pengerjaan mengikuti §6.0 (inti → tambahan → roadmap) | 22 Des 2026 (Pass 2) |
 | K11 | Permukaan UI versi 1: **Twin, Decision Room, Control Center, Etalase demo** (7 layar v1.0 digabung ke 4 permukaan; tidak ada fitur yang dihapus karena penggabungan) | 22 Des 2026 (Pass 2) |
+| K12 | Kontak pemasok hasil pencarian: kartu kandidat menampilkan tombol `wa.me` (pesan terisi; dikirim manusia) dan tombol email (dikirim agen setelah approval via Resend). Tidak ada pengiriman otomatis WhatsApp; email mode demo dialihkan ke inbox tim | 22 Des 2026 (Pass 4) |
 
 ## 4. Tujuan dan non-tujuan
 
@@ -67,6 +68,7 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 3. Agen benar-benar memanggil alat (database, mesin hitung, pencarian web, API pemasok tiruan, API katalog demo) dan mengubah langkah sesuai hasilnya.
 4. Gerbang persetujuan yang benar-benar membatasi eksekusi di backend, bukan sekadar tombol di antarmuka.
 5. Aplikasi ter-deploy dan dapat diakses juri tanpa hambatan otorisasi.
+6. Aksi nyata minimal satu: email permintaan sampel terkirim via Resend (mode demo ke inbox tim) dan/atau tautan `wa.me` terbentuk — dapat diverifikasi lewat inbox/log.
 
 ### Non-tujuan versi pertama
 
@@ -113,7 +115,7 @@ Semua sembilan modul tetap masuk cakupan versi pertama, tetapi dibangun **bertin
 | **Inti** | BLACKBOX | maks. 3 dugaan + bukti | 28 Des 2026 |
 | **Inti** | CHRONOS | 4 cabang; asumsi bisa diubah; hitung ulang | 30 Des 2026 |
 | **Inti** | DOPPELGANGER | 3 kandidat + sumber; kolom belum terverifikasi; fallback berlabel | 31 Des 2026 |
-| **Inti** | ECHO + approval + eksekusi + audit + idempotensi | tolak = nol aksi; klik ganda = satu order; revalidasi | 1 Jan 2027 |
+| **Inti** | ECHO + approval + eksekusi (mock supplier + email nyata) + audit + idempotensi | tolak = nol aksi; klik ganda = satu order; revalidasi; email terkirim tercatat | 1 Jan 2027 |
 | **Inti** | DOMINO | 3 gangguan | 2 Jan 2027 |
 | **Inti** | REWIND | pulihkan katalog; transaksi tetap | 2 Jan 2027 |
 | **Inti** | 4 permukaan UI | Twin, Decision Room, Control Center, Etalase | 2 Jan 2027 |
@@ -156,7 +158,7 @@ Semua sembilan modul tetap masuk cakupan versi pertama, tetapi dibangun **bertin
 8. CHRONOS membuat hingga 4 cabang dan mesin hitung mengeluarkan laba tiap cabang.
 9. DOMINO menguji ketahanan cabang terbaik. Jika semua gagal: PHOENIX (fitur tambahan) mengusulkan rencana bertahap; bila belum aktif, agen menyatakan target belum tercapai dan meminta data/eksperimen.
 10. Agen menyajikan kartu keputusan. Pemilik menyetujui, merevisi, atau menolak.
-11. Setelah disetujui, agen memanggil API pemasok tiruan atau API katalog demo, mencatat ID, lalu membaca kembali statusnya.
+11. Setelah disetujui, agen memanggil API pemasok tiruan, API katalog demo, atau mengirim email permintaan sampel via Resend (mode demo diarahkan ke inbox tim), mencatat ID, lalu membaca kembali statusnya. Tombol `wa.me` pada kartu kandidat membuka WhatsApp berisi pesan terisi; pengiriman dilakukan manusia, bukan agen.
 12. Reality Monitor membandingkan hasil dengan simulasi. REWIND tersedia untuk perubahan katalog.
 
 ### 7.2 Usaha baru (roadmap — tidak dibangun di MVP)
@@ -207,6 +209,10 @@ Semua sembilan modul tetap masuk cakupan versi pertama, tetapi dibangun **bertin
 | FR-24 | Jika status eksekusi tidak diketahui, agen memeriksa status dahulu, lalu eskalasi ke pemilik |
 | FR-25 | Penolakan dari pemilik tidak menghasilkan pesanan atau perubahan katalog apa pun |
 | FR-26 | Riwayat keputusan menyimpan siapa menyetujui apa, kapan, dan hasil tindakannya |
+| FR-27 | Kartu kandidat pemasok menampilkan sumber (URL, waktu cek) dan aksi kontak: tombol `wa.me` (pesan terisi; manusia yang mengirim) dan tombol kirim email (butuh persetujuan) bila alamat email ditemukan; tidak ada otomasi WhatsApp Web/klien tidak resmi |
+| FR-28 | Setelah persetujuan, backend mengirim email permintaan sampel via Resend; alamat tujuan, subjek, isi, dan URL sumber tampil di kartu; sistem mencatat message id, status (sent/bounced), dan waktu |
+| FR-29 | Mode demo: semua email keluar dialihkan ke inbox tim; alamat asli ditampilkan di kartu tetapi tidak dikirimi. Pengiriman ke alamat asli hanya di mode nyata |
+| FR-30 | Klik `wa.me` hanya mencatat `contact_opened`; sistem tidak menandainya sebagai terkirim |
 
 ## 9. Peran agen dan mesin hitung
 
@@ -235,6 +241,7 @@ LLM tidak menghitung laba sendiri. Pembagian ini disengaja dan menjadi bagian in
 | Persiapan | Membuat draf pesanan, draf promo, atau jadwal | Draf terpisah dari operasi aktif |
 | Komitmen | Membuat pesanan sampel ke pemasok tiruan, mengaktifkan promo di katalog demo | Wajib persetujuan pemilik per tindakan |
 | Pemulihan | Menonaktifkan promo, mengembalikan versi katalog, mengajukan pembatalan pesanan | Agen menampilkan dampak, lalu meminta persetujuan |
+| Kontak pemasok | Membuka `wa.me` dengan pesan terisi; mengirim email permintaan sampel | `wa.me`: manusia yang menekan kirim (agen tidak mengirim); email: approval per tindakan, satu email per approval, mode demo dibatasi ke inbox tim |
 
 ### Contoh kartu keputusan
 
@@ -248,9 +255,11 @@ LLM tidak menghitung laba sendiri. Pembagian ini disengaja dan menjadi bagian in
 
 | Integrasi | Fungsi | Ketentuan |
 |---|---|---|
-| Pencarian web | Mencari pemasok, harga, dan spesifikasi untuk DOPPELGANGER | Wajib menyimpan URL sumber dan waktu pencarian. Agen tidak menghubungi pemasok sungguhan. Penyedia API pencarian ditentukan bersama stack (bagian 17) |
+| Pencarian web | Mencari pemasok, harga, dan spesifikasi untuk DOPPELGANGER | Wajib menyimpan URL sumber, waktu pencarian, dan status verifikasi tiap kolom. Agen tidak mengirim pesan otomatis ke pemasok sungguhan. Penyedia API pencarian ditentukan bersama stack (bagian 17) |
 | API pemasok tiruan | Menerima pesanan sampel atau rutin dari agen | Endpoint buat pesanan, cek status, dan ajukan pembatalan. Mengembalikan ID (contoh: `PO-0012`) dan status (`diproses`, `dikirim`, `dibatalkan`). Mendukung kunci idempotensi dan reset data |
 | API katalog demo | Menerima perubahan menu, harga paket, dan promo dari agen | Endpoint buat promo, nonaktifkan promo, dan pulihkan versi. Setiap perubahan menghasilkan ID versi. Tampil di halaman etalase demo |
+| Email (Resend) | Mengirim permintaan sampel setelah persetujuan; mode demo ke inbox tim | API key hanya di server; satu email per approval; simpan message id & status; domain terverifikasi untuk mode nyata; rate limit |
+| WhatsApp (`wa.me`) | Membuka chat dengan pesan terisi dari nomor hasil pencarian | Tidak ada otomasi/WhatsApp Web; manusia yang menekan kirim; nomor E.164 divalidasi; log `contact_opened` |
 | LLM | Perencanaan, pemilihan alat, ekstraksi, dan penjelasan | Dipanggil dengan function calling. Penyedia ditentukan bersama stack (bagian 17) |
 
 Pemasok tiruan boleh memakai nama dan harga dari hasil pencarian web agar demo terasa nyata, tetapi pesanan tidak pernah dikirim ke pemasok sungguhan.
@@ -308,6 +317,7 @@ Empat permukaan ini menggantikan tujuh layar v1.0 tanpa menghapus fitur. Setiap 
 | Keamanan | Kunci API hanya di server. Eksekusi divalidasi di backend. Data unggahan pengguna tidak dibagikan ke pihak lain |
 | Keterlacakan | Semua pemanggilan alat, persetujuan, dan eksekusi tercatat |
 | Kepatuhan lomba | Deklarasi penggunaan AI, daftar dependensi beserta lisensi, dan versi yang dikumpulkan sama dengan versi yang ter-deploy |
+| Kepatuhan kanal | Tidak memakai otomasi WhatsApp Web/klien tidak resmi; email hanya via API resmi (Resend); maksimal satu email per approval; mode demo tidak menghubungi alamat asli |
 | Bahasa | Antarmuka dan penjelasan agen dalam Bahasa Indonesia |
 
 ## 15. Pengujian dan metrik
@@ -324,6 +334,9 @@ Empat permukaan ini menggantikan tujuh layar v1.0 tanpa menghapus fitur. Setiap 
 | Usulan melanggar aturan ECHO | Tidak bisa diajukan tanpa revisi |
 | Pemilik menolak | Tidak ada pesanan atau perubahan katalog |
 | Tombol setujui ditekan dua kali | Hanya satu pesanan tercatat |
+| Email tanpa approval | Tidak ada email terkirim |
+| Email setelah approval | Tepat satu email; message id & status tercatat; tujuan = inbox tim (mode demo) |
+| Klik `wa.me` | Tautan benar (nomor E.164 + teks URL-encoded); event `contact_opened`; tidak ada klaim terkirim |
 | Harga berubah setelah persetujuan | Transaksi ditahan dan agen meminta persetujuan baru |
 | Promo dipulihkan | Katalog kembali ke versi sebelumnya, transaksi lama tetap tercatat |
 | Regenerasi skenario dengan seed yang sama | Dataset dan angka identik; data card menampilkan seed + label "sintetis" |
@@ -403,6 +416,7 @@ Usulan sementara mengikuti OVERVIEW, nama anggota belum diisi:
 | Data sintetis dianggap tidak meyakinkan | Label "sintetis" di setiap layar + data card + generator ber-seed + sitasi data resmi + opsional observasi harga primer; posisikan sebagai alat uji keputusan, bukan validasi pasar |
 | LLM salah hitung atau mengarang angka | Semua angka dari mesin hitung, LLM hanya menjelaskan |
 | Agen menjalankan tindakan tanpa izin | Validasi persetujuan di backend dan uji tindakan tanpa izin harus nol |
+| Email/WA ke pemasok asli saat demo (spam, nomor salah) | Mode demo mengalihkan email ke inbox tim; `wa.me` hanya dibuka setelah klik manusia; satu kirim per approval; alamat asli & sumber ditampilkan di kartu |
 | Ide serupa dari peserta lain (agen UMKM) | Tonjolkan simulasi bercabang, uji gangguan, pencarian pemasok sungguhan, dan alur persetujuan–eksekusi |
 | Kuota API LLM atau pencarian habis saat penjurian | Pantau pemakaian dan siapkan kuota sampai 19 Januari 2027 |
 
@@ -426,3 +440,4 @@ Di final, demo dan eksekusi agen berbobot 30%, penguasaan teknis 25%, stabilitas
 - **v1.1 — Pass 1 (positioning, 22 Des 2026):** pelanggan utama dikunci ke pemilik kedai kopi independen; mode usaha baru dan studi kasus warung kelontong ditunda ke roadmap; tujuan, pengguna, demo, dan pemetaan rubrik disesuaikan. Scope modul (K3/K10) ditinjau pada Pass 2.
 - **v1.2 — Pass 2 (scope, 22 Des 2026):** menetapkan tier **inti vs tambahan** (K3/K10), Gate 1 (2 Jan) & Gate 2 (4 Jan), 4 permukaan UI (K11); penyesuaian §6, §7, §13, §16, §18.
 - **v1.3 — Pass 3 (data, 22 Des 2026):** K6 dikunci ke data sintetis berlabel (generator ber-seed, ≥3 skenario, data card), tanpa klaim validasi pasar; wawancara opsional; §4, §6.0, §7, §8, §12, §15–§18 disesuaikan.
+- **v1.4 — Pass 4 (eksekusi, 22 Des 2026):** K8/K12 — aksi nyata: email permintaan sampel via Resend (mode demo → inbox tim) + tautan `wa.me` yang dibuka manusia; FR-27–FR-30, §10, §11, §14, §15, §18 disesuaikan.
