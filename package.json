@@ -8,15 +8,20 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "data": "tsx scripts/generate-data.ts",
+    "agent": "tsx --env-file-if-exists=.env.local scripts/try-agent.ts",
+    "eval": "tsx --env-file-if-exists=.env.local scripts/eval-agent.ts"
   },
   "dependencies": {
     "next": "16.5.3",
+    "openai": "^7.82.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^24.19.5",
     "@types/react": "^19",
@@ -24,6 +29,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
     "typescript": "^5",
     "vitest": "^5.1.2"
   },

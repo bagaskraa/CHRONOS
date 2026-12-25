@@ -8,5 +8,7 @@ export default defineConfig({
   test: {
     environment: "node",
     include: ["src/**/*.test.ts"],
+    // One worker per core runs a laptop out of memory, and then whole files are skipped.
+    maxWorkers: 2,
   },
 });
