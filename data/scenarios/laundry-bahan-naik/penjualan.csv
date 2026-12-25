@@ -1,0 +1,3429 @@
+tanggal,jam,produk,jumlah,harga_satuan,diskon,status
+2026-09-25,7,Cuci Setrika (kg),4,8000,0,selesai
+2026-09-25,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-25,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-09-25,7,Bed Cover,1,30000,0,selesai
+2026-09-25,7,Cuci Sepatu,1,35000,0,selesai
+2026-09-25,8,Cuci Setrika (kg),17,8000,0,selesai
+2026-09-25,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-09-25,8,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-09-25,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-09-25,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-09-25,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-09-25,9,Bed Cover,1,30000,0,selesai
+2026-09-25,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-09-25,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-25,10,Bed Cover,1,30000,0,selesai
+2026-09-25,10,Cuci Sepatu,1,35000,0,selesai
+2026-09-25,11,Cuci Setrika (kg),7,8000,0,selesai
+2026-09-25,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-25,11,Bed Cover,1,30000,0,selesai
+2026-09-25,12,Cuci Setrika (kg),9,8000,0,selesai
+2026-09-25,12,Cuci Sepatu,1,35000,0,selesai
+2026-09-25,13,Cuci Setrika (kg),6,8000,0,selesai
+2026-09-25,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-25,14,Cuci Setrika (kg),1,8000,0,selesai
+2026-09-25,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-25,15,Cuci Setrika (kg),2,8000,0,selesai
+2026-09-25,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-09-25,15,Bed Cover,1,30000,0,selesai
+2026-09-25,16,Cuci Setrika (kg),6,8000,0,selesai
+2026-09-25,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-25,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-09-25,16,Cuci Sepatu,1,35000,0,selesai
+2026-09-25,17,Cuci Setrika (kg),10,8000,0,selesai
+2026-09-25,17,Cuci Lipat (kg),7,6000,0,selesai
+2026-09-25,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-09-26,7,Cuci Setrika (kg),12,8000,0,selesai
+2026-09-26,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-09-26,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-26,7,Bed Cover,1,30000,0,selesai
+2026-09-26,8,Cuci Setrika (kg),13,8000,0,selesai
+2026-09-26,8,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-26,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-09-26,8,Bed Cover,1,30000,0,selesai
+2026-09-26,9,Cuci Setrika (kg),13,8000,0,selesai
+2026-09-26,9,Cuci Lipat (kg),8,6000,0,selesai
+2026-09-26,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-09-26,9,Bed Cover,1,30000,0,selesai
+2026-09-26,9,Cuci Sepatu,2,35000,0,selesai
+2026-09-26,10,Cuci Setrika (kg),15,8000,0,selesai
+2026-09-26,10,Cuci Lipat (kg),7,6000,0,selesai
+2026-09-26,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-09-26,10,Bed Cover,1,30000,0,selesai
+2026-09-26,11,Cuci Setrika (kg),8,8000,0,selesai
+2026-09-26,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-26,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-09-26,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-09-26,12,Cuci Lipat (kg),5,6000,0,selesai
+2026-09-26,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-26,13,Cuci Setrika (kg),9,8000,0,selesai
+2026-09-26,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-09-26,14,Cuci Setrika (kg),9,8000,0,selesai
+2026-09-26,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-26,14,Cuci Sepatu,2,35000,0,selesai
+2026-09-26,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-09-26,15,Cuci Lipat (kg),10,6000,0,selesai
+2026-09-26,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-26,15,Bed Cover,1,30000,0,selesai
+2026-09-26,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-09-26,16,Cuci Lipat (kg),7,6000,0,selesai
+2026-09-26,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-09-26,16,Bed Cover,1,30000,0,selesai
+2026-09-26,16,Cuci Sepatu,1,35000,0,selesai
+2026-09-26,17,Cuci Setrika (kg),3,8000,0,selesai
+2026-09-26,17,Cuci Lipat (kg),1,6000,0,selesai
+2026-09-26,17,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-09-27,7,Cuci Setrika (kg),9,8000,0,selesai
+2026-09-27,7,Cuci Lipat (kg),6,6000,0,selesai
+2026-09-27,7,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-09-27,7,Bed Cover,2,30000,0,selesai
+2026-09-27,8,Cuci Setrika (kg),21,8000,0,selesai
+2026-09-27,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-09-27,8,Kilat Satu Hari (kg),6,13000,0,selesai
+2026-09-27,8,Bed Cover,1,30000,0,selesai
+2026-09-27,8,Cuci Sepatu,1,35000,0,selesai
+2026-09-27,9,Cuci Setrika (kg),17,8000,0,selesai
+2026-09-27,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-09-27,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-09-27,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-09-27,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-09-27,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-27,10,Bed Cover,2,30000,0,selesai
+2026-09-27,10,Cuci Sepatu,1,35000,0,selesai
+2026-09-27,11,Cuci Setrika (kg),8,8000,0,selesai
+2026-09-27,11,Cuci Lipat (kg),4,6000,0,selesai
+2026-09-27,11,Bed Cover,1,30000,0,selesai
+2026-09-27,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-09-27,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-27,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-09-27,13,Cuci Setrika (kg),7,8000,0,selesai
+2026-09-27,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-09-27,14,Cuci Setrika (kg),8,8000,0,selesai
+2026-09-27,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-09-27,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-27,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-09-27,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-09-27,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-27,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-09-27,16,Cuci Lipat (kg),9,6000,0,selesai
+2026-09-27,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-27,16,Cuci Sepatu,1,35000,0,selesai
+2026-09-27,17,Cuci Setrika (kg),13,8000,0,selesai
+2026-09-27,17,Cuci Lipat (kg),9,6000,0,selesai
+2026-09-27,17,Bed Cover,1,30000,0,selesai
+2026-09-27,17,Cuci Sepatu,2,35000,0,selesai
+2026-09-28,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-09-28,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-28,7,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-09-28,7,Bed Cover,1,30000,0,selesai
+2026-09-28,8,Cuci Setrika (kg),13,8000,0,selesai
+2026-09-28,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-09-28,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-09-28,8,Cuci Sepatu,1,35000,0,selesai
+2026-09-28,9,Cuci Setrika (kg),9,8000,0,selesai
+2026-09-28,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-09-28,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-09-28,9,Bed Cover,1,30000,0,selesai
+2026-09-28,10,Cuci Setrika (kg),10,8000,0,selesai
+2026-09-28,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-09-28,10,Bed Cover,1,30000,0,selesai
+2026-09-28,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-09-28,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-28,11,Cuci Sepatu,1,35000,0,selesai
+2026-09-28,12,Cuci Setrika (kg),2,8000,0,selesai
+2026-09-28,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-09-28,13,Cuci Setrika (kg),8,8000,0,selesai
+2026-09-28,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-09-28,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-28,13,Cuci Sepatu,1,35000,0,selesai
+2026-09-28,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-09-28,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-09-28,15,Cuci Setrika (kg),4,8000,0,selesai
+2026-09-28,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-09-28,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-28,16,Cuci Setrika (kg),12,8000,0,selesai
+2026-09-28,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-28,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-09-28,16,Bed Cover,2,30000,0,selesai
+2026-09-28,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-09-28,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-28,17,Cuci Sepatu,1,35000,0,selesai
+2026-09-29,7,Cuci Setrika (kg),4,8000,0,selesai
+2026-09-29,7,Cuci Lipat (kg),1,6000,0,selesai
+2026-09-29,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-29,8,Cuci Setrika (kg),10,8000,0,selesai
+2026-09-29,8,Cuci Lipat (kg),7,6000,0,selesai
+2026-09-29,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-29,8,Bed Cover,1,30000,0,selesai
+2026-09-29,9,Cuci Setrika (kg),13,8000,0,selesai
+2026-09-29,9,Cuci Lipat (kg),2,6000,0,selesai
+2026-09-29,10,Cuci Setrika (kg),3,8000,0,selesai
+2026-09-29,10,Cuci Lipat (kg),1,6000,0,selesai
+2026-09-29,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-29,10,Cuci Sepatu,1,35000,0,selesai
+2026-09-29,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-09-29,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-29,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-09-29,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-09-29,12,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-09-29,12,Bed Cover,1,30000,0,selesai
+2026-09-29,13,Cuci Lipat (kg),4,6000,0,selesai
+2026-09-29,13,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-09-29,14,Cuci Setrika (kg),10,8000,0,selesai
+2026-09-29,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-09-29,15,Cuci Setrika (kg),4,8000,0,selesai
+2026-09-29,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-29,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-09-29,15,Cuci Sepatu,1,35000,0,selesai
+2026-09-29,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-09-29,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-09-29,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-09-29,16,Bed Cover,2,30000,0,selesai
+2026-09-29,17,Cuci Setrika (kg),9,8000,0,selesai
+2026-09-29,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-09-29,17,Cuci Sepatu,1,35000,0,selesai
+2026-09-30,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-09-30,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-09-30,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-30,8,Cuci Setrika (kg),10,8000,0,selesai
+2026-09-30,8,Cuci Lipat (kg),9,6000,0,selesai
+2026-09-30,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-09-30,8,Cuci Sepatu,1,35000,0,selesai
+2026-09-30,9,Cuci Setrika (kg),13,8000,0,selesai
+2026-09-30,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-09-30,9,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-09-30,9,Bed Cover,1,30000,0,selesai
+2026-09-30,10,Cuci Setrika (kg),8,8000,0,selesai
+2026-09-30,10,Cuci Lipat (kg),1,6000,0,selesai
+2026-09-30,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-30,10,Bed Cover,1,30000,0,selesai
+2026-09-30,10,Cuci Sepatu,1,35000,0,selesai
+2026-09-30,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-09-30,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-09-30,11,Bed Cover,1,30000,0,selesai
+2026-09-30,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-09-30,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-09-30,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-30,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-30,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-09-30,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-30,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-09-30,14,Bed Cover,1,30000,0,selesai
+2026-09-30,14,Cuci Sepatu,1,35000,0,selesai
+2026-09-30,15,Cuci Setrika (kg),10,8000,0,selesai
+2026-09-30,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-09-30,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-09-30,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-09-30,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-30,16,Bed Cover,1,30000,0,selesai
+2026-09-30,17,Cuci Setrika (kg),3,8000,0,selesai
+2026-09-30,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-09-30,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-01,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-01,7,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-01,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-01,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-01,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-01,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-01,9,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-01,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-01,9,Bed Cover,1,30000,0,selesai
+2026-10-01,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-01,9,Cuci Sepatu,1,35000,0,batal
+2026-10-01,10,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-01,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-01,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-01,10,Cuci Sepatu,1,35000,0,selesai
+2026-10-01,11,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-01,11,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-01,11,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-01,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-01,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-01,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-01,12,Cuci Sepatu,1,35000,0,selesai
+2026-10-01,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-01,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-01,14,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-01,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-01,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-01,14,Bed Cover,1,30000,0,selesai
+2026-10-01,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-01,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-01,15,Bed Cover,1,30000,0,selesai
+2026-10-01,15,Cuci Sepatu,1,35000,0,selesai
+2026-10-01,16,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-01,16,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-01,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-01,16,Bed Cover,1,30000,0,selesai
+2026-10-01,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-01,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-01,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-01,17,Bed Cover,1,30000,0,selesai
+2026-10-02,7,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-02,7,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-02,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-02,7,Bed Cover,1,30000,0,selesai
+2026-10-02,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-02,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-02,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-02,9,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-02,9,Cuci Setrika (kg),1,8000,0,batal
+2026-10-02,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-02,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-02,9,Cuci Sepatu,2,35000,0,selesai
+2026-10-02,10,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-02,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-02,10,Bed Cover,1,30000,0,selesai
+2026-10-02,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-02,11,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-02,12,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-02,12,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-02,12,Cuci Sepatu,1,35000,0,selesai
+2026-10-02,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-02,13,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-02,14,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-02,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-02,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-02,15,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-02,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-02,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-02,15,Bed Cover,1,30000,0,selesai
+2026-10-02,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-02,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-02,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-02,16,Bed Cover,1,30000,0,selesai
+2026-10-02,17,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-02,17,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-02,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-02,17,Bed Cover,1,30000,0,selesai
+2026-10-02,17,Cuci Sepatu,1,35000,0,selesai
+2026-10-03,7,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-03,7,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-03,8,Cuci Setrika (kg),19,8000,0,selesai
+2026-10-03,8,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-03,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-03,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-03,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-03,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-03,9,Kilat Satu Hari (kg),6,13000,0,selesai
+2026-10-03,9,Bed Cover,2,30000,0,selesai
+2026-10-03,9,Cuci Sepatu,2,35000,0,selesai
+2026-10-03,10,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-03,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-03,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-03,10,Cuci Sepatu,2,35000,0,selesai
+2026-10-03,11,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-03,11,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-03,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-03,11,Bed Cover,2,30000,0,selesai
+2026-10-03,12,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-03,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-03,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-03,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-03,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-03,13,Bed Cover,1,30000,0,selesai
+2026-10-03,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-03,14,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-03,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-03,15,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-03,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-03,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-03,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-03,16,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-03,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-03,17,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-03,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-03,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-03,17,Bed Cover,1,30000,0,selesai
+2026-10-04,7,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-04,7,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-04,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-04,7,Bed Cover,1,30000,0,selesai
+2026-10-04,7,Cuci Sepatu,1,35000,0,selesai
+2026-10-04,8,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-04,8,Cuci Lipat (kg),10,6000,0,selesai
+2026-10-04,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-04,8,Bed Cover,1,30000,0,selesai
+2026-10-04,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-04,9,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-04,9,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-04,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-04,10,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-04,10,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-04,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-04,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-04,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-04,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-04,11,Cuci Sepatu,1,35000,0,selesai
+2026-10-04,12,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-04,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-04,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-04,12,Bed Cover,1,30000,0,selesai
+2026-10-04,13,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-04,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-04,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-04,13,Bed Cover,1,30000,0,selesai
+2026-10-04,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-04,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-04,15,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-04,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-04,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-04,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-04,16,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-04,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-04,16,Bed Cover,1,30000,0,selesai
+2026-10-04,16,Cuci Sepatu,1,35000,0,selesai
+2026-10-04,17,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-04,17,Cuci Lipat (kg),9,6000,0,selesai
+2026-10-04,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-04,17,Bed Cover,1,30000,0,selesai
+2026-10-05,7,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-05,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-05,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-05,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-05,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-05,8,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-10-05,8,Bed Cover,2,30000,0,selesai
+2026-10-05,9,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-05,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-05,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-05,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-05,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-05,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-05,11,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-05,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-05,11,Cuci Sepatu,2,35000,0,selesai
+2026-10-05,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-05,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-05,12,Bed Cover,1,30000,0,selesai
+2026-10-05,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-05,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-05,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-05,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-05,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-05,15,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-05,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-05,15,Bed Cover,1,30000,0,selesai
+2026-10-05,16,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-05,16,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-05,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-05,16,Cuci Sepatu,1,35000,0,selesai
+2026-10-05,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-05,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-05,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-06,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-06,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-06,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-06,7,Cuci Sepatu,2,35000,0,selesai
+2026-10-06,8,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-06,8,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-06,8,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-10-06,8,Bed Cover,3,30000,0,selesai
+2026-10-06,9,Cuci Setrika (kg),17,8000,0,selesai
+2026-10-06,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-06,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-06,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-06,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-06,10,Bed Cover,1,30000,0,selesai
+2026-10-06,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-06,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-06,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-06,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-06,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-06,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-06,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-06,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-06,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-06,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-06,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-06,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-06,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-06,16,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-06,16,Bed Cover,1,30000,0,selesai
+2026-10-06,16,Cuci Sepatu,1,35000,0,selesai
+2026-10-06,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-06,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-06,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-06,17,Cuci Sepatu,1,35000,0,selesai
+2026-10-07,7,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-07,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-07,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-07,7,Bed Cover,1,30000,0,selesai
+2026-10-07,7,Cuci Sepatu,2,35000,0,selesai
+2026-10-07,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-07,8,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-07,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-07,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-07,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-07,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-07,9,Bed Cover,1,30000,0,selesai
+2026-10-07,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-07,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-07,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-07,10,Cuci Sepatu,1,35000,0,selesai
+2026-10-07,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-07,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-07,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-07,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-07,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-07,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-07,12,Bed Cover,1,30000,0,selesai
+2026-10-07,12,Cuci Sepatu,1,35000,0,selesai
+2026-10-07,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-07,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-07,13,Bed Cover,1,30000,0,selesai
+2026-10-07,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-07,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-07,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-07,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-07,16,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-07,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-07,16,Bed Cover,1,30000,0,selesai
+2026-10-07,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-07,17,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-08,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-08,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-08,8,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-08,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-08,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-08,8,Bed Cover,1,30000,0,selesai
+2026-10-08,9,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-08,9,Cuci Setrika (kg),1,8000,0,batal
+2026-10-08,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-08,9,Bed Cover,2,30000,0,selesai
+2026-10-08,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-08,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-08,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-08,11,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-08,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-08,11,Bed Cover,1,30000,0,selesai
+2026-10-08,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-08,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-08,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-08,13,Cuci Setrika (kg),1,8000,0,selesai
+2026-10-08,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-08,13,Cuci Sepatu,2,35000,0,selesai
+2026-10-08,14,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-08,14,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-08,14,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-08,15,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-08,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-08,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-08,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-08,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-08,16,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-08,16,Cuci Sepatu,1,35000,0,selesai
+2026-10-08,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-08,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-09,7,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-09,7,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-09,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-09,7,Bed Cover,1,30000,0,selesai
+2026-10-09,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-09,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-09,8,Cuci Sepatu,2,35000,0,selesai
+2026-10-09,9,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-09,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-09,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-09,10,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-09,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-09,10,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-09,10,Bed Cover,2,30000,0,selesai
+2026-10-09,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-09,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-09,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-09,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-09,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-09,12,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-09,12,Bed Cover,1,30000,0,selesai
+2026-10-09,13,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-09,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-09,14,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-09,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-09,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-09,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-09,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-09,15,Cuci Sepatu,1,35000,0,selesai
+2026-10-09,16,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-09,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-09,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-09,16,Bed Cover,1,30000,0,selesai
+2026-10-09,17,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-09,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-10,7,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-10,7,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-10,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-10,8,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-10,8,Cuci Lipat (kg),9,6000,0,selesai
+2026-10-10,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-10,8,Bed Cover,1,30000,0,selesai
+2026-10-10,8,Cuci Sepatu,2,35000,0,selesai
+2026-10-10,9,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-10,9,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-10,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-10,9,Bed Cover,1,30000,0,selesai
+2026-10-10,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-10,10,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-10,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-10,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-10,11,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-10,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-10,11,Bed Cover,1,30000,0,selesai
+2026-10-10,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-10,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-10,12,Bed Cover,2,30000,0,selesai
+2026-10-10,12,Cuci Sepatu,1,35000,0,selesai
+2026-10-10,13,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-10,13,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-10,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-10,14,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-10,14,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-10,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-10,14,Bed Cover,1,30000,0,selesai
+2026-10-10,15,Cuci Setrika (kg),15,8000,0,selesai
+2026-10-10,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-10,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-10,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-10,16,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-10,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-10,17,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-10,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-10,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-10,17,Bed Cover,1,30000,0,selesai
+2026-10-10,17,Cuci Sepatu,1,35000,0,selesai
+2026-10-11,7,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-11,7,Cuci Lipat (kg),11,6000,0,selesai
+2026-10-11,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-11,7,Bed Cover,1,30000,0,selesai
+2026-10-11,8,Cuci Setrika (kg),19,8000,0,selesai
+2026-10-11,8,Cuci Lipat (kg),9,6000,0,selesai
+2026-10-11,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-11,9,Cuci Setrika (kg),16,8000,0,selesai
+2026-10-11,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-11,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-11,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-11,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-11,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-11,10,Bed Cover,1,30000,0,selesai
+2026-10-11,10,Cuci Sepatu,1,35000,0,selesai
+2026-10-11,11,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-11,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-11,11,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-11,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-11,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-11,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-11,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-11,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-11,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-11,13,Bed Cover,1,30000,0,selesai
+2026-10-11,14,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-11,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-11,14,Bed Cover,1,30000,0,selesai
+2026-10-11,15,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-11,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-11,15,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-11,15,Bed Cover,2,30000,0,selesai
+2026-10-11,15,Cuci Sepatu,1,35000,0,selesai
+2026-10-11,16,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-11,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-11,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-11,16,Cuci Sepatu,1,35000,0,selesai
+2026-10-11,17,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-11,17,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-11,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-11,17,Bed Cover,1,30000,0,selesai
+2026-10-11,17,Cuci Sepatu,1,35000,0,selesai
+2026-10-12,7,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-12,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-12,7,Cuci Sepatu,1,35000,0,selesai
+2026-10-12,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-12,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-12,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-12,8,Bed Cover,1,30000,0,selesai
+2026-10-12,9,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-12,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-12,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-12,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-12,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-12,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-12,10,Kilat Satu Hari (kg),1,13000,0,batal
+2026-10-12,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-12,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-12,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-12,11,Cuci Sepatu,1,35000,0,selesai
+2026-10-12,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-12,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-12,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-12,13,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-12,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-12,13,Bed Cover,1,30000,0,selesai
+2026-10-12,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-12,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-12,14,Bed Cover,1,30000,0,selesai
+2026-10-12,14,Cuci Sepatu,1,35000,0,selesai
+2026-10-12,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-12,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-12,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-12,15,Bed Cover,1,30000,0,selesai
+2026-10-12,15,Cuci Sepatu,1,35000,0,selesai
+2026-10-12,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-12,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-12,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-12,17,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-12,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-12,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-12,17,Bed Cover,1,30000,0,selesai
+2026-10-13,7,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-13,7,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-13,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-13,8,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-13,8,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-13,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-13,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-13,9,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-13,9,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-13,9,Bed Cover,1,30000,0,selesai
+2026-10-13,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-13,10,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-13,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-13,10,Bed Cover,1,30000,0,selesai
+2026-10-13,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-13,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-13,11,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-13,12,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-13,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-13,12,Bed Cover,1,30000,0,selesai
+2026-10-13,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-13,13,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-13,14,Cuci Setrika (kg),1,8000,0,selesai
+2026-10-13,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-13,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-13,14,Kilat Satu Hari (kg),1,13000,0,batal
+2026-10-13,14,Cuci Sepatu,1,35000,0,selesai
+2026-10-13,15,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-13,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-13,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-13,15,Kilat Satu Hari (kg),1,13000,0,batal
+2026-10-13,16,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-13,16,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-13,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-13,17,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-13,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-13,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-13,17,Bed Cover,2,30000,0,selesai
+2026-10-13,17,Cuci Sepatu,1,35000,0,selesai
+2026-10-14,7,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-14,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-14,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-14,7,Bed Cover,1,30000,0,selesai
+2026-10-14,8,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-14,8,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-14,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-14,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-14,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-14,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-14,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-14,9,Bed Cover,2,30000,0,selesai
+2026-10-14,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-14,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-14,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-14,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-14,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-14,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-14,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-14,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-14,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-14,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-14,14,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-14,14,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-14,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-14,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-14,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-14,15,Bed Cover,1,30000,0,selesai
+2026-10-14,15,Cuci Sepatu,2,35000,0,selesai
+2026-10-14,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-14,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-14,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-14,17,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-14,17,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-14,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-15,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-15,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-15,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-15,8,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-15,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-15,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-15,8,Bed Cover,1,30000,0,selesai
+2026-10-15,9,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-15,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-15,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-15,9,Bed Cover,1,30000,0,selesai
+2026-10-15,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-15,10,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-15,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-15,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-15,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-15,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-15,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-15,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-15,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-15,14,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-15,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-15,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-15,14,Bed Cover,1,30000,0,selesai
+2026-10-15,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-15,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-15,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-15,15,Bed Cover,1,30000,0,selesai
+2026-10-15,15,Cuci Sepatu,1,35000,0,selesai
+2026-10-15,16,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-15,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-15,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-15,16,Bed Cover,1,30000,0,selesai
+2026-10-15,16,Cuci Sepatu,1,35000,0,selesai
+2026-10-15,17,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-15,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-15,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-16,7,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-16,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-16,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-16,7,Bed Cover,2,30000,0,selesai
+2026-10-16,8,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-16,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-16,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-16,8,Bed Cover,2,30000,0,selesai
+2026-10-16,8,Cuci Sepatu,2,35000,0,selesai
+2026-10-16,9,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-16,9,Cuci Setrika (kg),1,8000,0,batal
+2026-10-16,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-16,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-16,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-16,10,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-16,10,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-16,10,Cuci Lipat (kg),1,6000,0,batal
+2026-10-16,11,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-16,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-16,11,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-16,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-16,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-16,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-16,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-16,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-16,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-16,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-16,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-16,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-16,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-16,16,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-16,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-16,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-16,17,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-16,17,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-16,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-16,17,Bed Cover,1,30000,0,selesai
+2026-10-17,7,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-17,7,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-17,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-17,7,Bed Cover,1,30000,0,selesai
+2026-10-17,7,Cuci Sepatu,1,35000,0,selesai
+2026-10-17,8,Cuci Setrika (kg),21,8000,0,selesai
+2026-10-17,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-17,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-17,8,Bed Cover,2,30000,0,selesai
+2026-10-17,9,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-17,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-17,9,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-17,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-17,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-17,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-17,10,Cuci Sepatu,1,35000,0,selesai
+2026-10-17,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-17,11,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-17,11,Bed Cover,1,30000,0,selesai
+2026-10-17,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-17,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-17,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-17,12,Bed Cover,1,30000,0,selesai
+2026-10-17,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-17,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-17,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-17,13,Bed Cover,1,30000,0,selesai
+2026-10-17,14,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-17,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-17,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-17,14,Cuci Sepatu,1,35000,0,selesai
+2026-10-17,15,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-17,15,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-17,15,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-17,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-17,16,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-17,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-17,16,Cuci Sepatu,2,35000,0,selesai
+2026-10-17,17,Cuci Setrika (kg),16,8000,0,selesai
+2026-10-17,17,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-17,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-17,17,Bed Cover,1,30000,0,selesai
+2026-10-18,7,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-18,7,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-18,7,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-18,7,Bed Cover,1,30000,0,selesai
+2026-10-18,8,Cuci Setrika (kg),21,8000,0,selesai
+2026-10-18,8,Cuci Lipat (kg),9,6000,0,selesai
+2026-10-18,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-18,8,Bed Cover,1,30000,0,selesai
+2026-10-18,9,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-18,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-18,9,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-10-18,9,Bed Cover,2,30000,0,selesai
+2026-10-18,9,Cuci Sepatu,2,35000,0,selesai
+2026-10-18,10,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-18,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-18,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-18,11,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-18,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-18,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-18,11,Cuci Sepatu,1,35000,0,selesai
+2026-10-18,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-18,12,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-18,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-18,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-18,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-18,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-18,13,Cuci Sepatu,1,35000,0,selesai
+2026-10-18,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-18,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-18,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-18,15,Cuci Setrika (kg),19,8000,0,selesai
+2026-10-18,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-18,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-18,15,Bed Cover,1,30000,0,selesai
+2026-10-18,15,Cuci Sepatu,1,35000,0,selesai
+2026-10-18,16,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-18,16,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-18,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-18,16,Bed Cover,2,30000,0,selesai
+2026-10-18,16,Cuci Sepatu,1,35000,0,selesai
+2026-10-18,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-18,17,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-18,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-19,7,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-19,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-19,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-19,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-19,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-19,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-19,8,Bed Cover,1,30000,0,selesai
+2026-10-19,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-19,9,Cuci Setrika (kg),18,8000,0,selesai
+2026-10-19,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-19,9,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-10-19,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-19,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-19,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-19,10,Bed Cover,1,30000,0,selesai
+2026-10-19,10,Cuci Sepatu,1,35000,0,selesai
+2026-10-19,11,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-19,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-19,11,Cuci Lipat (kg),1,6000,0,batal
+2026-10-19,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-19,11,Cuci Sepatu,1,35000,0,selesai
+2026-10-19,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-19,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-19,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-19,12,Bed Cover,1,30000,0,selesai
+2026-10-19,13,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-19,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-19,13,Cuci Sepatu,1,35000,0,selesai
+2026-10-19,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-19,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-19,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-19,14,Bed Cover,1,30000,0,selesai
+2026-10-19,15,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-19,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-19,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-19,16,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-19,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-19,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-19,16,Bed Cover,1,30000,0,selesai
+2026-10-19,17,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-19,17,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-19,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-20,7,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-20,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-20,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-20,7,Cuci Sepatu,1,35000,0,selesai
+2026-10-20,8,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-20,8,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-20,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-20,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-20,9,Cuci Setrika (kg),20,8000,0,selesai
+2026-10-20,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-20,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-20,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-20,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-20,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-20,11,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-20,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-20,11,Cuci Sepatu,1,35000,0,selesai
+2026-10-20,12,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-20,13,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-20,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-20,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-20,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-20,14,Bed Cover,1,30000,0,selesai
+2026-10-20,15,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-20,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-20,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-20,15,Bed Cover,1,30000,0,selesai
+2026-10-20,15,Cuci Sepatu,1,35000,0,selesai
+2026-10-20,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-20,16,Cuci Lipat (kg),11,6000,0,selesai
+2026-10-20,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-20,16,Bed Cover,1,30000,0,selesai
+2026-10-20,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-20,17,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-20,17,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-20,17,Bed Cover,2,30000,0,selesai
+2026-10-21,7,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-21,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-21,7,Cuci Sepatu,1,35000,0,selesai
+2026-10-21,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-21,8,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-21,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-21,8,Bed Cover,2,30000,0,selesai
+2026-10-21,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-21,9,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-21,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-21,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-21,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-21,10,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-21,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-21,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-21,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-21,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-21,11,Bed Cover,1,30000,0,selesai
+2026-10-21,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-21,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-21,12,Cuci Sepatu,1,35000,0,selesai
+2026-10-21,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-21,13,Cuci Setrika (kg),1,8000,0,batal
+2026-10-21,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-21,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-21,14,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-21,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-21,14,Bed Cover,1,30000,0,selesai
+2026-10-21,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-21,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-21,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-21,15,Bed Cover,1,30000,0,selesai
+2026-10-21,16,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-21,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-21,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-21,17,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-21,17,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-22,7,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-22,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-22,7,Cuci Sepatu,1,35000,0,selesai
+2026-10-22,8,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-22,8,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-22,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-22,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-22,9,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-22,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-22,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-22,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-22,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-22,11,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-22,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-22,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-22,11,Bed Cover,1,30000,0,selesai
+2026-10-22,12,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-22,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-22,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-22,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-22,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-22,13,Cuci Lipat (kg),1,6000,0,batal
+2026-10-22,13,Bed Cover,1,30000,0,selesai
+2026-10-22,13,Cuci Sepatu,1,35000,0,selesai
+2026-10-22,14,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-22,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-22,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-22,14,Bed Cover,1,30000,0,selesai
+2026-10-22,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-22,15,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-22,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-22,16,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-22,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-22,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-22,16,Bed Cover,1,30000,0,selesai
+2026-10-22,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-22,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-22,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-22,17,Bed Cover,1,30000,0,selesai
+2026-10-23,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-23,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-23,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-23,7,Cuci Sepatu,1,35000,0,selesai
+2026-10-23,8,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-23,8,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-23,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-23,8,Bed Cover,1,30000,0,selesai
+2026-10-23,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-23,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-23,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-23,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-23,9,Bed Cover,3,30000,0,selesai
+2026-10-23,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-23,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-23,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-23,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-23,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-23,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-23,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-23,12,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-23,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-23,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-23,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-23,13,Bed Cover,1,30000,0,selesai
+2026-10-23,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-23,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-23,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-23,15,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-23,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-23,16,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-23,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-23,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-23,16,Cuci Sepatu,1,35000,0,selesai
+2026-10-23,17,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-23,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-23,17,Cuci Sepatu,1,35000,0,selesai
+2026-10-24,7,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-24,7,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-24,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-24,7,Bed Cover,1,30000,0,selesai
+2026-10-24,8,Cuci Setrika (kg),16,8000,0,selesai
+2026-10-24,8,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-24,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-24,9,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-24,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-24,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-24,9,Bed Cover,1,30000,0,selesai
+2026-10-24,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-24,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-24,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-24,10,Bed Cover,1,30000,0,selesai
+2026-10-24,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-24,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-24,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-24,11,Bed Cover,1,30000,0,selesai
+2026-10-24,12,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-24,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-24,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-24,12,Cuci Sepatu,1,35000,0,selesai
+2026-10-24,13,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-24,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-24,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-24,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-24,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-24,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-24,14,Cuci Sepatu,1,35000,0,selesai
+2026-10-24,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-24,15,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-24,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-24,15,Bed Cover,1,30000,0,selesai
+2026-10-24,15,Cuci Sepatu,1,35000,0,selesai
+2026-10-24,16,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-24,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-24,16,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-24,17,Cuci Setrika (kg),16,8000,0,selesai
+2026-10-24,17,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-24,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-24,17,Bed Cover,1,30000,0,selesai
+2026-10-24,17,Cuci Sepatu,2,35000,0,selesai
+2026-10-25,7,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-25,7,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-25,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-25,7,Bed Cover,2,30000,0,selesai
+2026-10-25,8,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-25,8,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-25,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-25,8,Cuci Sepatu,2,35000,0,selesai
+2026-10-25,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-25,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-10-25,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-25,9,Bed Cover,1,30000,0,selesai
+2026-10-25,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-25,10,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-25,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-25,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-25,10,Bed Cover,1,30000,0,selesai
+2026-10-25,11,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-25,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-25,11,Bed Cover,1,30000,0,selesai
+2026-10-25,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-25,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-25,13,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-25,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-25,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-25,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-25,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-25,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-25,15,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-25,15,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-25,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-25,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-25,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-25,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-25,16,Bed Cover,1,30000,0,selesai
+2026-10-25,16,Cuci Sepatu,2,35000,0,selesai
+2026-10-25,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-25,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-25,17,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-26,7,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-26,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-26,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-26,7,Bed Cover,1,30000,0,selesai
+2026-10-26,7,Cuci Sepatu,1,35000,0,selesai
+2026-10-26,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-26,8,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-26,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-26,9,Cuci Setrika (kg),18,8000,0,selesai
+2026-10-26,9,Cuci Lipat (kg),10,6000,0,selesai
+2026-10-26,9,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-26,9,Bed Cover,2,30000,0,selesai
+2026-10-26,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-26,10,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-26,10,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-26,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-26,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-26,11,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-26,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-26,13,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-26,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-26,14,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-26,14,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-26,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-26,15,Cuci Setrika (kg),11,8000,0,selesai
+2026-10-26,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-26,15,Cuci Sepatu,2,35000,0,selesai
+2026-10-26,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-26,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-26,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-26,17,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-26,17,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-26,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-26,17,Bed Cover,2,30000,0,selesai
+2026-10-27,7,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-27,7,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-27,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-27,7,Bed Cover,2,30000,0,selesai
+2026-10-27,7,Cuci Sepatu,1,35000,0,selesai
+2026-10-27,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-27,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-27,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-27,8,Bed Cover,1,30000,0,selesai
+2026-10-27,9,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-27,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-27,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-27,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-27,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-27,10,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-27,10,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-27,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-27,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-27,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-27,11,Bed Cover,1,30000,0,selesai
+2026-10-27,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-27,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-27,12,Cuci Sepatu,1,35000,0,selesai
+2026-10-27,13,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-27,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-27,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-27,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-27,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-27,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-27,15,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-27,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-27,16,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-27,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-27,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-27,17,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-27,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-28,7,Cuci Setrika (kg),9,8000,0,selesai
+2026-10-28,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-28,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-28,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-28,8,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-28,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-28,8,Bed Cover,1,30000,0,selesai
+2026-10-28,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-28,9,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-28,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-28,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-28,9,Bed Cover,2,30000,0,selesai
+2026-10-28,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-28,10,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-28,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-28,11,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-28,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-28,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-28,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-28,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-28,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-28,12,Bed Cover,1,30000,0,selesai
+2026-10-28,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-28,13,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-28,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-28,14,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-28,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-28,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-28,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-28,15,Bed Cover,1,30000,0,selesai
+2026-10-28,16,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-28,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-28,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-28,16,Cuci Sepatu,1,35000,0,selesai
+2026-10-28,17,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-28,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-28,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-29,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-29,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-29,8,Cuci Setrika (kg),18,8000,0,selesai
+2026-10-29,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-29,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-29,8,Bed Cover,1,30000,0,selesai
+2026-10-29,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-29,9,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-29,9,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-29,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-29,10,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-29,10,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-29,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-29,10,Bed Cover,1,30000,0,selesai
+2026-10-29,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-29,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-29,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-29,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-29,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-29,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-29,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-29,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-29,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-29,13,Bed Cover,1,30000,0,selesai
+2026-10-29,14,Cuci Setrika (kg),2,8000,0,selesai
+2026-10-29,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-29,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-29,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-29,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-29,15,Bed Cover,1,30000,0,selesai
+2026-10-29,15,Cuci Sepatu,2,35000,0,selesai
+2026-10-29,16,Cuci Setrika (kg),5,8000,0,selesai
+2026-10-29,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-29,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-29,16,Bed Cover,1,30000,0,selesai
+2026-10-29,17,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-29,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-29,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-30,7,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-30,7,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-30,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-10-30,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-30,8,Bed Cover,1,30000,0,selesai
+2026-10-30,9,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-30,9,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-30,9,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-30,9,Bed Cover,4,30000,0,selesai
+2026-10-30,9,Cuci Sepatu,1,35000,0,selesai
+2026-10-30,10,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-30,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-30,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-30,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-10-30,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-30,11,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-30,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-30,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-30,13,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-30,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-30,13,Cuci Sepatu,1,35000,0,selesai
+2026-10-30,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-30,14,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-30,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-30,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-30,15,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-30,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-30,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-30,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-30,16,Cuci Sepatu,1,35000,0,selesai
+2026-10-30,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-30,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-30,17,Cuci Sepatu,1,35000,0,selesai
+2026-10-31,7,Cuci Setrika (kg),14,8000,0,selesai
+2026-10-31,7,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-31,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-31,8,Cuci Setrika (kg),19,8000,0,selesai
+2026-10-31,8,Cuci Lipat (kg),3,6000,0,selesai
+2026-10-31,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-10-31,8,Bed Cover,1,30000,0,selesai
+2026-10-31,8,Cuci Sepatu,1,35000,0,selesai
+2026-10-31,9,Cuci Setrika (kg),13,8000,0,selesai
+2026-10-31,9,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-31,9,Kilat Satu Hari (kg),7,13000,0,selesai
+2026-10-31,9,Bed Cover,1,30000,0,selesai
+2026-10-31,10,Cuci Setrika (kg),15,8000,0,selesai
+2026-10-31,10,Cuci Lipat (kg),6,6000,0,selesai
+2026-10-31,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-31,10,Bed Cover,1,30000,0,selesai
+2026-10-31,11,Cuci Setrika (kg),8,8000,0,selesai
+2026-10-31,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-10-31,11,Bed Cover,1,30000,0,selesai
+2026-10-31,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-31,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-10-31,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-10-31,12,Cuci Sepatu,2,35000,0,selesai
+2026-10-31,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-10-31,13,Cuci Lipat (kg),5,6000,0,selesai
+2026-10-31,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-31,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-10-31,14,Cuci Lipat (kg),9,6000,0,selesai
+2026-10-31,14,Cuci Sepatu,1,35000,0,selesai
+2026-10-31,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-10-31,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-31,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-10-31,15,Bed Cover,1,30000,0,selesai
+2026-10-31,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-10-31,16,Cuci Lipat (kg),8,6000,0,selesai
+2026-10-31,16,Bed Cover,1,30000,0,selesai
+2026-10-31,17,Cuci Setrika (kg),16,8000,0,selesai
+2026-10-31,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-10-31,17,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-10-31,17,Bed Cover,1,30000,0,selesai
+2026-10-31,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-01,7,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-01,7,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-01,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-01,7,Cuci Sepatu,1,35000,0,selesai
+2026-11-01,8,Cuci Setrika (kg),14,8000,0,selesai
+2026-11-01,8,Cuci Lipat (kg),8,6000,0,selesai
+2026-11-01,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-01,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-01,9,Cuci Setrika (kg),19,8000,0,selesai
+2026-11-01,9,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-01,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-01,9,Bed Cover,1,30000,0,selesai
+2026-11-01,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-01,10,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-01,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-01,10,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-01,10,Bed Cover,1,30000,0,selesai
+2026-11-01,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-01,11,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-01,11,Cuci Sepatu,1,35000,0,selesai
+2026-11-01,12,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-01,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-01,12,Bed Cover,1,30000,0,selesai
+2026-11-01,12,Cuci Sepatu,1,35000,0,selesai
+2026-11-01,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-01,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-01,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-01,13,Bed Cover,1,30000,0,selesai
+2026-11-01,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-01,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-01,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-01,15,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-01,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-01,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-01,15,Bed Cover,1,30000,0,selesai
+2026-11-01,16,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-01,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-01,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-01,16,Bed Cover,1,30000,0,selesai
+2026-11-01,17,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-01,17,Cuci Lipat (kg),8,6000,0,selesai
+2026-11-01,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-02,7,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-02,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-02,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-02,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-02,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-02,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-02,8,Bed Cover,2,30000,0,selesai
+2026-11-02,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-02,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-02,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-02,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-02,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-02,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-02,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-02,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-02,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-02,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-02,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-02,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-02,12,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-02,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-02,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-02,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-02,13,Bed Cover,1,30000,0,selesai
+2026-11-02,14,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-02,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-02,14,Bed Cover,2,30000,0,selesai
+2026-11-02,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-02,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-02,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-02,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-02,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-02,16,Cuci Sepatu,2,35000,0,selesai
+2026-11-02,17,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-02,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-02,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-03,7,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-03,7,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-03,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-03,7,Bed Cover,1,30000,0,selesai
+2026-11-03,7,Cuci Sepatu,1,35000,0,selesai
+2026-11-03,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-03,8,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-03,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-03,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-03,9,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-03,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-03,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-03,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-03,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-03,11,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-03,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-03,11,Cuci Lipat (kg),1,6000,0,batal
+2026-11-03,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-03,11,Bed Cover,1,30000,0,selesai
+2026-11-03,11,Cuci Sepatu,1,35000,0,selesai
+2026-11-03,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-03,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-03,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-03,12,Cuci Sepatu,1,35000,0,selesai
+2026-11-03,13,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-03,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-03,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-03,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-03,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-03,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-03,14,Bed Cover,2,30000,0,selesai
+2026-11-03,15,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-03,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-03,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-03,16,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-03,16,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-03,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-03,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-03,17,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-04,7,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-04,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-04,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-04,7,Bed Cover,1,30000,0,selesai
+2026-11-04,8,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-04,8,Cuci Lipat (kg),10,6000,0,selesai
+2026-11-04,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-04,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-04,9,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-04,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-04,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-04,10,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-04,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-04,11,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-04,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-04,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-04,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-04,12,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-04,12,Bed Cover,2,30000,0,selesai
+2026-11-04,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-04,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-04,14,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-04,15,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-04,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-04,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-04,15,Bed Cover,1,30000,0,selesai
+2026-11-04,15,Cuci Sepatu,2,35000,0,selesai
+2026-11-04,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-04,16,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-04,16,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-04,16,Cuci Sepatu,1,35000,0,selesai
+2026-11-04,17,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-04,17,Cuci Setrika (kg),1,8000,0,batal
+2026-11-04,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-04,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-04,17,Bed Cover,1,30000,0,selesai
+2026-11-04,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-05,7,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-05,7,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-05,7,Bed Cover,1,30000,0,selesai
+2026-11-05,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-05,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-05,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-05,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-05,9,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-05,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-05,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-05,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-05,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-05,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-05,10,Bed Cover,1,30000,0,selesai
+2026-11-05,11,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-05,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-05,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-05,11,Kilat Satu Hari (kg),1,13000,0,batal
+2026-11-05,11,Bed Cover,1,30000,0,selesai
+2026-11-05,11,Cuci Sepatu,1,35000,0,selesai
+2026-11-05,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-05,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-05,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-05,12,Kilat Satu Hari (kg),1,13000,0,batal
+2026-11-05,13,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-05,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-05,13,Bed Cover,1,30000,0,selesai
+2026-11-05,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-05,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-05,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-05,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-05,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-05,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-05,15,Cuci Sepatu,1,35000,0,selesai
+2026-11-05,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-05,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-05,16,Cuci Sepatu,1,35000,0,selesai
+2026-11-05,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-05,17,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-05,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-05,17,Bed Cover,1,30000,0,selesai
+2026-11-06,7,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-06,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-06,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-06,7,Bed Cover,1,30000,0,selesai
+2026-11-06,8,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-06,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-06,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-06,8,Bed Cover,1,30000,0,selesai
+2026-11-06,9,Cuci Setrika (kg),19,8000,0,selesai
+2026-11-06,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-06,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-06,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-06,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-06,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-06,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-06,10,Cuci Sepatu,1,35000,0,selesai
+2026-11-06,11,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-06,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-06,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-06,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-06,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-06,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-06,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-06,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-06,13,Bed Cover,1,30000,0,selesai
+2026-11-06,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-06,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-06,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-06,14,Cuci Sepatu,2,35000,0,selesai
+2026-11-06,15,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-06,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-06,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-06,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-06,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-06,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-06,17,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-06,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-06,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-06,17,Bed Cover,2,30000,0,selesai
+2026-11-07,7,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-07,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-07,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-07,7,Cuci Sepatu,1,35000,0,selesai
+2026-11-07,8,Cuci Setrika (kg),19,8000,0,selesai
+2026-11-07,8,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-07,8,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-07,8,Bed Cover,1,30000,0,selesai
+2026-11-07,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-07,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-07,9,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-07,10,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-07,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-07,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-07,10,Cuci Sepatu,1,35000,0,selesai
+2026-11-07,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-07,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-07,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-07,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-07,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-07,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-07,13,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-07,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-07,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-07,14,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-07,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-07,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-07,15,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-07,15,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-07,15,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-11-07,15,Bed Cover,2,30000,0,selesai
+2026-11-07,15,Cuci Sepatu,1,35000,0,selesai
+2026-11-07,16,Cuci Setrika (kg),18,8000,0,selesai
+2026-11-07,16,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-07,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-07,16,Bed Cover,3,30000,0,selesai
+2026-11-07,16,Cuci Sepatu,2,35000,0,selesai
+2026-11-07,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-07,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-07,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-07,17,Bed Cover,1,30000,0,selesai
+2026-11-08,7,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-08,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-08,7,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-08,7,Cuci Sepatu,1,35000,0,selesai
+2026-11-08,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-08,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-08,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-08,9,Cuci Setrika (kg),16,8000,0,selesai
+2026-11-08,9,Cuci Lipat (kg),11,6000,0,selesai
+2026-11-08,9,Bed Cover,2,30000,0,selesai
+2026-11-08,10,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-08,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-08,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-08,10,Bed Cover,2,30000,0,selesai
+2026-11-08,10,Cuci Sepatu,1,35000,0,selesai
+2026-11-08,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-08,11,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-08,11,Bed Cover,1,30000,0,selesai
+2026-11-08,11,Cuci Sepatu,1,35000,0,selesai
+2026-11-08,12,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-08,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-08,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-08,13,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-08,13,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-08,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-08,13,Cuci Sepatu,1,35000,0,selesai
+2026-11-08,14,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-08,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-08,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-08,14,Bed Cover,1,30000,0,selesai
+2026-11-08,15,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-08,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-08,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-08,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-08,16,Cuci Lipat (kg),10,6000,0,selesai
+2026-11-08,16,Kilat Satu Hari (kg),7,13000,0,selesai
+2026-11-08,17,Cuci Setrika (kg),14,8000,0,selesai
+2026-11-08,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-08,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-08,17,Kilat Satu Hari (kg),1,13000,0,batal
+2026-11-08,17,Bed Cover,1,30000,0,selesai
+2026-11-08,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-09,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-09,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-09,7,Cuci Sepatu,1,35000,0,selesai
+2026-11-09,8,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-09,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-09,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-09,8,Bed Cover,1,30000,0,selesai
+2026-11-09,9,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-09,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-09,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-09,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-09,10,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-09,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-09,10,Bed Cover,1,30000,0,selesai
+2026-11-09,10,Cuci Sepatu,1,35000,0,selesai
+2026-11-09,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-09,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-09,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-09,11,Bed Cover,2,30000,0,selesai
+2026-11-09,11,Cuci Sepatu,1,35000,0,selesai
+2026-11-09,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-09,12,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-09,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-09,13,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-09,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-09,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-09,14,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-09,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-09,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-09,15,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-09,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-09,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-09,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-09,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-09,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-09,16,Bed Cover,1,30000,0,selesai
+2026-11-09,17,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-09,17,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-09,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-10,7,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-10,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-10,7,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-11-10,7,Bed Cover,1,30000,0,selesai
+2026-11-10,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-10,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-10,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-10,8,Bed Cover,1,30000,0,selesai
+2026-11-10,9,Cuci Setrika (kg),14,8000,0,selesai
+2026-11-10,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-10,9,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-10,9,Bed Cover,1,30000,0,selesai
+2026-11-10,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-10,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-10,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-10,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-10,11,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-10,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-10,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-10,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-10,13,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-10,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-10,13,Cuci Sepatu,1,35000,0,selesai
+2026-11-10,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-10,14,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-10,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-10,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-10,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-10,15,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-11-10,15,Bed Cover,1,30000,0,selesai
+2026-11-10,16,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-10,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-10,16,Bed Cover,1,30000,0,selesai
+2026-11-10,16,Cuci Sepatu,1,35000,0,selesai
+2026-11-10,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-10,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-10,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-11,7,Cuci Setrika (kg),14,8000,0,selesai
+2026-11-11,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-11,7,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-11,7,Bed Cover,2,30000,0,selesai
+2026-11-11,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-11,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-11,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-11,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-11,9,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-11,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-11,9,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-11,9,Cuci Sepatu,2,35000,0,selesai
+2026-11-11,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-11,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-11,10,Cuci Sepatu,1,35000,0,selesai
+2026-11-11,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-11,11,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-11,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-11,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-11,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-11,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-11,14,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-11,14,Bed Cover,1,30000,0,selesai
+2026-11-11,15,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-11,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-11,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-11,15,Bed Cover,1,30000,0,selesai
+2026-11-11,16,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-11,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-11,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-11,16,Bed Cover,1,30000,0,selesai
+2026-11-11,17,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-11,17,Cuci Lipat (kg),9,6000,0,selesai
+2026-11-11,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-12,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-12,7,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-12,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-12,8,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-12,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-12,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-12,8,Bed Cover,1,30000,0,selesai
+2026-11-12,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-12,9,Cuci Setrika (kg),14,8000,0,selesai
+2026-11-12,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-12,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-12,9,Bed Cover,1,30000,0,selesai
+2026-11-12,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-12,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-12,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-12,10,Bed Cover,1,30000,0,selesai
+2026-11-12,10,Cuci Sepatu,1,35000,0,selesai
+2026-11-12,11,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-12,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-12,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-12,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-12,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-12,12,Bed Cover,1,30000,0,selesai
+2026-11-12,13,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-12,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-12,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-12,14,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-12,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-12,14,Bed Cover,1,30000,0,selesai
+2026-11-12,14,Cuci Sepatu,1,35000,0,selesai
+2026-11-12,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-12,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-12,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-12,16,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-12,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-12,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-12,17,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-12,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-12,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-13,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-13,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-13,8,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-13,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-13,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-13,8,Bed Cover,1,30000,0,selesai
+2026-11-13,9,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-13,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-13,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-13,9,Bed Cover,1,30000,0,selesai
+2026-11-13,9,Cuci Sepatu,2,35000,0,selesai
+2026-11-13,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-13,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-13,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-13,10,Bed Cover,1,30000,0,selesai
+2026-11-13,10,Cuci Sepatu,1,35000,0,selesai
+2026-11-13,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-13,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-13,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-13,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-13,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-13,13,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-13,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-13,13,Bed Cover,1,30000,0,selesai
+2026-11-13,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-13,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-13,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-13,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-13,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-13,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-13,16,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-13,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-13,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-13,16,Bed Cover,1,30000,0,selesai
+2026-11-13,17,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-13,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-14,7,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-14,7,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-14,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-14,8,Cuci Setrika (kg),17,8000,0,selesai
+2026-11-14,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-14,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-14,8,Bed Cover,1,30000,0,selesai
+2026-11-14,8,Cuci Sepatu,2,35000,0,selesai
+2026-11-14,9,Cuci Setrika (kg),16,8000,0,selesai
+2026-11-14,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-14,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-14,9,Bed Cover,2,30000,0,selesai
+2026-11-14,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-14,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-14,10,Bed Cover,1,30000,0,selesai
+2026-11-14,10,Cuci Sepatu,1,35000,0,selesai
+2026-11-14,11,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-14,11,Cuci Setrika (kg),1,8000,0,batal
+2026-11-14,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-14,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-14,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-14,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-14,12,Bed Cover,1,30000,0,selesai
+2026-11-14,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-14,13,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-14,13,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-14,13,Bed Cover,1,30000,0,selesai
+2026-11-14,13,Cuci Sepatu,1,35000,0,selesai
+2026-11-14,14,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-14,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-14,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-14,15,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-14,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-14,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-14,15,Kilat Satu Hari (kg),1,13000,0,batal
+2026-11-14,16,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-14,16,Cuci Lipat (kg),8,6000,0,selesai
+2026-11-14,16,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-11-14,17,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-14,17,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-14,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-14,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-15,7,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-15,7,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-15,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-15,7,Cuci Sepatu,1,35000,0,selesai
+2026-11-15,8,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-15,8,Cuci Lipat (kg),10,6000,0,selesai
+2026-11-15,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-15,8,Bed Cover,1,30000,0,selesai
+2026-11-15,9,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-15,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-15,9,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-11-15,9,Bed Cover,2,30000,0,selesai
+2026-11-15,10,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-15,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-15,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-15,10,Bed Cover,1,30000,0,selesai
+2026-11-15,11,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-15,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-15,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-15,11,Cuci Sepatu,1,35000,0,selesai
+2026-11-15,12,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-15,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-15,12,Bed Cover,2,30000,0,selesai
+2026-11-15,12,Cuci Sepatu,1,35000,0,selesai
+2026-11-15,13,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-15,13,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-15,14,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-15,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-15,14,Cuci Sepatu,1,35000,0,selesai
+2026-11-15,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-15,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-15,16,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-15,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-15,16,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-11-15,17,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-15,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-15,17,Bed Cover,1,30000,0,selesai
+2026-11-15,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-15,17,Cuci Sepatu,1,35000,0,batal
+2026-11-16,7,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-16,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-16,7,Cuci Sepatu,1,35000,0,selesai
+2026-11-16,8,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-16,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-16,8,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-16,8,Bed Cover,1,30000,0,selesai
+2026-11-16,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-16,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-16,10,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-16,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-16,10,Cuci Sepatu,1,35000,0,selesai
+2026-11-16,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-16,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-16,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-16,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-16,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-16,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-16,12,Bed Cover,1,30000,0,selesai
+2026-11-16,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-16,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-16,13,Bed Cover,1,30000,0,selesai
+2026-11-16,14,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-16,14,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-16,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-16,15,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-16,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-16,16,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-16,16,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-16,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-16,17,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-16,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-16,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-16,17,Bed Cover,1,30000,0,selesai
+2026-11-16,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-17,7,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-17,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-17,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-17,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-17,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-17,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-17,8,Bed Cover,1,30000,0,selesai
+2026-11-17,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-17,9,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-17,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-17,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-17,9,Bed Cover,1,30000,0,selesai
+2026-11-17,10,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-17,10,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-17,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-17,10,Bed Cover,1,30000,0,selesai
+2026-11-17,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-17,11,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-17,12,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-17,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-17,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-17,13,Cuci Setrika (kg),1,8000,0,selesai
+2026-11-17,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-17,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-17,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-17,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-17,14,Bed Cover,1,30000,0,selesai
+2026-11-17,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-17,15,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-17,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-17,15,Cuci Sepatu,1,35000,0,selesai
+2026-11-17,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-17,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-17,16,Bed Cover,1,30000,0,selesai
+2026-11-17,16,Cuci Sepatu,1,35000,0,selesai
+2026-11-17,17,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-17,17,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-17,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-18,7,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-18,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-18,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-18,7,Bed Cover,1,30000,0,selesai
+2026-11-18,8,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-18,8,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-18,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-18,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-18,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-18,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-18,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-18,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-18,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-18,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-18,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-18,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-18,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-18,11,Cuci Sepatu,1,35000,0,selesai
+2026-11-18,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-18,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-18,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-18,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-18,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-18,13,Cuci Sepatu,1,35000,0,selesai
+2026-11-18,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-18,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-18,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-18,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-18,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-18,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-18,15,Bed Cover,1,30000,0,selesai
+2026-11-18,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-18,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-18,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-18,16,Bed Cover,3,30000,0,selesai
+2026-11-18,17,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-18,17,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-18,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-19,7,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-19,7,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-19,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-19,7,Cuci Sepatu,1,35000,0,selesai
+2026-11-19,8,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-19,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-19,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-19,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-19,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-19,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-19,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-19,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-19,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-19,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-19,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-19,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-19,11,Bed Cover,2,30000,0,selesai
+2026-11-19,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-19,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-19,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-19,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-19,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-19,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-19,14,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-19,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-19,15,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-19,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-19,15,Cuci Lipat (kg),1,6000,0,batal
+2026-11-19,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-19,16,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-19,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-19,16,Bed Cover,3,30000,0,selesai
+2026-11-19,16,Cuci Sepatu,1,35000,0,selesai
+2026-11-19,17,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-19,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-19,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-20,7,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-20,7,Cuci Lipat (kg),9,6000,0,selesai
+2026-11-20,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-20,8,Cuci Setrika (kg),1,8000,0,batal
+2026-11-20,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-20,8,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-20,8,Cuci Sepatu,2,35000,0,selesai
+2026-11-20,9,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-20,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-20,9,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-20,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-20,10,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-20,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-20,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-20,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-20,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-20,11,Bed Cover,1,30000,0,selesai
+2026-11-20,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-20,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-20,12,Bed Cover,1,30000,0,selesai
+2026-11-20,13,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-20,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-20,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-20,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-20,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-20,14,Bed Cover,1,30000,0,selesai
+2026-11-20,14,Cuci Sepatu,1,35000,0,selesai
+2026-11-20,15,Cuci Setrika (kg),14,8000,0,selesai
+2026-11-20,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-20,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-20,16,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-20,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-20,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-20,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-20,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-20,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-20,17,Bed Cover,2,30000,0,selesai
+2026-11-21,7,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-21,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-21,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-21,7,Cuci Sepatu,2,35000,0,selesai
+2026-11-21,8,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-21,8,Cuci Lipat (kg),12,6000,0,selesai
+2026-11-21,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-21,8,Bed Cover,1,30000,0,selesai
+2026-11-21,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-21,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-21,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-21,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-21,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-21,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-21,10,Bed Cover,1,30000,0,selesai
+2026-11-21,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-21,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-21,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-21,12,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-21,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-21,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-21,12,Cuci Sepatu,1,35000,0,selesai
+2026-11-21,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-21,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-21,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-21,14,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-21,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-21,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-21,14,Cuci Sepatu,1,35000,0,selesai
+2026-11-21,15,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-21,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-21,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-21,15,Bed Cover,3,30000,0,selesai
+2026-11-21,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-21,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-21,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-21,17,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-21,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-21,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-21,17,Bed Cover,1,30000,0,selesai
+2026-11-22,7,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-22,7,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-22,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-22,7,Bed Cover,3,30000,0,selesai
+2026-11-22,8,Cuci Setrika (kg),19,8000,0,selesai
+2026-11-22,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-22,8,Kilat Satu Hari (kg),8,13000,0,selesai
+2026-11-22,8,Bed Cover,2,30000,0,selesai
+2026-11-22,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-22,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-22,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-22,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-22,10,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-22,10,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-22,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-22,10,Cuci Sepatu,2,35000,0,selesai
+2026-11-22,11,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-22,11,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-22,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-22,12,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-22,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-22,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-22,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-22,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-22,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-22,13,Cuci Sepatu,1,35000,0,selesai
+2026-11-22,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-22,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-22,14,Bed Cover,1,30000,0,selesai
+2026-11-22,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-22,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-22,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-22,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-22,16,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-22,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-22,17,Cuci Setrika (kg),14,8000,0,selesai
+2026-11-22,17,Cuci Lipat (kg),9,6000,0,selesai
+2026-11-22,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-22,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-23,7,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-23,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-23,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-23,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-23,8,Cuci Lipat (kg),8,6000,0,selesai
+2026-11-23,8,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-23,8,Bed Cover,2,30000,0,selesai
+2026-11-23,9,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-23,9,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-23,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-23,10,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-23,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-23,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-23,11,Cuci Setrika (kg),1,8000,0,selesai
+2026-11-23,11,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-23,11,Cuci Sepatu,1,35000,0,selesai
+2026-11-23,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-23,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-23,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-23,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-23,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-23,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-23,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-23,15,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-23,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-23,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-23,15,Bed Cover,1,30000,0,selesai
+2026-11-23,15,Cuci Sepatu,2,35000,0,selesai
+2026-11-23,15,Cuci Sepatu,1,35000,0,batal
+2026-11-23,16,Cuci Setrika (kg),15,8000,0,selesai
+2026-11-23,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-23,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-23,17,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-23,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-23,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-23,17,Bed Cover,2,30000,0,selesai
+2026-11-23,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-24,7,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-24,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-24,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-24,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-24,8,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-24,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-24,8,Bed Cover,1,30000,0,selesai
+2026-11-24,9,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-24,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-24,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-24,10,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-24,10,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-24,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-24,11,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-24,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-24,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-24,11,Cuci Sepatu,1,35000,0,selesai
+2026-11-24,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-24,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-24,13,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-24,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-24,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-24,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-24,14,Bed Cover,2,30000,0,selesai
+2026-11-24,14,Cuci Sepatu,1,35000,0,selesai
+2026-11-24,15,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-24,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-24,15,Cuci Sepatu,1,35000,0,selesai
+2026-11-24,16,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-24,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-24,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-24,16,Bed Cover,1,30000,0,selesai
+2026-11-24,17,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-24,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-24,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-25,7,Cuci Setrika (kg),14,8000,0,selesai
+2026-11-25,7,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-25,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-25,7,Cuci Sepatu,1,35000,0,selesai
+2026-11-25,8,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-25,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-25,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-25,9,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-25,9,Cuci Lipat (kg),8,6000,0,selesai
+2026-11-25,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-25,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-25,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-25,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-25,11,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-25,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-25,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-25,11,Bed Cover,2,30000,0,selesai
+2026-11-25,12,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-25,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-25,12,Bed Cover,1,30000,0,selesai
+2026-11-25,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-25,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-25,13,Cuci Sepatu,1,35000,0,selesai
+2026-11-25,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-25,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-25,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-25,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-25,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-25,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-25,16,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-25,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-25,16,Bed Cover,1,30000,0,selesai
+2026-11-25,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-25,17,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-25,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-25,17,Bed Cover,1,30000,0,selesai
+2026-11-25,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-26,7,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-26,7,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-26,7,Bed Cover,2,30000,0,selesai
+2026-11-26,8,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-26,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-26,8,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-11-26,8,Bed Cover,2,30000,0,selesai
+2026-11-26,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-26,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-26,9,Cuci Lipat (kg),8,6000,0,selesai
+2026-11-26,9,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-26,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-26,10,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-26,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-26,10,Cuci Sepatu,1,35000,0,selesai
+2026-11-26,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-26,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-26,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-26,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-26,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-26,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-26,13,Cuci Setrika (kg),10,8000,0,selesai
+2026-11-26,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-26,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-26,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-26,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-26,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-26,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-26,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-26,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-26,15,Kilat Satu Hari (kg),1,13000,0,batal
+2026-11-26,15,Bed Cover,1,30000,0,selesai
+2026-11-26,15,Cuci Sepatu,1,35000,0,selesai
+2026-11-26,16,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-26,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-26,17,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-26,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-26,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-27,7,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-27,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-27,8,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-27,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-27,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-27,9,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-27,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-27,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-27,9,Bed Cover,3,30000,0,selesai
+2026-11-27,9,Cuci Sepatu,2,35000,0,selesai
+2026-11-27,10,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-27,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-27,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-27,10,Bed Cover,1,30000,0,selesai
+2026-11-27,11,Cuci Setrika (kg),2,8000,0,selesai
+2026-11-27,11,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-27,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-27,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-27,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-27,13,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-27,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-27,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-27,13,Cuci Sepatu,1,35000,0,selesai
+2026-11-27,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-27,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-27,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-27,15,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-27,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-27,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-27,15,Bed Cover,1,30000,0,selesai
+2026-11-27,16,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-27,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-27,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-27,17,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-27,17,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-27,17,Cuci Lipat (kg),1,6000,0,batal
+2026-11-27,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-27,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-28,7,Cuci Setrika (kg),13,8000,0,selesai
+2026-11-28,7,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-28,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-28,7,Bed Cover,1,30000,0,selesai
+2026-11-28,8,Cuci Setrika (kg),17,8000,0,selesai
+2026-11-28,8,Cuci Lipat (kg),14,6000,0,selesai
+2026-11-28,8,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-11-28,8,Bed Cover,1,30000,0,selesai
+2026-11-28,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-28,9,Cuci Setrika (kg),17,8000,0,selesai
+2026-11-28,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-28,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-28,9,Bed Cover,1,30000,0,selesai
+2026-11-28,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-28,10,Cuci Setrika (kg),14,8000,0,selesai
+2026-11-28,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-28,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-28,10,Bed Cover,1,30000,0,selesai
+2026-11-28,11,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-28,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-11-28,11,Cuci Lipat (kg),1,6000,0,batal
+2026-11-28,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-28,11,Bed Cover,1,30000,0,selesai
+2026-11-28,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-28,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-28,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-28,12,Bed Cover,1,30000,0,selesai
+2026-11-28,13,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-28,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-28,14,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-28,14,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-28,14,Bed Cover,1,30000,0,selesai
+2026-11-28,15,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-28,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-28,15,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-28,16,Cuci Setrika (kg),16,8000,0,selesai
+2026-11-28,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-28,16,Cuci Sepatu,2,35000,0,selesai
+2026-11-28,17,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-28,17,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-28,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-28,17,Cuci Sepatu,1,35000,0,selesai
+2026-11-29,7,Cuci Setrika (kg),14,8000,0,selesai
+2026-11-29,7,Cuci Lipat (kg),9,6000,0,selesai
+2026-11-29,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-29,8,Cuci Setrika (kg),19,8000,0,selesai
+2026-11-29,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-29,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-29,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-29,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-11-29,9,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-11-29,9,Bed Cover,2,30000,0,selesai
+2026-11-29,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-29,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-29,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-29,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-29,10,Bed Cover,2,30000,0,selesai
+2026-11-29,11,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-29,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-29,11,Bed Cover,1,30000,0,selesai
+2026-11-29,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-11-29,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-29,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-29,12,Cuci Sepatu,1,35000,0,selesai
+2026-11-29,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-11-29,13,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-29,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-29,14,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-29,14,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-29,14,Bed Cover,1,30000,0,selesai
+2026-11-29,14,Cuci Sepatu,1,35000,0,selesai
+2026-11-29,15,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-29,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-29,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-29,15,Bed Cover,1,30000,0,selesai
+2026-11-29,15,Cuci Sepatu,2,35000,0,selesai
+2026-11-29,16,Cuci Setrika (kg),5,8000,0,selesai
+2026-11-29,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-29,17,Cuci Setrika (kg),11,8000,0,selesai
+2026-11-29,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-11-29,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-11-30,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-30,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-30,8,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-30,8,Cuci Lipat (kg),9,6000,0,selesai
+2026-11-30,8,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-11-30,8,Bed Cover,2,30000,0,selesai
+2026-11-30,8,Cuci Sepatu,1,35000,0,selesai
+2026-11-30,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-11-30,9,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-30,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-30,9,Bed Cover,1,30000,0,selesai
+2026-11-30,9,Cuci Sepatu,1,35000,0,selesai
+2026-11-30,10,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-30,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-11-30,11,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-30,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-30,11,Bed Cover,1,30000,0,selesai
+2026-11-30,12,Cuci Setrika (kg),9,8000,0,selesai
+2026-11-30,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-11-30,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-30,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-30,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-30,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-11-30,14,Cuci Setrika (kg),7,8000,0,selesai
+2026-11-30,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-30,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-30,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-30,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-30,15,Bed Cover,1,30000,0,selesai
+2026-11-30,15,Cuci Sepatu,2,35000,0,selesai
+2026-11-30,16,Cuci Setrika (kg),8,8000,0,selesai
+2026-11-30,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-11-30,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-11-30,17,Cuci Setrika (kg),4,8000,0,selesai
+2026-11-30,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-11-30,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-01,7,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-01,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-01,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-01,7,Bed Cover,1,30000,0,selesai
+2026-12-01,8,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-01,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-01,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-01,8,Cuci Sepatu,1,35000,0,selesai
+2026-12-01,9,Cuci Setrika (kg),21,8000,0,selesai
+2026-12-01,9,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-01,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-01,9,Cuci Sepatu,2,35000,0,selesai
+2026-12-01,10,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-01,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-01,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-01,11,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-01,11,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-12-01,11,Cuci Sepatu,1,35000,0,selesai
+2026-12-01,12,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-01,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-01,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-01,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-01,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-01,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-01,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-01,14,Bed Cover,1,30000,0,selesai
+2026-12-01,15,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-01,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-01,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-01,15,Bed Cover,1,30000,0,selesai
+2026-12-01,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-01,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-01,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-01,16,Bed Cover,1,30000,0,selesai
+2026-12-01,17,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-01,17,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-01,17,Bed Cover,1,30000,0,selesai
+2026-12-02,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-02,7,Cuci Lipat (kg),8,6000,0,selesai
+2026-12-02,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-02,7,Cuci Sepatu,1,35000,0,selesai
+2026-12-02,8,Cuci Setrika (kg),14,8000,0,selesai
+2026-12-02,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-02,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-02,8,Cuci Sepatu,1,35000,0,selesai
+2026-12-02,9,Cuci Setrika (kg),13,8000,0,selesai
+2026-12-02,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-02,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-02,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-02,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-02,10,Bed Cover,1,30000,0,selesai
+2026-12-02,11,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-02,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-02,11,Bed Cover,1,30000,0,selesai
+2026-12-02,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-02,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-02,12,Bed Cover,1,30000,0,selesai
+2026-12-02,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-02,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-02,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-02,13,Bed Cover,1,30000,0,selesai
+2026-12-02,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-02,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-02,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-02,15,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-02,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-02,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-02,15,Bed Cover,1,30000,0,selesai
+2026-12-02,16,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-02,16,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-02,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-02,17,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-02,17,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-02,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-02,17,Cuci Sepatu,1,35000,0,selesai
+2026-12-03,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-03,7,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-03,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-03,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-03,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-03,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-03,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-03,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-03,9,Bed Cover,1,30000,0,selesai
+2026-12-03,9,Cuci Sepatu,1,35000,0,selesai
+2026-12-03,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-03,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-03,10,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-03,10,Bed Cover,1,30000,0,selesai
+2026-12-03,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-03,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-03,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-03,11,Bed Cover,1,30000,0,selesai
+2026-12-03,12,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-03,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-03,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-03,12,Cuci Sepatu,1,35000,0,selesai
+2026-12-03,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-03,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-03,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-03,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-03,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-03,15,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-03,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-03,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-03,15,Cuci Sepatu,1,35000,0,selesai
+2026-12-03,16,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-03,16,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-03,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-03,16,Bed Cover,1,30000,0,selesai
+2026-12-03,16,Cuci Sepatu,1,35000,0,selesai
+2026-12-03,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-03,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-03,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-03,17,Bed Cover,1,30000,0,selesai
+2026-12-04,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-04,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-04,7,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-12-04,7,Cuci Sepatu,1,35000,0,selesai
+2026-12-04,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-04,8,Cuci Lipat (kg),8,6000,0,selesai
+2026-12-04,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-04,8,Bed Cover,1,30000,0,selesai
+2026-12-04,9,Cuci Setrika (kg),13,8000,0,selesai
+2026-12-04,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-04,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-12-04,9,Bed Cover,1,30000,0,selesai
+2026-12-04,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-04,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-04,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-04,10,Bed Cover,1,30000,0,selesai
+2026-12-04,10,Cuci Sepatu,1,35000,0,selesai
+2026-12-04,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-04,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-04,12,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-04,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-04,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-04,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-04,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-04,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-04,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-04,14,Cuci Sepatu,1,35000,0,selesai
+2026-12-04,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-04,15,Cuci Lipat (kg),8,6000,0,selesai
+2026-12-04,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-04,16,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-04,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-04,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-04,16,Bed Cover,1,30000,0,selesai
+2026-12-04,16,Cuci Sepatu,1,35000,0,selesai
+2026-12-04,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-04,17,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-04,17,Bed Cover,1,30000,0,selesai
+2026-12-05,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-05,7,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-05,7,Bed Cover,1,30000,0,selesai
+2026-12-05,7,Cuci Sepatu,1,35000,0,selesai
+2026-12-05,8,Cuci Setrika (kg),18,8000,0,selesai
+2026-12-05,8,Cuci Lipat (kg),9,6000,0,selesai
+2026-12-05,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-05,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-05,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-05,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-12-05,9,Bed Cover,2,30000,0,selesai
+2026-12-05,10,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-05,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-05,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-05,10,Bed Cover,1,30000,0,selesai
+2026-12-05,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-05,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-05,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-05,11,Cuci Sepatu,1,35000,0,selesai
+2026-12-05,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-05,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-05,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-05,12,Cuci Sepatu,2,35000,0,selesai
+2026-12-05,13,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-05,13,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-05,13,Bed Cover,1,30000,0,selesai
+2026-12-05,14,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-05,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-05,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-05,14,Bed Cover,1,30000,0,selesai
+2026-12-05,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-05,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-05,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-05,16,Cuci Setrika (kg),14,8000,0,selesai
+2026-12-05,16,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-05,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-05,16,Cuci Sepatu,1,35000,0,selesai
+2026-12-05,17,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-05,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-05,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-05,17,Bed Cover,1,30000,0,selesai
+2026-12-06,7,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-06,7,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-06,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-06,7,Bed Cover,1,30000,0,selesai
+2026-12-06,8,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-06,8,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-06,8,Bed Cover,1,30000,0,selesai
+2026-12-06,8,Cuci Sepatu,1,35000,0,selesai
+2026-12-06,9,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-06,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-06,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-06,9,Cuci Sepatu,1,35000,0,selesai
+2026-12-06,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-06,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-06,10,Kilat Satu Hari (kg),6,13000,0,selesai
+2026-12-06,10,Cuci Sepatu,2,35000,0,selesai
+2026-12-06,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-06,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-06,12,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-06,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-06,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-06,13,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-06,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-06,13,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-06,14,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-06,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-06,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-06,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-06,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-06,15,Bed Cover,3,30000,0,selesai
+2026-12-06,16,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-06,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-06,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-06,17,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-06,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-06,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-06,17,Bed Cover,1,30000,0,selesai
+2026-12-07,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-07,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-07,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-07,7,Cuci Sepatu,1,35000,0,selesai
+2026-12-07,8,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-07,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-07,8,Bed Cover,2,30000,0,selesai
+2026-12-07,9,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-07,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-07,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-07,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-07,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-07,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-07,10,Cuci Sepatu,1,35000,0,selesai
+2026-12-07,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-07,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-07,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-07,12,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-07,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-07,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-07,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-07,13,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-07,13,Bed Cover,1,30000,0,selesai
+2026-12-07,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-07,14,Cuci Sepatu,1,35000,0,selesai
+2026-12-07,15,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-07,15,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-07,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-07,16,Cuci Setrika (kg),15,8000,0,selesai
+2026-12-07,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-07,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-07,16,Cuci Sepatu,1,35000,0,selesai
+2026-12-07,17,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-07,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-07,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-07,17,Bed Cover,2,30000,0,selesai
+2026-12-08,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-08,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-08,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-08,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-08,8,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-08,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-08,9,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-08,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-08,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-08,9,Bed Cover,2,30000,0,selesai
+2026-12-08,9,Cuci Sepatu,1,35000,0,selesai
+2026-12-08,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-08,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-08,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-08,11,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-08,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-08,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-08,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-08,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-08,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-08,13,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-08,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-08,14,Cuci Setrika (kg),1,8000,0,selesai
+2026-12-08,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-08,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-08,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-08,15,Bed Cover,1,30000,0,selesai
+2026-12-08,15,Cuci Sepatu,1,35000,0,selesai
+2026-12-08,16,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-08,16,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-08,16,Bed Cover,1,30000,0,selesai
+2026-12-08,16,Cuci Sepatu,1,35000,0,selesai
+2026-12-08,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-08,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-09,7,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-09,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-09,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-09,8,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-09,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-09,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-09,9,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-09,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-09,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-09,9,Bed Cover,1,30000,0,selesai
+2026-12-09,10,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-09,10,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-09,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-09,11,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-09,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-09,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-09,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-09,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-09,12,Cuci Sepatu,1,35000,0,selesai
+2026-12-09,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-09,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-09,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-09,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-09,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-09,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-09,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-09,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-09,15,Bed Cover,2,30000,0,selesai
+2026-12-09,16,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-09,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-09,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-09,16,Cuci Sepatu,2,35000,0,selesai
+2026-12-09,17,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-09,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-09,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-09,17,Bed Cover,1,30000,0,selesai
+2026-12-10,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-10,7,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-10,7,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-10,7,Bed Cover,1,30000,0,selesai
+2026-12-10,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-10,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-10,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-10,8,Bed Cover,1,30000,0,selesai
+2026-12-10,9,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-10,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-10,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-10,9,Bed Cover,1,30000,0,selesai
+2026-12-10,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-10,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-10,11,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-10,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-10,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-10,11,Cuci Sepatu,1,35000,0,selesai
+2026-12-10,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-10,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-10,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-10,13,Cuci Setrika (kg),1,8000,0,selesai
+2026-12-10,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-10,13,Bed Cover,1,30000,0,selesai
+2026-12-10,14,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-10,14,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-10,14,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-10,14,Cuci Sepatu,2,35000,0,selesai
+2026-12-10,15,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-10,15,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-10,16,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-10,16,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-10,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-10,16,Cuci Sepatu,1,35000,0,selesai
+2026-12-10,17,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-10,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-10,17,Bed Cover,1,30000,0,selesai
+2026-12-11,7,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-11,7,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-11,7,Cuci Lipat (kg),1,6000,0,batal
+2026-12-11,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-11,8,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-11,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-11,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-11,9,Cuci Setrika (kg),13,8000,0,selesai
+2026-12-11,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-11,9,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-11,9,Kilat Satu Hari (kg),1,13000,0,batal
+2026-12-11,9,Bed Cover,1,30000,0,selesai
+2026-12-11,9,Cuci Sepatu,1,35000,0,selesai
+2026-12-11,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-11,10,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-11,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-11,10,Cuci Sepatu,1,35000,0,selesai
+2026-12-11,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-11,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-11,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-11,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-11,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-11,13,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-11,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-11,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-11,13,Bed Cover,2,30000,0,selesai
+2026-12-11,13,Cuci Sepatu,1,35000,0,selesai
+2026-12-11,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-11,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-11,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-11,14,Bed Cover,1,30000,0,selesai
+2026-12-11,15,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-11,15,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-11,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-11,16,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-11,16,Bed Cover,1,30000,0,selesai
+2026-12-11,17,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-11,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-11,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-12,7,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-12,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-12,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-12,7,Kilat Satu Hari (kg),1,13000,0,batal
+2026-12-12,7,Bed Cover,2,30000,0,selesai
+2026-12-12,8,Cuci Setrika (kg),17,8000,0,selesai
+2026-12-12,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-12,8,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-12-12,8,Bed Cover,1,30000,0,selesai
+2026-12-12,9,Cuci Setrika (kg),13,8000,0,selesai
+2026-12-12,9,Cuci Lipat (kg),8,6000,0,selesai
+2026-12-12,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-12-12,9,Cuci Sepatu,2,35000,0,selesai
+2026-12-12,10,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-12,10,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-12,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-12,10,Bed Cover,2,30000,0,selesai
+2026-12-12,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-12,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-12,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-12,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-12,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-12,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-12,12,Bed Cover,1,30000,0,selesai
+2026-12-12,13,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-12,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-12,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-12,13,Bed Cover,1,30000,0,selesai
+2026-12-12,14,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-12,14,Cuci Lipat (kg),8,6000,0,selesai
+2026-12-12,15,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-12,15,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-12,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-12,15,Cuci Sepatu,2,35000,0,selesai
+2026-12-12,16,Cuci Setrika (kg),13,8000,0,selesai
+2026-12-12,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-12,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-12,17,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-12,17,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-12,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-12,17,Cuci Sepatu,1,35000,0,selesai
+2026-12-13,7,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-13,7,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-13,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-13,7,Bed Cover,1,30000,0,selesai
+2026-12-13,8,Cuci Setrika (kg),18,8000,0,selesai
+2026-12-13,8,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-13,8,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-12-13,8,Bed Cover,2,30000,0,selesai
+2026-12-13,8,Cuci Sepatu,1,35000,0,selesai
+2026-12-13,9,Cuci Setrika (kg),15,8000,0,selesai
+2026-12-13,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-13,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-13,9,Bed Cover,1,30000,0,selesai
+2026-12-13,9,Cuci Sepatu,1,35000,0,selesai
+2026-12-13,10,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-13,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-13,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-13,10,Cuci Sepatu,1,35000,0,selesai
+2026-12-13,11,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-13,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-13,11,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-13,11,Bed Cover,2,30000,0,selesai
+2026-12-13,11,Cuci Sepatu,1,35000,0,selesai
+2026-12-13,12,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-13,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-13,12,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-13,12,Cuci Sepatu,1,35000,0,selesai
+2026-12-13,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-13,13,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-13,14,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-13,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-13,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-13,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-13,15,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-13,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-13,16,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-13,16,Cuci Lipat (kg),9,6000,0,selesai
+2026-12-13,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-13,17,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-13,17,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-13,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-13,17,Bed Cover,1,30000,0,selesai
+2026-12-14,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-14,7,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-14,7,Bed Cover,1,30000,0,selesai
+2026-12-14,8,Cuci Setrika (kg),13,8000,0,selesai
+2026-12-14,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-14,8,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-14,9,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-14,9,Cuci Lipat (kg),10,6000,0,selesai
+2026-12-14,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-14,9,Bed Cover,1,30000,0,selesai
+2026-12-14,10,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-14,10,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-14,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-14,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-14,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-14,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-14,12,Bed Cover,1,30000,0,selesai
+2026-12-14,13,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-14,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-14,13,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-14,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-14,14,Cuci Setrika (kg),1,8000,0,batal
+2026-12-14,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-14,14,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-14,15,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-14,15,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-14,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-14,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-14,16,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-14,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-14,16,Bed Cover,1,30000,0,selesai
+2026-12-14,16,Cuci Sepatu,1,35000,0,selesai
+2026-12-14,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-14,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-14,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-14,17,Cuci Sepatu,2,35000,0,selesai
+2026-12-15,7,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-15,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-15,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-15,7,Cuci Sepatu,1,35000,0,selesai
+2026-12-15,8,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-15,8,Cuci Lipat (kg),8,6000,0,selesai
+2026-12-15,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-15,8,Bed Cover,1,30000,0,selesai
+2026-12-15,9,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-15,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-15,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-15,9,Bed Cover,1,30000,0,selesai
+2026-12-15,10,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-15,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-15,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-15,11,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-15,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-15,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-15,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-15,13,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-15,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-15,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-15,13,Kilat Satu Hari (kg),1,13000,0,batal
+2026-12-15,13,Bed Cover,1,30000,0,selesai
+2026-12-15,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-15,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-15,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-15,14,Bed Cover,1,30000,0,selesai
+2026-12-15,15,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-15,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-15,15,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-15,16,Cuci Setrika (kg),15,8000,0,selesai
+2026-12-15,16,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-15,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-15,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-15,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-15,17,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-15,17,Cuci Sepatu,2,35000,0,selesai
+2026-12-16,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-16,7,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-16,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-16,7,Cuci Sepatu,1,35000,0,selesai
+2026-12-16,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-16,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-16,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-16,9,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-16,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-16,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-16,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-16,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-16,11,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-16,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-16,11,Cuci Sepatu,1,35000,0,selesai
+2026-12-16,12,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-16,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-16,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-16,12,Bed Cover,1,30000,0,selesai
+2026-12-16,13,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-16,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-16,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-16,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-16,14,Bed Cover,1,30000,0,selesai
+2026-12-16,15,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-16,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-16,15,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-12-16,15,Bed Cover,1,30000,0,selesai
+2026-12-16,16,Cuci Setrika (kg),15,8000,0,selesai
+2026-12-16,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-16,16,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-12-16,16,Bed Cover,1,30000,0,selesai
+2026-12-16,17,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-16,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-16,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-16,17,Bed Cover,1,30000,0,selesai
+2026-12-16,17,Cuci Sepatu,2,35000,0,selesai
+2026-12-17,7,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-17,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-17,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-17,7,Cuci Sepatu,2,35000,0,selesai
+2026-12-17,8,Cuci Setrika (kg),14,8000,0,selesai
+2026-12-17,8,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-17,8,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-17,8,Bed Cover,2,30000,0,selesai
+2026-12-17,9,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-17,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-17,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-17,10,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-17,10,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-17,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-17,10,Bed Cover,1,30000,0,selesai
+2026-12-17,10,Cuci Sepatu,1,35000,0,selesai
+2026-12-17,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-17,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-17,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-17,11,Cuci Sepatu,1,35000,0,selesai
+2026-12-17,12,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-17,12,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-17,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-17,12,Bed Cover,1,30000,0,selesai
+2026-12-17,13,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-17,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-17,14,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-17,14,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-17,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-17,15,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-17,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-17,16,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-17,16,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-17,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-17,16,Bed Cover,1,30000,0,selesai
+2026-12-17,17,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-17,17,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-17,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-18,7,Cuci Setrika (kg),14,8000,0,selesai
+2026-12-18,7,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-18,8,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-18,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-18,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-18,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-18,9,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-18,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-18,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-18,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-18,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-18,10,Cuci Sepatu,1,35000,0,selesai
+2026-12-18,11,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-18,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-18,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-18,11,Cuci Sepatu,1,35000,0,selesai
+2026-12-18,12,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-18,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-18,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-18,12,Bed Cover,1,30000,0,selesai
+2026-12-18,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-18,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-18,14,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-18,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-18,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-18,14,Cuci Sepatu,1,35000,0,selesai
+2026-12-18,15,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-18,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-18,15,Bed Cover,1,30000,0,selesai
+2026-12-18,16,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-18,16,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-18,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-18,16,Bed Cover,1,30000,0,selesai
+2026-12-18,16,Cuci Sepatu,1,35000,0,selesai
+2026-12-18,17,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-18,17,Cuci Setrika (kg),1,8000,0,batal
+2026-12-18,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-18,17,Kilat Satu Hari (kg),6,13000,0,selesai
+2026-12-18,17,Bed Cover,2,30000,0,selesai
+2026-12-19,7,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-19,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-19,7,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-12-19,7,Bed Cover,2,30000,0,selesai
+2026-12-19,7,Cuci Sepatu,1,35000,0,selesai
+2026-12-19,8,Cuci Setrika (kg),15,8000,0,selesai
+2026-12-19,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-19,8,Cuci Lipat (kg),1,6000,0,batal
+2026-12-19,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-19,8,Bed Cover,1,30000,0,selesai
+2026-12-19,8,Cuci Sepatu,2,35000,0,selesai
+2026-12-19,9,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-19,9,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-19,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-19,10,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-19,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-19,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-19,10,Bed Cover,1,30000,0,selesai
+2026-12-19,10,Cuci Sepatu,1,35000,0,selesai
+2026-12-19,11,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-19,11,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-19,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-19,12,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-19,12,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-19,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-19,13,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-19,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-19,14,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-19,14,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-19,14,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-19,14,Bed Cover,1,30000,0,selesai
+2026-12-19,15,Cuci Setrika (kg),14,8000,0,selesai
+2026-12-19,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-19,15,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-19,16,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-19,16,Cuci Lipat (kg),8,6000,0,selesai
+2026-12-19,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-19,17,Cuci Setrika (kg),13,8000,0,selesai
+2026-12-19,17,Cuci Lipat (kg),8,6000,0,selesai
+2026-12-19,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-19,17,Bed Cover,2,30000,0,selesai
+2026-12-19,17,Cuci Sepatu,1,35000,0,selesai
+2026-12-20,7,Cuci Setrika (kg),15,8000,0,selesai
+2026-12-20,7,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-20,7,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-12-20,7,Bed Cover,1,30000,0,selesai
+2026-12-20,7,Cuci Sepatu,1,35000,0,selesai
+2026-12-20,8,Cuci Setrika (kg),17,8000,0,selesai
+2026-12-20,8,Cuci Lipat (kg),10,6000,0,selesai
+2026-12-20,8,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-12-20,8,Bed Cover,1,30000,0,selesai
+2026-12-20,8,Cuci Sepatu,1,35000,0,selesai
+2026-12-20,9,Cuci Setrika (kg),13,8000,0,selesai
+2026-12-20,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-20,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-20,10,Cuci Setrika (kg),14,8000,0,selesai
+2026-12-20,10,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-20,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-20,10,Bed Cover,1,30000,0,selesai
+2026-12-20,11,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-20,11,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-20,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-20,12,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-20,12,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-20,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-20,12,Bed Cover,1,30000,0,selesai
+2026-12-20,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-20,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-20,13,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-20,13,Cuci Sepatu,1,35000,0,selesai
+2026-12-20,14,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-20,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-20,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-20,14,Kilat Satu Hari (kg),1,13000,0,batal
+2026-12-20,15,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-20,15,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-20,15,Cuci Sepatu,1,35000,0,selesai
+2026-12-20,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-20,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-20,16,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-20,16,Bed Cover,3,30000,0,selesai
+2026-12-20,16,Cuci Sepatu,1,35000,0,selesai
+2026-12-20,17,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-20,17,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-20,17,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-21,7,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-21,7,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-21,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-21,8,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-21,8,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-21,8,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-21,8,Cuci Sepatu,2,35000,0,selesai
+2026-12-21,9,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-21,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-21,9,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-12-21,9,Bed Cover,1,30000,0,selesai
+2026-12-21,9,Cuci Sepatu,1,35000,0,selesai
+2026-12-21,10,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-21,10,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-21,10,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-21,11,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-21,11,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-21,11,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-21,11,Bed Cover,1,30000,0,selesai
+2026-12-21,12,Cuci Setrika (kg),4,8000,0,selesai
+2026-12-21,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-21,12,Bed Cover,1,30000,0,selesai
+2026-12-21,13,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-21,13,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-21,13,Cuci Sepatu,1,35000,0,selesai
+2026-12-21,14,Cuci Setrika (kg),3,8000,0,selesai
+2026-12-21,14,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-21,15,Cuci Setrika (kg),14,8000,0,selesai
+2026-12-21,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-21,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-21,16,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-21,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-21,16,Kilat Satu Hari (kg),3,13000,0,selesai
+2026-12-21,16,Bed Cover,2,30000,0,selesai
+2026-12-21,17,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-21,17,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-21,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-22,7,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-22,7,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-22,7,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-22,7,Bed Cover,2,30000,0,selesai
+2026-12-22,7,Cuci Sepatu,1,35000,0,selesai
+2026-12-22,8,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-22,8,Cuci Lipat (kg),5,6000,0,selesai
+2026-12-22,8,Kilat Satu Hari (kg),4,13000,0,selesai
+2026-12-22,8,Bed Cover,1,30000,0,selesai
+2026-12-22,8,Cuci Sepatu,3,35000,0,selesai
+2026-12-22,9,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-22,9,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-22,9,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-22,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-22,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-22,10,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-22,10,Bed Cover,1,30000,0,selesai
+2026-12-22,11,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-22,11,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-22,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-22,12,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-22,12,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-22,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-22,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-22,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-22,14,Cuci Setrika (kg),6,8000,0,selesai
+2026-12-22,14,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-22,15,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-22,15,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-22,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-22,16,Cuci Setrika (kg),7,8000,0,selesai
+2026-12-22,16,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-22,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-22,16,Bed Cover,1,30000,0,selesai
+2026-12-22,17,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-22,17,Cuci Lipat (kg),3,6000,0,selesai
+2026-12-22,17,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-23,7,Cuci Setrika (kg),12,8000,0,selesai
+2026-12-23,7,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-23,7,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-23,8,Cuci Setrika (kg),15,8000,0,selesai
+2026-12-23,8,Cuci Lipat (kg),6,6000,0,selesai
+2026-12-23,8,Kilat Satu Hari (kg),5,13000,0,selesai
+2026-12-23,8,Bed Cover,2,30000,0,selesai
+2026-12-23,8,Cuci Sepatu,1,35000,0,selesai
+2026-12-23,9,Cuci Setrika (kg),11,8000,0,selesai
+2026-12-23,9,Cuci Lipat (kg),7,6000,0,selesai
+2026-12-23,9,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-23,9,Bed Cover,1,30000,0,selesai
+2026-12-23,10,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-23,10,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-23,10,Cuci Sepatu,1,35000,0,selesai
+2026-12-23,11,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-23,11,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-23,11,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-23,11,Bed Cover,1,30000,0,selesai
+2026-12-23,12,Cuci Setrika (kg),5,8000,0,selesai
+2026-12-23,12,Cuci Lipat (kg),4,6000,0,selesai
+2026-12-23,12,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-23,12,Cuci Sepatu,1,35000,0,selesai
+2026-12-23,13,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-23,13,Cuci Lipat (kg),1,6000,0,selesai
+2026-12-23,13,Cuci Sepatu,1,35000,0,selesai
+2026-12-23,14,Cuci Setrika (kg),2,8000,0,selesai
+2026-12-23,14,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-23,14,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-23,15,Cuci Setrika (kg),8,8000,0,selesai
+2026-12-23,15,Cuci Lipat (kg),2,6000,0,selesai
+2026-12-23,15,Kilat Satu Hari (kg),2,13000,0,selesai
+2026-12-23,16,Cuci Setrika (kg),9,8000,0,selesai
+2026-12-23,16,Kilat Satu Hari (kg),1,13000,0,selesai
+2026-12-23,16,Bed Cover,1,30000,0,selesai
+2026-12-23,17,Cuci Setrika (kg),10,8000,0,selesai
+2026-12-23,17,Cuci Lipat (kg),5,6000,0,selesai

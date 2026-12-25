@@ -1,0 +1,3494 @@
+tanggal,jam,produk,jumlah,harga_satuan,diskon,status
+2026-09-25,6,Roti Tawar,2,18000,0,selesai
+2026-09-25,6,Roti Cokelat,7,9000,0,selesai
+2026-09-25,6,Donat,9,7000,0,selesai
+2026-09-25,6,Bolu,1,45000,0,selesai
+2026-09-25,7,Roti Tawar,2,18000,0,selesai
+2026-09-25,7,Roti Cokelat,4,9000,0,selesai
+2026-09-25,7,Donat,2,7000,0,selesai
+2026-09-25,7,Bolu,3,45000,0,selesai
+2026-09-25,8,Roti Cokelat,10,9000,0,selesai
+2026-09-25,8,Donat,6,7000,0,selesai
+2026-09-25,9,Roti Tawar,6,18000,0,selesai
+2026-09-25,9,Roti Cokelat,5,9000,0,selesai
+2026-09-25,9,Donat,4,7000,0,selesai
+2026-09-25,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-25,10,Roti Tawar,1,18000,0,selesai
+2026-09-25,10,Roti Cokelat,5,9000,0,selesai
+2026-09-25,10,Donat,9,7000,0,selesai
+2026-09-25,11,Roti Tawar,1,18000,0,selesai
+2026-09-25,11,Roti Cokelat,3,9000,0,selesai
+2026-09-25,11,Donat,3,7000,0,selesai
+2026-09-25,12,Roti Tawar,1,18000,0,selesai
+2026-09-25,12,Roti Cokelat,2,9000,0,selesai
+2026-09-25,12,Donat,3,7000,0,selesai
+2026-09-25,12,Bolu,1,45000,0,selesai
+2026-09-25,13,Roti Cokelat,3,9000,0,selesai
+2026-09-25,13,Donat,2,7000,0,selesai
+2026-09-25,14,Roti Tawar,3,18000,0,selesai
+2026-09-25,14,Roti Cokelat,7,9000,0,selesai
+2026-09-25,14,Donat,3,7000,0,selesai
+2026-09-25,14,Bolu,1,45000,0,selesai
+2026-09-25,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-25,15,Roti Tawar,2,18000,0,selesai
+2026-09-25,15,Roti Cokelat,3,9000,0,selesai
+2026-09-25,15,Donat,1,7000,0,selesai
+2026-09-25,16,Roti Tawar,2,18000,0,selesai
+2026-09-25,16,Roti Cokelat,3,9000,0,selesai
+2026-09-25,16,Donat,5,7000,0,selesai
+2026-09-26,6,Roti Tawar,6,18000,0,selesai
+2026-09-26,6,Roti Cokelat,10,9000,0,selesai
+2026-09-26,6,Donat,8,7000,0,selesai
+2026-09-26,6,Bolu,2,45000,0,selesai
+2026-09-26,7,Roti Tawar,8,18000,0,selesai
+2026-09-26,7,Roti Cokelat,10,9000,0,selesai
+2026-09-26,7,Donat,10,7000,0,selesai
+2026-09-26,7,Bolu,1,45000,0,selesai
+2026-09-26,8,Roti Tawar,2,18000,0,selesai
+2026-09-26,8,Roti Cokelat,11,9000,0,selesai
+2026-09-26,8,Donat,17,7000,0,selesai
+2026-09-26,9,Roti Tawar,3,18000,0,selesai
+2026-09-26,9,Roti Cokelat,7,9000,0,selesai
+2026-09-26,9,Donat,6,7000,0,selesai
+2026-09-26,9,Bolu,1,45000,0,selesai
+2026-09-26,10,Roti Cokelat,6,9000,0,selesai
+2026-09-26,10,Donat,1,7000,0,selesai
+2026-09-26,10,Bolu,1,45000,0,selesai
+2026-09-26,11,Roti Tawar,2,18000,0,selesai
+2026-09-26,11,Roti Cokelat,3,9000,0,selesai
+2026-09-26,11,Donat,7,7000,0,selesai
+2026-09-26,12,Roti Tawar,2,18000,0,selesai
+2026-09-26,12,Roti Cokelat,6,9000,0,selesai
+2026-09-26,12,Donat,4,7000,0,selesai
+2026-09-26,12,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-26,13,Roti Tawar,1,18000,0,selesai
+2026-09-26,13,Roti Cokelat,2,9000,0,selesai
+2026-09-26,13,Donat,2,7000,0,selesai
+2026-09-26,14,Roti Cokelat,6,9000,0,selesai
+2026-09-26,14,Donat,5,7000,0,selesai
+2026-09-26,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-26,15,Roti Tawar,4,18000,0,selesai
+2026-09-26,15,Roti Cokelat,8,9000,0,selesai
+2026-09-26,15,Donat,3,7000,0,selesai
+2026-09-26,15,Bolu,3,45000,0,selesai
+2026-09-26,16,Roti Tawar,2,18000,0,selesai
+2026-09-26,16,Roti Cokelat,7,9000,0,selesai
+2026-09-26,16,Donat,5,7000,0,selesai
+2026-09-26,16,Bolu,1,45000,0,selesai
+2026-09-27,6,Roti Tawar,5,18000,0,selesai
+2026-09-27,6,Roti Cokelat,7,9000,0,selesai
+2026-09-27,6,Donat,5,7000,0,selesai
+2026-09-27,6,Bolu,2,45000,0,selesai
+2026-09-27,7,Roti Tawar,4,18000,0,selesai
+2026-09-27,7,Roti Cokelat,16,9000,0,selesai
+2026-09-27,7,Donat,8,7000,0,selesai
+2026-09-27,8,Roti Tawar,6,18000,0,selesai
+2026-09-27,8,Roti Tawar,1,18000,0,batal
+2026-09-27,8,Roti Cokelat,9,9000,0,selesai
+2026-09-27,8,Donat,11,7000,0,selesai
+2026-09-27,8,Bolu,1,45000,0,selesai
+2026-09-27,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-27,9,Roti Tawar,2,18000,0,selesai
+2026-09-27,9,Roti Cokelat,9,9000,0,selesai
+2026-09-27,9,Donat,5,7000,0,selesai
+2026-09-27,9,Bolu,2,45000,0,selesai
+2026-09-27,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-27,10,Roti Tawar,4,18000,0,selesai
+2026-09-27,10,Roti Cokelat,4,9000,0,selesai
+2026-09-27,10,Donat,5,7000,0,selesai
+2026-09-27,11,Roti Tawar,3,18000,0,selesai
+2026-09-27,11,Roti Cokelat,5,9000,0,selesai
+2026-09-27,11,Donat,5,7000,0,selesai
+2026-09-27,11,Bolu,2,45000,0,selesai
+2026-09-27,12,Roti Tawar,1,18000,0,selesai
+2026-09-27,12,Roti Cokelat,6,9000,0,selesai
+2026-09-27,12,Donat,5,7000,0,selesai
+2026-09-27,13,Roti Tawar,1,18000,0,selesai
+2026-09-27,13,Roti Cokelat,4,9000,0,selesai
+2026-09-27,13,Donat,10,7000,0,selesai
+2026-09-27,13,Bolu,1,45000,0,selesai
+2026-09-27,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-27,14,Roti Tawar,1,18000,0,selesai
+2026-09-27,14,Roti Cokelat,6,9000,0,selesai
+2026-09-27,14,Donat,3,7000,0,selesai
+2026-09-27,14,Bolu,1,45000,0,selesai
+2026-09-27,15,Roti Tawar,2,18000,0,selesai
+2026-09-27,15,Roti Cokelat,9,9000,0,selesai
+2026-09-27,15,Donat,9,7000,0,selesai
+2026-09-27,15,Bolu,1,45000,0,selesai
+2026-09-27,16,Roti Tawar,3,18000,0,selesai
+2026-09-27,16,Roti Cokelat,7,9000,0,selesai
+2026-09-27,16,Donat,7,7000,0,selesai
+2026-09-28,6,Roti Tawar,2,18000,0,selesai
+2026-09-28,6,Roti Cokelat,6,9000,0,selesai
+2026-09-28,6,Donat,4,7000,0,selesai
+2026-09-28,6,Bolu,1,45000,0,selesai
+2026-09-28,7,Roti Tawar,2,18000,0,selesai
+2026-09-28,7,Roti Cokelat,6,9000,0,selesai
+2026-09-28,7,Donat,15,7000,0,selesai
+2026-09-28,7,Bolu,1,45000,0,selesai
+2026-09-28,8,Roti Tawar,1,18000,0,selesai
+2026-09-28,8,Roti Cokelat,8,9000,0,selesai
+2026-09-28,8,Donat,4,7000,0,selesai
+2026-09-28,8,Bolu,4,45000,0,selesai
+2026-09-28,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-28,9,Roti Tawar,3,18000,0,selesai
+2026-09-28,9,Roti Cokelat,3,9000,0,selesai
+2026-09-28,9,Donat,6,7000,0,selesai
+2026-09-28,10,Roti Tawar,2,18000,0,selesai
+2026-09-28,10,Roti Cokelat,2,9000,0,selesai
+2026-09-28,10,Donat,3,7000,0,selesai
+2026-09-28,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-28,11,Roti Cokelat,5,9000,0,selesai
+2026-09-28,11,Donat,2,7000,0,selesai
+2026-09-28,12,Roti Cokelat,5,9000,0,selesai
+2026-09-28,13,Roti Tawar,2,18000,0,selesai
+2026-09-28,13,Roti Cokelat,5,9000,0,selesai
+2026-09-28,13,Donat,2,7000,0,selesai
+2026-09-28,14,Roti Tawar,3,18000,0,selesai
+2026-09-28,14,Roti Cokelat,4,9000,0,selesai
+2026-09-28,14,Donat,6,7000,0,selesai
+2026-09-28,15,Roti Tawar,4,18000,0,selesai
+2026-09-28,15,Roti Cokelat,6,9000,0,selesai
+2026-09-28,15,Donat,1,7000,0,selesai
+2026-09-28,15,Bolu,1,45000,0,selesai
+2026-09-28,16,Roti Tawar,2,18000,0,selesai
+2026-09-28,16,Roti Cokelat,4,9000,0,selesai
+2026-09-28,16,Roti Cokelat,1,9000,0,batal
+2026-09-28,16,Donat,5,7000,0,selesai
+2026-09-29,6,Roti Tawar,3,18000,0,selesai
+2026-09-29,6,Roti Cokelat,3,9000,0,selesai
+2026-09-29,6,Donat,2,7000,0,selesai
+2026-09-29,6,Bolu,1,45000,0,selesai
+2026-09-29,7,Roti Tawar,3,18000,0,selesai
+2026-09-29,7,Roti Cokelat,3,9000,0,selesai
+2026-09-29,7,Donat,11,7000,0,selesai
+2026-09-29,7,Bolu,1,45000,0,selesai
+2026-09-29,8,Roti Tawar,3,18000,0,selesai
+2026-09-29,8,Roti Cokelat,5,9000,0,selesai
+2026-09-29,8,Donat,3,7000,0,selesai
+2026-09-29,9,Roti Tawar,3,18000,0,selesai
+2026-09-29,9,Roti Cokelat,4,9000,0,selesai
+2026-09-29,9,Donat,3,7000,0,selesai
+2026-09-29,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-29,10,Roti Tawar,1,18000,0,selesai
+2026-09-29,10,Roti Cokelat,4,9000,0,selesai
+2026-09-29,10,Donat,1,7000,0,selesai
+2026-09-29,11,Roti Tawar,1,18000,0,selesai
+2026-09-29,11,Roti Cokelat,4,9000,0,selesai
+2026-09-29,11,Donat,2,7000,0,selesai
+2026-09-29,12,Roti Cokelat,4,9000,0,selesai
+2026-09-29,12,Donat,1,7000,0,selesai
+2026-09-29,13,Roti Tawar,1,18000,0,selesai
+2026-09-29,13,Roti Cokelat,4,9000,0,selesai
+2026-09-29,13,Donat,4,7000,0,selesai
+2026-09-29,14,Roti Tawar,1,18000,0,selesai
+2026-09-29,14,Roti Cokelat,10,9000,0,selesai
+2026-09-29,14,Donat,3,7000,0,selesai
+2026-09-29,14,Bolu,1,45000,0,selesai
+2026-09-29,14,Bolu,1,45000,0,batal
+2026-09-29,15,Roti Tawar,1,18000,0,selesai
+2026-09-29,15,Roti Cokelat,4,9000,0,selesai
+2026-09-29,15,Roti Cokelat,1,9000,0,batal
+2026-09-29,15,Donat,8,7000,0,selesai
+2026-09-29,15,Bolu,2,45000,0,selesai
+2026-09-29,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-29,16,Roti Tawar,2,18000,0,selesai
+2026-09-29,16,Roti Cokelat,4,9000,0,selesai
+2026-09-29,16,Donat,6,7000,0,selesai
+2026-09-29,16,Bolu,1,45000,0,selesai
+2026-09-30,6,Roti Tawar,1,18000,0,selesai
+2026-09-30,6,Roti Cokelat,9,9000,0,selesai
+2026-09-30,6,Donat,1,7000,0,selesai
+2026-09-30,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-30,7,Roti Tawar,2,18000,0,selesai
+2026-09-30,7,Roti Cokelat,10,9000,0,selesai
+2026-09-30,7,Donat,5,7000,0,selesai
+2026-09-30,7,Bolu,1,45000,0,selesai
+2026-09-30,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-09-30,8,Roti Tawar,2,18000,0,selesai
+2026-09-30,8,Roti Cokelat,6,9000,0,selesai
+2026-09-30,8,Donat,3,7000,0,selesai
+2026-09-30,9,Roti Tawar,1,18000,0,selesai
+2026-09-30,9,Roti Cokelat,2,9000,0,selesai
+2026-09-30,9,Donat,6,7000,0,selesai
+2026-09-30,9,Bolu,2,45000,0,selesai
+2026-09-30,10,Roti Tawar,2,18000,0,selesai
+2026-09-30,10,Roti Cokelat,3,9000,0,selesai
+2026-09-30,10,Donat,4,7000,0,selesai
+2026-09-30,11,Roti Tawar,2,18000,0,selesai
+2026-09-30,11,Roti Cokelat,2,9000,0,selesai
+2026-09-30,11,Donat,4,7000,0,selesai
+2026-09-30,12,Roti Tawar,3,18000,0,selesai
+2026-09-30,12,Donat,5,7000,0,selesai
+2026-09-30,13,Roti Tawar,2,18000,0,selesai
+2026-09-30,13,Donat,2,7000,0,selesai
+2026-09-30,14,Roti Cokelat,8,9000,0,selesai
+2026-09-30,14,Donat,4,7000,0,selesai
+2026-09-30,15,Roti Tawar,2,18000,0,selesai
+2026-09-30,15,Roti Cokelat,6,9000,0,selesai
+2026-09-30,15,Donat,3,7000,0,selesai
+2026-09-30,15,Bolu,1,45000,0,selesai
+2026-09-30,16,Roti Tawar,2,18000,0,selesai
+2026-09-30,16,Roti Cokelat,4,9000,0,selesai
+2026-09-30,16,Donat,7,7000,0,selesai
+2026-09-30,16,Bolu,2,45000,0,selesai
+2026-10-01,6,Roti Tawar,2,18000,0,selesai
+2026-10-01,6,Roti Cokelat,3,9000,0,selesai
+2026-10-01,6,Donat,9,7000,0,selesai
+2026-10-01,6,Bolu,1,45000,0,selesai
+2026-10-01,7,Roti Tawar,4,18000,0,selesai
+2026-10-01,7,Roti Cokelat,10,9000,0,selesai
+2026-10-01,7,Donat,7,7000,0,selesai
+2026-10-01,7,Bolu,2,45000,0,selesai
+2026-10-01,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-01,8,Roti Cokelat,2,9000,0,selesai
+2026-10-01,8,Donat,5,7000,0,selesai
+2026-10-01,8,Bolu,1,45000,0,selesai
+2026-10-01,9,Roti Tawar,5,18000,0,selesai
+2026-10-01,9,Roti Cokelat,5,9000,0,selesai
+2026-10-01,9,Donat,4,7000,0,selesai
+2026-10-01,9,Bolu,1,45000,0,selesai
+2026-10-01,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-01,10,Roti Tawar,3,18000,0,selesai
+2026-10-01,10,Roti Cokelat,5,9000,0,selesai
+2026-10-01,10,Donat,1,7000,0,selesai
+2026-10-01,11,Roti Cokelat,5,9000,0,selesai
+2026-10-01,11,Donat,1,7000,0,selesai
+2026-10-01,12,Roti Tawar,1,18000,0,selesai
+2026-10-01,12,Roti Cokelat,2,9000,0,selesai
+2026-10-01,12,Donat,3,7000,0,selesai
+2026-10-01,13,Roti Tawar,2,18000,0,selesai
+2026-10-01,13,Roti Cokelat,5,9000,0,selesai
+2026-10-01,13,Donat,3,7000,0,selesai
+2026-10-01,14,Roti Cokelat,5,9000,0,selesai
+2026-10-01,14,Donat,4,7000,0,selesai
+2026-10-01,14,Bolu,1,45000,0,selesai
+2026-10-01,14,Bolu,1,45000,0,batal
+2026-10-01,15,Roti Tawar,1,18000,0,selesai
+2026-10-01,15,Roti Cokelat,5,9000,0,selesai
+2026-10-01,15,Donat,6,7000,0,selesai
+2026-10-01,16,Roti Tawar,3,18000,0,selesai
+2026-10-01,16,Roti Cokelat,8,9000,0,selesai
+2026-10-01,16,Donat,6,7000,0,selesai
+2026-10-01,16,Bolu,1,45000,0,selesai
+2026-10-02,6,Roti Tawar,4,18000,0,selesai
+2026-10-02,6,Roti Cokelat,5,9000,0,selesai
+2026-10-02,6,Donat,5,7000,0,selesai
+2026-10-02,7,Roti Cokelat,12,9000,0,selesai
+2026-10-02,7,Donat,11,7000,0,selesai
+2026-10-02,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-02,8,Roti Tawar,5,18000,0,selesai
+2026-10-02,8,Roti Cokelat,3,9000,0,selesai
+2026-10-02,8,Donat,4,7000,0,selesai
+2026-10-02,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-02,9,Roti Tawar,3,18000,0,selesai
+2026-10-02,9,Roti Cokelat,8,9000,0,selesai
+2026-10-02,9,Donat,6,7000,0,selesai
+2026-10-02,10,Donat,3,7000,0,selesai
+2026-10-02,10,Bolu,4,45000,0,selesai
+2026-10-02,11,Roti Tawar,4,18000,0,selesai
+2026-10-02,11,Roti Cokelat,8,9000,0,selesai
+2026-10-02,11,Donat,2,7000,0,selesai
+2026-10-02,11,Bolu,1,45000,0,selesai
+2026-10-02,12,Roti Tawar,1,18000,0,selesai
+2026-10-02,12,Roti Cokelat,1,9000,0,selesai
+2026-10-02,12,Donat,2,7000,0,selesai
+2026-10-02,13,Roti Tawar,2,18000,0,selesai
+2026-10-02,13,Roti Cokelat,4,9000,0,selesai
+2026-10-02,13,Donat,1,7000,0,selesai
+2026-10-02,14,Roti Tawar,1,18000,0,selesai
+2026-10-02,14,Roti Cokelat,6,9000,0,selesai
+2026-10-02,14,Donat,4,7000,0,selesai
+2026-10-02,15,Roti Cokelat,5,9000,0,selesai
+2026-10-02,15,Donat,8,7000,0,selesai
+2026-10-02,15,Bolu,1,45000,0,selesai
+2026-10-02,16,Roti Tawar,2,18000,0,selesai
+2026-10-02,16,Roti Cokelat,4,9000,0,selesai
+2026-10-02,16,Donat,4,7000,0,selesai
+2026-10-02,16,Bolu,1,45000,0,selesai
+2026-10-03,6,Roti Tawar,1,18000,0,selesai
+2026-10-03,6,Roti Cokelat,11,9000,0,selesai
+2026-10-03,6,Donat,10,7000,0,selesai
+2026-10-03,6,Bolu,1,45000,0,selesai
+2026-10-03,7,Roti Tawar,3,18000,0,selesai
+2026-10-03,7,Roti Cokelat,11,9000,0,selesai
+2026-10-03,7,Donat,12,7000,0,selesai
+2026-10-03,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-03,8,Roti Tawar,3,18000,0,selesai
+2026-10-03,8,Roti Cokelat,8,9000,0,selesai
+2026-10-03,8,Donat,9,7000,0,selesai
+2026-10-03,8,Bolu,1,45000,0,selesai
+2026-10-03,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-03,9,Roti Tawar,1,18000,0,selesai
+2026-10-03,9,Roti Cokelat,7,9000,0,selesai
+2026-10-03,9,Donat,3,7000,0,selesai
+2026-10-03,9,Bolu,1,45000,0,selesai
+2026-10-03,10,Roti Tawar,4,18000,0,selesai
+2026-10-03,10,Roti Cokelat,7,9000,0,selesai
+2026-10-03,10,Donat,5,7000,0,selesai
+2026-10-03,10,Bolu,2,45000,0,selesai
+2026-10-03,11,Roti Tawar,1,18000,0,selesai
+2026-10-03,11,Roti Cokelat,4,9000,0,selesai
+2026-10-03,11,Donat,5,7000,0,selesai
+2026-10-03,12,Roti Cokelat,2,9000,0,selesai
+2026-10-03,12,Donat,3,7000,0,selesai
+2026-10-03,12,Bolu,1,45000,0,selesai
+2026-10-03,13,Roti Tawar,2,18000,0,selesai
+2026-10-03,13,Roti Cokelat,5,9000,0,selesai
+2026-10-03,13,Donat,4,7000,0,selesai
+2026-10-03,13,Bolu,1,45000,0,selesai
+2026-10-03,14,Roti Tawar,7,18000,0,selesai
+2026-10-03,14,Roti Cokelat,7,9000,0,selesai
+2026-10-03,14,Donat,6,7000,0,selesai
+2026-10-03,15,Roti Tawar,4,18000,0,selesai
+2026-10-03,15,Roti Cokelat,8,9000,0,selesai
+2026-10-03,15,Donat,4,7000,0,selesai
+2026-10-03,15,Bolu,1,45000,0,selesai
+2026-10-03,16,Roti Tawar,4,18000,0,selesai
+2026-10-03,16,Roti Cokelat,6,9000,0,selesai
+2026-10-03,16,Donat,7,7000,0,selesai
+2026-10-03,16,Bolu,1,45000,0,selesai
+2026-10-04,6,Roti Cokelat,10,9000,0,selesai
+2026-10-04,6,Donat,7,7000,0,selesai
+2026-10-04,6,Bolu,1,45000,0,selesai
+2026-10-04,7,Roti Tawar,7,18000,0,selesai
+2026-10-04,7,Roti Cokelat,13,9000,0,selesai
+2026-10-04,7,Donat,10,7000,0,selesai
+2026-10-04,8,Roti Tawar,2,18000,0,selesai
+2026-10-04,8,Roti Cokelat,10,9000,0,selesai
+2026-10-04,8,Donat,11,7000,0,selesai
+2026-10-04,9,Roti Tawar,2,18000,0,selesai
+2026-10-04,9,Roti Cokelat,5,9000,0,selesai
+2026-10-04,9,Donat,5,7000,0,selesai
+2026-10-04,9,Bolu,2,45000,0,selesai
+2026-10-04,10,Roti Tawar,1,18000,0,selesai
+2026-10-04,10,Roti Cokelat,4,9000,0,selesai
+2026-10-04,10,Donat,5,7000,0,selesai
+2026-10-04,11,Roti Tawar,4,18000,0,selesai
+2026-10-04,11,Roti Cokelat,3,9000,0,selesai
+2026-10-04,11,Donat,3,7000,0,selesai
+2026-10-04,11,Bolu,1,45000,0,selesai
+2026-10-04,12,Roti Tawar,3,18000,0,selesai
+2026-10-04,12,Roti Cokelat,3,9000,0,selesai
+2026-10-04,12,Donat,3,7000,0,selesai
+2026-10-04,12,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-04,13,Roti Tawar,1,18000,0,selesai
+2026-10-04,13,Roti Cokelat,5,9000,0,selesai
+2026-10-04,13,Donat,2,7000,0,selesai
+2026-10-04,14,Roti Tawar,2,18000,0,selesai
+2026-10-04,14,Roti Cokelat,6,9000,0,selesai
+2026-10-04,14,Donat,5,7000,0,selesai
+2026-10-04,14,Bolu,1,45000,0,selesai
+2026-10-04,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-04,15,Roti Tawar,4,18000,0,selesai
+2026-10-04,15,Roti Cokelat,7,9000,0,selesai
+2026-10-04,15,Donat,7,7000,0,selesai
+2026-10-04,15,Bolu,1,45000,0,selesai
+2026-10-04,16,Roti Tawar,2,18000,0,selesai
+2026-10-04,16,Roti Cokelat,6,9000,0,selesai
+2026-10-04,16,Donat,6,7000,0,selesai
+2026-10-04,16,Bolu,3,45000,0,selesai
+2026-10-05,6,Roti Tawar,3,18000,0,selesai
+2026-10-05,6,Roti Cokelat,5,9000,0,selesai
+2026-10-05,6,Donat,5,7000,0,selesai
+2026-10-05,7,Roti Tawar,4,18000,0,selesai
+2026-10-05,7,Roti Cokelat,4,9000,0,selesai
+2026-10-05,7,Donat,7,7000,0,selesai
+2026-10-05,7,Bolu,2,45000,0,selesai
+2026-10-05,8,Roti Tawar,2,18000,0,selesai
+2026-10-05,8,Roti Cokelat,7,9000,0,selesai
+2026-10-05,8,Donat,7,7000,0,selesai
+2026-10-05,8,Bolu,1,45000,0,selesai
+2026-10-05,9,Roti Tawar,3,18000,0,selesai
+2026-10-05,9,Roti Cokelat,3,9000,0,selesai
+2026-10-05,9,Donat,4,7000,0,selesai
+2026-10-05,10,Roti Tawar,2,18000,0,selesai
+2026-10-05,10,Roti Cokelat,5,9000,0,selesai
+2026-10-05,10,Donat,1,7000,0,selesai
+2026-10-05,11,Roti Tawar,1,18000,0,selesai
+2026-10-05,11,Roti Cokelat,1,9000,0,selesai
+2026-10-05,11,Donat,4,7000,0,selesai
+2026-10-05,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-05,12,Roti Tawar,2,18000,0,selesai
+2026-10-05,12,Donat,4,7000,0,selesai
+2026-10-05,12,Bolu,1,45000,0,selesai
+2026-10-05,13,Roti Cokelat,2,9000,0,selesai
+2026-10-05,13,Donat,3,7000,0,selesai
+2026-10-05,14,Roti Cokelat,3,9000,0,selesai
+2026-10-05,14,Donat,2,7000,0,selesai
+2026-10-05,14,Bolu,1,45000,0,selesai
+2026-10-05,15,Roti Tawar,1,18000,0,selesai
+2026-10-05,15,Roti Cokelat,9,9000,0,selesai
+2026-10-05,15,Donat,4,7000,0,selesai
+2026-10-05,16,Roti Tawar,1,18000,0,selesai
+2026-10-05,16,Roti Cokelat,9,9000,0,selesai
+2026-10-05,16,Donat,2,7000,0,selesai
+2026-10-05,16,Bolu,1,45000,0,selesai
+2026-10-06,6,Roti Tawar,2,18000,0,selesai
+2026-10-06,6,Roti Cokelat,10,9000,0,selesai
+2026-10-06,6,Donat,5,7000,0,selesai
+2026-10-06,6,Bolu,2,45000,0,selesai
+2026-10-06,7,Roti Cokelat,5,9000,0,selesai
+2026-10-06,7,Donat,7,7000,0,selesai
+2026-10-06,7,Bolu,2,45000,0,selesai
+2026-10-06,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-06,8,Roti Tawar,5,18000,0,selesai
+2026-10-06,8,Roti Cokelat,7,9000,0,selesai
+2026-10-06,8,Donat,3,7000,0,selesai
+2026-10-06,8,Bolu,1,45000,0,selesai
+2026-10-06,9,Roti Tawar,2,18000,0,selesai
+2026-10-06,9,Roti Cokelat,1,9000,0,selesai
+2026-10-06,9,Donat,3,7000,0,selesai
+2026-10-06,10,Roti Tawar,1,18000,0,selesai
+2026-10-06,10,Roti Cokelat,3,9000,0,selesai
+2026-10-06,10,Donat,4,7000,0,selesai
+2026-10-06,10,Bolu,1,45000,0,selesai
+2026-10-06,11,Roti Tawar,2,18000,0,selesai
+2026-10-06,11,Roti Cokelat,3,9000,0,selesai
+2026-10-06,11,Donat,3,7000,0,selesai
+2026-10-06,12,Roti Tawar,1,18000,0,selesai
+2026-10-06,12,Roti Cokelat,1,9000,0,selesai
+2026-10-06,12,Donat,3,7000,0,selesai
+2026-10-06,13,Roti Tawar,1,18000,0,selesai
+2026-10-06,13,Roti Cokelat,5,9000,0,selesai
+2026-10-06,13,Donat,1,7000,0,selesai
+2026-10-06,13,Bolu,1,45000,0,selesai
+2026-10-06,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-06,14,Roti Tawar,3,18000,0,selesai
+2026-10-06,14,Roti Cokelat,5,9000,0,selesai
+2026-10-06,14,Donat,7,7000,0,selesai
+2026-10-06,15,Roti Tawar,2,18000,0,selesai
+2026-10-06,15,Roti Cokelat,5,9000,0,selesai
+2026-10-06,15,Donat,6,7000,0,selesai
+2026-10-06,16,Roti Tawar,2,18000,0,selesai
+2026-10-06,16,Roti Cokelat,9,9000,0,selesai
+2026-10-06,16,Donat,6,7000,0,selesai
+2026-10-07,6,Roti Tawar,3,18000,0,selesai
+2026-10-07,6,Roti Cokelat,5,9000,0,selesai
+2026-10-07,6,Donat,9,7000,0,selesai
+2026-10-07,7,Roti Tawar,5,18000,0,selesai
+2026-10-07,7,Roti Cokelat,12,9000,0,selesai
+2026-10-07,7,Donat,5,7000,0,selesai
+2026-10-07,7,Bolu,2,45000,0,selesai
+2026-10-07,8,Roti Tawar,3,18000,0,selesai
+2026-10-07,8,Roti Cokelat,5,9000,0,selesai
+2026-10-07,8,Donat,6,7000,0,selesai
+2026-10-07,8,Bolu,2,45000,0,selesai
+2026-10-07,9,Roti Cokelat,9,9000,0,selesai
+2026-10-07,9,Donat,2,7000,0,selesai
+2026-10-07,9,Bolu,1,45000,0,selesai
+2026-10-07,10,Roti Cokelat,2,9000,0,selesai
+2026-10-07,10,Donat,2,7000,0,selesai
+2026-10-07,11,Roti Tawar,1,18000,0,selesai
+2026-10-07,11,Roti Cokelat,3,9000,0,selesai
+2026-10-07,11,Donat,5,7000,0,selesai
+2026-10-07,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-07,12,Roti Tawar,1,18000,0,selesai
+2026-10-07,12,Roti Cokelat,2,9000,0,selesai
+2026-10-07,12,Donat,3,7000,0,selesai
+2026-10-07,13,Roti Tawar,1,18000,0,selesai
+2026-10-07,13,Roti Cokelat,1,9000,0,selesai
+2026-10-07,13,Donat,3,7000,0,selesai
+2026-10-07,14,Roti Tawar,2,18000,0,selesai
+2026-10-07,14,Roti Cokelat,4,9000,0,selesai
+2026-10-07,14,Donat,2,7000,0,selesai
+2026-10-07,14,Bolu,1,45000,0,selesai
+2026-10-07,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-07,15,Roti Cokelat,4,9000,0,selesai
+2026-10-07,15,Donat,6,7000,0,selesai
+2026-10-07,16,Roti Tawar,4,18000,0,selesai
+2026-10-07,16,Roti Cokelat,5,9000,0,selesai
+2026-10-07,16,Donat,3,7000,0,selesai
+2026-10-08,6,Roti Tawar,1,18000,0,selesai
+2026-10-08,6,Roti Cokelat,7,9000,0,selesai
+2026-10-08,6,Donat,10,7000,0,selesai
+2026-10-08,7,Roti Tawar,4,18000,0,selesai
+2026-10-08,7,Roti Cokelat,6,9000,0,selesai
+2026-10-08,7,Donat,7,7000,0,selesai
+2026-10-08,7,Bolu,1,45000,0,selesai
+2026-10-08,8,Roti Tawar,2,18000,0,selesai
+2026-10-08,8,Roti Cokelat,8,9000,0,selesai
+2026-10-08,8,Donat,10,7000,0,selesai
+2026-10-08,9,Roti Tawar,3,18000,0,selesai
+2026-10-08,9,Roti Cokelat,2,9000,0,selesai
+2026-10-08,9,Donat,2,7000,0,selesai
+2026-10-08,10,Roti Tawar,3,18000,0,selesai
+2026-10-08,10,Roti Cokelat,2,9000,0,selesai
+2026-10-08,10,Donat,3,7000,0,selesai
+2026-10-08,11,Roti Tawar,1,18000,0,selesai
+2026-10-08,11,Roti Cokelat,5,9000,0,selesai
+2026-10-08,11,Roti Cokelat,1,9000,0,batal
+2026-10-08,11,Bolu,1,45000,0,selesai
+2026-10-08,12,Roti Tawar,1,18000,0,selesai
+2026-10-08,12,Roti Tawar,1,18000,0,batal
+2026-10-08,12,Roti Cokelat,6,9000,0,selesai
+2026-10-08,12,Donat,1,7000,0,selesai
+2026-10-08,13,Roti Tawar,2,18000,0,selesai
+2026-10-08,13,Roti Cokelat,4,9000,0,selesai
+2026-10-08,13,Bolu,1,45000,0,selesai
+2026-10-08,14,Roti Tawar,1,18000,0,selesai
+2026-10-08,14,Roti Cokelat,4,9000,0,selesai
+2026-10-08,14,Donat,3,7000,0,selesai
+2026-10-08,14,Bolu,2,45000,0,selesai
+2026-10-08,15,Roti Tawar,1,18000,0,selesai
+2026-10-08,15,Roti Cokelat,2,9000,0,selesai
+2026-10-08,15,Donat,2,7000,0,selesai
+2026-10-08,15,Bolu,1,45000,0,selesai
+2026-10-08,16,Roti Cokelat,3,9000,0,selesai
+2026-10-08,16,Donat,5,7000,0,selesai
+2026-10-08,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-09,6,Roti Tawar,3,18000,0,selesai
+2026-10-09,6,Roti Cokelat,4,9000,0,selesai
+2026-10-09,6,Donat,3,7000,0,selesai
+2026-10-09,6,Bolu,1,45000,0,selesai
+2026-10-09,7,Roti Tawar,3,18000,0,selesai
+2026-10-09,7,Roti Cokelat,5,9000,0,selesai
+2026-10-09,7,Donat,7,7000,0,selesai
+2026-10-09,7,Donat,1,7000,0,batal
+2026-10-09,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-09,8,Roti Cokelat,9,9000,0,selesai
+2026-10-09,8,Donat,6,7000,0,selesai
+2026-10-09,8,Bolu,2,45000,0,selesai
+2026-10-09,9,Roti Tawar,1,18000,0,selesai
+2026-10-09,9,Roti Cokelat,6,9000,0,selesai
+2026-10-09,9,Donat,3,7000,0,selesai
+2026-10-09,10,Roti Tawar,2,18000,0,selesai
+2026-10-09,10,Roti Cokelat,4,9000,0,selesai
+2026-10-09,10,Donat,6,7000,0,selesai
+2026-10-09,10,Bolu,1,45000,0,selesai
+2026-10-09,11,Roti Tawar,1,18000,0,selesai
+2026-10-09,11,Roti Cokelat,2,9000,0,selesai
+2026-10-09,11,Donat,2,7000,0,selesai
+2026-10-09,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-09,12,Roti Tawar,2,18000,0,selesai
+2026-10-09,12,Roti Cokelat,2,9000,0,selesai
+2026-10-09,12,Donat,3,7000,0,selesai
+2026-10-09,12,Bolu,1,45000,0,selesai
+2026-10-09,13,Roti Tawar,1,18000,0,selesai
+2026-10-09,13,Roti Cokelat,3,9000,0,selesai
+2026-10-09,13,Donat,5,7000,0,selesai
+2026-10-09,13,Bolu,1,45000,0,selesai
+2026-10-09,14,Roti Tawar,3,18000,0,selesai
+2026-10-09,14,Roti Cokelat,4,9000,0,selesai
+2026-10-09,14,Donat,2,7000,0,selesai
+2026-10-09,15,Roti Tawar,1,18000,0,selesai
+2026-10-09,15,Roti Cokelat,7,9000,0,selesai
+2026-10-09,15,Donat,3,7000,0,selesai
+2026-10-09,16,Roti Tawar,2,18000,0,selesai
+2026-10-09,16,Roti Cokelat,3,9000,0,selesai
+2026-10-09,16,Donat,4,7000,0,selesai
+2026-10-10,6,Roti Tawar,1,18000,0,selesai
+2026-10-10,6,Roti Cokelat,5,9000,0,selesai
+2026-10-10,6,Donat,12,7000,0,selesai
+2026-10-10,6,Bolu,1,45000,0,selesai
+2026-10-10,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-10,7,Roti Tawar,5,18000,0,selesai
+2026-10-10,7,Roti Cokelat,7,9000,0,selesai
+2026-10-10,7,Donat,8,7000,0,selesai
+2026-10-10,7,Bolu,1,45000,0,selesai
+2026-10-10,8,Roti Tawar,5,18000,0,selesai
+2026-10-10,8,Roti Cokelat,9,9000,0,selesai
+2026-10-10,8,Donat,6,7000,0,selesai
+2026-10-10,9,Roti Tawar,2,18000,0,selesai
+2026-10-10,9,Roti Cokelat,8,9000,0,selesai
+2026-10-10,9,Donat,8,7000,0,selesai
+2026-10-10,9,Bolu,1,45000,0,selesai
+2026-10-10,10,Roti Tawar,3,18000,0,selesai
+2026-10-10,10,Roti Cokelat,8,9000,0,selesai
+2026-10-10,10,Donat,6,7000,0,selesai
+2026-10-10,11,Roti Tawar,1,18000,0,selesai
+2026-10-10,11,Roti Cokelat,3,9000,0,selesai
+2026-10-10,11,Donat,4,7000,0,selesai
+2026-10-10,11,Bolu,2,45000,0,selesai
+2026-10-10,12,Roti Cokelat,5,9000,0,selesai
+2026-10-10,12,Donat,2,7000,0,selesai
+2026-10-10,12,Bolu,1,45000,0,selesai
+2026-10-10,13,Roti Tawar,2,18000,0,selesai
+2026-10-10,13,Roti Cokelat,4,9000,0,selesai
+2026-10-10,13,Donat,7,7000,0,selesai
+2026-10-10,13,Bolu,1,45000,0,selesai
+2026-10-10,14,Roti Tawar,5,18000,0,selesai
+2026-10-10,14,Roti Cokelat,11,9000,0,selesai
+2026-10-10,14,Donat,4,7000,0,selesai
+2026-10-10,15,Roti Tawar,4,18000,0,selesai
+2026-10-10,15,Roti Cokelat,8,9000,0,selesai
+2026-10-10,15,Donat,5,7000,0,selesai
+2026-10-10,15,Donat,1,7000,0,batal
+2026-10-10,15,Bolu,2,45000,0,selesai
+2026-10-10,16,Roti Tawar,2,18000,0,selesai
+2026-10-10,16,Roti Cokelat,9,9000,0,selesai
+2026-10-10,16,Donat,6,7000,0,selesai
+2026-10-10,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-11,6,Roti Tawar,2,18000,0,selesai
+2026-10-11,6,Roti Cokelat,14,9000,0,selesai
+2026-10-11,6,Donat,11,7000,0,selesai
+2026-10-11,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-11,7,Roti Tawar,7,18000,0,selesai
+2026-10-11,7,Roti Cokelat,14,9000,0,selesai
+2026-10-11,7,Donat,8,7000,0,selesai
+2026-10-11,7,Bolu,2,45000,0,selesai
+2026-10-11,8,Roti Tawar,4,18000,0,selesai
+2026-10-11,8,Roti Cokelat,4,9000,0,selesai
+2026-10-11,8,Donat,6,7000,0,selesai
+2026-10-11,8,Bolu,2,45000,0,selesai
+2026-10-11,9,Roti Tawar,4,18000,0,selesai
+2026-10-11,9,Roti Cokelat,5,9000,0,selesai
+2026-10-11,9,Donat,5,7000,0,selesai
+2026-10-11,10,Roti Tawar,1,18000,0,selesai
+2026-10-11,10,Roti Cokelat,10,9000,0,selesai
+2026-10-11,10,Donat,6,7000,0,selesai
+2026-10-11,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-11,11,Roti Cokelat,5,9000,0,selesai
+2026-10-11,11,Donat,5,7000,0,selesai
+2026-10-11,12,Roti Tawar,1,18000,0,selesai
+2026-10-11,12,Roti Cokelat,10,9000,0,selesai
+2026-10-11,12,Donat,3,7000,0,selesai
+2026-10-11,12,Bolu,1,45000,0,selesai
+2026-10-11,13,Roti Tawar,6,18000,0,selesai
+2026-10-11,13,Roti Cokelat,1,9000,0,selesai
+2026-10-11,13,Donat,6,7000,0,selesai
+2026-10-11,13,Bolu,1,45000,0,selesai
+2026-10-11,14,Roti Tawar,2,18000,0,selesai
+2026-10-11,14,Roti Cokelat,7,9000,0,selesai
+2026-10-11,14,Donat,8,7000,0,selesai
+2026-10-11,14,Bolu,1,45000,0,selesai
+2026-10-11,15,Roti Tawar,2,18000,0,selesai
+2026-10-11,15,Roti Tawar,1,18000,0,batal
+2026-10-11,15,Roti Cokelat,8,9000,0,selesai
+2026-10-11,15,Donat,6,7000,0,selesai
+2026-10-11,16,Roti Tawar,1,18000,0,selesai
+2026-10-11,16,Donat,5,7000,0,selesai
+2026-10-11,16,Bolu,3,45000,0,selesai
+2026-10-12,6,Roti Tawar,5,18000,0,selesai
+2026-10-12,6,Roti Cokelat,8,9000,0,selesai
+2026-10-12,6,Donat,5,7000,0,selesai
+2026-10-12,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-12,7,Roti Tawar,4,18000,0,selesai
+2026-10-12,7,Roti Cokelat,8,9000,0,selesai
+2026-10-12,7,Donat,7,7000,0,selesai
+2026-10-12,8,Roti Tawar,5,18000,0,selesai
+2026-10-12,8,Roti Cokelat,9,9000,0,selesai
+2026-10-12,8,Donat,8,7000,0,selesai
+2026-10-12,9,Roti Cokelat,8,9000,0,selesai
+2026-10-12,9,Donat,3,7000,0,selesai
+2026-10-12,9,Bolu,1,45000,0,selesai
+2026-10-12,10,Roti Cokelat,3,9000,0,selesai
+2026-10-12,10,Donat,7,7000,0,selesai
+2026-10-12,11,Roti Tawar,1,18000,0,selesai
+2026-10-12,11,Roti Cokelat,2,9000,0,selesai
+2026-10-12,11,Donat,2,7000,0,selesai
+2026-10-12,11,Bolu,2,45000,0,selesai
+2026-10-12,12,Roti Cokelat,4,9000,0,selesai
+2026-10-12,12,Donat,1,7000,0,selesai
+2026-10-12,12,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-12,13,Roti Tawar,2,18000,0,selesai
+2026-10-12,13,Roti Cokelat,4,9000,0,selesai
+2026-10-12,13,Donat,2,7000,0,selesai
+2026-10-12,13,Bolu,1,45000,0,selesai
+2026-10-12,14,Roti Cokelat,1,9000,0,selesai
+2026-10-12,14,Donat,3,7000,0,selesai
+2026-10-12,14,Bolu,2,45000,0,selesai
+2026-10-12,15,Roti Tawar,3,18000,0,selesai
+2026-10-12,15,Roti Cokelat,3,9000,0,selesai
+2026-10-12,15,Donat,10,7000,0,selesai
+2026-10-12,16,Roti Tawar,2,18000,0,selesai
+2026-10-12,16,Roti Cokelat,7,9000,0,selesai
+2026-10-12,16,Donat,3,7000,0,selesai
+2026-10-12,16,Bolu,1,45000,0,selesai
+2026-10-13,6,Roti Tawar,3,18000,0,selesai
+2026-10-13,6,Roti Cokelat,11,9000,0,selesai
+2026-10-13,6,Donat,4,7000,0,selesai
+2026-10-13,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-13,7,Roti Tawar,2,18000,0,selesai
+2026-10-13,7,Roti Cokelat,5,9000,0,selesai
+2026-10-13,7,Donat,9,7000,0,selesai
+2026-10-13,7,Bolu,1,45000,0,selesai
+2026-10-13,8,Roti Tawar,1,18000,0,selesai
+2026-10-13,8,Roti Cokelat,8,9000,0,selesai
+2026-10-13,8,Donat,6,7000,0,selesai
+2026-10-13,8,Bolu,1,45000,0,selesai
+2026-10-13,9,Roti Cokelat,6,9000,0,selesai
+2026-10-13,9,Donat,4,7000,0,selesai
+2026-10-13,9,Bolu,1,45000,0,selesai
+2026-10-13,10,Roti Tawar,2,18000,0,selesai
+2026-10-13,10,Roti Cokelat,5,9000,0,selesai
+2026-10-13,10,Donat,2,7000,0,selesai
+2026-10-13,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-13,11,Roti Tawar,1,18000,0,selesai
+2026-10-13,11,Roti Cokelat,3,9000,0,selesai
+2026-10-13,11,Donat,6,7000,0,selesai
+2026-10-13,12,Roti Tawar,3,18000,0,selesai
+2026-10-13,13,Roti Tawar,2,18000,0,selesai
+2026-10-13,13,Roti Cokelat,4,9000,0,selesai
+2026-10-13,13,Donat,4,7000,0,selesai
+2026-10-13,13,Bolu,1,45000,0,selesai
+2026-10-13,14,Roti Tawar,1,18000,0,selesai
+2026-10-13,14,Roti Cokelat,5,9000,0,selesai
+2026-10-13,14,Donat,4,7000,0,selesai
+2026-10-13,14,Bolu,1,45000,0,selesai
+2026-10-13,15,Roti Tawar,4,18000,0,selesai
+2026-10-13,15,Roti Cokelat,5,9000,0,selesai
+2026-10-13,15,Donat,4,7000,0,selesai
+2026-10-13,15,Bolu,1,45000,0,selesai
+2026-10-13,16,Roti Tawar,2,18000,0,selesai
+2026-10-13,16,Roti Cokelat,2,9000,0,selesai
+2026-10-13,16,Donat,5,7000,0,selesai
+2026-10-13,16,Bolu,1,45000,0,selesai
+2026-10-14,6,Roti Tawar,3,18000,0,selesai
+2026-10-14,6,Roti Cokelat,7,9000,0,selesai
+2026-10-14,6,Donat,2,7000,0,selesai
+2026-10-14,6,Bolu,2,45000,0,selesai
+2026-10-14,7,Roti Tawar,1,18000,0,selesai
+2026-10-14,7,Roti Cokelat,9,9000,0,selesai
+2026-10-14,7,Donat,7,7000,0,selesai
+2026-10-14,7,Bolu,2,45000,0,selesai
+2026-10-14,8,Roti Tawar,3,18000,0,selesai
+2026-10-14,8,Roti Cokelat,9,9000,0,selesai
+2026-10-14,8,Donat,3,7000,0,selesai
+2026-10-14,9,Roti Tawar,1,18000,0,selesai
+2026-10-14,9,Roti Cokelat,6,9000,0,selesai
+2026-10-14,9,Donat,7,7000,0,selesai
+2026-10-14,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-14,10,Roti Cokelat,1,9000,0,selesai
+2026-10-14,10,Donat,1,7000,0,selesai
+2026-10-14,11,Roti Tawar,2,18000,0,selesai
+2026-10-14,11,Roti Cokelat,3,9000,0,selesai
+2026-10-14,11,Donat,1,7000,0,selesai
+2026-10-14,12,Roti Tawar,3,18000,0,selesai
+2026-10-14,12,Roti Cokelat,3,9000,0,selesai
+2026-10-14,12,Donat,3,7000,0,selesai
+2026-10-14,12,Bolu,1,45000,0,selesai
+2026-10-14,13,Roti Tawar,1,18000,0,selesai
+2026-10-14,13,Roti Cokelat,1,9000,0,selesai
+2026-10-14,13,Donat,2,7000,0,selesai
+2026-10-14,13,Bolu,1,45000,0,selesai
+2026-10-14,14,Roti Tawar,1,18000,0,selesai
+2026-10-14,14,Roti Cokelat,3,9000,0,selesai
+2026-10-14,14,Donat,3,7000,0,selesai
+2026-10-14,15,Roti Tawar,2,18000,0,selesai
+2026-10-14,15,Roti Cokelat,1,9000,0,selesai
+2026-10-14,15,Donat,7,7000,0,selesai
+2026-10-14,16,Roti Tawar,1,18000,0,selesai
+2026-10-14,16,Roti Cokelat,5,9000,0,selesai
+2026-10-14,16,Donat,6,7000,0,selesai
+2026-10-15,6,Roti Tawar,2,18000,0,selesai
+2026-10-15,6,Roti Cokelat,4,9000,0,selesai
+2026-10-15,6,Donat,6,7000,0,selesai
+2026-10-15,6,Bolu,1,45000,0,selesai
+2026-10-15,7,Roti Tawar,5,18000,0,selesai
+2026-10-15,7,Roti Cokelat,8,9000,0,selesai
+2026-10-15,7,Donat,4,7000,0,selesai
+2026-10-15,7,Bolu,1,45000,0,selesai
+2026-10-15,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-15,8,Roti Tawar,2,18000,0,selesai
+2026-10-15,8,Roti Cokelat,9,9000,0,selesai
+2026-10-15,8,Donat,5,7000,0,selesai
+2026-10-15,8,Bolu,1,45000,0,selesai
+2026-10-15,9,Roti Tawar,3,18000,0,selesai
+2026-10-15,9,Roti Cokelat,4,9000,0,selesai
+2026-10-15,9,Donat,5,7000,0,selesai
+2026-10-15,9,Bolu,1,45000,0,selesai
+2026-10-15,10,Roti Tawar,1,18000,0,selesai
+2026-10-15,10,Roti Cokelat,3,9000,0,selesai
+2026-10-15,10,Donat,4,7000,0,selesai
+2026-10-15,11,Roti Tawar,3,18000,0,selesai
+2026-10-15,11,Roti Cokelat,3,9000,0,selesai
+2026-10-15,11,Donat,2,7000,0,selesai
+2026-10-15,11,Bolu,1,45000,0,selesai
+2026-10-15,12,Roti Tawar,2,18000,0,selesai
+2026-10-15,12,Roti Cokelat,3,9000,0,selesai
+2026-10-15,12,Donat,5,7000,0,selesai
+2026-10-15,13,Roti Cokelat,3,9000,0,selesai
+2026-10-15,13,Donat,3,7000,0,selesai
+2026-10-15,13,Bolu,1,45000,0,selesai
+2026-10-15,14,Roti Cokelat,3,9000,0,selesai
+2026-10-15,14,Donat,4,7000,0,selesai
+2026-10-15,15,Roti Tawar,1,18000,0,selesai
+2026-10-15,15,Roti Cokelat,7,9000,0,selesai
+2026-10-15,15,Donat,4,7000,0,selesai
+2026-10-15,16,Roti Cokelat,3,9000,0,selesai
+2026-10-15,16,Donat,2,7000,0,selesai
+2026-10-15,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-16,6,Roti Tawar,2,18000,0,selesai
+2026-10-16,6,Roti Cokelat,5,9000,0,selesai
+2026-10-16,6,Donat,8,7000,0,selesai
+2026-10-16,7,Roti Tawar,1,18000,0,selesai
+2026-10-16,7,Roti Cokelat,7,9000,0,selesai
+2026-10-16,7,Donat,7,7000,0,selesai
+2026-10-16,7,Bolu,2,45000,0,selesai
+2026-10-16,8,Roti Tawar,2,18000,0,selesai
+2026-10-16,8,Roti Cokelat,8,9000,0,selesai
+2026-10-16,8,Donat,5,7000,0,selesai
+2026-10-16,8,Bolu,1,45000,0,selesai
+2026-10-16,8,Kue Ulang Tahun,2,185000,0,selesai
+2026-10-16,9,Roti Cokelat,4,9000,0,selesai
+2026-10-16,9,Donat,7,7000,0,selesai
+2026-10-16,9,Bolu,1,45000,0,selesai
+2026-10-16,10,Roti Tawar,1,18000,0,selesai
+2026-10-16,10,Roti Cokelat,4,9000,0,selesai
+2026-10-16,10,Donat,1,7000,0,selesai
+2026-10-16,10,Bolu,1,45000,0,selesai
+2026-10-16,11,Roti Tawar,1,18000,0,selesai
+2026-10-16,11,Roti Cokelat,3,9000,0,selesai
+2026-10-16,11,Donat,1,7000,0,selesai
+2026-10-16,12,Roti Tawar,1,18000,0,selesai
+2026-10-16,12,Roti Cokelat,2,9000,0,selesai
+2026-10-16,13,Roti Tawar,5,18000,0,selesai
+2026-10-16,13,Roti Cokelat,1,9000,0,selesai
+2026-10-16,13,Donat,3,7000,0,selesai
+2026-10-16,13,Bolu,1,45000,0,selesai
+2026-10-16,14,Roti Tawar,2,18000,0,selesai
+2026-10-16,14,Roti Cokelat,4,9000,0,selesai
+2026-10-16,14,Donat,3,7000,0,selesai
+2026-10-16,15,Roti Tawar,3,18000,0,selesai
+2026-10-16,15,Roti Cokelat,5,9000,0,selesai
+2026-10-16,15,Donat,5,7000,0,selesai
+2026-10-16,16,Roti Tawar,2,18000,0,selesai
+2026-10-16,16,Roti Cokelat,7,9000,0,selesai
+2026-10-16,16,Donat,5,7000,0,selesai
+2026-10-17,6,Roti Tawar,5,18000,0,selesai
+2026-10-17,6,Roti Cokelat,10,9000,0,selesai
+2026-10-17,6,Donat,7,7000,0,selesai
+2026-10-17,6,Bolu,1,45000,0,selesai
+2026-10-17,7,Roti Tawar,3,18000,0,selesai
+2026-10-17,7,Roti Cokelat,11,9000,0,selesai
+2026-10-17,7,Donat,9,7000,0,selesai
+2026-10-17,8,Roti Tawar,5,18000,0,selesai
+2026-10-17,8,Roti Cokelat,11,9000,0,selesai
+2026-10-17,8,Donat,9,7000,0,selesai
+2026-10-17,8,Bolu,1,45000,0,selesai
+2026-10-17,9,Roti Tawar,4,18000,0,selesai
+2026-10-17,9,Roti Cokelat,7,9000,0,selesai
+2026-10-17,9,Donat,5,7000,0,selesai
+2026-10-17,9,Bolu,1,45000,0,selesai
+2026-10-17,10,Roti Tawar,5,18000,0,selesai
+2026-10-17,10,Roti Cokelat,4,9000,0,selesai
+2026-10-17,10,Donat,9,7000,0,selesai
+2026-10-17,10,Bolu,2,45000,0,selesai
+2026-10-17,11,Roti Tawar,1,18000,0,selesai
+2026-10-17,11,Roti Cokelat,5,9000,0,selesai
+2026-10-17,11,Donat,5,7000,0,selesai
+2026-10-17,12,Roti Tawar,1,18000,0,selesai
+2026-10-17,12,Roti Cokelat,5,9000,0,selesai
+2026-10-17,12,Donat,3,7000,0,selesai
+2026-10-17,13,Roti Cokelat,5,9000,0,selesai
+2026-10-17,13,Donat,3,7000,0,selesai
+2026-10-17,13,Bolu,1,45000,0,selesai
+2026-10-17,14,Roti Tawar,4,18000,0,selesai
+2026-10-17,14,Roti Cokelat,6,9000,0,selesai
+2026-10-17,14,Donat,9,7000,0,selesai
+2026-10-17,14,Bolu,2,45000,0,selesai
+2026-10-17,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-17,15,Roti Tawar,3,18000,0,selesai
+2026-10-17,15,Roti Cokelat,12,9000,0,selesai
+2026-10-17,15,Donat,7,7000,0,selesai
+2026-10-17,15,Bolu,2,45000,0,selesai
+2026-10-17,16,Roti Tawar,2,18000,0,selesai
+2026-10-17,16,Roti Cokelat,8,9000,0,selesai
+2026-10-17,16,Donat,8,7000,0,selesai
+2026-10-17,16,Kue Ulang Tahun,2,185000,0,selesai
+2026-10-18,6,Roti Tawar,4,18000,0,selesai
+2026-10-18,6,Roti Cokelat,10,9000,0,selesai
+2026-10-18,6,Donat,9,7000,0,selesai
+2026-10-18,6,Bolu,3,45000,0,selesai
+2026-10-18,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-18,7,Roti Tawar,8,18000,0,selesai
+2026-10-18,7,Roti Cokelat,16,9000,0,selesai
+2026-10-18,7,Donat,10,7000,0,selesai
+2026-10-18,7,Bolu,1,45000,0,selesai
+2026-10-18,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-18,8,Roti Tawar,6,18000,0,selesai
+2026-10-18,8,Roti Cokelat,6,9000,0,selesai
+2026-10-18,8,Donat,6,7000,0,selesai
+2026-10-18,8,Bolu,1,45000,0,selesai
+2026-10-18,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-18,9,Roti Tawar,2,18000,0,selesai
+2026-10-18,9,Roti Cokelat,7,9000,0,selesai
+2026-10-18,9,Donat,6,7000,0,selesai
+2026-10-18,9,Bolu,1,45000,0,selesai
+2026-10-18,10,Roti Tawar,1,18000,0,selesai
+2026-10-18,10,Roti Cokelat,7,9000,0,selesai
+2026-10-18,10,Donat,8,7000,0,selesai
+2026-10-18,10,Bolu,2,45000,0,selesai
+2026-10-18,11,Roti Tawar,3,18000,0,selesai
+2026-10-18,11,Roti Cokelat,3,9000,0,selesai
+2026-10-18,11,Donat,8,7000,0,selesai
+2026-10-18,12,Roti Cokelat,2,9000,0,selesai
+2026-10-18,13,Roti Tawar,2,18000,0,selesai
+2026-10-18,13,Roti Cokelat,5,9000,0,selesai
+2026-10-18,13,Donat,4,7000,0,selesai
+2026-10-18,14,Roti Tawar,5,18000,0,selesai
+2026-10-18,14,Roti Cokelat,9,9000,0,selesai
+2026-10-18,14,Donat,13,7000,0,selesai
+2026-10-18,14,Bolu,1,45000,0,selesai
+2026-10-18,15,Roti Tawar,1,18000,0,selesai
+2026-10-18,15,Roti Cokelat,10,9000,0,selesai
+2026-10-18,15,Donat,5,7000,0,selesai
+2026-10-18,15,Bolu,1,45000,0,selesai
+2026-10-18,16,Roti Tawar,2,18000,0,selesai
+2026-10-18,16,Roti Cokelat,11,9000,0,selesai
+2026-10-18,16,Donat,8,7000,0,selesai
+2026-10-18,16,Bolu,1,45000,0,selesai
+2026-10-19,6,Roti Tawar,3,18000,0,selesai
+2026-10-19,6,Roti Cokelat,8,9000,0,selesai
+2026-10-19,6,Donat,3,7000,0,selesai
+2026-10-19,7,Roti Tawar,3,18000,0,selesai
+2026-10-19,7,Roti Cokelat,14,9000,0,selesai
+2026-10-19,7,Donat,7,7000,0,selesai
+2026-10-19,7,Bolu,2,45000,0,selesai
+2026-10-19,8,Roti Tawar,3,18000,0,selesai
+2026-10-19,8,Roti Cokelat,4,9000,0,selesai
+2026-10-19,8,Donat,7,7000,0,selesai
+2026-10-19,8,Bolu,1,45000,0,selesai
+2026-10-19,9,Roti Tawar,2,18000,0,selesai
+2026-10-19,9,Roti Cokelat,2,9000,0,selesai
+2026-10-19,9,Donat,7,7000,0,selesai
+2026-10-19,10,Roti Tawar,3,18000,0,selesai
+2026-10-19,10,Roti Cokelat,3,9000,0,selesai
+2026-10-19,11,Roti Cokelat,3,9000,0,selesai
+2026-10-19,11,Donat,5,7000,0,selesai
+2026-10-19,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-19,12,Roti Tawar,1,18000,0,selesai
+2026-10-19,12,Roti Cokelat,2,9000,0,selesai
+2026-10-19,12,Donat,3,7000,0,selesai
+2026-10-19,13,Roti Cokelat,6,9000,0,selesai
+2026-10-19,13,Donat,2,7000,0,selesai
+2026-10-19,14,Roti Tawar,2,18000,0,selesai
+2026-10-19,14,Roti Cokelat,5,9000,0,selesai
+2026-10-19,14,Donat,8,7000,0,selesai
+2026-10-19,14,Bolu,1,45000,0,selesai
+2026-10-19,15,Roti Tawar,2,18000,0,selesai
+2026-10-19,15,Roti Cokelat,4,9000,0,selesai
+2026-10-19,15,Donat,8,7000,0,selesai
+2026-10-19,15,Bolu,1,45000,0,selesai
+2026-10-19,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-19,16,Roti Tawar,3,18000,0,selesai
+2026-10-19,16,Roti Cokelat,7,9000,0,selesai
+2026-10-19,16,Donat,1,7000,0,selesai
+2026-10-19,16,Bolu,2,45000,0,selesai
+2026-10-20,6,Roti Tawar,4,18000,0,selesai
+2026-10-20,6,Roti Cokelat,4,9000,0,selesai
+2026-10-20,6,Donat,3,7000,0,selesai
+2026-10-20,6,Bolu,1,45000,0,selesai
+2026-10-20,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-20,7,Roti Tawar,4,18000,0,selesai
+2026-10-20,7,Roti Cokelat,10,9000,0,selesai
+2026-10-20,7,Donat,11,7000,0,selesai
+2026-10-20,7,Bolu,3,45000,0,selesai
+2026-10-20,8,Roti Tawar,4,18000,0,selesai
+2026-10-20,8,Roti Cokelat,8,9000,0,selesai
+2026-10-20,8,Donat,1,7000,0,selesai
+2026-10-20,8,Bolu,2,45000,0,selesai
+2026-10-20,9,Roti Tawar,1,18000,0,selesai
+2026-10-20,9,Roti Cokelat,4,9000,0,selesai
+2026-10-20,9,Donat,6,7000,0,selesai
+2026-10-20,10,Roti Cokelat,4,9000,0,selesai
+2026-10-20,10,Donat,4,7000,0,selesai
+2026-10-20,11,Roti Cokelat,4,9000,0,selesai
+2026-10-20,11,Donat,1,7000,0,selesai
+2026-10-20,12,Roti Tawar,1,18000,0,selesai
+2026-10-20,12,Roti Cokelat,1,9000,0,selesai
+2026-10-20,12,Donat,7,7000,0,selesai
+2026-10-20,13,Roti Tawar,1,18000,0,selesai
+2026-10-20,13,Roti Cokelat,4,9000,0,selesai
+2026-10-20,13,Donat,3,7000,0,selesai
+2026-10-20,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-20,14,Roti Tawar,3,18000,0,selesai
+2026-10-20,14,Roti Cokelat,6,9000,0,selesai
+2026-10-20,14,Donat,4,7000,0,selesai
+2026-10-20,15,Roti Tawar,3,18000,0,selesai
+2026-10-20,15,Roti Cokelat,5,9000,0,selesai
+2026-10-20,15,Donat,8,7000,0,selesai
+2026-10-20,15,Bolu,1,45000,0,selesai
+2026-10-20,16,Roti Tawar,1,18000,0,selesai
+2026-10-20,16,Roti Cokelat,6,9000,0,selesai
+2026-10-20,16,Donat,1,7000,0,selesai
+2026-10-21,6,Roti Tawar,3,18000,0,selesai
+2026-10-21,6,Roti Cokelat,9,9000,0,selesai
+2026-10-21,6,Donat,4,7000,0,selesai
+2026-10-21,6,Bolu,1,45000,0,selesai
+2026-10-21,7,Roti Tawar,3,18000,0,selesai
+2026-10-21,7,Roti Cokelat,7,9000,0,selesai
+2026-10-21,7,Donat,5,7000,0,selesai
+2026-10-21,8,Roti Tawar,2,18000,0,selesai
+2026-10-21,8,Roti Cokelat,6,9000,0,selesai
+2026-10-21,8,Donat,6,7000,0,selesai
+2026-10-21,9,Roti Tawar,1,18000,0,selesai
+2026-10-21,9,Roti Cokelat,3,9000,0,selesai
+2026-10-21,9,Donat,4,7000,0,selesai
+2026-10-21,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-21,10,Roti Tawar,3,18000,0,selesai
+2026-10-21,10,Roti Cokelat,2,9000,0,selesai
+2026-10-21,10,Donat,6,7000,0,selesai
+2026-10-21,10,Bolu,1,45000,0,selesai
+2026-10-21,11,Roti Cokelat,3,9000,0,selesai
+2026-10-21,11,Bolu,1,45000,0,selesai
+2026-10-21,12,Roti Tawar,1,18000,0,selesai
+2026-10-21,12,Roti Cokelat,4,9000,0,selesai
+2026-10-21,12,Donat,3,7000,0,selesai
+2026-10-21,13,Roti Cokelat,3,9000,0,selesai
+2026-10-21,13,Donat,3,7000,0,selesai
+2026-10-21,14,Roti Tawar,2,18000,0,selesai
+2026-10-21,14,Roti Cokelat,4,9000,0,selesai
+2026-10-21,14,Donat,4,7000,0,selesai
+2026-10-21,14,Bolu,1,45000,0,selesai
+2026-10-21,15,Roti Tawar,2,18000,0,selesai
+2026-10-21,15,Roti Cokelat,5,9000,0,selesai
+2026-10-21,15,Donat,3,7000,0,selesai
+2026-10-21,15,Bolu,1,45000,0,selesai
+2026-10-21,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-21,16,Roti Tawar,3,18000,0,selesai
+2026-10-21,16,Roti Cokelat,4,9000,0,selesai
+2026-10-21,16,Donat,7,7000,0,selesai
+2026-10-21,16,Bolu,1,45000,0,selesai
+2026-10-22,6,Roti Tawar,3,18000,0,selesai
+2026-10-22,6,Roti Cokelat,6,9000,0,selesai
+2026-10-22,6,Donat,6,7000,0,selesai
+2026-10-22,6,Bolu,1,45000,0,selesai
+2026-10-22,7,Roti Tawar,2,18000,0,selesai
+2026-10-22,7,Roti Cokelat,7,9000,0,selesai
+2026-10-22,7,Donat,7,7000,0,selesai
+2026-10-22,7,Bolu,1,45000,0,selesai
+2026-10-22,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-22,8,Roti Cokelat,5,9000,0,selesai
+2026-10-22,8,Donat,8,7000,0,selesai
+2026-10-22,8,Bolu,2,45000,0,selesai
+2026-10-22,9,Roti Tawar,2,18000,0,selesai
+2026-10-22,9,Roti Cokelat,7,9000,0,selesai
+2026-10-22,9,Donat,5,7000,0,selesai
+2026-10-22,10,Roti Tawar,2,18000,0,selesai
+2026-10-22,10,Roti Cokelat,4,9000,0,selesai
+2026-10-22,10,Donat,1,7000,0,selesai
+2026-10-22,11,Roti Tawar,1,18000,0,selesai
+2026-10-22,11,Roti Cokelat,4,9000,0,selesai
+2026-10-22,11,Donat,2,7000,0,selesai
+2026-10-22,11,Bolu,1,45000,0,selesai
+2026-10-22,12,Roti Cokelat,1,9000,0,selesai
+2026-10-22,12,Donat,1,7000,0,selesai
+2026-10-22,13,Roti Cokelat,5,9000,0,selesai
+2026-10-22,13,Donat,6,7000,0,selesai
+2026-10-22,14,Roti Tawar,3,18000,0,selesai
+2026-10-22,14,Roti Cokelat,3,9000,0,selesai
+2026-10-22,14,Donat,5,7000,0,selesai
+2026-10-22,15,Roti Tawar,5,18000,0,selesai
+2026-10-22,15,Roti Cokelat,7,9000,0,selesai
+2026-10-22,15,Donat,3,7000,0,selesai
+2026-10-22,15,Bolu,1,45000,0,selesai
+2026-10-22,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-22,16,Roti Tawar,2,18000,0,selesai
+2026-10-22,16,Roti Cokelat,1,9000,0,selesai
+2026-10-22,16,Donat,1,7000,0,selesai
+2026-10-23,6,Roti Tawar,3,18000,0,selesai
+2026-10-23,6,Roti Cokelat,6,9000,0,selesai
+2026-10-23,6,Donat,14,7000,0,selesai
+2026-10-23,7,Roti Tawar,3,18000,0,selesai
+2026-10-23,7,Roti Cokelat,5,9000,0,selesai
+2026-10-23,7,Donat,7,7000,0,selesai
+2026-10-23,8,Roti Tawar,2,18000,0,selesai
+2026-10-23,8,Roti Tawar,1,18000,0,batal
+2026-10-23,8,Roti Cokelat,5,9000,0,selesai
+2026-10-23,8,Donat,1,7000,0,selesai
+2026-10-23,8,Bolu,1,45000,0,selesai
+2026-10-23,9,Roti Tawar,1,18000,0,selesai
+2026-10-23,9,Roti Cokelat,6,9000,0,selesai
+2026-10-23,9,Donat,4,7000,0,selesai
+2026-10-23,9,Bolu,3,45000,0,selesai
+2026-10-23,10,Roti Cokelat,6,9000,0,selesai
+2026-10-23,10,Donat,3,7000,0,selesai
+2026-10-23,11,Roti Tawar,2,18000,0,selesai
+2026-10-23,11,Roti Cokelat,3,9000,0,selesai
+2026-10-23,11,Donat,1,7000,0,selesai
+2026-10-23,12,Roti Tawar,1,18000,0,selesai
+2026-10-23,12,Roti Cokelat,5,9000,0,selesai
+2026-10-23,12,Donat,2,7000,0,selesai
+2026-10-23,12,Bolu,1,45000,0,selesai
+2026-10-23,13,Roti Cokelat,2,9000,0,selesai
+2026-10-23,13,Donat,1,7000,0,selesai
+2026-10-23,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-23,14,Roti Tawar,2,18000,0,selesai
+2026-10-23,14,Roti Cokelat,4,9000,0,selesai
+2026-10-23,14,Donat,6,7000,0,selesai
+2026-10-23,14,Bolu,1,45000,0,selesai
+2026-10-23,15,Roti Tawar,4,18000,0,selesai
+2026-10-23,15,Roti Cokelat,6,9000,0,selesai
+2026-10-23,15,Donat,6,7000,0,selesai
+2026-10-23,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-23,16,Roti Tawar,2,18000,0,selesai
+2026-10-23,16,Roti Cokelat,4,9000,0,selesai
+2026-10-23,16,Donat,1,7000,0,selesai
+2026-10-24,6,Roti Tawar,3,18000,0,selesai
+2026-10-24,6,Roti Cokelat,7,9000,0,selesai
+2026-10-24,6,Donat,6,7000,0,selesai
+2026-10-24,6,Bolu,2,45000,0,selesai
+2026-10-24,7,Roti Tawar,3,18000,0,selesai
+2026-10-24,7,Roti Cokelat,15,9000,0,selesai
+2026-10-24,7,Donat,10,7000,0,selesai
+2026-10-24,7,Bolu,1,45000,0,selesai
+2026-10-24,8,Roti Tawar,4,18000,0,selesai
+2026-10-24,8,Roti Cokelat,7,9000,0,selesai
+2026-10-24,8,Donat,10,7000,0,selesai
+2026-10-24,9,Roti Tawar,2,18000,0,selesai
+2026-10-24,9,Roti Cokelat,9,9000,0,selesai
+2026-10-24,9,Donat,6,7000,0,selesai
+2026-10-24,10,Roti Tawar,1,18000,0,selesai
+2026-10-24,10,Roti Cokelat,6,9000,0,selesai
+2026-10-24,10,Donat,1,7000,0,selesai
+2026-10-24,10,Bolu,1,45000,0,selesai
+2026-10-24,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-24,11,Roti Tawar,2,18000,0,selesai
+2026-10-24,11,Roti Cokelat,5,9000,0,selesai
+2026-10-24,11,Donat,5,7000,0,selesai
+2026-10-24,11,Bolu,1,45000,0,selesai
+2026-10-24,12,Roti Tawar,1,18000,0,selesai
+2026-10-24,12,Roti Cokelat,1,9000,0,selesai
+2026-10-24,12,Donat,4,7000,0,selesai
+2026-10-24,12,Bolu,3,45000,0,selesai
+2026-10-24,13,Roti Tawar,2,18000,0,selesai
+2026-10-24,13,Roti Cokelat,8,9000,0,selesai
+2026-10-24,13,Donat,3,7000,0,selesai
+2026-10-24,14,Roti Tawar,4,18000,0,selesai
+2026-10-24,14,Roti Cokelat,6,9000,0,selesai
+2026-10-24,14,Donat,7,7000,0,selesai
+2026-10-24,14,Bolu,1,45000,0,selesai
+2026-10-24,15,Roti Tawar,2,18000,0,selesai
+2026-10-24,15,Roti Cokelat,6,9000,0,selesai
+2026-10-24,15,Donat,8,7000,0,selesai
+2026-10-24,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-24,16,Roti Tawar,5,18000,0,selesai
+2026-10-24,16,Roti Cokelat,6,9000,0,selesai
+2026-10-24,16,Donat,7,7000,0,selesai
+2026-10-25,6,Roti Tawar,2,18000,0,selesai
+2026-10-25,6,Roti Cokelat,7,9000,0,selesai
+2026-10-25,6,Donat,13,7000,0,selesai
+2026-10-25,6,Kue Ulang Tahun,2,185000,0,selesai
+2026-10-25,7,Roti Tawar,4,18000,0,selesai
+2026-10-25,7,Roti Cokelat,9,9000,0,selesai
+2026-10-25,7,Donat,12,7000,0,selesai
+2026-10-25,7,Bolu,4,45000,0,selesai
+2026-10-25,8,Roti Tawar,4,18000,0,selesai
+2026-10-25,8,Roti Cokelat,8,9000,0,selesai
+2026-10-25,8,Donat,4,7000,0,selesai
+2026-10-25,8,Bolu,1,45000,0,selesai
+2026-10-25,9,Roti Tawar,5,18000,0,selesai
+2026-10-25,9,Roti Cokelat,8,9000,0,selesai
+2026-10-25,9,Donat,7,7000,0,selesai
+2026-10-25,10,Roti Tawar,3,18000,0,selesai
+2026-10-25,10,Roti Cokelat,11,9000,0,selesai
+2026-10-25,10,Donat,3,7000,0,selesai
+2026-10-25,11,Roti Tawar,1,18000,0,selesai
+2026-10-25,11,Roti Cokelat,4,9000,0,selesai
+2026-10-25,11,Donat,7,7000,0,selesai
+2026-10-25,11,Bolu,2,45000,0,selesai
+2026-10-25,12,Roti Tawar,1,18000,0,selesai
+2026-10-25,12,Roti Cokelat,2,9000,0,selesai
+2026-10-25,12,Donat,2,7000,0,selesai
+2026-10-25,13,Roti Tawar,4,18000,0,selesai
+2026-10-25,13,Roti Cokelat,4,9000,0,selesai
+2026-10-25,13,Donat,5,7000,0,selesai
+2026-10-25,14,Roti Tawar,2,18000,0,selesai
+2026-10-25,14,Roti Cokelat,6,9000,0,selesai
+2026-10-25,14,Donat,6,7000,0,selesai
+2026-10-25,14,Bolu,1,45000,0,selesai
+2026-10-25,15,Roti Tawar,2,18000,0,selesai
+2026-10-25,15,Roti Cokelat,11,9000,0,selesai
+2026-10-25,15,Donat,6,7000,0,selesai
+2026-10-25,15,Bolu,1,45000,0,selesai
+2026-10-25,16,Roti Tawar,2,18000,0,selesai
+2026-10-25,16,Roti Cokelat,7,9000,0,selesai
+2026-10-25,16,Donat,4,7000,0,selesai
+2026-10-25,16,Bolu,1,45000,0,selesai
+2026-10-26,6,Roti Tawar,2,18000,0,selesai
+2026-10-26,6,Roti Cokelat,5,9000,0,selesai
+2026-10-26,6,Roti Cokelat,1,9000,0,batal
+2026-10-26,6,Donat,6,7000,0,selesai
+2026-10-26,7,Roti Tawar,5,18000,0,selesai
+2026-10-26,7,Roti Cokelat,9,9000,0,selesai
+2026-10-26,7,Donat,6,7000,0,selesai
+2026-10-26,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-26,8,Roti Tawar,2,18000,0,selesai
+2026-10-26,8,Roti Cokelat,9,9000,0,selesai
+2026-10-26,8,Donat,6,7000,0,selesai
+2026-10-26,8,Bolu,1,45000,0,selesai
+2026-10-26,9,Roti Tawar,2,18000,0,selesai
+2026-10-26,9,Roti Cokelat,2,9000,0,selesai
+2026-10-26,9,Donat,5,7000,0,selesai
+2026-10-26,10,Roti Tawar,1,18000,0,selesai
+2026-10-26,10,Roti Cokelat,1,9000,0,selesai
+2026-10-26,10,Donat,5,7000,0,selesai
+2026-10-26,11,Roti Tawar,2,18000,0,selesai
+2026-10-26,11,Roti Cokelat,3,9000,0,selesai
+2026-10-26,11,Donat,4,7000,0,selesai
+2026-10-26,12,Roti Cokelat,3,9000,0,selesai
+2026-10-26,12,Donat,2,7000,0,selesai
+2026-10-26,12,Bolu,1,45000,0,selesai
+2026-10-26,13,Roti Tawar,1,18000,0,selesai
+2026-10-26,13,Roti Cokelat,2,9000,0,selesai
+2026-10-26,13,Donat,5,7000,0,selesai
+2026-10-26,14,Roti Tawar,2,18000,0,selesai
+2026-10-26,14,Roti Cokelat,11,9000,0,selesai
+2026-10-26,14,Donat,5,7000,0,selesai
+2026-10-26,14,Bolu,3,45000,0,selesai
+2026-10-26,15,Roti Cokelat,5,9000,0,selesai
+2026-10-26,15,Donat,1,7000,0,selesai
+2026-10-26,15,Bolu,1,45000,0,selesai
+2026-10-26,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-26,16,Roti Tawar,4,18000,0,selesai
+2026-10-26,16,Roti Cokelat,4,9000,0,selesai
+2026-10-26,16,Donat,3,7000,0,selesai
+2026-10-26,16,Bolu,1,45000,0,selesai
+2026-10-27,6,Roti Tawar,2,18000,0,selesai
+2026-10-27,6,Roti Cokelat,9,9000,0,selesai
+2026-10-27,6,Donat,7,7000,0,selesai
+2026-10-27,7,Roti Cokelat,9,9000,0,selesai
+2026-10-27,7,Donat,6,7000,0,selesai
+2026-10-27,7,Bolu,3,45000,0,selesai
+2026-10-27,8,Roti Tawar,4,18000,0,selesai
+2026-10-27,8,Roti Cokelat,8,9000,0,selesai
+2026-10-27,8,Donat,8,7000,0,selesai
+2026-10-27,8,Bolu,1,45000,0,selesai
+2026-10-27,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-27,9,Roti Tawar,3,18000,0,selesai
+2026-10-27,9,Roti Cokelat,6,9000,0,selesai
+2026-10-27,9,Donat,4,7000,0,selesai
+2026-10-27,10,Roti Tawar,2,18000,0,selesai
+2026-10-27,10,Roti Cokelat,2,9000,0,selesai
+2026-10-27,10,Donat,3,7000,0,selesai
+2026-10-27,11,Roti Tawar,1,18000,0,selesai
+2026-10-27,11,Roti Cokelat,1,9000,0,selesai
+2026-10-27,11,Donat,3,7000,0,selesai
+2026-10-27,12,Roti Tawar,1,18000,0,selesai
+2026-10-27,12,Roti Cokelat,2,9000,0,selesai
+2026-10-27,12,Donat,3,7000,0,selesai
+2026-10-27,12,Bolu,1,45000,0,selesai
+2026-10-27,12,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-27,13,Roti Tawar,2,18000,0,selesai
+2026-10-27,13,Roti Cokelat,4,9000,0,selesai
+2026-10-27,13,Donat,3,7000,0,selesai
+2026-10-27,13,Bolu,1,45000,0,selesai
+2026-10-27,14,Roti Tawar,2,18000,0,selesai
+2026-10-27,14,Roti Cokelat,2,9000,0,selesai
+2026-10-27,14,Donat,3,7000,0,selesai
+2026-10-27,15,Roti Tawar,2,18000,0,selesai
+2026-10-27,15,Roti Cokelat,6,9000,0,selesai
+2026-10-27,15,Donat,4,7000,0,selesai
+2026-10-27,15,Bolu,1,45000,0,selesai
+2026-10-27,16,Roti Tawar,2,18000,0,selesai
+2026-10-27,16,Roti Cokelat,5,9000,0,selesai
+2026-10-27,16,Donat,4,7000,0,selesai
+2026-10-28,6,Roti Tawar,3,18000,0,selesai
+2026-10-28,6,Roti Cokelat,5,9000,0,selesai
+2026-10-28,6,Donat,2,7000,0,selesai
+2026-10-28,6,Bolu,1,45000,0,selesai
+2026-10-28,7,Roti Tawar,3,18000,0,selesai
+2026-10-28,7,Roti Cokelat,10,9000,0,selesai
+2026-10-28,7,Donat,7,7000,0,selesai
+2026-10-28,7,Bolu,1,45000,0,selesai
+2026-10-28,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-28,7,Kue Ulang Tahun,1,185000,0,batal
+2026-10-28,8,Roti Tawar,1,18000,0,selesai
+2026-10-28,8,Roti Cokelat,3,9000,0,selesai
+2026-10-28,8,Bolu,1,45000,0,selesai
+2026-10-28,9,Roti Cokelat,6,9000,0,selesai
+2026-10-28,9,Donat,2,7000,0,selesai
+2026-10-28,10,Roti Tawar,1,18000,0,selesai
+2026-10-28,10,Roti Cokelat,2,9000,0,selesai
+2026-10-28,10,Donat,3,7000,0,selesai
+2026-10-28,10,Bolu,1,45000,0,selesai
+2026-10-28,11,Roti Tawar,2,18000,0,selesai
+2026-10-28,11,Roti Cokelat,2,9000,0,selesai
+2026-10-28,11,Donat,4,7000,0,selesai
+2026-10-28,11,Bolu,1,45000,0,selesai
+2026-10-28,12,Roti Tawar,1,18000,0,selesai
+2026-10-28,12,Roti Cokelat,2,9000,0,selesai
+2026-10-28,12,Donat,1,7000,0,selesai
+2026-10-28,13,Roti Tawar,3,18000,0,selesai
+2026-10-28,13,Roti Cokelat,1,9000,0,selesai
+2026-10-28,13,Donat,8,7000,0,selesai
+2026-10-28,14,Roti Tawar,2,18000,0,selesai
+2026-10-28,14,Roti Cokelat,3,9000,0,selesai
+2026-10-28,14,Donat,4,7000,0,selesai
+2026-10-28,15,Roti Tawar,2,18000,0,selesai
+2026-10-28,15,Roti Cokelat,7,9000,0,selesai
+2026-10-28,15,Donat,8,7000,0,selesai
+2026-10-28,16,Roti Tawar,1,18000,0,selesai
+2026-10-28,16,Roti Cokelat,8,9000,0,selesai
+2026-10-28,16,Donat,4,7000,0,selesai
+2026-10-28,16,Bolu,1,45000,0,selesai
+2026-10-29,6,Roti Tawar,5,18000,0,selesai
+2026-10-29,6,Roti Tawar,1,18000,0,batal
+2026-10-29,6,Roti Cokelat,8,9000,0,selesai
+2026-10-29,6,Donat,5,7000,0,selesai
+2026-10-29,7,Roti Tawar,4,18000,0,selesai
+2026-10-29,7,Roti Cokelat,9,9000,0,selesai
+2026-10-29,7,Donat,6,7000,0,selesai
+2026-10-29,7,Bolu,1,45000,0,selesai
+2026-10-29,7,Kue Ulang Tahun,2,185000,0,selesai
+2026-10-29,8,Roti Cokelat,5,9000,0,selesai
+2026-10-29,8,Donat,6,7000,0,selesai
+2026-10-29,9,Roti Tawar,1,18000,0,selesai
+2026-10-29,9,Roti Cokelat,3,9000,0,selesai
+2026-10-29,9,Donat,8,7000,0,selesai
+2026-10-29,9,Bolu,1,45000,0,selesai
+2026-10-29,10,Roti Cokelat,4,9000,0,selesai
+2026-10-29,10,Donat,3,7000,0,selesai
+2026-10-29,10,Bolu,2,45000,0,selesai
+2026-10-29,11,Roti Cokelat,3,9000,0,selesai
+2026-10-29,11,Donat,4,7000,0,selesai
+2026-10-29,12,Roti Tawar,3,18000,0,selesai
+2026-10-29,12,Roti Cokelat,5,9000,0,selesai
+2026-10-29,12,Donat,1,7000,0,selesai
+2026-10-29,12,Bolu,1,45000,0,selesai
+2026-10-29,13,Roti Tawar,2,18000,0,selesai
+2026-10-29,13,Roti Cokelat,2,9000,0,selesai
+2026-10-29,13,Roti Cokelat,1,9000,0,batal
+2026-10-29,13,Donat,3,7000,0,selesai
+2026-10-29,14,Roti Tawar,1,18000,0,selesai
+2026-10-29,14,Roti Cokelat,4,9000,0,selesai
+2026-10-29,14,Donat,3,7000,0,selesai
+2026-10-29,14,Bolu,1,45000,0,selesai
+2026-10-29,15,Roti Tawar,2,18000,0,selesai
+2026-10-29,15,Roti Cokelat,1,9000,0,selesai
+2026-10-29,15,Donat,4,7000,0,selesai
+2026-10-29,16,Roti Tawar,2,18000,0,selesai
+2026-10-29,16,Roti Cokelat,8,9000,0,selesai
+2026-10-29,16,Donat,4,7000,0,selesai
+2026-10-30,6,Roti Tawar,2,18000,0,selesai
+2026-10-30,6,Roti Cokelat,5,9000,0,selesai
+2026-10-30,6,Donat,5,7000,0,selesai
+2026-10-30,6,Donat,1,7000,0,batal
+2026-10-30,7,Roti Tawar,3,18000,0,selesai
+2026-10-30,7,Roti Cokelat,10,9000,0,selesai
+2026-10-30,7,Donat,5,7000,0,selesai
+2026-10-30,7,Bolu,2,45000,0,selesai
+2026-10-30,8,Roti Tawar,4,18000,0,selesai
+2026-10-30,8,Roti Cokelat,7,9000,0,selesai
+2026-10-30,8,Donat,5,7000,0,selesai
+2026-10-30,8,Bolu,2,45000,0,selesai
+2026-10-30,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-30,9,Roti Tawar,1,18000,0,selesai
+2026-10-30,9,Roti Cokelat,10,9000,0,selesai
+2026-10-30,9,Donat,5,7000,0,selesai
+2026-10-30,10,Roti Tawar,3,18000,0,selesai
+2026-10-30,10,Roti Cokelat,5,9000,0,selesai
+2026-10-30,10,Donat,8,7000,0,selesai
+2026-10-30,11,Roti Tawar,1,18000,0,selesai
+2026-10-30,11,Roti Cokelat,1,9000,0,selesai
+2026-10-30,11,Roti Cokelat,1,9000,0,batal
+2026-10-30,11,Roti Cokelat,1,9000,0,batal
+2026-10-30,11,Donat,3,7000,0,selesai
+2026-10-30,11,Bolu,1,45000,0,selesai
+2026-10-30,12,Roti Cokelat,2,9000,0,selesai
+2026-10-30,12,Donat,1,7000,0,selesai
+2026-10-30,13,Roti Tawar,1,18000,0,selesai
+2026-10-30,13,Roti Cokelat,5,9000,0,selesai
+2026-10-30,13,Donat,2,7000,0,selesai
+2026-10-30,14,Roti Tawar,2,18000,0,selesai
+2026-10-30,14,Roti Cokelat,4,9000,0,selesai
+2026-10-30,14,Donat,6,7000,0,selesai
+2026-10-30,15,Roti Tawar,3,18000,0,selesai
+2026-10-30,15,Roti Cokelat,2,9000,0,selesai
+2026-10-30,15,Donat,4,7000,0,selesai
+2026-10-30,15,Bolu,1,45000,0,selesai
+2026-10-30,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-30,16,Roti Tawar,1,18000,0,selesai
+2026-10-30,16,Roti Cokelat,2,9000,0,selesai
+2026-10-30,16,Donat,3,7000,0,selesai
+2026-10-30,16,Bolu,1,45000,0,selesai
+2026-10-31,6,Roti Tawar,3,18000,0,selesai
+2026-10-31,6,Roti Cokelat,9,9000,0,selesai
+2026-10-31,6,Donat,7,7000,0,selesai
+2026-10-31,6,Bolu,3,45000,0,selesai
+2026-10-31,7,Roti Tawar,1,18000,0,selesai
+2026-10-31,7,Roti Cokelat,12,9000,0,selesai
+2026-10-31,7,Donat,12,7000,0,selesai
+2026-10-31,8,Roti Tawar,3,18000,0,selesai
+2026-10-31,8,Roti Cokelat,7,9000,0,selesai
+2026-10-31,8,Donat,8,7000,0,selesai
+2026-10-31,8,Bolu,3,45000,0,selesai
+2026-10-31,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-31,9,Roti Tawar,5,18000,0,selesai
+2026-10-31,9,Roti Cokelat,9,9000,0,selesai
+2026-10-31,9,Donat,1,7000,0,selesai
+2026-10-31,10,Roti Tawar,4,18000,0,selesai
+2026-10-31,10,Roti Cokelat,7,9000,0,selesai
+2026-10-31,10,Donat,8,7000,0,selesai
+2026-10-31,11,Roti Tawar,3,18000,0,selesai
+2026-10-31,11,Roti Cokelat,4,9000,0,selesai
+2026-10-31,11,Donat,7,7000,0,selesai
+2026-10-31,11,Bolu,1,45000,0,selesai
+2026-10-31,12,Roti Tawar,1,18000,0,selesai
+2026-10-31,12,Roti Cokelat,5,9000,0,selesai
+2026-10-31,12,Donat,2,7000,0,selesai
+2026-10-31,13,Roti Tawar,1,18000,0,selesai
+2026-10-31,13,Roti Cokelat,4,9000,0,selesai
+2026-10-31,13,Donat,2,7000,0,selesai
+2026-10-31,14,Roti Tawar,3,18000,0,selesai
+2026-10-31,14,Roti Cokelat,8,9000,0,selesai
+2026-10-31,14,Donat,6,7000,0,selesai
+2026-10-31,15,Roti Tawar,3,18000,0,selesai
+2026-10-31,15,Roti Cokelat,8,9000,0,selesai
+2026-10-31,15,Donat,9,7000,0,selesai
+2026-10-31,15,Bolu,2,45000,0,selesai
+2026-10-31,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-10-31,16,Roti Tawar,4,18000,0,selesai
+2026-10-31,16,Roti Cokelat,7,9000,0,selesai
+2026-10-31,16,Donat,9,7000,0,selesai
+2026-10-31,16,Bolu,1,45000,0,selesai
+2026-10-31,16,Bolu,1,45000,0,batal
+2026-11-01,6,Roti Tawar,2,18000,0,selesai
+2026-11-01,6,Roti Cokelat,10,9000,0,selesai
+2026-11-01,6,Donat,7,7000,0,selesai
+2026-11-01,6,Bolu,2,45000,0,selesai
+2026-11-01,7,Roti Tawar,6,18000,0,selesai
+2026-11-01,7,Roti Cokelat,9,9000,0,selesai
+2026-11-01,7,Donat,10,7000,0,selesai
+2026-11-01,8,Roti Tawar,6,18000,0,selesai
+2026-11-01,8,Roti Cokelat,11,9000,0,selesai
+2026-11-01,8,Donat,8,7000,0,selesai
+2026-11-01,8,Bolu,1,45000,0,selesai
+2026-11-01,9,Roti Tawar,5,18000,0,selesai
+2026-11-01,9,Roti Cokelat,8,9000,0,selesai
+2026-11-01,9,Donat,10,7000,0,selesai
+2026-11-01,9,Bolu,2,45000,0,selesai
+2026-11-01,10,Roti Tawar,1,18000,0,selesai
+2026-11-01,10,Roti Cokelat,5,9000,0,selesai
+2026-11-01,10,Donat,6,7000,0,selesai
+2026-11-01,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-01,11,Roti Tawar,1,18000,0,selesai
+2026-11-01,11,Roti Cokelat,5,9000,0,selesai
+2026-11-01,11,Donat,7,7000,0,selesai
+2026-11-01,12,Roti Tawar,1,18000,0,selesai
+2026-11-01,12,Roti Cokelat,2,9000,0,selesai
+2026-11-01,12,Donat,4,7000,0,selesai
+2026-11-01,12,Bolu,2,45000,0,selesai
+2026-11-01,13,Roti Tawar,1,18000,0,selesai
+2026-11-01,13,Roti Cokelat,8,9000,0,selesai
+2026-11-01,13,Donat,4,7000,0,selesai
+2026-11-01,13,Bolu,1,45000,0,selesai
+2026-11-01,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-01,14,Roti Tawar,5,18000,0,selesai
+2026-11-01,14,Roti Cokelat,8,9000,0,selesai
+2026-11-01,14,Donat,1,7000,0,selesai
+2026-11-01,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-01,15,Roti Tawar,1,18000,0,selesai
+2026-11-01,15,Roti Cokelat,10,9000,0,selesai
+2026-11-01,15,Donat,8,7000,0,selesai
+2026-11-01,15,Bolu,1,45000,0,selesai
+2026-11-01,16,Roti Tawar,2,18000,0,selesai
+2026-11-01,16,Roti Cokelat,5,9000,0,selesai
+2026-11-01,16,Donat,7,7000,0,selesai
+2026-11-01,16,Bolu,1,45000,0,selesai
+2026-11-02,6,Roti Tawar,3,18000,0,selesai
+2026-11-02,6,Roti Cokelat,9,9000,0,selesai
+2026-11-02,6,Donat,5,7000,0,selesai
+2026-11-02,6,Bolu,2,45000,0,selesai
+2026-11-02,7,Roti Tawar,1,18000,0,selesai
+2026-11-02,7,Roti Cokelat,5,9000,0,selesai
+2026-11-02,7,Donat,3,7000,0,selesai
+2026-11-02,8,Roti Tawar,5,18000,0,selesai
+2026-11-02,8,Roti Cokelat,6,9000,0,selesai
+2026-11-02,8,Donat,5,7000,0,selesai
+2026-11-02,9,Roti Cokelat,6,9000,0,selesai
+2026-11-02,9,Donat,3,7000,0,selesai
+2026-11-02,10,Roti Tawar,1,18000,0,selesai
+2026-11-02,10,Roti Cokelat,4,9000,0,selesai
+2026-11-02,10,Donat,2,7000,0,selesai
+2026-11-02,10,Bolu,1,45000,0,selesai
+2026-11-02,11,Roti Tawar,1,18000,0,selesai
+2026-11-02,11,Roti Cokelat,3,9000,0,selesai
+2026-11-02,11,Donat,3,7000,0,selesai
+2026-11-02,12,Roti Tawar,1,18000,0,selesai
+2026-11-02,12,Roti Cokelat,1,9000,0,selesai
+2026-11-02,12,Donat,1,7000,0,selesai
+2026-11-02,12,Bolu,1,45000,0,selesai
+2026-11-02,13,Roti Tawar,2,18000,0,selesai
+2026-11-02,13,Roti Cokelat,3,9000,0,selesai
+2026-11-02,13,Donat,2,7000,0,selesai
+2026-11-02,14,Roti Cokelat,4,9000,0,selesai
+2026-11-02,14,Donat,2,7000,0,selesai
+2026-11-02,15,Roti Tawar,3,18000,0,selesai
+2026-11-02,15,Roti Cokelat,3,9000,0,selesai
+2026-11-02,15,Donat,11,7000,0,selesai
+2026-11-02,15,Bolu,2,45000,0,selesai
+2026-11-02,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-02,16,Roti Tawar,1,18000,0,selesai
+2026-11-02,16,Roti Cokelat,3,9000,0,selesai
+2026-11-02,16,Donat,5,7000,0,selesai
+2026-11-03,6,Roti Tawar,2,18000,0,selesai
+2026-11-03,6,Roti Cokelat,8,9000,0,selesai
+2026-11-03,6,Donat,10,7000,0,selesai
+2026-11-03,7,Roti Tawar,3,18000,0,selesai
+2026-11-03,7,Roti Cokelat,10,9000,0,selesai
+2026-11-03,7,Donat,2,7000,0,selesai
+2026-11-03,7,Bolu,1,45000,0,selesai
+2026-11-03,8,Roti Tawar,3,18000,0,selesai
+2026-11-03,8,Roti Cokelat,3,9000,0,selesai
+2026-11-03,8,Donat,9,7000,0,selesai
+2026-11-03,8,Bolu,1,45000,0,selesai
+2026-11-03,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-03,9,Roti Cokelat,4,9000,0,selesai
+2026-11-03,9,Donat,3,7000,0,selesai
+2026-11-03,9,Bolu,2,45000,0,selesai
+2026-11-03,10,Roti Tawar,1,18000,0,selesai
+2026-11-03,10,Roti Cokelat,1,9000,0,selesai
+2026-11-03,10,Donat,4,7000,0,selesai
+2026-11-03,10,Bolu,2,45000,0,selesai
+2026-11-03,11,Roti Tawar,2,18000,0,selesai
+2026-11-03,11,Roti Cokelat,7,9000,0,selesai
+2026-11-03,11,Donat,2,7000,0,selesai
+2026-11-03,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-03,12,Roti Cokelat,1,9000,0,selesai
+2026-11-03,12,Donat,4,7000,0,selesai
+2026-11-03,13,Roti Tawar,1,18000,0,selesai
+2026-11-03,13,Roti Cokelat,1,9000,0,selesai
+2026-11-03,13,Donat,1,7000,0,selesai
+2026-11-03,14,Roti Tawar,5,18000,0,selesai
+2026-11-03,14,Roti Cokelat,7,9000,0,selesai
+2026-11-03,14,Donat,6,7000,0,selesai
+2026-11-03,15,Roti Tawar,1,18000,0,selesai
+2026-11-03,15,Roti Cokelat,6,9000,0,selesai
+2026-11-03,15,Donat,3,7000,0,selesai
+2026-11-03,16,Roti Tawar,2,18000,0,selesai
+2026-11-03,16,Roti Cokelat,4,9000,0,selesai
+2026-11-03,16,Donat,2,7000,0,selesai
+2026-11-04,6,Donat,6,7000,0,selesai
+2026-11-04,7,Roti Tawar,3,18000,0,selesai
+2026-11-04,7,Roti Cokelat,9,9000,0,selesai
+2026-11-04,7,Donat,7,7000,0,selesai
+2026-11-04,8,Roti Tawar,3,18000,0,selesai
+2026-11-04,8,Roti Cokelat,7,9000,0,selesai
+2026-11-04,8,Donat,5,7000,0,selesai
+2026-11-04,9,Roti Tawar,2,18000,0,selesai
+2026-11-04,9,Roti Cokelat,3,9000,0,selesai
+2026-11-04,9,Donat,2,7000,0,selesai
+2026-11-04,9,Bolu,1,45000,0,selesai
+2026-11-04,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-04,10,Roti Tawar,3,18000,0,selesai
+2026-11-04,10,Roti Cokelat,2,9000,0,selesai
+2026-11-04,10,Donat,5,7000,0,selesai
+2026-11-04,11,Roti Tawar,1,18000,0,selesai
+2026-11-04,11,Roti Cokelat,3,9000,0,selesai
+2026-11-04,11,Donat,5,7000,0,selesai
+2026-11-04,11,Bolu,1,45000,0,selesai
+2026-11-04,12,Roti Tawar,2,18000,0,selesai
+2026-11-04,12,Roti Cokelat,4,9000,0,selesai
+2026-11-04,12,Bolu,1,45000,0,selesai
+2026-11-04,13,Roti Tawar,1,18000,0,selesai
+2026-11-04,13,Roti Cokelat,4,9000,0,selesai
+2026-11-04,13,Donat,2,7000,0,selesai
+2026-11-04,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-04,14,Roti Cokelat,8,9000,0,selesai
+2026-11-04,14,Donat,2,7000,0,selesai
+2026-11-04,14,Bolu,1,45000,0,selesai
+2026-11-04,15,Roti Tawar,3,18000,0,selesai
+2026-11-04,15,Roti Cokelat,5,9000,0,selesai
+2026-11-04,15,Donat,8,7000,0,selesai
+2026-11-04,15,Bolu,2,45000,0,selesai
+2026-11-04,16,Roti Tawar,2,18000,0,selesai
+2026-11-04,16,Roti Cokelat,5,9000,0,selesai
+2026-11-04,16,Donat,3,7000,0,selesai
+2026-11-05,6,Roti Tawar,1,18000,0,selesai
+2026-11-05,6,Roti Cokelat,6,9000,0,selesai
+2026-11-05,6,Donat,5,7000,0,selesai
+2026-11-05,7,Roti Tawar,1,18000,0,selesai
+2026-11-05,7,Roti Cokelat,8,9000,0,selesai
+2026-11-05,7,Donat,6,7000,0,selesai
+2026-11-05,7,Bolu,1,45000,0,selesai
+2026-11-05,8,Roti Tawar,3,18000,0,selesai
+2026-11-05,8,Roti Cokelat,7,9000,0,selesai
+2026-11-05,8,Donat,10,7000,0,selesai
+2026-11-05,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-05,9,Roti Tawar,2,18000,0,selesai
+2026-11-05,9,Roti Cokelat,4,9000,0,selesai
+2026-11-05,9,Donat,4,7000,0,selesai
+2026-11-05,10,Roti Cokelat,1,9000,0,selesai
+2026-11-05,10,Donat,4,7000,0,selesai
+2026-11-05,11,Roti Tawar,2,18000,0,selesai
+2026-11-05,11,Roti Cokelat,3,9000,0,selesai
+2026-11-05,11,Donat,2,7000,0,selesai
+2026-11-05,12,Roti Tawar,1,18000,0,selesai
+2026-11-05,12,Roti Cokelat,2,9000,0,selesai
+2026-11-05,12,Bolu,1,45000,0,selesai
+2026-11-05,13,Roti Tawar,1,18000,0,selesai
+2026-11-05,13,Roti Cokelat,5,9000,0,selesai
+2026-11-05,13,Donat,3,7000,0,selesai
+2026-11-05,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-05,14,Roti Tawar,3,18000,0,selesai
+2026-11-05,14,Roti Cokelat,2,9000,0,selesai
+2026-11-05,14,Donat,4,7000,0,selesai
+2026-11-05,14,Bolu,2,45000,0,selesai
+2026-11-05,15,Roti Tawar,4,18000,0,selesai
+2026-11-05,15,Roti Cokelat,9,9000,0,selesai
+2026-11-05,15,Donat,3,7000,0,selesai
+2026-11-05,16,Roti Tawar,2,18000,0,selesai
+2026-11-05,16,Roti Cokelat,4,9000,0,selesai
+2026-11-05,16,Donat,5,7000,0,selesai
+2026-11-05,16,Bolu,2,45000,0,selesai
+2026-11-06,6,Roti Tawar,3,18000,0,selesai
+2026-11-06,6,Roti Cokelat,9,9000,0,selesai
+2026-11-06,6,Donat,7,7000,0,selesai
+2026-11-06,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-06,7,Roti Tawar,2,18000,0,selesai
+2026-11-06,7,Roti Cokelat,7,9000,0,selesai
+2026-11-06,7,Donat,7,7000,0,selesai
+2026-11-06,7,Bolu,1,45000,0,selesai
+2026-11-06,8,Roti Tawar,3,18000,0,selesai
+2026-11-06,8,Roti Cokelat,6,9000,0,selesai
+2026-11-06,8,Donat,7,7000,0,selesai
+2026-11-06,9,Roti Tawar,3,18000,0,selesai
+2026-11-06,9,Roti Cokelat,6,9000,0,selesai
+2026-11-06,9,Donat,4,7000,0,selesai
+2026-11-06,9,Bolu,1,45000,0,selesai
+2026-11-06,10,Roti Tawar,1,18000,0,selesai
+2026-11-06,10,Roti Cokelat,5,9000,0,selesai
+2026-11-06,10,Donat,2,7000,0,selesai
+2026-11-06,11,Roti Tawar,2,18000,0,selesai
+2026-11-06,11,Roti Cokelat,2,9000,0,selesai
+2026-11-06,11,Donat,4,7000,0,selesai
+2026-11-06,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-06,12,Roti Tawar,1,18000,0,selesai
+2026-11-06,12,Roti Cokelat,2,9000,0,selesai
+2026-11-06,12,Donat,2,7000,0,selesai
+2026-11-06,13,Roti Tawar,1,18000,0,selesai
+2026-11-06,13,Roti Cokelat,6,9000,0,selesai
+2026-11-06,13,Donat,5,7000,0,selesai
+2026-11-06,13,Bolu,1,45000,0,selesai
+2026-11-06,14,Roti Tawar,1,18000,0,selesai
+2026-11-06,14,Roti Cokelat,4,9000,0,selesai
+2026-11-06,14,Donat,2,7000,0,selesai
+2026-11-06,14,Bolu,1,45000,0,selesai
+2026-11-06,15,Roti Tawar,1,18000,0,selesai
+2026-11-06,15,Roti Cokelat,4,9000,0,selesai
+2026-11-06,15,Donat,2,7000,0,selesai
+2026-11-06,15,Bolu,1,45000,0,selesai
+2026-11-06,16,Roti Tawar,3,18000,0,selesai
+2026-11-06,16,Roti Cokelat,2,9000,0,selesai
+2026-11-06,16,Donat,5,7000,0,selesai
+2026-11-06,16,Bolu,2,45000,0,selesai
+2026-11-07,6,Roti Tawar,4,18000,0,selesai
+2026-11-07,6,Roti Cokelat,7,9000,0,selesai
+2026-11-07,6,Donat,3,7000,0,selesai
+2026-11-07,6,Bolu,4,45000,0,selesai
+2026-11-07,7,Roti Tawar,4,18000,0,selesai
+2026-11-07,7,Roti Cokelat,16,9000,0,selesai
+2026-11-07,7,Donat,4,7000,0,selesai
+2026-11-07,7,Bolu,1,45000,0,selesai
+2026-11-07,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-07,8,Roti Tawar,3,18000,0,selesai
+2026-11-07,8,Roti Cokelat,9,9000,0,selesai
+2026-11-07,8,Donat,12,7000,0,selesai
+2026-11-07,8,Bolu,2,45000,0,selesai
+2026-11-07,9,Roti Tawar,3,18000,0,selesai
+2026-11-07,9,Roti Cokelat,8,9000,0,selesai
+2026-11-07,9,Donat,6,7000,0,selesai
+2026-11-07,10,Roti Tawar,1,18000,0,selesai
+2026-11-07,10,Roti Cokelat,5,9000,0,selesai
+2026-11-07,10,Donat,2,7000,0,selesai
+2026-11-07,11,Roti Tawar,1,18000,0,selesai
+2026-11-07,11,Roti Cokelat,3,9000,0,selesai
+2026-11-07,11,Donat,3,7000,0,selesai
+2026-11-07,12,Roti Tawar,3,18000,0,selesai
+2026-11-07,12,Roti Cokelat,1,9000,0,selesai
+2026-11-07,12,Donat,7,7000,0,selesai
+2026-11-07,13,Roti Tawar,1,18000,0,selesai
+2026-11-07,13,Roti Cokelat,6,9000,0,selesai
+2026-11-07,13,Donat,3,7000,0,selesai
+2026-11-07,14,Roti Tawar,3,18000,0,selesai
+2026-11-07,14,Roti Cokelat,5,9000,0,selesai
+2026-11-07,14,Donat,8,7000,0,selesai
+2026-11-07,14,Bolu,1,45000,0,selesai
+2026-11-07,15,Roti Tawar,3,18000,0,selesai
+2026-11-07,15,Roti Cokelat,9,9000,0,selesai
+2026-11-07,15,Donat,10,7000,0,selesai
+2026-11-07,15,Bolu,1,45000,0,selesai
+2026-11-07,15,Bolu,1,45000,0,batal
+2026-11-07,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-07,16,Roti Tawar,4,18000,0,selesai
+2026-11-07,16,Roti Cokelat,8,9000,0,selesai
+2026-11-07,16,Donat,10,7000,0,selesai
+2026-11-08,6,Roti Tawar,9,18000,0,selesai
+2026-11-08,6,Roti Cokelat,10,9000,0,selesai
+2026-11-08,6,Donat,5,7000,0,selesai
+2026-11-08,7,Roti Tawar,4,18000,0,selesai
+2026-11-08,7,Roti Cokelat,15,9000,0,selesai
+2026-11-08,7,Donat,12,7000,0,selesai
+2026-11-08,7,Bolu,2,45000,0,selesai
+2026-11-08,8,Roti Tawar,1,18000,0,selesai
+2026-11-08,8,Roti Cokelat,9,9000,0,selesai
+2026-11-08,8,Donat,10,7000,0,selesai
+2026-11-08,8,Bolu,1,45000,0,selesai
+2026-11-08,9,Roti Tawar,3,18000,0,selesai
+2026-11-08,9,Roti Cokelat,8,9000,0,selesai
+2026-11-08,9,Donat,9,7000,0,selesai
+2026-11-08,9,Bolu,1,45000,0,selesai
+2026-11-08,10,Roti Tawar,1,18000,0,selesai
+2026-11-08,10,Roti Cokelat,8,9000,0,selesai
+2026-11-08,10,Roti Cokelat,1,9000,0,batal
+2026-11-08,10,Donat,5,7000,0,selesai
+2026-11-08,11,Roti Tawar,3,18000,0,selesai
+2026-11-08,11,Roti Cokelat,3,9000,0,selesai
+2026-11-08,11,Donat,4,7000,0,selesai
+2026-11-08,11,Bolu,2,45000,0,selesai
+2026-11-08,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-08,12,Roti Tawar,2,18000,0,selesai
+2026-11-08,12,Roti Cokelat,5,9000,0,selesai
+2026-11-08,12,Donat,5,7000,0,selesai
+2026-11-08,13,Roti Cokelat,3,9000,0,selesai
+2026-11-08,13,Donat,5,7000,0,selesai
+2026-11-08,13,Bolu,2,45000,0,selesai
+2026-11-08,14,Roti Tawar,3,18000,0,selesai
+2026-11-08,14,Roti Cokelat,7,9000,0,selesai
+2026-11-08,14,Donat,8,7000,0,selesai
+2026-11-08,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-08,15,Roti Tawar,2,18000,0,selesai
+2026-11-08,15,Roti Cokelat,10,9000,0,selesai
+2026-11-08,15,Donat,6,7000,0,selesai
+2026-11-08,15,Bolu,1,45000,0,selesai
+2026-11-08,16,Roti Tawar,4,18000,0,selesai
+2026-11-08,16,Roti Cokelat,5,9000,0,selesai
+2026-11-08,16,Donat,5,7000,0,selesai
+2026-11-08,16,Bolu,1,45000,0,selesai
+2026-11-08,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-09,6,Roti Tawar,2,18000,0,selesai
+2026-11-09,6,Roti Cokelat,5,9000,0,selesai
+2026-11-09,6,Donat,3,7000,0,selesai
+2026-11-09,6,Bolu,3,45000,0,selesai
+2026-11-09,7,Roti Tawar,8,18000,0,selesai
+2026-11-09,7,Roti Cokelat,6,9000,0,selesai
+2026-11-09,7,Donat,7,7000,0,selesai
+2026-11-09,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-09,8,Roti Cokelat,9,9000,0,selesai
+2026-11-09,8,Donat,3,7000,0,selesai
+2026-11-09,9,Roti Cokelat,3,9000,0,selesai
+2026-11-09,9,Donat,5,7000,0,selesai
+2026-11-09,10,Roti Tawar,2,18000,0,selesai
+2026-11-09,10,Roti Cokelat,4,9000,0,selesai
+2026-11-09,11,Roti Tawar,1,18000,0,selesai
+2026-11-09,11,Roti Cokelat,8,9000,0,selesai
+2026-11-09,11,Donat,2,7000,0,selesai
+2026-11-09,12,Roti Tawar,2,18000,0,selesai
+2026-11-09,12,Roti Cokelat,3,9000,0,selesai
+2026-11-09,12,Donat,4,7000,0,selesai
+2026-11-09,13,Roti Tawar,2,18000,0,selesai
+2026-11-09,13,Roti Cokelat,3,9000,0,selesai
+2026-11-09,13,Donat,3,7000,0,selesai
+2026-11-09,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-09,14,Roti Cokelat,4,9000,0,selesai
+2026-11-09,14,Donat,6,7000,0,selesai
+2026-11-09,14,Bolu,2,45000,0,selesai
+2026-11-09,15,Roti Tawar,2,18000,0,selesai
+2026-11-09,15,Roti Cokelat,2,9000,0,selesai
+2026-11-09,15,Donat,6,7000,0,selesai
+2026-11-09,16,Roti Tawar,2,18000,0,selesai
+2026-11-09,16,Roti Cokelat,6,9000,0,selesai
+2026-11-09,16,Donat,8,7000,0,selesai
+2026-11-09,16,Bolu,1,45000,0,selesai
+2026-11-10,6,Roti Tawar,3,18000,0,selesai
+2026-11-10,6,Roti Cokelat,5,9000,0,selesai
+2026-11-10,6,Donat,3,7000,0,selesai
+2026-11-10,6,Bolu,1,45000,0,selesai
+2026-11-10,7,Roti Tawar,2,18000,0,selesai
+2026-11-10,7,Roti Cokelat,11,9000,0,selesai
+2026-11-10,7,Donat,9,7000,0,selesai
+2026-11-10,8,Roti Tawar,3,18000,0,selesai
+2026-11-10,8,Roti Cokelat,10,9000,0,selesai
+2026-11-10,8,Donat,8,7000,0,selesai
+2026-11-10,9,Roti Tawar,2,18000,0,selesai
+2026-11-10,9,Roti Cokelat,11,9000,0,selesai
+2026-11-10,9,Donat,4,7000,0,selesai
+2026-11-10,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-10,10,Roti Tawar,1,18000,0,selesai
+2026-11-10,10,Roti Cokelat,3,9000,0,selesai
+2026-11-10,10,Donat,3,7000,0,selesai
+2026-11-10,10,Bolu,1,45000,0,selesai
+2026-11-10,11,Donat,1,7000,0,selesai
+2026-11-10,11,Bolu,1,45000,0,selesai
+2026-11-10,12,Roti Cokelat,3,9000,0,selesai
+2026-11-10,12,Donat,3,7000,0,selesai
+2026-11-10,12,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-10,13,Roti Tawar,2,18000,0,selesai
+2026-11-10,13,Roti Cokelat,1,9000,0,selesai
+2026-11-10,13,Donat,4,7000,0,selesai
+2026-11-10,13,Bolu,1,45000,0,selesai
+2026-11-10,14,Roti Tawar,3,18000,0,selesai
+2026-11-10,14,Roti Cokelat,5,9000,0,selesai
+2026-11-10,14,Donat,2,7000,0,selesai
+2026-11-10,14,Bolu,1,45000,0,selesai
+2026-11-10,15,Roti Tawar,1,18000,0,selesai
+2026-11-10,15,Roti Cokelat,1,9000,0,selesai
+2026-11-10,15,Donat,3,7000,0,selesai
+2026-11-10,15,Bolu,1,45000,0,selesai
+2026-11-10,16,Roti Tawar,3,18000,0,selesai
+2026-11-10,16,Roti Cokelat,2,9000,0,selesai
+2026-11-10,16,Donat,6,7000,0,selesai
+2026-11-11,6,Roti Tawar,1,18000,0,selesai
+2026-11-11,6,Roti Cokelat,7,9000,0,selesai
+2026-11-11,6,Donat,8,7000,0,selesai
+2026-11-11,7,Roti Tawar,4,18000,0,selesai
+2026-11-11,7,Roti Cokelat,9,9000,0,selesai
+2026-11-11,7,Donat,11,7000,0,selesai
+2026-11-11,7,Bolu,1,45000,0,selesai
+2026-11-11,8,Roti Tawar,3,18000,0,selesai
+2026-11-11,8,Roti Cokelat,4,9000,0,selesai
+2026-11-11,8,Donat,6,7000,0,selesai
+2026-11-11,8,Bolu,1,45000,0,selesai
+2026-11-11,9,Roti Tawar,4,18000,0,selesai
+2026-11-11,9,Roti Cokelat,8,9000,0,selesai
+2026-11-11,9,Donat,5,7000,0,selesai
+2026-11-11,9,Bolu,2,45000,0,selesai
+2026-11-11,9,Kue Ulang Tahun,2,185000,0,selesai
+2026-11-11,10,Roti Tawar,2,18000,0,selesai
+2026-11-11,10,Roti Cokelat,3,9000,0,selesai
+2026-11-11,10,Donat,1,7000,0,selesai
+2026-11-11,11,Roti Cokelat,2,9000,0,selesai
+2026-11-11,11,Donat,1,7000,0,selesai
+2026-11-11,12,Roti Cokelat,4,9000,0,selesai
+2026-11-11,12,Donat,2,7000,0,selesai
+2026-11-11,13,Roti Cokelat,3,9000,0,selesai
+2026-11-11,13,Donat,4,7000,0,selesai
+2026-11-11,14,Roti Tawar,1,18000,0,selesai
+2026-11-11,14,Roti Cokelat,4,9000,0,selesai
+2026-11-11,14,Donat,4,7000,0,selesai
+2026-11-11,14,Bolu,1,45000,0,selesai
+2026-11-11,15,Roti Tawar,5,18000,0,selesai
+2026-11-11,15,Roti Cokelat,5,9000,0,selesai
+2026-11-11,15,Donat,4,7000,0,selesai
+2026-11-11,15,Bolu,2,45000,0,selesai
+2026-11-11,16,Roti Tawar,1,18000,0,selesai
+2026-11-11,16,Roti Cokelat,6,9000,0,selesai
+2026-11-11,16,Donat,2,7000,0,selesai
+2026-11-12,6,Roti Tawar,4,18000,0,selesai
+2026-11-12,6,Roti Cokelat,4,9000,0,selesai
+2026-11-12,6,Donat,2,7000,0,selesai
+2026-11-12,7,Roti Tawar,5,18000,0,selesai
+2026-11-12,7,Roti Cokelat,8,9000,0,selesai
+2026-11-12,7,Donat,8,7000,0,selesai
+2026-11-12,7,Bolu,1,45000,0,selesai
+2026-11-12,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-12,8,Roti Tawar,3,18000,0,selesai
+2026-11-12,8,Roti Cokelat,12,9000,0,selesai
+2026-11-12,8,Donat,4,7000,0,selesai
+2026-11-12,9,Roti Tawar,2,18000,0,selesai
+2026-11-12,9,Roti Cokelat,3,9000,0,selesai
+2026-11-12,9,Roti Cokelat,1,9000,0,batal
+2026-11-12,9,Donat,4,7000,0,selesai
+2026-11-12,10,Roti Tawar,1,18000,0,selesai
+2026-11-12,10,Roti Cokelat,3,9000,0,selesai
+2026-11-12,10,Donat,6,7000,0,selesai
+2026-11-12,10,Bolu,3,45000,0,selesai
+2026-11-12,11,Roti Tawar,2,18000,0,selesai
+2026-11-12,11,Roti Cokelat,1,9000,0,selesai
+2026-11-12,11,Donat,1,7000,0,selesai
+2026-11-12,12,Roti Tawar,1,18000,0,selesai
+2026-11-12,12,Roti Cokelat,3,9000,0,selesai
+2026-11-12,12,Donat,6,7000,0,selesai
+2026-11-12,12,Bolu,1,45000,0,selesai
+2026-11-12,13,Roti Tawar,1,18000,0,selesai
+2026-11-12,13,Roti Cokelat,5,9000,0,selesai
+2026-11-12,13,Donat,3,7000,0,selesai
+2026-11-12,14,Roti Tawar,1,18000,0,selesai
+2026-11-12,14,Roti Cokelat,6,9000,0,selesai
+2026-11-12,14,Donat,8,7000,0,selesai
+2026-11-12,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-12,15,Roti Tawar,2,18000,0,selesai
+2026-11-12,15,Roti Cokelat,6,9000,0,selesai
+2026-11-12,15,Donat,5,7000,0,selesai
+2026-11-12,15,Bolu,2,45000,0,selesai
+2026-11-12,16,Roti Cokelat,5,9000,0,selesai
+2026-11-12,16,Donat,3,7000,0,selesai
+2026-11-13,6,Roti Tawar,2,18000,0,selesai
+2026-11-13,6,Roti Cokelat,6,9000,0,selesai
+2026-11-13,6,Donat,3,7000,0,selesai
+2026-11-13,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-13,7,Roti Tawar,3,18000,0,selesai
+2026-11-13,7,Roti Cokelat,6,9000,0,selesai
+2026-11-13,7,Donat,7,7000,0,selesai
+2026-11-13,8,Roti Cokelat,4,9000,0,selesai
+2026-11-13,8,Donat,5,7000,0,selesai
+2026-11-13,8,Bolu,2,45000,0,selesai
+2026-11-13,9,Roti Tawar,2,18000,0,selesai
+2026-11-13,9,Roti Cokelat,1,9000,0,selesai
+2026-11-13,9,Donat,4,7000,0,selesai
+2026-11-13,9,Bolu,1,45000,0,selesai
+2026-11-13,10,Roti Tawar,2,18000,0,selesai
+2026-11-13,10,Roti Cokelat,4,9000,0,selesai
+2026-11-13,10,Donat,2,7000,0,selesai
+2026-11-13,11,Roti Tawar,2,18000,0,selesai
+2026-11-13,11,Roti Cokelat,8,9000,0,selesai
+2026-11-13,11,Donat,4,7000,0,selesai
+2026-11-13,11,Bolu,1,45000,0,selesai
+2026-11-13,12,Roti Tawar,3,18000,0,selesai
+2026-11-13,12,Roti Cokelat,2,9000,0,selesai
+2026-11-13,12,Donat,4,7000,0,selesai
+2026-11-13,13,Roti Cokelat,4,9000,0,selesai
+2026-11-13,13,Donat,2,7000,0,selesai
+2026-11-13,14,Roti Tawar,2,18000,0,selesai
+2026-11-13,14,Roti Cokelat,4,9000,0,selesai
+2026-11-13,14,Donat,4,7000,0,selesai
+2026-11-13,14,Bolu,1,45000,0,selesai
+2026-11-13,15,Roti Tawar,2,18000,0,selesai
+2026-11-13,15,Roti Cokelat,6,9000,0,selesai
+2026-11-13,15,Donat,4,7000,0,selesai
+2026-11-13,16,Roti Tawar,2,18000,0,selesai
+2026-11-13,16,Roti Cokelat,5,9000,0,selesai
+2026-11-13,16,Donat,6,7000,0,selesai
+2026-11-13,16,Bolu,1,45000,0,selesai
+2026-11-13,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-14,6,Roti Cokelat,11,9000,0,selesai
+2026-11-14,6,Donat,8,7000,0,selesai
+2026-11-14,6,Bolu,1,45000,0,selesai
+2026-11-14,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-14,7,Roti Tawar,6,18000,0,selesai
+2026-11-14,7,Roti Cokelat,14,9000,0,selesai
+2026-11-14,7,Donat,7,7000,0,selesai
+2026-11-14,7,Bolu,1,45000,0,selesai
+2026-11-14,8,Roti Tawar,6,18000,0,selesai
+2026-11-14,8,Roti Cokelat,11,9000,0,selesai
+2026-11-14,8,Donat,9,7000,0,selesai
+2026-11-14,8,Bolu,1,45000,0,selesai
+2026-11-14,9,Roti Tawar,3,18000,0,selesai
+2026-11-14,9,Roti Cokelat,6,9000,0,selesai
+2026-11-14,9,Donat,5,7000,0,selesai
+2026-11-14,10,Roti Tawar,2,18000,0,selesai
+2026-11-14,10,Roti Cokelat,6,9000,0,selesai
+2026-11-14,10,Donat,4,7000,0,selesai
+2026-11-14,10,Bolu,1,45000,0,selesai
+2026-11-14,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-14,11,Roti Tawar,4,18000,0,selesai
+2026-11-14,11,Roti Cokelat,4,9000,0,selesai
+2026-11-14,11,Donat,5,7000,0,selesai
+2026-11-14,12,Roti Tawar,1,18000,0,selesai
+2026-11-14,12,Roti Cokelat,4,9000,0,selesai
+2026-11-14,12,Donat,5,7000,0,selesai
+2026-11-14,12,Bolu,1,45000,0,selesai
+2026-11-14,13,Roti Tawar,2,18000,0,selesai
+2026-11-14,13,Roti Cokelat,2,9000,0,selesai
+2026-11-14,13,Donat,3,7000,0,selesai
+2026-11-14,13,Bolu,1,45000,0,selesai
+2026-11-14,14,Roti Tawar,2,18000,0,selesai
+2026-11-14,14,Roti Cokelat,6,9000,0,selesai
+2026-11-14,14,Donat,7,7000,0,selesai
+2026-11-14,15,Roti Tawar,2,18000,0,selesai
+2026-11-14,15,Roti Cokelat,6,9000,0,selesai
+2026-11-14,15,Donat,9,7000,0,selesai
+2026-11-14,15,Bolu,2,45000,0,selesai
+2026-11-14,16,Roti Tawar,2,18000,0,selesai
+2026-11-14,16,Roti Cokelat,8,9000,0,selesai
+2026-11-14,16,Donat,7,7000,0,selesai
+2026-11-14,16,Bolu,2,45000,0,selesai
+2026-11-15,6,Roti Tawar,2,18000,0,selesai
+2026-11-15,6,Roti Cokelat,12,9000,0,selesai
+2026-11-15,6,Donat,8,7000,0,selesai
+2026-11-15,6,Bolu,1,45000,0,selesai
+2026-11-15,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-15,7,Roti Tawar,3,18000,0,selesai
+2026-11-15,7,Roti Cokelat,5,9000,0,selesai
+2026-11-15,7,Donat,12,7000,0,selesai
+2026-11-15,7,Bolu,1,45000,0,selesai
+2026-11-15,8,Roti Tawar,3,18000,0,selesai
+2026-11-15,8,Roti Cokelat,4,9000,0,selesai
+2026-11-15,8,Donat,8,7000,0,selesai
+2026-11-15,9,Roti Tawar,1,18000,0,selesai
+2026-11-15,9,Roti Cokelat,7,9000,0,selesai
+2026-11-15,9,Donat,10,7000,0,selesai
+2026-11-15,9,Bolu,2,45000,0,selesai
+2026-11-15,10,Roti Tawar,2,18000,0,selesai
+2026-11-15,10,Roti Cokelat,4,9000,0,selesai
+2026-11-15,10,Donat,4,7000,0,selesai
+2026-11-15,10,Bolu,1,45000,0,selesai
+2026-11-15,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-15,11,Roti Tawar,1,18000,0,selesai
+2026-11-15,11,Roti Cokelat,10,9000,0,selesai
+2026-11-15,11,Donat,2,7000,0,selesai
+2026-11-15,11,Bolu,1,45000,0,selesai
+2026-11-15,12,Roti Tawar,3,18000,0,selesai
+2026-11-15,12,Roti Cokelat,4,9000,0,selesai
+2026-11-15,12,Donat,2,7000,0,selesai
+2026-11-15,13,Roti Tawar,1,18000,0,selesai
+2026-11-15,13,Roti Cokelat,3,9000,0,selesai
+2026-11-15,13,Donat,2,7000,0,selesai
+2026-11-15,13,Bolu,1,45000,0,selesai
+2026-11-15,14,Roti Tawar,5,18000,0,selesai
+2026-11-15,14,Roti Cokelat,6,9000,0,selesai
+2026-11-15,14,Donat,4,7000,0,selesai
+2026-11-15,14,Bolu,2,45000,0,selesai
+2026-11-15,15,Roti Tawar,6,18000,0,selesai
+2026-11-15,15,Roti Cokelat,10,9000,0,selesai
+2026-11-15,15,Donat,6,7000,0,selesai
+2026-11-15,16,Roti Tawar,1,18000,0,selesai
+2026-11-15,16,Roti Cokelat,7,9000,0,selesai
+2026-11-15,16,Donat,6,7000,0,selesai
+2026-11-16,6,Roti Tawar,4,18000,0,selesai
+2026-11-16,6,Roti Cokelat,8,9000,0,selesai
+2026-11-16,6,Donat,9,7000,0,selesai
+2026-11-16,6,Bolu,1,45000,0,selesai
+2026-11-16,7,Roti Tawar,2,18000,0,selesai
+2026-11-16,7,Roti Cokelat,9,9000,0,selesai
+2026-11-16,7,Donat,7,7000,0,selesai
+2026-11-16,7,Bolu,3,45000,0,selesai
+2026-11-16,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-16,8,Roti Tawar,4,18000,0,selesai
+2026-11-16,8,Roti Cokelat,6,9000,0,selesai
+2026-11-16,8,Donat,4,7000,0,selesai
+2026-11-16,9,Roti Tawar,2,18000,0,selesai
+2026-11-16,9,Roti Cokelat,1,9000,0,selesai
+2026-11-16,9,Donat,5,7000,0,selesai
+2026-11-16,9,Bolu,1,45000,0,selesai
+2026-11-16,10,Roti Tawar,2,18000,0,selesai
+2026-11-16,10,Roti Cokelat,6,9000,0,selesai
+2026-11-16,11,Roti Tawar,1,18000,0,selesai
+2026-11-16,11,Roti Cokelat,2,9000,0,selesai
+2026-11-16,11,Donat,3,7000,0,selesai
+2026-11-16,12,Roti Tawar,1,18000,0,selesai
+2026-11-16,12,Roti Cokelat,4,9000,0,selesai
+2026-11-16,12,Roti Cokelat,1,9000,0,batal
+2026-11-16,12,Donat,1,7000,0,selesai
+2026-11-16,13,Roti Tawar,1,18000,0,selesai
+2026-11-16,13,Roti Cokelat,2,9000,0,selesai
+2026-11-16,13,Donat,5,7000,0,selesai
+2026-11-16,13,Bolu,1,45000,0,selesai
+2026-11-16,14,Roti Tawar,2,18000,0,selesai
+2026-11-16,14,Roti Cokelat,4,9000,0,selesai
+2026-11-16,14,Donat,3,7000,0,selesai
+2026-11-16,15,Roti Tawar,1,18000,0,selesai
+2026-11-16,15,Roti Cokelat,7,9000,0,selesai
+2026-11-16,15,Donat,4,7000,0,selesai
+2026-11-16,16,Roti Cokelat,2,9000,0,selesai
+2026-11-16,16,Donat,4,7000,0,selesai
+2026-11-16,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-17,6,Roti Tawar,6,18000,0,selesai
+2026-11-17,6,Roti Cokelat,4,9000,0,selesai
+2026-11-17,6,Donat,7,7000,0,selesai
+2026-11-17,6,Bolu,1,45000,0,selesai
+2026-11-17,7,Roti Tawar,2,18000,0,selesai
+2026-11-17,7,Roti Cokelat,7,9000,0,selesai
+2026-11-17,7,Donat,12,7000,0,selesai
+2026-11-17,7,Bolu,1,45000,0,selesai
+2026-11-17,8,Roti Cokelat,7,9000,0,selesai
+2026-11-17,8,Donat,3,7000,0,selesai
+2026-11-17,8,Bolu,1,45000,0,selesai
+2026-11-17,9,Roti Tawar,3,18000,0,selesai
+2026-11-17,9,Roti Cokelat,5,9000,0,selesai
+2026-11-17,9,Donat,4,7000,0,selesai
+2026-11-17,10,Roti Tawar,1,18000,0,selesai
+2026-11-17,10,Roti Cokelat,6,9000,0,selesai
+2026-11-17,10,Donat,2,7000,0,selesai
+2026-11-17,10,Bolu,2,45000,0,selesai
+2026-11-17,11,Roti Cokelat,3,9000,0,selesai
+2026-11-17,11,Donat,1,7000,0,selesai
+2026-11-17,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-17,12,Roti Cokelat,1,9000,0,selesai
+2026-11-17,12,Donat,2,7000,0,selesai
+2026-11-17,13,Roti Tawar,2,18000,0,selesai
+2026-11-17,13,Roti Cokelat,4,9000,0,selesai
+2026-11-17,13,Donat,2,7000,0,selesai
+2026-11-17,14,Roti Tawar,4,18000,0,selesai
+2026-11-17,14,Roti Cokelat,8,9000,0,selesai
+2026-11-17,14,Donat,2,7000,0,selesai
+2026-11-17,15,Roti Tawar,1,18000,0,selesai
+2026-11-17,15,Roti Cokelat,4,9000,0,selesai
+2026-11-17,15,Donat,6,7000,0,selesai
+2026-11-17,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-17,16,Roti Tawar,1,18000,0,selesai
+2026-11-17,16,Roti Cokelat,3,9000,0,selesai
+2026-11-17,16,Donat,5,7000,0,selesai
+2026-11-17,16,Bolu,1,45000,0,selesai
+2026-11-18,6,Roti Tawar,2,18000,0,selesai
+2026-11-18,6,Roti Cokelat,8,9000,0,selesai
+2026-11-18,6,Donat,7,7000,0,selesai
+2026-11-18,6,Bolu,3,45000,0,selesai
+2026-11-18,7,Roti Tawar,1,18000,0,selesai
+2026-11-18,7,Roti Cokelat,12,9000,0,selesai
+2026-11-18,7,Donat,8,7000,0,selesai
+2026-11-18,8,Roti Tawar,4,18000,0,selesai
+2026-11-18,8,Roti Cokelat,12,9000,0,selesai
+2026-11-18,8,Donat,4,7000,0,selesai
+2026-11-18,8,Bolu,1,45000,0,selesai
+2026-11-18,9,Roti Tawar,1,18000,0,selesai
+2026-11-18,9,Roti Cokelat,4,9000,0,selesai
+2026-11-18,9,Donat,3,7000,0,selesai
+2026-11-18,9,Bolu,2,45000,0,selesai
+2026-11-18,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-18,10,Roti Tawar,2,18000,0,selesai
+2026-11-18,10,Roti Cokelat,2,9000,0,selesai
+2026-11-18,10,Donat,2,7000,0,selesai
+2026-11-18,11,Roti Tawar,3,18000,0,selesai
+2026-11-18,11,Roti Cokelat,1,9000,0,selesai
+2026-11-18,11,Donat,3,7000,0,selesai
+2026-11-18,11,Bolu,1,45000,0,selesai
+2026-11-18,12,Roti Tawar,2,18000,0,selesai
+2026-11-18,12,Roti Cokelat,2,9000,0,selesai
+2026-11-18,12,Donat,2,7000,0,selesai
+2026-11-18,13,Roti Tawar,1,18000,0,selesai
+2026-11-18,13,Roti Cokelat,2,9000,0,selesai
+2026-11-18,13,Donat,1,7000,0,selesai
+2026-11-18,14,Roti Tawar,3,18000,0,selesai
+2026-11-18,14,Roti Cokelat,4,9000,0,selesai
+2026-11-18,14,Donat,9,7000,0,selesai
+2026-11-18,15,Roti Tawar,1,18000,0,selesai
+2026-11-18,15,Roti Cokelat,6,9000,0,selesai
+2026-11-18,15,Donat,3,7000,0,selesai
+2026-11-18,16,Roti Tawar,1,18000,0,selesai
+2026-11-18,16,Roti Cokelat,2,9000,0,selesai
+2026-11-18,16,Donat,7,7000,0,selesai
+2026-11-18,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-19,6,Roti Tawar,2,18000,0,selesai
+2026-11-19,6,Roti Cokelat,4,9000,0,selesai
+2026-11-19,6,Donat,5,7000,0,selesai
+2026-11-19,6,Bolu,1,45000,0,selesai
+2026-11-19,7,Roti Tawar,8,18000,0,selesai
+2026-11-19,7,Roti Cokelat,4,9000,0,selesai
+2026-11-19,7,Donat,5,7000,0,selesai
+2026-11-19,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-19,8,Roti Tawar,1,18000,0,selesai
+2026-11-19,8,Roti Cokelat,3,9000,0,selesai
+2026-11-19,8,Donat,6,7000,0,selesai
+2026-11-19,8,Bolu,2,45000,0,selesai
+2026-11-19,9,Roti Cokelat,4,9000,0,selesai
+2026-11-19,9,Donat,3,7000,0,selesai
+2026-11-19,10,Roti Cokelat,6,9000,0,selesai
+2026-11-19,10,Donat,7,7000,0,selesai
+2026-11-19,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-19,11,Roti Cokelat,9,9000,0,selesai
+2026-11-19,11,Donat,3,7000,0,selesai
+2026-11-19,12,Roti Cokelat,3,9000,0,selesai
+2026-11-19,12,Donat,5,7000,0,selesai
+2026-11-19,13,Roti Tawar,2,18000,0,selesai
+2026-11-19,13,Roti Cokelat,3,9000,0,selesai
+2026-11-19,13,Donat,2,7000,0,selesai
+2026-11-19,13,Bolu,1,45000,0,selesai
+2026-11-19,14,Roti Tawar,1,18000,0,selesai
+2026-11-19,14,Roti Cokelat,3,9000,0,selesai
+2026-11-19,14,Donat,1,7000,0,selesai
+2026-11-19,15,Roti Tawar,2,18000,0,selesai
+2026-11-19,15,Roti Cokelat,7,9000,0,selesai
+2026-11-19,15,Donat,4,7000,0,selesai
+2026-11-19,16,Roti Tawar,3,18000,0,selesai
+2026-11-19,16,Roti Cokelat,4,9000,0,selesai
+2026-11-19,16,Donat,3,7000,0,selesai
+2026-11-19,16,Bolu,2,45000,0,selesai
+2026-11-20,6,Roti Tawar,1,18000,0,selesai
+2026-11-20,6,Roti Cokelat,9,9000,0,selesai
+2026-11-20,6,Donat,8,7000,0,selesai
+2026-11-20,7,Roti Tawar,4,18000,0,selesai
+2026-11-20,7,Roti Cokelat,9,9000,0,selesai
+2026-11-20,7,Donat,6,7000,0,selesai
+2026-11-20,7,Bolu,2,45000,0,selesai
+2026-11-20,8,Roti Tawar,2,18000,0,selesai
+2026-11-20,8,Roti Cokelat,3,9000,0,selesai
+2026-11-20,8,Donat,7,7000,0,selesai
+2026-11-20,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-20,9,Roti Tawar,2,18000,0,selesai
+2026-11-20,9,Roti Cokelat,3,9000,0,selesai
+2026-11-20,9,Donat,6,7000,0,selesai
+2026-11-20,9,Bolu,1,45000,0,selesai
+2026-11-20,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-20,10,Roti Tawar,3,18000,0,selesai
+2026-11-20,10,Roti Cokelat,2,9000,0,selesai
+2026-11-20,10,Donat,2,7000,0,selesai
+2026-11-20,11,Roti Tawar,1,18000,0,selesai
+2026-11-20,11,Roti Cokelat,3,9000,0,selesai
+2026-11-20,11,Donat,3,7000,0,selesai
+2026-11-20,12,Roti Cokelat,3,9000,0,selesai
+2026-11-20,12,Donat,1,7000,0,selesai
+2026-11-20,12,Bolu,1,45000,0,selesai
+2026-11-20,13,Roti Tawar,1,18000,0,selesai
+2026-11-20,13,Roti Cokelat,5,9000,0,selesai
+2026-11-20,13,Donat,2,7000,0,selesai
+2026-11-20,14,Roti Tawar,1,18000,0,selesai
+2026-11-20,14,Roti Cokelat,6,9000,0,selesai
+2026-11-20,14,Donat,6,7000,0,selesai
+2026-11-20,14,Bolu,2,45000,0,selesai
+2026-11-20,15,Roti Tawar,2,18000,0,selesai
+2026-11-20,15,Roti Cokelat,3,9000,0,selesai
+2026-11-20,15,Donat,1,7000,0,selesai
+2026-11-20,16,Roti Tawar,4,18000,0,selesai
+2026-11-20,16,Roti Cokelat,7,9000,0,selesai
+2026-11-20,16,Donat,5,7000,0,selesai
+2026-11-21,6,Roti Tawar,7,18000,0,selesai
+2026-11-21,6,Roti Cokelat,7,9000,0,selesai
+2026-11-21,6,Donat,8,7000,0,selesai
+2026-11-21,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-21,7,Roti Tawar,5,18000,0,selesai
+2026-11-21,7,Roti Cokelat,6,9000,0,selesai
+2026-11-21,7,Donat,16,7000,0,selesai
+2026-11-21,7,Bolu,3,45000,0,selesai
+2026-11-21,8,Roti Tawar,7,18000,0,selesai
+2026-11-21,8,Roti Cokelat,7,9000,0,selesai
+2026-11-21,8,Donat,8,7000,0,selesai
+2026-11-21,8,Bolu,1,45000,0,selesai
+2026-11-21,9,Roti Tawar,1,18000,0,selesai
+2026-11-21,9,Roti Cokelat,7,9000,0,selesai
+2026-11-21,9,Donat,4,7000,0,selesai
+2026-11-21,9,Bolu,2,45000,0,selesai
+2026-11-21,10,Roti Tawar,3,18000,0,selesai
+2026-11-21,10,Roti Cokelat,7,9000,0,selesai
+2026-11-21,10,Donat,7,7000,0,selesai
+2026-11-21,11,Roti Tawar,2,18000,0,selesai
+2026-11-21,11,Roti Cokelat,3,9000,0,selesai
+2026-11-21,11,Donat,2,7000,0,selesai
+2026-11-21,11,Bolu,1,45000,0,selesai
+2026-11-21,12,Roti Tawar,1,18000,0,selesai
+2026-11-21,12,Roti Cokelat,5,9000,0,selesai
+2026-11-21,12,Donat,3,7000,0,selesai
+2026-11-21,13,Roti Tawar,1,18000,0,selesai
+2026-11-21,13,Roti Cokelat,7,9000,0,selesai
+2026-11-21,13,Donat,5,7000,0,selesai
+2026-11-21,13,Bolu,1,45000,0,selesai
+2026-11-21,14,Roti Tawar,1,18000,0,selesai
+2026-11-21,14,Roti Cokelat,9,9000,0,selesai
+2026-11-21,14,Donat,9,7000,0,selesai
+2026-11-21,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-21,15,Roti Tawar,3,18000,0,selesai
+2026-11-21,15,Roti Cokelat,8,9000,0,selesai
+2026-11-21,15,Donat,9,7000,0,selesai
+2026-11-21,15,Bolu,1,45000,0,selesai
+2026-11-21,16,Roti Tawar,2,18000,0,selesai
+2026-11-21,16,Roti Cokelat,18,9000,0,selesai
+2026-11-21,16,Donat,4,7000,0,selesai
+2026-11-21,16,Bolu,1,45000,0,selesai
+2026-11-21,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-22,6,Roti Tawar,3,18000,0,selesai
+2026-11-22,6,Roti Cokelat,12,9000,0,selesai
+2026-11-22,6,Donat,9,7000,0,selesai
+2026-11-22,6,Bolu,1,45000,0,selesai
+2026-11-22,7,Roti Tawar,5,18000,0,selesai
+2026-11-22,7,Roti Cokelat,9,9000,0,selesai
+2026-11-22,7,Donat,14,7000,0,selesai
+2026-11-22,7,Bolu,2,45000,0,selesai
+2026-11-22,8,Roti Tawar,1,18000,0,selesai
+2026-11-22,8,Roti Cokelat,13,9000,0,selesai
+2026-11-22,8,Donat,7,7000,0,selesai
+2026-11-22,8,Bolu,1,45000,0,selesai
+2026-11-22,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-22,9,Roti Tawar,2,18000,0,selesai
+2026-11-22,9,Roti Cokelat,5,9000,0,selesai
+2026-11-22,9,Donat,8,7000,0,selesai
+2026-11-22,10,Roti Tawar,1,18000,0,selesai
+2026-11-22,10,Roti Cokelat,3,9000,0,selesai
+2026-11-22,10,Donat,5,7000,0,selesai
+2026-11-22,10,Bolu,1,45000,0,selesai
+2026-11-22,11,Roti Tawar,2,18000,0,selesai
+2026-11-22,11,Roti Cokelat,3,9000,0,selesai
+2026-11-22,11,Donat,1,7000,0,selesai
+2026-11-22,12,Roti Tawar,2,18000,0,selesai
+2026-11-22,12,Roti Cokelat,7,9000,0,selesai
+2026-11-22,12,Donat,4,7000,0,selesai
+2026-11-22,12,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-22,13,Roti Tawar,3,18000,0,selesai
+2026-11-22,13,Roti Cokelat,3,9000,0,selesai
+2026-11-22,13,Donat,4,7000,0,selesai
+2026-11-22,13,Bolu,2,45000,0,selesai
+2026-11-22,14,Roti Tawar,1,18000,0,selesai
+2026-11-22,14,Roti Cokelat,7,9000,0,selesai
+2026-11-22,14,Donat,8,7000,0,selesai
+2026-11-22,14,Bolu,1,45000,0,selesai
+2026-11-22,15,Roti Tawar,7,18000,0,selesai
+2026-11-22,15,Roti Cokelat,8,9000,0,selesai
+2026-11-22,15,Donat,7,7000,0,selesai
+2026-11-22,16,Roti Tawar,3,18000,0,selesai
+2026-11-22,16,Roti Cokelat,6,9000,0,selesai
+2026-11-22,16,Donat,1,7000,0,selesai
+2026-11-22,16,Bolu,1,45000,0,selesai
+2026-11-23,6,Roti Tawar,2,18000,0,selesai
+2026-11-23,6,Roti Cokelat,7,9000,0,selesai
+2026-11-23,6,Donat,11,7000,0,selesai
+2026-11-23,6,Bolu,1,45000,0,selesai
+2026-11-23,7,Roti Tawar,3,18000,0,selesai
+2026-11-23,7,Roti Cokelat,8,9000,0,selesai
+2026-11-23,7,Donat,6,7000,0,selesai
+2026-11-23,7,Bolu,1,45000,0,selesai
+2026-11-23,8,Roti Tawar,2,18000,0,selesai
+2026-11-23,8,Roti Cokelat,6,9000,0,selesai
+2026-11-23,8,Donat,7,7000,0,selesai
+2026-11-23,8,Bolu,2,45000,0,selesai
+2026-11-23,9,Roti Tawar,3,18000,0,selesai
+2026-11-23,9,Roti Cokelat,3,9000,0,selesai
+2026-11-23,9,Donat,1,7000,0,selesai
+2026-11-23,9,Bolu,1,45000,0,selesai
+2026-11-23,10,Roti Tawar,2,18000,0,selesai
+2026-11-23,10,Roti Cokelat,4,9000,0,selesai
+2026-11-23,10,Donat,4,7000,0,selesai
+2026-11-23,10,Bolu,1,45000,0,selesai
+2026-11-23,11,Roti Cokelat,4,9000,0,selesai
+2026-11-23,11,Donat,2,7000,0,selesai
+2026-11-23,12,Roti Tawar,1,18000,0,selesai
+2026-11-23,12,Roti Cokelat,3,9000,0,selesai
+2026-11-23,12,Donat,1,7000,0,selesai
+2026-11-23,13,Roti Tawar,1,18000,0,selesai
+2026-11-23,13,Roti Cokelat,3,9000,0,selesai
+2026-11-23,13,Donat,1,7000,0,selesai
+2026-11-23,14,Roti Tawar,2,18000,0,selesai
+2026-11-23,14,Roti Cokelat,3,9000,0,selesai
+2026-11-23,14,Donat,5,7000,0,selesai
+2026-11-23,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-23,15,Roti Tawar,1,18000,0,selesai
+2026-11-23,15,Roti Cokelat,5,9000,0,selesai
+2026-11-23,15,Donat,2,7000,0,selesai
+2026-11-23,16,Roti Tawar,2,18000,0,selesai
+2026-11-23,16,Roti Cokelat,4,9000,0,selesai
+2026-11-23,16,Donat,4,7000,0,selesai
+2026-11-24,6,Roti Tawar,4,18000,0,selesai
+2026-11-24,6,Roti Cokelat,7,9000,0,selesai
+2026-11-24,6,Donat,7,7000,0,selesai
+2026-11-24,7,Roti Tawar,3,18000,0,selesai
+2026-11-24,7,Roti Cokelat,11,9000,0,selesai
+2026-11-24,7,Donat,6,7000,0,selesai
+2026-11-24,8,Roti Tawar,4,18000,0,selesai
+2026-11-24,8,Roti Cokelat,8,9000,0,selesai
+2026-11-24,8,Donat,3,7000,0,selesai
+2026-11-24,8,Bolu,1,45000,0,selesai
+2026-11-24,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-24,9,Roti Tawar,1,18000,0,selesai
+2026-11-24,9,Roti Cokelat,4,9000,0,selesai
+2026-11-24,9,Donat,8,7000,0,selesai
+2026-11-24,9,Bolu,2,45000,0,selesai
+2026-11-24,10,Roti Cokelat,2,9000,0,selesai
+2026-11-24,10,Donat,3,7000,0,selesai
+2026-11-24,11,Roti Tawar,1,18000,0,selesai
+2026-11-24,11,Roti Cokelat,2,9000,0,selesai
+2026-11-24,11,Roti Cokelat,1,9000,0,batal
+2026-11-24,11,Donat,4,7000,0,selesai
+2026-11-24,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-24,12,Roti Tawar,2,18000,0,selesai
+2026-11-24,12,Roti Cokelat,2,9000,0,selesai
+2026-11-24,12,Donat,2,7000,0,selesai
+2026-11-24,12,Bolu,1,45000,0,selesai
+2026-11-24,13,Roti Tawar,2,18000,0,selesai
+2026-11-24,13,Roti Cokelat,5,9000,0,selesai
+2026-11-24,13,Donat,2,7000,0,selesai
+2026-11-24,13,Bolu,1,45000,0,selesai
+2026-11-24,14,Roti Tawar,4,18000,0,selesai
+2026-11-24,14,Roti Cokelat,5,9000,0,selesai
+2026-11-24,14,Donat,4,7000,0,selesai
+2026-11-24,14,Bolu,1,45000,0,selesai
+2026-11-24,15,Roti Tawar,1,18000,0,selesai
+2026-11-24,15,Roti Cokelat,7,9000,0,selesai
+2026-11-24,15,Donat,4,7000,0,selesai
+2026-11-24,15,Bolu,1,45000,0,selesai
+2026-11-24,16,Roti Tawar,1,18000,0,selesai
+2026-11-24,16,Roti Cokelat,5,9000,0,selesai
+2026-11-24,16,Donat,9,7000,0,selesai
+2026-11-25,6,Roti Tawar,4,18000,0,selesai
+2026-11-25,6,Roti Cokelat,5,9000,0,selesai
+2026-11-25,6,Donat,8,7000,0,selesai
+2026-11-25,7,Roti Tawar,4,18000,0,selesai
+2026-11-25,7,Roti Cokelat,9,9000,0,selesai
+2026-11-25,7,Donat,8,7000,0,selesai
+2026-11-25,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-25,8,Roti Tawar,3,18000,0,selesai
+2026-11-25,8,Roti Cokelat,3,9000,0,selesai
+2026-11-25,8,Donat,3,7000,0,selesai
+2026-11-25,8,Donat,1,7000,0,batal
+2026-11-25,9,Roti Cokelat,9,9000,0,selesai
+2026-11-25,9,Donat,4,7000,0,selesai
+2026-11-25,9,Bolu,3,45000,0,selesai
+2026-11-25,10,Roti Tawar,1,18000,0,selesai
+2026-11-25,10,Roti Cokelat,2,9000,0,selesai
+2026-11-25,10,Donat,7,7000,0,selesai
+2026-11-25,11,Roti Tawar,2,18000,0,selesai
+2026-11-25,11,Roti Cokelat,4,9000,0,selesai
+2026-11-25,11,Donat,2,7000,0,selesai
+2026-11-25,12,Roti Tawar,1,18000,0,selesai
+2026-11-25,12,Roti Cokelat,1,9000,0,selesai
+2026-11-25,12,Donat,1,7000,0,selesai
+2026-11-25,12,Bolu,1,45000,0,selesai
+2026-11-25,13,Roti Cokelat,4,9000,0,selesai
+2026-11-25,13,Donat,3,7000,0,selesai
+2026-11-25,14,Roti Tawar,1,18000,0,selesai
+2026-11-25,14,Roti Cokelat,7,9000,0,selesai
+2026-11-25,14,Donat,2,7000,0,selesai
+2026-11-25,14,Bolu,1,45000,0,selesai
+2026-11-25,15,Roti Tawar,2,18000,0,selesai
+2026-11-25,15,Roti Cokelat,4,9000,0,selesai
+2026-11-25,15,Donat,5,7000,0,selesai
+2026-11-25,15,Bolu,1,45000,0,selesai
+2026-11-25,16,Roti Tawar,2,18000,0,selesai
+2026-11-25,16,Roti Cokelat,4,9000,0,selesai
+2026-11-25,16,Donat,3,7000,0,selesai
+2026-11-25,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-25,16,Kue Ulang Tahun,1,185000,0,batal
+2026-11-26,6,Roti Tawar,2,18000,0,selesai
+2026-11-26,6,Roti Cokelat,2,9000,0,selesai
+2026-11-26,6,Roti Cokelat,1,9000,0,batal
+2026-11-26,6,Donat,5,7000,0,selesai
+2026-11-26,6,Bolu,2,45000,0,selesai
+2026-11-26,7,Roti Tawar,2,18000,0,selesai
+2026-11-26,7,Roti Cokelat,9,9000,0,selesai
+2026-11-26,7,Donat,10,7000,0,selesai
+2026-11-26,7,Bolu,1,45000,0,selesai
+2026-11-26,8,Roti Tawar,5,18000,0,selesai
+2026-11-26,8,Roti Cokelat,8,9000,0,selesai
+2026-11-26,8,Donat,5,7000,0,selesai
+2026-11-26,9,Roti Tawar,2,18000,0,selesai
+2026-11-26,9,Roti Cokelat,6,9000,0,selesai
+2026-11-26,9,Donat,7,7000,0,selesai
+2026-11-26,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-26,10,Roti Tawar,2,18000,0,selesai
+2026-11-26,10,Roti Cokelat,6,9000,0,selesai
+2026-11-26,10,Donat,5,7000,0,selesai
+2026-11-26,10,Bolu,2,45000,0,selesai
+2026-11-26,11,Roti Tawar,3,18000,0,selesai
+2026-11-26,11,Roti Cokelat,1,9000,0,selesai
+2026-11-26,11,Donat,3,7000,0,selesai
+2026-11-26,12,Roti Cokelat,2,9000,0,selesai
+2026-11-26,12,Donat,1,7000,0,selesai
+2026-11-26,13,Roti Tawar,3,18000,0,selesai
+2026-11-26,13,Roti Cokelat,1,9000,0,selesai
+2026-11-26,13,Donat,3,7000,0,selesai
+2026-11-26,13,Bolu,1,45000,0,selesai
+2026-11-26,14,Roti Cokelat,6,9000,0,selesai
+2026-11-26,14,Donat,3,7000,0,selesai
+2026-11-26,15,Roti Cokelat,6,9000,0,selesai
+2026-11-26,15,Donat,4,7000,0,selesai
+2026-11-26,15,Bolu,1,45000,0,selesai
+2026-11-26,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-26,16,Roti Tawar,2,18000,0,selesai
+2026-11-26,16,Roti Cokelat,8,9000,0,selesai
+2026-11-26,16,Donat,3,7000,0,selesai
+2026-11-27,6,Roti Tawar,3,18000,0,selesai
+2026-11-27,6,Roti Cokelat,9,9000,0,selesai
+2026-11-27,6,Donat,6,7000,0,selesai
+2026-11-27,7,Roti Tawar,2,18000,0,selesai
+2026-11-27,7,Roti Cokelat,8,9000,0,selesai
+2026-11-27,7,Donat,7,7000,0,selesai
+2026-11-27,7,Bolu,1,45000,0,selesai
+2026-11-27,8,Roti Tawar,2,18000,0,selesai
+2026-11-27,8,Roti Cokelat,5,9000,0,selesai
+2026-11-27,8,Donat,4,7000,0,selesai
+2026-11-27,8,Bolu,2,45000,0,selesai
+2026-11-27,9,Roti Tawar,4,18000,0,selesai
+2026-11-27,9,Roti Cokelat,4,9000,0,selesai
+2026-11-27,9,Donat,4,7000,0,selesai
+2026-11-27,9,Bolu,1,45000,0,selesai
+2026-11-27,10,Roti Cokelat,3,9000,0,selesai
+2026-11-27,10,Donat,5,7000,0,selesai
+2026-11-27,11,Roti Tawar,3,18000,0,selesai
+2026-11-27,11,Roti Cokelat,2,9000,0,selesai
+2026-11-27,11,Donat,1,7000,0,selesai
+2026-11-27,12,Roti Tawar,1,18000,0,selesai
+2026-11-27,12,Roti Cokelat,2,9000,0,selesai
+2026-11-27,12,Donat,3,7000,0,selesai
+2026-11-27,12,Bolu,1,45000,0,selesai
+2026-11-27,12,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-27,13,Roti Tawar,1,18000,0,selesai
+2026-11-27,13,Roti Cokelat,1,9000,0,selesai
+2026-11-27,13,Donat,3,7000,0,selesai
+2026-11-27,14,Roti Tawar,1,18000,0,selesai
+2026-11-27,14,Roti Cokelat,7,9000,0,selesai
+2026-11-27,14,Donat,4,7000,0,selesai
+2026-11-27,15,Roti Tawar,3,18000,0,selesai
+2026-11-27,15,Roti Cokelat,5,9000,0,selesai
+2026-11-27,15,Donat,4,7000,0,selesai
+2026-11-27,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-27,16,Roti Cokelat,5,9000,0,selesai
+2026-11-27,16,Donat,4,7000,0,selesai
+2026-11-27,16,Bolu,1,45000,0,selesai
+2026-11-28,6,Roti Tawar,5,18000,0,selesai
+2026-11-28,6,Roti Cokelat,8,9000,0,selesai
+2026-11-28,6,Donat,8,7000,0,selesai
+2026-11-28,6,Bolu,1,45000,0,selesai
+2026-11-28,7,Roti Tawar,5,18000,0,selesai
+2026-11-28,7,Roti Cokelat,10,9000,0,selesai
+2026-11-28,7,Donat,14,7000,0,selesai
+2026-11-28,7,Bolu,2,45000,0,selesai
+2026-11-28,8,Roti Tawar,2,18000,0,selesai
+2026-11-28,8,Roti Cokelat,12,9000,0,selesai
+2026-11-28,8,Donat,4,7000,0,selesai
+2026-11-28,8,Bolu,2,45000,0,selesai
+2026-11-28,9,Roti Tawar,2,18000,0,selesai
+2026-11-28,9,Roti Cokelat,11,9000,0,selesai
+2026-11-28,9,Donat,8,7000,0,selesai
+2026-11-28,10,Roti Tawar,5,18000,0,selesai
+2026-11-28,10,Roti Cokelat,7,9000,0,selesai
+2026-11-28,10,Donat,5,7000,0,selesai
+2026-11-28,10,Bolu,2,45000,0,selesai
+2026-11-28,11,Roti Tawar,1,18000,0,selesai
+2026-11-28,11,Roti Cokelat,5,9000,0,selesai
+2026-11-28,11,Donat,5,7000,0,selesai
+2026-11-28,11,Bolu,2,45000,0,selesai
+2026-11-28,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-28,12,Roti Cokelat,5,9000,0,selesai
+2026-11-28,12,Donat,2,7000,0,selesai
+2026-11-28,13,Roti Tawar,1,18000,0,selesai
+2026-11-28,13,Roti Cokelat,3,9000,0,selesai
+2026-11-28,13,Donat,3,7000,0,selesai
+2026-11-28,14,Roti Tawar,1,18000,0,selesai
+2026-11-28,14,Roti Cokelat,6,9000,0,selesai
+2026-11-28,14,Donat,5,7000,0,selesai
+2026-11-28,14,Bolu,1,45000,0,selesai
+2026-11-28,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-28,15,Roti Tawar,3,18000,0,selesai
+2026-11-28,15,Roti Cokelat,7,9000,0,selesai
+2026-11-28,15,Donat,8,7000,0,selesai
+2026-11-28,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-28,16,Roti Tawar,6,18000,0,selesai
+2026-11-28,16,Roti Cokelat,6,9000,0,selesai
+2026-11-28,16,Donat,9,7000,0,selesai
+2026-11-29,6,Roti Tawar,2,18000,0,selesai
+2026-11-29,6,Roti Cokelat,12,9000,0,selesai
+2026-11-29,6,Donat,6,7000,0,selesai
+2026-11-29,6,Bolu,1,45000,0,selesai
+2026-11-29,7,Roti Tawar,6,18000,0,selesai
+2026-11-29,7,Roti Cokelat,10,9000,0,selesai
+2026-11-29,7,Donat,6,7000,0,selesai
+2026-11-29,7,Bolu,2,45000,0,selesai
+2026-11-29,8,Roti Tawar,3,18000,0,selesai
+2026-11-29,8,Roti Cokelat,5,9000,0,selesai
+2026-11-29,8,Donat,10,7000,0,selesai
+2026-11-29,8,Bolu,1,45000,0,selesai
+2026-11-29,9,Roti Tawar,3,18000,0,selesai
+2026-11-29,9,Roti Cokelat,6,9000,0,selesai
+2026-11-29,9,Donat,7,7000,0,selesai
+2026-11-29,10,Roti Tawar,2,18000,0,selesai
+2026-11-29,10,Roti Cokelat,7,9000,0,selesai
+2026-11-29,10,Donat,5,7000,0,selesai
+2026-11-29,11,Roti Tawar,1,18000,0,selesai
+2026-11-29,11,Roti Cokelat,7,9000,0,selesai
+2026-11-29,11,Donat,7,7000,0,selesai
+2026-11-29,11,Bolu,1,45000,0,selesai
+2026-11-29,12,Roti Tawar,4,18000,0,selesai
+2026-11-29,12,Roti Cokelat,3,9000,0,selesai
+2026-11-29,12,Donat,2,7000,0,selesai
+2026-11-29,13,Roti Tawar,2,18000,0,selesai
+2026-11-29,13,Roti Cokelat,5,9000,0,selesai
+2026-11-29,13,Donat,4,7000,0,selesai
+2026-11-29,13,Bolu,2,45000,0,selesai
+2026-11-29,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-29,14,Roti Tawar,2,18000,0,selesai
+2026-11-29,14,Roti Cokelat,7,9000,0,selesai
+2026-11-29,14,Donat,3,7000,0,selesai
+2026-11-29,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-29,15,Roti Cokelat,5,9000,0,selesai
+2026-11-29,15,Donat,8,7000,0,selesai
+2026-11-29,15,Bolu,1,45000,0,selesai
+2026-11-29,16,Roti Tawar,3,18000,0,selesai
+2026-11-29,16,Roti Cokelat,6,9000,0,selesai
+2026-11-29,16,Donat,7,7000,0,selesai
+2026-11-29,16,Bolu,1,45000,0,selesai
+2026-11-30,6,Roti Tawar,2,18000,0,selesai
+2026-11-30,6,Roti Cokelat,10,9000,0,selesai
+2026-11-30,6,Donat,6,7000,0,selesai
+2026-11-30,6,Bolu,1,45000,0,selesai
+2026-11-30,7,Roti Tawar,1,18000,0,selesai
+2026-11-30,7,Roti Cokelat,7,9000,0,selesai
+2026-11-30,7,Donat,6,7000,0,selesai
+2026-11-30,7,Bolu,1,45000,0,selesai
+2026-11-30,8,Roti Tawar,2,18000,0,selesai
+2026-11-30,8,Roti Cokelat,6,9000,0,selesai
+2026-11-30,8,Donat,5,7000,0,selesai
+2026-11-30,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-30,9,Roti Tawar,3,18000,0,selesai
+2026-11-30,9,Roti Cokelat,2,9000,0,selesai
+2026-11-30,9,Donat,5,7000,0,selesai
+2026-11-30,10,Roti Tawar,1,18000,0,selesai
+2026-11-30,10,Roti Cokelat,2,9000,0,selesai
+2026-11-30,10,Donat,6,7000,0,selesai
+2026-11-30,11,Roti Tawar,2,18000,0,selesai
+2026-11-30,11,Roti Cokelat,4,9000,0,selesai
+2026-11-30,11,Donat,5,7000,0,selesai
+2026-11-30,12,Roti Tawar,3,18000,0,selesai
+2026-11-30,12,Roti Cokelat,5,9000,0,selesai
+2026-11-30,12,Donat,2,7000,0,selesai
+2026-11-30,13,Roti Tawar,1,18000,0,selesai
+2026-11-30,13,Roti Cokelat,4,9000,0,selesai
+2026-11-30,13,Donat,3,7000,0,selesai
+2026-11-30,13,Bolu,2,45000,0,selesai
+2026-11-30,14,Roti Tawar,2,18000,0,selesai
+2026-11-30,14,Roti Cokelat,4,9000,0,selesai
+2026-11-30,14,Donat,5,7000,0,selesai
+2026-11-30,14,Bolu,1,45000,0,selesai
+2026-11-30,15,Roti Tawar,2,18000,0,selesai
+2026-11-30,15,Roti Cokelat,5,9000,0,selesai
+2026-11-30,15,Donat,3,7000,0,selesai
+2026-11-30,15,Bolu,1,45000,0,selesai
+2026-11-30,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-11-30,16,Roti Tawar,2,18000,0,selesai
+2026-11-30,16,Roti Cokelat,5,9000,0,selesai
+2026-11-30,16,Roti Cokelat,1,9000,0,batal
+2026-11-30,16,Donat,2,7000,0,selesai
+2026-12-01,6,Roti Tawar,6,18000,0,selesai
+2026-12-01,6,Roti Cokelat,6,9000,0,selesai
+2026-12-01,6,Donat,4,7000,0,selesai
+2026-12-01,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-01,7,Roti Tawar,3,18000,0,selesai
+2026-12-01,7,Roti Cokelat,10,9000,0,selesai
+2026-12-01,7,Donat,10,7000,0,selesai
+2026-12-01,7,Bolu,3,45000,0,selesai
+2026-12-01,8,Roti Tawar,2,18000,0,selesai
+2026-12-01,8,Roti Cokelat,10,9000,0,selesai
+2026-12-01,8,Donat,6,7000,0,selesai
+2026-12-01,8,Bolu,1,45000,0,selesai
+2026-12-01,9,Roti Tawar,2,18000,0,selesai
+2026-12-01,9,Roti Cokelat,4,9000,0,selesai
+2026-12-01,9,Donat,1,7000,0,selesai
+2026-12-01,10,Roti Tawar,2,18000,0,selesai
+2026-12-01,10,Roti Cokelat,5,9000,0,selesai
+2026-12-01,10,Donat,6,7000,0,selesai
+2026-12-01,11,Roti Tawar,1,18000,0,selesai
+2026-12-01,11,Roti Cokelat,3,9000,0,selesai
+2026-12-01,11,Donat,2,7000,0,selesai
+2026-12-01,11,Bolu,1,45000,0,selesai
+2026-12-01,12,Roti Cokelat,2,9000,0,selesai
+2026-12-01,12,Donat,5,7000,0,selesai
+2026-12-01,12,Bolu,1,45000,0,selesai
+2026-12-01,12,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-01,13,Roti Tawar,2,18000,0,selesai
+2026-12-01,13,Roti Cokelat,1,9000,0,selesai
+2026-12-01,13,Donat,2,7000,0,selesai
+2026-12-01,13,Bolu,1,45000,0,selesai
+2026-12-01,14,Roti Tawar,1,18000,0,selesai
+2026-12-01,14,Roti Cokelat,6,9000,0,selesai
+2026-12-01,14,Donat,7,7000,0,selesai
+2026-12-01,15,Roti Tawar,2,18000,0,selesai
+2026-12-01,15,Roti Cokelat,5,9000,0,selesai
+2026-12-01,15,Donat,2,7000,0,selesai
+2026-12-01,16,Roti Tawar,1,18000,0,selesai
+2026-12-01,16,Roti Cokelat,5,9000,0,selesai
+2026-12-01,16,Donat,6,7000,0,selesai
+2026-12-02,6,Roti Cokelat,7,9000,0,selesai
+2026-12-02,6,Donat,1,7000,0,selesai
+2026-12-02,7,Roti Tawar,6,18000,0,selesai
+2026-12-02,7,Roti Cokelat,12,9000,0,selesai
+2026-12-02,7,Donat,6,7000,0,selesai
+2026-12-02,7,Bolu,1,45000,0,selesai
+2026-12-02,8,Roti Tawar,2,18000,0,selesai
+2026-12-02,8,Roti Cokelat,11,9000,0,selesai
+2026-12-02,8,Donat,4,7000,0,selesai
+2026-12-02,9,Roti Cokelat,1,9000,0,selesai
+2026-12-02,9,Donat,3,7000,0,selesai
+2026-12-02,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-02,10,Roti Tawar,2,18000,0,selesai
+2026-12-02,10,Roti Cokelat,3,9000,0,selesai
+2026-12-02,10,Donat,4,7000,0,selesai
+2026-12-02,10,Bolu,2,45000,0,selesai
+2026-12-02,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-02,11,Roti Cokelat,1,9000,0,selesai
+2026-12-02,11,Donat,1,7000,0,selesai
+2026-12-02,12,Roti Tawar,1,18000,0,selesai
+2026-12-02,12,Roti Cokelat,4,9000,0,selesai
+2026-12-02,12,Donat,3,7000,0,selesai
+2026-12-02,13,Roti Cokelat,3,9000,0,selesai
+2026-12-02,13,Donat,4,7000,0,selesai
+2026-12-02,13,Bolu,1,45000,0,selesai
+2026-12-02,14,Roti Tawar,4,18000,0,selesai
+2026-12-02,14,Roti Cokelat,1,9000,0,selesai
+2026-12-02,14,Donat,10,7000,0,selesai
+2026-12-02,15,Roti Tawar,4,18000,0,selesai
+2026-12-02,15,Roti Cokelat,4,9000,0,selesai
+2026-12-02,15,Donat,8,7000,0,selesai
+2026-12-02,15,Bolu,1,45000,0,selesai
+2026-12-02,16,Roti Tawar,1,18000,0,selesai
+2026-12-02,16,Roti Cokelat,5,9000,0,selesai
+2026-12-02,16,Donat,2,7000,0,selesai
+2026-12-02,16,Bolu,1,45000,0,selesai
+2026-12-03,6,Roti Tawar,1,18000,0,selesai
+2026-12-03,6,Roti Cokelat,8,9000,0,selesai
+2026-12-03,6,Donat,9,7000,0,selesai
+2026-12-03,7,Roti Tawar,5,18000,0,selesai
+2026-12-03,7,Roti Cokelat,7,9000,0,selesai
+2026-12-03,7,Donat,5,7000,0,selesai
+2026-12-03,7,Bolu,1,45000,0,selesai
+2026-12-03,8,Roti Tawar,2,18000,0,selesai
+2026-12-03,8,Roti Cokelat,3,9000,0,selesai
+2026-12-03,8,Donat,5,7000,0,selesai
+2026-12-03,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-03,9,Roti Tawar,2,18000,0,selesai
+2026-12-03,9,Roti Cokelat,2,9000,0,selesai
+2026-12-03,9,Donat,5,7000,0,selesai
+2026-12-03,10,Roti Tawar,1,18000,0,selesai
+2026-12-03,10,Roti Cokelat,7,9000,0,selesai
+2026-12-03,10,Donat,3,7000,0,selesai
+2026-12-03,10,Bolu,1,45000,0,selesai
+2026-12-03,11,Roti Cokelat,3,9000,0,selesai
+2026-12-03,11,Donat,4,7000,0,selesai
+2026-12-03,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-03,12,Roti Cokelat,6,9000,0,selesai
+2026-12-03,12,Bolu,1,45000,0,selesai
+2026-12-03,13,Roti Cokelat,3,9000,0,selesai
+2026-12-03,13,Donat,4,7000,0,selesai
+2026-12-03,14,Roti Tawar,3,18000,0,selesai
+2026-12-03,14,Roti Cokelat,5,9000,0,selesai
+2026-12-03,14,Donat,2,7000,0,selesai
+2026-12-03,14,Bolu,1,45000,0,selesai
+2026-12-03,15,Roti Tawar,3,18000,0,selesai
+2026-12-03,15,Roti Cokelat,8,9000,0,selesai
+2026-12-03,15,Donat,7,7000,0,selesai
+2026-12-03,15,Bolu,2,45000,0,selesai
+2026-12-03,16,Roti Tawar,4,18000,0,selesai
+2026-12-03,16,Roti Cokelat,3,9000,0,selesai
+2026-12-03,16,Donat,5,7000,0,selesai
+2026-12-03,16,Bolu,1,45000,0,selesai
+2026-12-04,6,Roti Tawar,1,18000,0,selesai
+2026-12-04,6,Roti Cokelat,1,9000,0,selesai
+2026-12-04,6,Donat,9,7000,0,selesai
+2026-12-04,6,Bolu,1,45000,0,selesai
+2026-12-04,7,Roti Tawar,2,18000,0,selesai
+2026-12-04,7,Roti Cokelat,8,9000,0,selesai
+2026-12-04,7,Donat,9,7000,0,selesai
+2026-12-04,8,Roti Tawar,3,18000,0,selesai
+2026-12-04,8,Roti Cokelat,3,9000,0,selesai
+2026-12-04,8,Donat,7,7000,0,selesai
+2026-12-04,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-04,9,Roti Tawar,2,18000,0,selesai
+2026-12-04,9,Roti Cokelat,7,9000,0,selesai
+2026-12-04,9,Donat,5,7000,0,selesai
+2026-12-04,9,Bolu,1,45000,0,selesai
+2026-12-04,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-04,10,Roti Tawar,2,18000,0,selesai
+2026-12-04,10,Roti Cokelat,3,9000,0,selesai
+2026-12-04,10,Donat,2,7000,0,selesai
+2026-12-04,11,Roti Tawar,1,18000,0,selesai
+2026-12-04,11,Roti Cokelat,3,9000,0,selesai
+2026-12-04,11,Donat,5,7000,0,selesai
+2026-12-04,11,Bolu,1,45000,0,selesai
+2026-12-04,12,Roti Tawar,1,18000,0,selesai
+2026-12-04,12,Roti Cokelat,5,9000,0,selesai
+2026-12-04,12,Donat,3,7000,0,selesai
+2026-12-04,12,Bolu,2,45000,0,selesai
+2026-12-04,13,Roti Tawar,2,18000,0,selesai
+2026-12-04,13,Roti Cokelat,5,9000,0,selesai
+2026-12-04,13,Donat,2,7000,0,selesai
+2026-12-04,14,Roti Tawar,2,18000,0,selesai
+2026-12-04,14,Roti Cokelat,7,9000,0,selesai
+2026-12-04,14,Donat,3,7000,0,selesai
+2026-12-04,14,Bolu,1,45000,0,selesai
+2026-12-04,15,Roti Tawar,2,18000,0,selesai
+2026-12-04,15,Roti Cokelat,5,9000,0,selesai
+2026-12-04,15,Roti Cokelat,1,9000,0,batal
+2026-12-04,15,Donat,3,7000,0,selesai
+2026-12-04,16,Roti Tawar,3,18000,0,selesai
+2026-12-04,16,Roti Cokelat,8,9000,0,selesai
+2026-12-04,16,Donat,1,7000,0,selesai
+2026-12-04,16,Bolu,1,45000,0,selesai
+2026-12-05,6,Roti Tawar,3,18000,0,selesai
+2026-12-05,6,Roti Cokelat,7,9000,0,selesai
+2026-12-05,6,Donat,7,7000,0,selesai
+2026-12-05,6,Bolu,1,45000,0,selesai
+2026-12-05,7,Roti Tawar,4,18000,0,selesai
+2026-12-05,7,Roti Cokelat,10,9000,0,selesai
+2026-12-05,7,Donat,9,7000,0,selesai
+2026-12-05,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-05,8,Roti Tawar,4,18000,0,selesai
+2026-12-05,8,Roti Cokelat,13,9000,0,selesai
+2026-12-05,8,Donat,4,7000,0,selesai
+2026-12-05,8,Bolu,3,45000,0,selesai
+2026-12-05,9,Roti Tawar,2,18000,0,selesai
+2026-12-05,9,Roti Tawar,1,18000,0,batal
+2026-12-05,9,Roti Cokelat,5,9000,0,selesai
+2026-12-05,9,Donat,5,7000,0,selesai
+2026-12-05,9,Bolu,1,45000,0,selesai
+2026-12-05,10,Roti Tawar,1,18000,0,selesai
+2026-12-05,10,Roti Cokelat,3,9000,0,selesai
+2026-12-05,10,Donat,6,7000,0,selesai
+2026-12-05,11,Roti Tawar,2,18000,0,selesai
+2026-12-05,11,Roti Cokelat,7,9000,0,selesai
+2026-12-05,11,Donat,6,7000,0,selesai
+2026-12-05,11,Bolu,1,45000,0,selesai
+2026-12-05,12,Roti Tawar,3,18000,0,selesai
+2026-12-05,12,Roti Cokelat,4,9000,0,selesai
+2026-12-05,12,Donat,4,7000,0,selesai
+2026-12-05,13,Roti Tawar,1,18000,0,selesai
+2026-12-05,13,Roti Cokelat,6,9000,0,selesai
+2026-12-05,13,Donat,5,7000,0,selesai
+2026-12-05,13,Bolu,1,45000,0,selesai
+2026-12-05,14,Roti Tawar,1,18000,0,selesai
+2026-12-05,14,Roti Cokelat,5,9000,0,selesai
+2026-12-05,14,Roti Cokelat,1,9000,0,batal
+2026-12-05,14,Donat,6,7000,0,selesai
+2026-12-05,14,Bolu,2,45000,0,selesai
+2026-12-05,15,Roti Tawar,4,18000,0,selesai
+2026-12-05,15,Roti Cokelat,6,9000,0,selesai
+2026-12-05,15,Donat,6,7000,0,selesai
+2026-12-05,16,Roti Tawar,4,18000,0,selesai
+2026-12-05,16,Roti Cokelat,8,9000,0,selesai
+2026-12-05,16,Donat,8,7000,0,selesai
+2026-12-05,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-06,6,Roti Tawar,3,18000,0,selesai
+2026-12-06,6,Roti Cokelat,5,9000,0,selesai
+2026-12-06,6,Donat,10,7000,0,selesai
+2026-12-06,6,Bolu,2,45000,0,selesai
+2026-12-06,7,Roti Tawar,3,18000,0,selesai
+2026-12-06,7,Roti Cokelat,13,9000,0,selesai
+2026-12-06,7,Donat,6,7000,0,selesai
+2026-12-06,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-06,8,Roti Tawar,3,18000,0,selesai
+2026-12-06,8,Roti Cokelat,7,9000,0,selesai
+2026-12-06,8,Donat,10,7000,0,selesai
+2026-12-06,8,Donat,1,7000,0,batal
+2026-12-06,8,Bolu,1,45000,0,selesai
+2026-12-06,9,Roti Tawar,3,18000,0,selesai
+2026-12-06,9,Roti Cokelat,10,9000,0,selesai
+2026-12-06,9,Donat,7,7000,0,selesai
+2026-12-06,10,Roti Tawar,1,18000,0,selesai
+2026-12-06,10,Roti Cokelat,2,9000,0,selesai
+2026-12-06,10,Donat,1,7000,0,selesai
+2026-12-06,11,Roti Tawar,4,18000,0,selesai
+2026-12-06,11,Roti Cokelat,10,9000,0,selesai
+2026-12-06,11,Donat,4,7000,0,selesai
+2026-12-06,12,Roti Tawar,2,18000,0,selesai
+2026-12-06,12,Roti Cokelat,1,9000,0,selesai
+2026-12-06,12,Donat,2,7000,0,selesai
+2026-12-06,12,Bolu,1,45000,0,selesai
+2026-12-06,13,Roti Tawar,2,18000,0,selesai
+2026-12-06,13,Roti Cokelat,5,9000,0,selesai
+2026-12-06,13,Donat,2,7000,0,selesai
+2026-12-06,13,Bolu,1,45000,0,selesai
+2026-12-06,14,Roti Tawar,6,18000,0,selesai
+2026-12-06,14,Roti Cokelat,8,9000,0,selesai
+2026-12-06,14,Donat,12,7000,0,selesai
+2026-12-06,14,Bolu,1,45000,0,selesai
+2026-12-06,15,Roti Tawar,2,18000,0,selesai
+2026-12-06,15,Roti Cokelat,7,9000,0,selesai
+2026-12-06,15,Donat,8,7000,0,selesai
+2026-12-06,16,Roti Cokelat,6,9000,0,selesai
+2026-12-06,16,Donat,4,7000,0,selesai
+2026-12-06,16,Bolu,3,45000,0,selesai
+2026-12-06,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-07,6,Roti Tawar,4,18000,0,selesai
+2026-12-07,6,Roti Cokelat,7,9000,0,selesai
+2026-12-07,6,Donat,3,7000,0,selesai
+2026-12-07,6,Bolu,1,45000,0,selesai
+2026-12-07,7,Roti Tawar,3,18000,0,selesai
+2026-12-07,7,Roti Cokelat,3,9000,0,selesai
+2026-12-07,7,Donat,8,7000,0,selesai
+2026-12-07,7,Bolu,1,45000,0,selesai
+2026-12-07,8,Roti Tawar,6,18000,0,selesai
+2026-12-07,8,Roti Cokelat,8,9000,0,selesai
+2026-12-07,8,Donat,5,7000,0,selesai
+2026-12-07,9,Roti Cokelat,3,9000,0,selesai
+2026-12-07,9,Donat,7,7000,0,selesai
+2026-12-07,9,Bolu,1,45000,0,selesai
+2026-12-07,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-07,10,Roti Tawar,3,18000,0,selesai
+2026-12-07,10,Roti Cokelat,3,9000,0,selesai
+2026-12-07,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-07,11,Roti Tawar,1,18000,0,selesai
+2026-12-07,11,Roti Cokelat,1,9000,0,selesai
+2026-12-07,11,Donat,3,7000,0,selesai
+2026-12-07,12,Roti Cokelat,2,9000,0,selesai
+2026-12-07,12,Donat,3,7000,0,selesai
+2026-12-07,13,Roti Tawar,1,18000,0,selesai
+2026-12-07,13,Roti Cokelat,4,9000,0,selesai
+2026-12-07,13,Donat,3,7000,0,selesai
+2026-12-07,14,Roti Cokelat,4,9000,0,selesai
+2026-12-07,14,Donat,3,7000,0,selesai
+2026-12-07,15,Roti Cokelat,10,9000,0,selesai
+2026-12-07,15,Donat,8,7000,0,selesai
+2026-12-07,15,Bolu,1,45000,0,selesai
+2026-12-07,16,Roti Tawar,1,18000,0,selesai
+2026-12-07,16,Roti Cokelat,5,9000,0,selesai
+2026-12-07,16,Donat,1,7000,0,selesai
+2026-12-07,16,Bolu,2,45000,0,selesai
+2026-12-08,6,Roti Tawar,2,18000,0,selesai
+2026-12-08,6,Roti Cokelat,6,9000,0,selesai
+2026-12-08,6,Roti Cokelat,1,9000,0,batal
+2026-12-08,6,Donat,3,7000,0,selesai
+2026-12-08,6,Bolu,1,45000,0,selesai
+2026-12-08,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-08,7,Roti Tawar,3,18000,0,selesai
+2026-12-08,7,Roti Cokelat,6,9000,0,selesai
+2026-12-08,7,Donat,11,7000,0,selesai
+2026-12-08,7,Bolu,2,45000,0,selesai
+2026-12-08,8,Roti Tawar,5,18000,0,selesai
+2026-12-08,8,Roti Cokelat,5,9000,0,selesai
+2026-12-08,8,Donat,6,7000,0,selesai
+2026-12-08,9,Roti Tawar,3,18000,0,selesai
+2026-12-08,9,Roti Cokelat,7,9000,0,selesai
+2026-12-08,9,Donat,6,7000,0,selesai
+2026-12-08,10,Roti Tawar,1,18000,0,selesai
+2026-12-08,10,Roti Cokelat,3,9000,0,selesai
+2026-12-08,11,Roti Cokelat,3,9000,0,selesai
+2026-12-08,11,Donat,5,7000,0,selesai
+2026-12-08,12,Roti Cokelat,2,9000,0,selesai
+2026-12-08,12,Donat,1,7000,0,selesai
+2026-12-08,13,Roti Tawar,2,18000,0,selesai
+2026-12-08,13,Roti Cokelat,5,9000,0,selesai
+2026-12-08,13,Donat,4,7000,0,selesai
+2026-12-08,14,Roti Tawar,2,18000,0,selesai
+2026-12-08,14,Roti Cokelat,2,9000,0,selesai
+2026-12-08,14,Donat,3,7000,0,selesai
+2026-12-08,14,Bolu,1,45000,0,selesai
+2026-12-08,15,Roti Tawar,1,18000,0,selesai
+2026-12-08,15,Roti Cokelat,6,9000,0,selesai
+2026-12-08,15,Donat,3,7000,0,selesai
+2026-12-08,15,Bolu,2,45000,0,selesai
+2026-12-08,16,Roti Cokelat,4,9000,0,selesai
+2026-12-08,16,Donat,2,7000,0,selesai
+2026-12-09,6,Roti Tawar,2,18000,0,selesai
+2026-12-09,6,Roti Cokelat,6,9000,0,selesai
+2026-12-09,6,Donat,6,7000,0,selesai
+2026-12-09,6,Bolu,1,45000,0,selesai
+2026-12-09,7,Roti Tawar,5,18000,0,selesai
+2026-12-09,7,Roti Cokelat,5,9000,0,selesai
+2026-12-09,7,Donat,11,7000,0,selesai
+2026-12-09,8,Roti Cokelat,4,9000,0,selesai
+2026-12-09,8,Donat,5,7000,0,selesai
+2026-12-09,8,Bolu,1,45000,0,selesai
+2026-12-09,9,Roti Tawar,3,18000,0,selesai
+2026-12-09,9,Roti Cokelat,8,9000,0,selesai
+2026-12-09,9,Donat,5,7000,0,selesai
+2026-12-09,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-09,10,Roti Cokelat,5,9000,0,selesai
+2026-12-09,10,Donat,1,7000,0,selesai
+2026-12-09,11,Roti Tawar,2,18000,0,selesai
+2026-12-09,11,Roti Cokelat,4,9000,0,selesai
+2026-12-09,11,Donat,4,7000,0,selesai
+2026-12-09,11,Bolu,1,45000,0,selesai
+2026-12-09,12,Roti Cokelat,3,9000,0,selesai
+2026-12-09,13,Roti Cokelat,2,9000,0,selesai
+2026-12-09,13,Donat,4,7000,0,selesai
+2026-12-09,13,Bolu,1,45000,0,selesai
+2026-12-09,14,Roti Tawar,4,18000,0,selesai
+2026-12-09,14,Roti Cokelat,5,9000,0,selesai
+2026-12-09,14,Donat,4,7000,0,selesai
+2026-12-09,15,Roti Tawar,4,18000,0,selesai
+2026-12-09,15,Roti Cokelat,6,9000,0,selesai
+2026-12-09,15,Donat,2,7000,0,selesai
+2026-12-09,15,Bolu,1,45000,0,selesai
+2026-12-09,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-09,16,Roti Tawar,1,18000,0,selesai
+2026-12-09,16,Roti Cokelat,5,9000,0,selesai
+2026-12-09,16,Donat,5,7000,0,selesai
+2026-12-09,16,Bolu,1,45000,0,selesai
+2026-12-10,6,Roti Tawar,8,18000,0,selesai
+2026-12-10,6,Roti Cokelat,6,9000,0,selesai
+2026-12-10,6,Donat,6,7000,0,selesai
+2026-12-10,6,Bolu,3,45000,0,selesai
+2026-12-10,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-10,7,Roti Cokelat,9,9000,0,selesai
+2026-12-10,7,Donat,5,7000,0,selesai
+2026-12-10,8,Roti Tawar,3,18000,0,selesai
+2026-12-10,8,Roti Cokelat,7,9000,0,selesai
+2026-12-10,8,Donat,8,7000,0,selesai
+2026-12-10,9,Roti Tawar,1,18000,0,selesai
+2026-12-10,9,Roti Cokelat,3,9000,0,selesai
+2026-12-10,10,Roti Tawar,2,18000,0,selesai
+2026-12-10,10,Roti Cokelat,3,9000,0,selesai
+2026-12-10,10,Donat,3,7000,0,selesai
+2026-12-10,11,Roti Cokelat,3,9000,0,selesai
+2026-12-10,11,Donat,4,7000,0,selesai
+2026-12-10,11,Bolu,1,45000,0,selesai
+2026-12-10,12,Roti Cokelat,2,9000,0,selesai
+2026-12-10,12,Donat,5,7000,0,selesai
+2026-12-10,13,Roti Tawar,1,18000,0,selesai
+2026-12-10,13,Roti Cokelat,4,9000,0,selesai
+2026-12-10,13,Donat,5,7000,0,selesai
+2026-12-10,14,Roti Tawar,1,18000,0,selesai
+2026-12-10,14,Roti Cokelat,7,9000,0,selesai
+2026-12-10,14,Donat,2,7000,0,selesai
+2026-12-10,14,Bolu,1,45000,0,selesai
+2026-12-10,15,Roti Tawar,2,18000,0,selesai
+2026-12-10,15,Roti Cokelat,4,9000,0,selesai
+2026-12-10,15,Donat,3,7000,0,selesai
+2026-12-10,15,Bolu,1,45000,0,selesai
+2026-12-10,16,Roti Tawar,2,18000,0,selesai
+2026-12-10,16,Roti Cokelat,3,9000,0,selesai
+2026-12-10,16,Donat,4,7000,0,selesai
+2026-12-10,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-11,6,Roti Tawar,2,18000,0,selesai
+2026-12-11,6,Roti Cokelat,7,9000,0,selesai
+2026-12-11,6,Donat,4,7000,0,selesai
+2026-12-11,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-11,7,Roti Tawar,4,18000,0,selesai
+2026-12-11,7,Roti Cokelat,6,9000,0,selesai
+2026-12-11,7,Donat,7,7000,0,selesai
+2026-12-11,7,Bolu,3,45000,0,selesai
+2026-12-11,8,Roti Tawar,4,18000,0,selesai
+2026-12-11,8,Roti Cokelat,10,9000,0,selesai
+2026-12-11,8,Donat,8,7000,0,selesai
+2026-12-11,8,Bolu,1,45000,0,selesai
+2026-12-11,9,Roti Tawar,1,18000,0,selesai
+2026-12-11,9,Roti Cokelat,9,9000,0,selesai
+2026-12-11,9,Donat,6,7000,0,selesai
+2026-12-11,9,Bolu,2,45000,0,selesai
+2026-12-11,9,Bolu,1,45000,0,batal
+2026-12-11,10,Roti Tawar,2,18000,0,selesai
+2026-12-11,10,Roti Cokelat,4,9000,0,selesai
+2026-12-11,10,Donat,5,7000,0,selesai
+2026-12-11,11,Roti Tawar,4,18000,0,selesai
+2026-12-11,11,Roti Cokelat,2,9000,0,selesai
+2026-12-11,11,Donat,1,7000,0,selesai
+2026-12-11,11,Bolu,1,45000,0,selesai
+2026-12-11,12,Roti Cokelat,1,9000,0,selesai
+2026-12-11,12,Donat,4,7000,0,selesai
+2026-12-11,13,Roti Tawar,1,18000,0,selesai
+2026-12-11,13,Roti Cokelat,3,9000,0,selesai
+2026-12-11,13,Donat,1,7000,0,selesai
+2026-12-11,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-11,14,Roti Tawar,1,18000,0,selesai
+2026-12-11,14,Roti Cokelat,3,9000,0,selesai
+2026-12-11,14,Donat,3,7000,0,selesai
+2026-12-11,15,Roti Tawar,2,18000,0,selesai
+2026-12-11,15,Roti Cokelat,2,9000,0,selesai
+2026-12-11,15,Donat,5,7000,0,selesai
+2026-12-11,16,Roti Cokelat,7,9000,0,selesai
+2026-12-11,16,Donat,4,7000,0,selesai
+2026-12-12,6,Roti Tawar,1,18000,0,selesai
+2026-12-12,6,Roti Cokelat,7,9000,0,selesai
+2026-12-12,6,Donat,8,7000,0,selesai
+2026-12-12,6,Bolu,1,45000,0,selesai
+2026-12-12,7,Roti Tawar,4,18000,0,selesai
+2026-12-12,7,Roti Cokelat,12,9000,0,selesai
+2026-12-12,7,Donat,10,7000,0,selesai
+2026-12-12,7,Bolu,1,45000,0,selesai
+2026-12-12,8,Roti Tawar,7,18000,0,selesai
+2026-12-12,8,Roti Cokelat,5,9000,0,selesai
+2026-12-12,8,Donat,7,7000,0,selesai
+2026-12-12,8,Bolu,3,45000,0,selesai
+2026-12-12,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-12,9,Roti Tawar,4,18000,0,selesai
+2026-12-12,9,Roti Cokelat,9,9000,0,selesai
+2026-12-12,9,Donat,9,7000,0,selesai
+2026-12-12,9,Bolu,1,45000,0,selesai
+2026-12-12,10,Roti Tawar,2,18000,0,selesai
+2026-12-12,10,Roti Cokelat,6,9000,0,selesai
+2026-12-12,10,Donat,4,7000,0,selesai
+2026-12-12,11,Roti Tawar,1,18000,0,selesai
+2026-12-12,11,Roti Cokelat,6,9000,0,selesai
+2026-12-12,11,Donat,2,7000,0,selesai
+2026-12-12,12,Roti Tawar,1,18000,0,selesai
+2026-12-12,12,Roti Cokelat,7,9000,0,selesai
+2026-12-12,12,Donat,2,7000,0,selesai
+2026-12-12,13,Roti Tawar,1,18000,0,selesai
+2026-12-12,13,Roti Cokelat,5,9000,0,selesai
+2026-12-12,13,Donat,1,7000,0,selesai
+2026-12-12,14,Roti Tawar,3,18000,0,selesai
+2026-12-12,14,Roti Cokelat,7,9000,0,selesai
+2026-12-12,14,Donat,7,7000,0,selesai
+2026-12-12,14,Bolu,2,45000,0,selesai
+2026-12-12,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-12,15,Roti Tawar,3,18000,0,selesai
+2026-12-12,15,Roti Cokelat,5,9000,0,selesai
+2026-12-12,15,Donat,8,7000,0,selesai
+2026-12-12,15,Bolu,1,45000,0,selesai
+2026-12-12,16,Roti Tawar,2,18000,0,selesai
+2026-12-12,16,Roti Cokelat,4,9000,0,selesai
+2026-12-12,16,Donat,7,7000,0,selesai
+2026-12-13,6,Roti Tawar,4,18000,0,selesai
+2026-12-13,6,Roti Cokelat,14,9000,0,selesai
+2026-12-13,6,Donat,9,7000,0,selesai
+2026-12-13,6,Bolu,3,45000,0,selesai
+2026-12-13,7,Roti Tawar,5,18000,0,selesai
+2026-12-13,7,Roti Cokelat,14,9000,0,selesai
+2026-12-13,7,Donat,11,7000,0,selesai
+2026-12-13,7,Bolu,2,45000,0,selesai
+2026-12-13,8,Roti Tawar,3,18000,0,selesai
+2026-12-13,8,Roti Cokelat,13,9000,0,selesai
+2026-12-13,8,Donat,12,7000,0,selesai
+2026-12-13,8,Bolu,1,45000,0,selesai
+2026-12-13,9,Roti Tawar,2,18000,0,selesai
+2026-12-13,9,Roti Cokelat,9,9000,0,selesai
+2026-12-13,9,Donat,6,7000,0,selesai
+2026-12-13,9,Bolu,1,45000,0,selesai
+2026-12-13,10,Roti Tawar,3,18000,0,selesai
+2026-12-13,10,Roti Cokelat,5,9000,0,selesai
+2026-12-13,10,Donat,4,7000,0,selesai
+2026-12-13,11,Roti Tawar,1,18000,0,selesai
+2026-12-13,11,Roti Cokelat,1,9000,0,selesai
+2026-12-13,11,Donat,5,7000,0,selesai
+2026-12-13,11,Bolu,1,45000,0,selesai
+2026-12-13,12,Roti Tawar,2,18000,0,selesai
+2026-12-13,12,Roti Cokelat,2,9000,0,selesai
+2026-12-13,12,Donat,5,7000,0,selesai
+2026-12-13,12,Bolu,1,45000,0,selesai
+2026-12-13,12,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-13,13,Roti Tawar,1,18000,0,selesai
+2026-12-13,13,Roti Cokelat,6,9000,0,selesai
+2026-12-13,13,Donat,5,7000,0,selesai
+2026-12-13,14,Roti Tawar,8,18000,0,selesai
+2026-12-13,14,Roti Cokelat,4,9000,0,selesai
+2026-12-13,14,Donat,5,7000,0,selesai
+2026-12-13,14,Bolu,1,45000,0,selesai
+2026-12-13,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-13,15,Roti Tawar,2,18000,0,selesai
+2026-12-13,15,Roti Cokelat,8,9000,0,selesai
+2026-12-13,15,Donat,8,7000,0,selesai
+2026-12-13,15,Bolu,1,45000,0,selesai
+2026-12-13,16,Roti Tawar,3,18000,0,selesai
+2026-12-13,16,Roti Cokelat,12,9000,0,selesai
+2026-12-13,16,Donat,8,7000,0,selesai
+2026-12-13,16,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-14,6,Roti Tawar,2,18000,0,selesai
+2026-12-14,6,Roti Cokelat,5,9000,0,selesai
+2026-12-14,6,Donat,7,7000,0,selesai
+2026-12-14,7,Roti Tawar,2,18000,0,selesai
+2026-12-14,7,Roti Cokelat,12,9000,0,selesai
+2026-12-14,7,Donat,8,7000,0,selesai
+2026-12-14,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-14,8,Roti Tawar,3,18000,0,selesai
+2026-12-14,8,Roti Cokelat,7,9000,0,selesai
+2026-12-14,8,Donat,8,7000,0,selesai
+2026-12-14,8,Bolu,1,45000,0,selesai
+2026-12-14,9,Roti Tawar,2,18000,0,selesai
+2026-12-14,9,Roti Cokelat,2,9000,0,selesai
+2026-12-14,9,Donat,5,7000,0,selesai
+2026-12-14,9,Bolu,3,45000,0,selesai
+2026-12-14,9,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-14,10,Roti Tawar,2,18000,0,selesai
+2026-12-14,10,Roti Cokelat,5,9000,0,selesai
+2026-12-14,10,Donat,2,7000,0,selesai
+2026-12-14,10,Bolu,1,45000,0,selesai
+2026-12-14,11,Roti Tawar,3,18000,0,selesai
+2026-12-14,11,Roti Cokelat,3,9000,0,selesai
+2026-12-14,12,Roti Tawar,2,18000,0,selesai
+2026-12-14,12,Roti Cokelat,3,9000,0,selesai
+2026-12-14,12,Donat,3,7000,0,selesai
+2026-12-14,13,Roti Cokelat,2,9000,0,selesai
+2026-12-14,13,Donat,5,7000,0,selesai
+2026-12-14,14,Roti Tawar,3,18000,0,selesai
+2026-12-14,14,Roti Cokelat,3,9000,0,selesai
+2026-12-14,14,Donat,4,7000,0,selesai
+2026-12-14,14,Bolu,1,45000,0,selesai
+2026-12-14,15,Roti Cokelat,6,9000,0,selesai
+2026-12-14,15,Donat,4,7000,0,selesai
+2026-12-14,16,Roti Tawar,2,18000,0,selesai
+2026-12-14,16,Roti Cokelat,7,9000,0,selesai
+2026-12-14,16,Donat,3,7000,0,selesai
+2026-12-14,16,Bolu,1,45000,0,selesai
+2026-12-15,6,Roti Tawar,3,18000,0,selesai
+2026-12-15,6,Roti Cokelat,7,9000,0,selesai
+2026-12-15,6,Donat,9,7000,0,selesai
+2026-12-15,7,Roti Tawar,3,18000,0,selesai
+2026-12-15,7,Roti Cokelat,8,9000,0,selesai
+2026-12-15,7,Donat,9,7000,0,selesai
+2026-12-15,7,Bolu,1,45000,0,selesai
+2026-12-15,8,Roti Tawar,4,18000,0,selesai
+2026-12-15,8,Roti Cokelat,4,9000,0,selesai
+2026-12-15,8,Donat,8,7000,0,selesai
+2026-12-15,8,Bolu,1,45000,0,selesai
+2026-12-15,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-15,9,Roti Tawar,5,18000,0,selesai
+2026-12-15,9,Roti Cokelat,5,9000,0,selesai
+2026-12-15,9,Donat,4,7000,0,selesai
+2026-12-15,10,Roti Cokelat,6,9000,0,selesai
+2026-12-15,10,Donat,2,7000,0,selesai
+2026-12-15,10,Bolu,1,45000,0,selesai
+2026-12-15,11,Roti Cokelat,1,9000,0,selesai
+2026-12-15,11,Bolu,2,45000,0,selesai
+2026-12-15,12,Roti Tawar,2,18000,0,selesai
+2026-12-15,12,Roti Cokelat,6,9000,0,selesai
+2026-12-15,12,Donat,2,7000,0,selesai
+2026-12-15,13,Roti Tawar,1,18000,0,selesai
+2026-12-15,13,Roti Cokelat,4,9000,0,selesai
+2026-12-15,13,Donat,1,7000,0,selesai
+2026-12-15,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-15,14,Roti Cokelat,6,9000,0,selesai
+2026-12-15,14,Donat,4,7000,0,selesai
+2026-12-15,14,Bolu,1,45000,0,selesai
+2026-12-15,15,Roti Tawar,1,18000,0,selesai
+2026-12-15,15,Roti Cokelat,7,9000,0,selesai
+2026-12-15,15,Donat,8,7000,0,selesai
+2026-12-15,15,Bolu,1,45000,0,selesai
+2026-12-15,16,Roti Tawar,4,18000,0,selesai
+2026-12-15,16,Roti Cokelat,4,9000,0,selesai
+2026-12-15,16,Donat,4,7000,0,selesai
+2026-12-16,6,Roti Tawar,1,18000,0,selesai
+2026-12-16,6,Roti Cokelat,5,9000,0,selesai
+2026-12-16,6,Donat,5,7000,0,selesai
+2026-12-16,6,Bolu,2,45000,0,selesai
+2026-12-16,7,Roti Tawar,3,18000,0,selesai
+2026-12-16,7,Roti Cokelat,6,9000,0,selesai
+2026-12-16,7,Donat,4,7000,0,selesai
+2026-12-16,7,Bolu,2,45000,0,selesai
+2026-12-16,8,Roti Tawar,2,18000,0,selesai
+2026-12-16,8,Roti Cokelat,7,9000,0,selesai
+2026-12-16,8,Donat,8,7000,0,selesai
+2026-12-16,8,Bolu,1,45000,0,selesai
+2026-12-16,9,Roti Tawar,3,18000,0,selesai
+2026-12-16,9,Roti Cokelat,5,9000,0,selesai
+2026-12-16,9,Donat,2,7000,0,selesai
+2026-12-16,10,Roti Tawar,2,18000,0,selesai
+2026-12-16,10,Roti Cokelat,7,9000,0,selesai
+2026-12-16,10,Donat,1,7000,0,selesai
+2026-12-16,10,Bolu,1,45000,0,selesai
+2026-12-16,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-16,11,Roti Tawar,1,18000,0,selesai
+2026-12-16,11,Roti Cokelat,4,9000,0,selesai
+2026-12-16,11,Donat,5,7000,0,selesai
+2026-12-16,12,Roti Cokelat,1,9000,0,selesai
+2026-12-16,12,Donat,4,7000,0,selesai
+2026-12-16,13,Roti Tawar,2,18000,0,selesai
+2026-12-16,13,Roti Cokelat,4,9000,0,selesai
+2026-12-16,13,Donat,6,7000,0,selesai
+2026-12-16,14,Roti Tawar,1,18000,0,selesai
+2026-12-16,14,Roti Cokelat,5,9000,0,selesai
+2026-12-16,14,Donat,6,7000,0,selesai
+2026-12-16,14,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-16,15,Roti Tawar,3,18000,0,selesai
+2026-12-16,15,Roti Cokelat,7,9000,0,selesai
+2026-12-16,15,Donat,5,7000,0,selesai
+2026-12-16,16,Roti Tawar,4,18000,0,selesai
+2026-12-16,16,Roti Cokelat,5,9000,0,selesai
+2026-12-16,16,Donat,4,7000,0,selesai
+2026-12-16,16,Bolu,1,45000,0,selesai
+2026-12-17,6,Roti Tawar,1,18000,0,selesai
+2026-12-17,6,Roti Cokelat,2,9000,0,selesai
+2026-12-17,6,Donat,5,7000,0,selesai
+2026-12-17,6,Bolu,1,45000,0,selesai
+2026-12-17,6,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-17,7,Roti Tawar,3,18000,0,selesai
+2026-12-17,7,Roti Cokelat,9,9000,0,selesai
+2026-12-17,7,Donat,11,7000,0,selesai
+2026-12-17,7,Bolu,2,45000,0,selesai
+2026-12-17,8,Roti Cokelat,9,9000,0,selesai
+2026-12-17,8,Donat,4,7000,0,selesai
+2026-12-17,9,Roti Tawar,2,18000,0,selesai
+2026-12-17,9,Roti Cokelat,4,9000,0,selesai
+2026-12-17,9,Donat,1,7000,0,selesai
+2026-12-17,9,Bolu,1,45000,0,selesai
+2026-12-17,10,Roti Tawar,2,18000,0,selesai
+2026-12-17,10,Roti Cokelat,2,9000,0,selesai
+2026-12-17,10,Donat,2,7000,0,selesai
+2026-12-17,10,Bolu,1,45000,0,selesai
+2026-12-17,11,Roti Tawar,2,18000,0,selesai
+2026-12-17,11,Roti Cokelat,8,9000,0,selesai
+2026-12-17,11,Donat,4,7000,0,selesai
+2026-12-17,11,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-17,12,Roti Tawar,3,18000,0,selesai
+2026-12-17,12,Roti Cokelat,3,9000,0,selesai
+2026-12-17,12,Donat,2,7000,0,selesai
+2026-12-17,13,Roti Tawar,2,18000,0,selesai
+2026-12-17,13,Roti Cokelat,2,9000,0,selesai
+2026-12-17,13,Donat,6,7000,0,selesai
+2026-12-17,14,Roti Cokelat,7,9000,0,selesai
+2026-12-17,14,Donat,5,7000,0,selesai
+2026-12-17,15,Roti Tawar,5,18000,0,selesai
+2026-12-17,15,Roti Cokelat,7,9000,0,selesai
+2026-12-17,15,Donat,4,7000,0,selesai
+2026-12-17,15,Bolu,1,45000,0,selesai
+2026-12-17,16,Roti Tawar,2,18000,0,selesai
+2026-12-17,16,Roti Cokelat,2,9000,0,selesai
+2026-12-17,16,Donat,5,7000,0,selesai
+2026-12-17,16,Bolu,1,45000,0,selesai
+2026-12-18,6,Roti Cokelat,10,9000,0,selesai
+2026-12-18,6,Donat,7,7000,0,selesai
+2026-12-18,6,Kue Ulang Tahun,2,185000,0,selesai
+2026-12-18,7,Roti Tawar,3,18000,0,selesai
+2026-12-18,7,Roti Cokelat,8,9000,0,selesai
+2026-12-18,7,Donat,5,7000,0,selesai
+2026-12-18,7,Bolu,2,45000,0,selesai
+2026-12-18,8,Roti Tawar,4,18000,0,selesai
+2026-12-18,8,Roti Cokelat,5,9000,0,selesai
+2026-12-18,8,Donat,8,7000,0,selesai
+2026-12-18,9,Roti Tawar,4,18000,0,selesai
+2026-12-18,9,Roti Cokelat,2,9000,0,selesai
+2026-12-18,9,Donat,1,7000,0,selesai
+2026-12-18,10,Roti Tawar,2,18000,0,selesai
+2026-12-18,10,Roti Cokelat,1,9000,0,selesai
+2026-12-18,10,Donat,5,7000,0,selesai
+2026-12-18,10,Bolu,2,45000,0,selesai
+2026-12-18,11,Roti Tawar,1,18000,0,selesai
+2026-12-18,11,Roti Cokelat,3,9000,0,selesai
+2026-12-18,11,Donat,2,7000,0,selesai
+2026-12-18,11,Bolu,1,45000,0,selesai
+2026-12-18,12,Roti Tawar,1,18000,0,selesai
+2026-12-18,12,Roti Cokelat,2,9000,0,selesai
+2026-12-18,12,Donat,1,7000,0,selesai
+2026-12-18,13,Roti Tawar,3,18000,0,selesai
+2026-12-18,13,Roti Cokelat,6,9000,0,selesai
+2026-12-18,13,Donat,1,7000,0,selesai
+2026-12-18,14,Roti Tawar,2,18000,0,selesai
+2026-12-18,14,Roti Cokelat,4,9000,0,selesai
+2026-12-18,14,Donat,6,7000,0,selesai
+2026-12-18,15,Roti Cokelat,4,9000,0,selesai
+2026-12-18,15,Donat,4,7000,0,selesai
+2026-12-18,15,Bolu,1,45000,0,selesai
+2026-12-18,16,Roti Tawar,1,18000,0,selesai
+2026-12-18,16,Roti Cokelat,9,9000,0,selesai
+2026-12-18,16,Donat,8,7000,0,selesai
+2026-12-18,16,Bolu,1,45000,0,selesai
+2026-12-19,6,Roti Tawar,4,18000,0,selesai
+2026-12-19,6,Roti Cokelat,11,9000,0,selesai
+2026-12-19,6,Donat,9,7000,0,selesai
+2026-12-19,6,Bolu,3,45000,0,selesai
+2026-12-19,7,Roti Tawar,3,18000,0,selesai
+2026-12-19,7,Roti Cokelat,17,9000,0,selesai
+2026-12-19,7,Donat,9,7000,0,selesai
+2026-12-19,7,Bolu,1,45000,0,selesai
+2026-12-19,8,Roti Cokelat,12,9000,0,selesai
+2026-12-19,8,Donat,15,7000,0,selesai
+2026-12-19,8,Bolu,2,45000,0,selesai
+2026-12-19,8,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-19,9,Roti Tawar,2,18000,0,selesai
+2026-12-19,9,Roti Cokelat,7,9000,0,selesai
+2026-12-19,9,Donat,4,7000,0,selesai
+2026-12-19,9,Bolu,2,45000,0,selesai
+2026-12-19,10,Roti Tawar,4,18000,0,selesai
+2026-12-19,10,Roti Cokelat,7,9000,0,selesai
+2026-12-19,10,Donat,7,7000,0,selesai
+2026-12-19,11,Roti Tawar,1,18000,0,selesai
+2026-12-19,11,Roti Cokelat,3,9000,0,selesai
+2026-12-19,11,Donat,2,7000,0,selesai
+2026-12-19,12,Roti Tawar,1,18000,0,selesai
+2026-12-19,12,Roti Cokelat,5,9000,0,selesai
+2026-12-19,12,Donat,4,7000,0,selesai
+2026-12-19,13,Roti Tawar,3,18000,0,selesai
+2026-12-19,13,Roti Cokelat,4,9000,0,selesai
+2026-12-19,13,Donat,6,7000,0,selesai
+2026-12-19,13,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-19,14,Roti Tawar,3,18000,0,selesai
+2026-12-19,14,Roti Cokelat,8,9000,0,selesai
+2026-12-19,14,Donat,5,7000,0,selesai
+2026-12-19,14,Bolu,1,45000,0,selesai
+2026-12-19,15,Roti Tawar,6,18000,0,selesai
+2026-12-19,15,Roti Cokelat,7,9000,0,selesai
+2026-12-19,15,Donat,8,7000,0,selesai
+2026-12-19,15,Bolu,1,45000,0,selesai
+2026-12-19,15,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-19,16,Roti Tawar,6,18000,0,selesai
+2026-12-19,16,Roti Cokelat,5,9000,0,selesai
+2026-12-19,16,Donat,7,7000,0,selesai
+2026-12-20,6,Roti Tawar,6,18000,0,selesai
+2026-12-20,6,Roti Cokelat,14,9000,0,selesai
+2026-12-20,6,Donat,9,7000,0,selesai
+2026-12-20,7,Roti Tawar,6,18000,0,selesai
+2026-12-20,7,Roti Cokelat,10,9000,0,selesai
+2026-12-20,7,Donat,7,7000,0,selesai
+2026-12-20,7,Bolu,1,45000,0,selesai
+2026-12-20,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-20,8,Roti Tawar,1,18000,0,selesai
+2026-12-20,8,Roti Cokelat,8,9000,0,selesai
+2026-12-20,8,Donat,9,7000,0,selesai
+2026-12-20,8,Bolu,1,45000,0,selesai
+2026-12-20,9,Roti Tawar,1,18000,0,selesai
+2026-12-20,9,Roti Cokelat,5,9000,0,selesai
+2026-12-20,9,Donat,4,7000,0,selesai
+2026-12-20,9,Bolu,1,45000,0,selesai
+2026-12-20,10,Roti Tawar,1,18000,0,selesai
+2026-12-20,10,Roti Cokelat,3,9000,0,selesai
+2026-12-20,10,Donat,4,7000,0,selesai
+2026-12-20,10,Bolu,1,45000,0,selesai
+2026-12-20,10,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-20,11,Roti Tawar,1,18000,0,selesai
+2026-12-20,11,Roti Cokelat,3,9000,0,selesai
+2026-12-20,11,Donat,4,7000,0,selesai
+2026-12-20,12,Roti Tawar,1,18000,0,selesai
+2026-12-20,12,Roti Cokelat,5,9000,0,selesai
+2026-12-20,12,Donat,3,7000,0,selesai
+2026-12-20,12,Bolu,1,45000,0,selesai
+2026-12-20,13,Roti Tawar,3,18000,0,selesai
+2026-12-20,13,Roti Cokelat,4,9000,0,selesai
+2026-12-20,13,Donat,3,7000,0,selesai
+2026-12-20,14,Roti Tawar,2,18000,0,selesai
+2026-12-20,14,Roti Cokelat,5,9000,0,selesai
+2026-12-20,14,Donat,7,7000,0,selesai
+2026-12-20,14,Bolu,1,45000,0,selesai
+2026-12-20,15,Roti Tawar,5,18000,0,selesai
+2026-12-20,15,Roti Cokelat,9,9000,0,selesai
+2026-12-20,15,Donat,8,7000,0,selesai
+2026-12-20,15,Bolu,1,45000,0,selesai
+2026-12-20,16,Roti Tawar,2,18000,0,selesai
+2026-12-20,16,Roti Cokelat,7,9000,0,selesai
+2026-12-20,16,Donat,7,7000,0,selesai
+2026-12-20,16,Bolu,2,45000,0,selesai
+2026-12-21,6,Roti Tawar,5,18000,0,selesai
+2026-12-21,6,Roti Tawar,1,18000,0,batal
+2026-12-21,6,Roti Cokelat,7,9000,0,selesai
+2026-12-21,6,Donat,8,7000,0,selesai
+2026-12-21,6,Bolu,1,45000,0,selesai
+2026-12-21,7,Roti Tawar,5,18000,0,selesai
+2026-12-21,7,Roti Cokelat,4,9000,0,selesai
+2026-12-21,7,Donat,11,7000,0,selesai
+2026-12-21,7,Bolu,1,45000,0,selesai
+2026-12-21,7,Kue Ulang Tahun,2,185000,0,selesai
+2026-12-21,8,Roti Tawar,1,18000,0,selesai
+2026-12-21,8,Roti Cokelat,8,9000,0,selesai
+2026-12-21,8,Donat,4,7000,0,selesai
+2026-12-21,8,Bolu,1,45000,0,selesai
+2026-12-21,9,Roti Tawar,1,18000,0,selesai
+2026-12-21,9,Roti Cokelat,4,9000,0,selesai
+2026-12-21,9,Donat,5,7000,0,selesai
+2026-12-21,10,Roti Cokelat,2,9000,0,selesai
+2026-12-21,10,Donat,7,7000,0,selesai
+2026-12-21,11,Roti Tawar,2,18000,0,selesai
+2026-12-21,11,Roti Cokelat,5,9000,0,selesai
+2026-12-21,12,Roti Cokelat,2,9000,0,selesai
+2026-12-21,12,Donat,3,7000,0,selesai
+2026-12-21,12,Bolu,1,45000,0,selesai
+2026-12-21,13,Roti Cokelat,4,9000,0,selesai
+2026-12-21,13,Donat,2,7000,0,selesai
+2026-12-21,13,Bolu,1,45000,0,selesai
+2026-12-21,14,Roti Tawar,1,18000,0,selesai
+2026-12-21,14,Roti Cokelat,9,9000,0,selesai
+2026-12-21,14,Donat,2,7000,0,selesai
+2026-12-21,15,Roti Tawar,4,18000,0,selesai
+2026-12-21,15,Roti Cokelat,7,9000,0,selesai
+2026-12-21,15,Donat,2,7000,0,selesai
+2026-12-21,16,Roti Tawar,3,18000,0,selesai
+2026-12-21,16,Roti Cokelat,6,9000,0,selesai
+2026-12-21,16,Donat,7,7000,0,selesai
+2026-12-21,16,Bolu,2,45000,0,selesai
+2026-12-22,6,Roti Tawar,1,18000,0,selesai
+2026-12-22,6,Roti Cokelat,7,9000,0,selesai
+2026-12-22,6,Donat,4,7000,0,selesai
+2026-12-22,7,Roti Tawar,4,18000,0,selesai
+2026-12-22,7,Roti Cokelat,9,9000,0,selesai
+2026-12-22,7,Donat,5,7000,0,selesai
+2026-12-22,7,Bolu,1,45000,0,selesai
+2026-12-22,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-22,8,Roti Cokelat,2,9000,0,selesai
+2026-12-22,8,Donat,4,7000,0,selesai
+2026-12-22,8,Bolu,1,45000,0,selesai
+2026-12-22,9,Roti Tawar,2,18000,0,selesai
+2026-12-22,9,Roti Cokelat,4,9000,0,selesai
+2026-12-22,9,Donat,4,7000,0,selesai
+2026-12-22,10,Roti Tawar,2,18000,0,selesai
+2026-12-22,10,Roti Cokelat,3,9000,0,selesai
+2026-12-22,10,Donat,3,7000,0,selesai
+2026-12-22,10,Bolu,1,45000,0,selesai
+2026-12-22,11,Roti Cokelat,4,9000,0,selesai
+2026-12-22,11,Donat,3,7000,0,selesai
+2026-12-22,12,Roti Tawar,2,18000,0,selesai
+2026-12-22,12,Roti Cokelat,2,9000,0,selesai
+2026-12-22,12,Donat,6,7000,0,selesai
+2026-12-22,13,Roti Tawar,4,18000,0,selesai
+2026-12-22,13,Roti Cokelat,3,9000,0,selesai
+2026-12-22,13,Bolu,1,45000,0,selesai
+2026-12-22,14,Roti Tawar,1,18000,0,selesai
+2026-12-22,14,Roti Cokelat,6,9000,0,selesai
+2026-12-22,14,Donat,7,7000,0,selesai
+2026-12-22,14,Bolu,1,45000,0,selesai
+2026-12-22,15,Roti Tawar,2,18000,0,selesai
+2026-12-22,15,Roti Cokelat,6,9000,0,selesai
+2026-12-22,15,Donat,4,7000,0,selesai
+2026-12-22,16,Roti Tawar,1,18000,0,selesai
+2026-12-22,16,Roti Cokelat,2,9000,0,selesai
+2026-12-22,16,Donat,3,7000,0,selesai
+2026-12-22,16,Bolu,1,45000,0,selesai
+2026-12-23,6,Roti Tawar,2,18000,0,selesai
+2026-12-23,6,Roti Cokelat,8,9000,0,selesai
+2026-12-23,6,Donat,4,7000,0,selesai
+2026-12-23,7,Roti Tawar,3,18000,0,selesai
+2026-12-23,7,Roti Cokelat,8,9000,0,selesai
+2026-12-23,7,Donat,6,7000,0,selesai
+2026-12-23,7,Bolu,1,45000,0,selesai
+2026-12-23,7,Kue Ulang Tahun,1,185000,0,selesai
+2026-12-23,8,Roti Tawar,4,18000,0,selesai
+2026-12-23,8,Roti Cokelat,8,9000,0,selesai
+2026-12-23,8,Donat,3,7000,0,selesai
+2026-12-23,8,Bolu,1,45000,0,selesai
+2026-12-23,9,Roti Tawar,1,18000,0,selesai
+2026-12-23,9,Roti Cokelat,5,9000,0,selesai
+2026-12-23,9,Donat,6,7000,0,selesai
+2026-12-23,10,Roti Tawar,1,18000,0,selesai
+2026-12-23,10,Roti Cokelat,9,9000,0,selesai
+2026-12-23,10,Donat,4,7000,0,selesai
+2026-12-23,10,Bolu,1,45000,0,selesai
+2026-12-23,11,Roti Tawar,1,18000,0,selesai
+2026-12-23,11,Roti Cokelat,2,9000,0,selesai
+2026-12-23,11,Donat,3,7000,0,selesai
+2026-12-23,12,Roti Tawar,2,18000,0,selesai
+2026-12-23,12,Donat,2,7000,0,selesai
+2026-12-23,13,Donat,3,7000,0,selesai
+2026-12-23,14,Roti Tawar,3,18000,0,selesai
+2026-12-23,14,Roti Cokelat,3,9000,0,selesai
+2026-12-23,14,Donat,5,7000,0,selesai
+2026-12-23,14,Bolu,1,45000,0,selesai
+2026-12-23,15,Roti Tawar,2,18000,0,selesai
+2026-12-23,15,Roti Cokelat,5,9000,0,selesai
+2026-12-23,15,Donat,6,7000,0,selesai
+2026-12-23,15,Bolu,2,45000,0,selesai
+2026-12-23,16,Roti Cokelat,1,9000,0,selesai
+2026-12-23,16,Donat,2,7000,0,selesai

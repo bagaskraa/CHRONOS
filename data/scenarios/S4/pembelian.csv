@@ -1,0 +1,61 @@
+tanggal,bahan,pemasok,jumlah,satuan,harga_satuan,ongkir
+2026-09-25,susu,Pemasok A,110.1,L,24000,0
+2026-09-25,kopi,Pemasok Kopi A,19.985,kg,250000,0
+2026-09-25,gula,Pemasok Umum,7.05,L,40000,0
+2026-09-25,cup,Pemasok Umum,1078,pcs,1000,0
+2026-09-25,croissant,Pemasok Umum,163,pcs,9000,0
+2026-10-02,susu,Pemasok A,110.1,L,24000,0
+2026-10-02,kopi,Pemasok Kopi A,19.985,kg,250000,0
+2026-10-02,gula,Pemasok Umum,7.05,L,40000,0
+2026-10-02,cup,Pemasok Umum,1078,pcs,1000,0
+2026-10-02,croissant,Pemasok Umum,163,pcs,9000,0
+2026-10-09,susu,Pemasok A,110.1,L,24000,0
+2026-10-09,kopi,Pemasok Kopi A,19.985,kg,250000,0
+2026-10-09,gula,Pemasok Umum,7.05,L,40000,0
+2026-10-09,cup,Pemasok Umum,1077,pcs,1000,0
+2026-10-09,croissant,Pemasok Umum,162,pcs,9000,0
+2026-10-16,susu,Pemasok A,110.1,L,24000,0
+2026-10-16,kopi,Pemasok Kopi A,19.985,kg,250000,0
+2026-10-16,gula,Pemasok Umum,7.05,L,40000,0
+2026-10-16,cup,Pemasok Umum,1077,pcs,1000,0
+2026-10-16,croissant,Pemasok Umum,162,pcs,9000,0
+2026-10-25,susu,Pemasok A,110.1,L,24000,0
+2026-10-25,kopi,Pemasok Kopi A,19.985,kg,250000,0
+2026-10-25,gula,Pemasok Umum,7.05,L,40000,0
+2026-10-25,cup,Pemasok Umum,1078,pcs,1000,0
+2026-10-25,croissant,Pemasok Umum,163,pcs,9000,0
+2026-11-01,susu,Pemasok A,110.1,L,24000,0
+2026-11-01,kopi,Pemasok Kopi A,19.985,kg,250000,0
+2026-11-01,gula,Pemasok Umum,7.05,L,40000,0
+2026-11-01,cup,Pemasok Umum,1078,pcs,1000,0
+2026-11-01,croissant,Pemasok Umum,163,pcs,9000,0
+2026-11-08,susu,Pemasok A,110.1,L,24000,0
+2026-11-08,kopi,Pemasok Kopi A,19.985,kg,250000,0
+2026-11-08,gula,Pemasok Umum,7.05,L,40000,0
+2026-11-08,cup,Pemasok Umum,1077,pcs,1000,0
+2026-11-08,croissant,Pemasok Umum,162,pcs,9000,0
+2026-11-15,susu,Pemasok A,110.1,L,24000,0
+2026-11-15,kopi,Pemasok Kopi A,19.985,kg,250000,0
+2026-11-15,gula,Pemasok Umum,7.05,L,40000,0
+2026-11-15,cup,Pemasok Umum,1077,pcs,1000,0
+2026-11-15,croissant,Pemasok Umum,162,pcs,9000,0
+2026-11-24,susu,Pemasok A,110.25,L,24000,0
+2026-11-24,kopi,Pemasok Kopi A,19.95,kg,310000,0
+2026-11-24,gula,Pemasok Umum,7,L,40000,0
+2026-11-24,cup,Pemasok Umum,1075,pcs,1000,0
+2026-11-24,croissant,Pemasok Umum,165,pcs,9000,0
+2026-12-01,susu,Pemasok A,110.25,L,24000,0
+2026-12-01,kopi,Pemasok Kopi A,19.95,kg,310000,0
+2026-12-01,gula,Pemasok Umum,7,L,40000,0
+2026-12-01,cup,Pemasok Umum,1075,pcs,1000,0
+2026-12-01,croissant,Pemasok Umum,165,pcs,9000,0
+2026-12-08,susu,Pemasok A,110.25,L,24000,0
+2026-12-08,kopi,Pemasok Kopi A,19.95,kg,310000,0
+2026-12-08,gula,Pemasok Umum,7,L,40000,0
+2026-12-08,cup,Pemasok Umum,1075,pcs,1000,0
+2026-12-08,croissant,Pemasok Umum,165,pcs,9000,0
+2026-12-15,susu,Pemasok A,110.25,L,24000,0
+2026-12-15,kopi,Pemasok Kopi A,19.95,kg,310000,0
+2026-12-15,gula,Pemasok Umum,7,L,40000,0
+2026-12-15,cup,Pemasok Umum,1075,pcs,1000,0
+2026-12-15,croissant,Pemasok Umum,165,pcs,9000,0

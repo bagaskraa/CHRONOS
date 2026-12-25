@@ -1,0 +1,18 @@
+produk,bahan,jumlah_per_porsi,satuan
+Kopi Susu,susu,120,ml
+Kopi Susu,kopi,14,g
+Kopi Susu,gula,20,ml
+Kopi Susu,cup,1,pcs
+Latte,susu,180,ml
+Latte,kopi,18,g
+Latte,cup,1,pcs
+Americano,kopi,18,g
+Americano,cup,1,pcs
+Matcha Latte,susu,160,ml
+Matcha Latte,matcha,8,g
+Matcha Latte,gula,10,ml
+Matcha Latte,cup,1,pcs
+Teh Lemon,teh,1,pcs
+Teh Lemon,gula,20,ml
+Teh Lemon,cup,1,pcs
+Croissant,croissant,1,pcs

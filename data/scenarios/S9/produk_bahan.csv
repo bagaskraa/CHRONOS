@@ -1,0 +1,14 @@
+produk,bahan,jumlah_per_porsi,satuan
+Kopi Susu,susu,120,ml
+Kopi Susu,kopi,14,g
+Kopi Susu,gula,20,ml
+Kopi Susu,cup,1,pcs
+Latte,susu,180,ml
+Latte,kopi,18,g
+Latte,cup,1,pcs
+Cappuccino,susu,150,ml
+Cappuccino,kopi,18,g
+Cappuccino,cup,1,pcs
+Americano,kopi,18,g
+Americano,cup,1,pcs
+Roti Bakar,roti,1,pcs

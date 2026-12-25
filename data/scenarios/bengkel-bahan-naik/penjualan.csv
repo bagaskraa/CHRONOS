@@ -1,0 +1,1976 @@
+tanggal,jam,produk,jumlah,harga_satuan,diskon,status
+2026-09-25,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-25,9,Ganti Oli,2,65000,0,selesai
+2026-09-25,9,Servis Ringan,1,75000,0,selesai
+2026-09-25,9,Tambal Ban,1,15000,0,selesai
+2026-09-25,10,Ganti Oli,1,65000,0,selesai
+2026-09-25,11,Ganti Oli,1,65000,0,selesai
+2026-09-25,11,Servis Ringan,3,75000,0,selesai
+2026-09-25,11,Ganti Kampas Rem,2,75000,0,selesai
+2026-09-25,11,Tambal Ban,1,15000,0,selesai
+2026-09-25,12,Ganti Oli,1,65000,0,selesai
+2026-09-25,12,Servis Ringan,1,75000,0,selesai
+2026-09-25,12,Tambal Ban,1,15000,0,selesai
+2026-09-25,13,Tambal Ban,2,15000,0,selesai
+2026-09-25,14,Servis Ringan,1,75000,0,selesai
+2026-09-25,14,Ganti Ban,1,235000,0,selesai
+2026-09-25,15,Ganti Oli,3,65000,0,selesai
+2026-09-25,15,Ganti Ban,1,235000,0,selesai
+2026-09-25,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-25,15,Tambal Ban,2,15000,0,selesai
+2026-09-25,16,Ganti Oli,2,65000,0,selesai
+2026-09-25,16,Tambal Ban,1,15000,0,selesai
+2026-09-26,8,Ganti Oli,2,65000,0,selesai
+2026-09-26,8,Servis Ringan,2,75000,0,selesai
+2026-09-26,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-26,8,Tambal Ban,1,15000,0,selesai
+2026-09-26,9,Ganti Oli,2,65000,0,selesai
+2026-09-26,9,Tambal Ban,3,15000,0,selesai
+2026-09-26,10,Servis Ringan,1,75000,0,selesai
+2026-09-26,10,Ganti Ban,1,235000,0,selesai
+2026-09-26,10,Tambal Ban,1,15000,0,selesai
+2026-09-26,11,Ganti Oli,3,65000,0,selesai
+2026-09-26,11,Servis Ringan,1,75000,0,selesai
+2026-09-26,11,Ganti Ban,1,235000,0,selesai
+2026-09-26,12,Tambal Ban,2,15000,0,selesai
+2026-09-26,13,Ganti Oli,2,65000,0,selesai
+2026-09-26,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-26,14,Ganti Oli,2,65000,0,selesai
+2026-09-26,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-26,14,Tambal Ban,2,15000,0,selesai
+2026-09-26,15,Ganti Oli,1,65000,0,selesai
+2026-09-26,15,Servis Ringan,1,75000,0,selesai
+2026-09-26,16,Servis Ringan,2,75000,0,selesai
+2026-09-26,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-26,16,Tambal Ban,1,15000,0,selesai
+2026-09-27,8,Ganti Oli,1,65000,0,selesai
+2026-09-27,8,Servis Ringan,1,75000,0,selesai
+2026-09-27,8,Tambal Ban,2,15000,0,selesai
+2026-09-27,9,Ganti Oli,3,65000,0,selesai
+2026-09-27,9,Servis Ringan,1,75000,0,selesai
+2026-09-27,9,Ganti Ban,1,235000,0,selesai
+2026-09-27,9,Tambal Ban,2,15000,0,selesai
+2026-09-27,10,Servis Ringan,1,75000,0,selesai
+2026-09-27,10,Tambal Ban,1,15000,0,selesai
+2026-09-27,11,Ganti Oli,1,65000,0,selesai
+2026-09-27,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-27,11,Tambal Ban,1,15000,0,selesai
+2026-09-27,12,Ganti Oli,1,65000,0,selesai
+2026-09-27,12,Ganti Kampas Rem,2,75000,0,selesai
+2026-09-27,13,Ganti Oli,1,65000,0,selesai
+2026-09-27,13,Tambal Ban,1,15000,0,selesai
+2026-09-27,14,Servis Ringan,3,75000,0,selesai
+2026-09-27,14,Ganti Ban,1,235000,0,selesai
+2026-09-27,14,Tambal Ban,2,15000,0,selesai
+2026-09-27,15,Ganti Oli,2,65000,0,selesai
+2026-09-27,15,Servis Ringan,1,75000,0,selesai
+2026-09-27,16,Ganti Oli,4,65000,0,selesai
+2026-09-27,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-27,16,Tambal Ban,1,15000,0,selesai
+2026-09-28,8,Ganti Oli,1,65000,0,selesai
+2026-09-28,8,Ganti Ban,1,235000,0,selesai
+2026-09-28,8,Ganti Kampas Rem,2,75000,0,selesai
+2026-09-28,8,Tambal Ban,2,15000,0,selesai
+2026-09-28,9,Servis Ringan,2,75000,0,selesai
+2026-09-28,9,Servis Ringan,1,75000,0,batal
+2026-09-28,9,Ganti Ban,1,235000,0,selesai
+2026-09-28,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-28,10,Ganti Oli,1,65000,0,selesai
+2026-09-28,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-28,10,Tambal Ban,2,15000,0,selesai
+2026-09-28,11,Ganti Oli,2,65000,0,selesai
+2026-09-28,11,Servis Ringan,3,75000,0,selesai
+2026-09-28,11,Tambal Ban,2,15000,0,selesai
+2026-09-28,12,Ganti Oli,1,65000,0,selesai
+2026-09-28,12,Tambal Ban,1,15000,0,selesai
+2026-09-28,13,Ganti Oli,1,65000,0,selesai
+2026-09-28,14,Ganti Oli,1,65000,0,selesai
+2026-09-28,15,Ganti Oli,2,65000,0,selesai
+2026-09-28,15,Servis Ringan,1,75000,0,selesai
+2026-09-28,15,Tambal Ban,1,15000,0,selesai
+2026-09-28,16,Ganti Oli,1,65000,0,selesai
+2026-09-29,8,Ganti Oli,1,65000,0,selesai
+2026-09-29,8,Servis Ringan,1,75000,0,selesai
+2026-09-29,9,Ganti Oli,1,65000,0,selesai
+2026-09-29,9,Ganti Ban,1,235000,0,selesai
+2026-09-29,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-29,9,Tambal Ban,1,15000,0,selesai
+2026-09-29,10,Ganti Oli,2,65000,0,selesai
+2026-09-29,10,Servis Ringan,1,75000,0,selesai
+2026-09-29,10,Tambal Ban,2,15000,0,selesai
+2026-09-29,11,Ganti Oli,1,65000,0,selesai
+2026-09-29,11,Servis Ringan,1,75000,0,selesai
+2026-09-29,11,Tambal Ban,1,15000,0,selesai
+2026-09-29,12,Ganti Oli,1,65000,0,selesai
+2026-09-29,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-29,12,Tambal Ban,1,15000,0,selesai
+2026-09-29,13,Ganti Ban,1,235000,0,selesai
+2026-09-29,13,Tambal Ban,2,15000,0,selesai
+2026-09-29,14,Ganti Oli,1,65000,0,selesai
+2026-09-29,14,Servis Ringan,1,75000,0,selesai
+2026-09-29,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-29,15,Ganti Oli,1,65000,0,selesai
+2026-09-29,15,Tambal Ban,1,15000,0,selesai
+2026-09-29,16,Ganti Oli,1,65000,0,selesai
+2026-09-29,16,Servis Ringan,1,75000,0,selesai
+2026-09-30,8,Ganti Oli,1,65000,0,selesai
+2026-09-30,8,Ganti Ban,1,235000,0,selesai
+2026-09-30,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-30,8,Tambal Ban,1,15000,0,selesai
+2026-09-30,9,Ganti Oli,1,65000,0,selesai
+2026-09-30,9,Servis Ringan,2,75000,0,selesai
+2026-09-30,9,Tambal Ban,2,15000,0,selesai
+2026-09-30,10,Ganti Oli,1,65000,0,selesai
+2026-09-30,10,Tambal Ban,1,15000,0,selesai
+2026-09-30,11,Ganti Oli,1,65000,0,selesai
+2026-09-30,12,Ganti Oli,1,65000,0,selesai
+2026-09-30,12,Servis Ringan,1,75000,0,selesai
+2026-09-30,13,Ganti Ban,1,235000,0,selesai
+2026-09-30,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-30,13,Tambal Ban,2,15000,0,selesai
+2026-09-30,14,Ganti Oli,1,65000,0,selesai
+2026-09-30,14,Servis Ringan,1,75000,0,selesai
+2026-09-30,15,Ganti Oli,1,65000,0,selesai
+2026-09-30,15,Servis Ringan,1,75000,0,selesai
+2026-09-30,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-09-30,15,Tambal Ban,1,15000,0,selesai
+2026-09-30,16,Ganti Oli,3,65000,0,selesai
+2026-09-30,16,Tambal Ban,1,15000,0,selesai
+2026-10-01,8,Ganti Oli,2,65000,0,selesai
+2026-10-01,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-01,8,Tambal Ban,1,15000,0,selesai
+2026-10-01,9,Ganti Oli,3,65000,0,selesai
+2026-10-01,9,Tambal Ban,1,15000,0,selesai
+2026-10-01,10,Ganti Oli,2,65000,0,selesai
+2026-10-01,10,Servis Ringan,1,75000,0,selesai
+2026-10-01,10,Ganti Ban,1,235000,0,selesai
+2026-10-01,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-01,10,Tambal Ban,1,15000,0,selesai
+2026-10-01,11,Ganti Oli,1,65000,0,selesai
+2026-10-01,12,Servis Ringan,1,75000,0,selesai
+2026-10-01,12,Ganti Ban,1,235000,0,selesai
+2026-10-01,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-01,12,Tambal Ban,2,15000,0,selesai
+2026-10-01,13,Ganti Oli,1,65000,0,selesai
+2026-10-01,13,Servis Ringan,2,75000,0,selesai
+2026-10-01,15,Ganti Oli,1,65000,0,selesai
+2026-10-01,15,Servis Ringan,1,75000,0,selesai
+2026-10-01,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-01,15,Tambal Ban,2,15000,0,selesai
+2026-10-01,16,Ganti Oli,1,65000,0,selesai
+2026-10-01,16,Servis Ringan,1,75000,0,selesai
+2026-10-01,16,Tambal Ban,2,15000,0,selesai
+2026-10-01,16,Tambal Ban,1,15000,0,batal
+2026-10-02,8,Ganti Oli,3,65000,0,selesai
+2026-10-02,8,Ganti Ban,1,235000,0,selesai
+2026-10-02,8,Tambal Ban,2,15000,0,selesai
+2026-10-02,9,Ganti Oli,1,65000,0,selesai
+2026-10-02,9,Servis Ringan,1,75000,0,selesai
+2026-10-02,9,Ganti Ban,1,235000,0,selesai
+2026-10-02,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-02,10,Ganti Oli,2,65000,0,selesai
+2026-10-02,10,Tambal Ban,1,15000,0,selesai
+2026-10-02,11,Ganti Oli,1,65000,0,selesai
+2026-10-02,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-02,11,Tambal Ban,1,15000,0,selesai
+2026-10-02,12,Ganti Oli,2,65000,0,selesai
+2026-10-02,12,Servis Ringan,1,75000,0,selesai
+2026-10-02,12,Tambal Ban,2,15000,0,selesai
+2026-10-02,13,Servis Ringan,1,75000,0,selesai
+2026-10-02,14,Servis Ringan,2,75000,0,selesai
+2026-10-02,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-02,15,Ganti Oli,1,65000,0,selesai
+2026-10-02,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-02,15,Tambal Ban,1,15000,0,selesai
+2026-10-02,16,Ganti Oli,1,65000,0,selesai
+2026-10-02,16,Servis Ringan,1,75000,0,selesai
+2026-10-02,16,Tambal Ban,2,15000,0,selesai
+2026-10-03,8,Ganti Oli,1,65000,0,selesai
+2026-10-03,8,Servis Ringan,1,75000,0,selesai
+2026-10-03,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-03,8,Tambal Ban,2,15000,0,selesai
+2026-10-03,9,Servis Ringan,1,75000,0,selesai
+2026-10-03,10,Ganti Oli,2,65000,0,selesai
+2026-10-03,10,Servis Ringan,2,75000,0,selesai
+2026-10-03,10,Tambal Ban,2,15000,0,selesai
+2026-10-03,11,Ganti Oli,2,65000,0,selesai
+2026-10-03,12,Ganti Oli,1,65000,0,selesai
+2026-10-03,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-03,13,Ganti Oli,3,65000,0,selesai
+2026-10-03,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-03,13,Tambal Ban,1,15000,0,selesai
+2026-10-03,14,Ganti Oli,2,65000,0,selesai
+2026-10-03,14,Servis Ringan,1,75000,0,selesai
+2026-10-03,14,Ganti Ban,1,235000,0,selesai
+2026-10-03,14,Tambal Ban,2,15000,0,selesai
+2026-10-03,15,Servis Ringan,1,75000,0,selesai
+2026-10-03,15,Ganti Ban,1,235000,0,selesai
+2026-10-03,15,Tambal Ban,2,15000,0,selesai
+2026-10-03,16,Ganti Oli,1,65000,0,selesai
+2026-10-03,16,Servis Ringan,1,75000,0,selesai
+2026-10-03,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-04,8,Ganti Oli,1,65000,0,selesai
+2026-10-04,8,Servis Ringan,1,75000,0,selesai
+2026-10-04,8,Ganti Ban,1,235000,0,selesai
+2026-10-04,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-04,8,Tambal Ban,3,15000,0,selesai
+2026-10-04,9,Tambal Ban,2,15000,0,selesai
+2026-10-04,10,Ganti Oli,4,65000,0,selesai
+2026-10-04,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-04,10,Tambal Ban,1,15000,0,selesai
+2026-10-04,11,Ganti Oli,2,65000,0,selesai
+2026-10-04,11,Ganti Ban,1,235000,0,selesai
+2026-10-04,11,Tambal Ban,1,15000,0,selesai
+2026-10-04,12,Tambal Ban,1,15000,0,selesai
+2026-10-04,13,Ganti Oli,2,65000,0,selesai
+2026-10-04,13,Servis Ringan,1,75000,0,selesai
+2026-10-04,13,Tambal Ban,1,15000,0,selesai
+2026-10-04,14,Servis Ringan,2,75000,0,selesai
+2026-10-04,15,Ganti Oli,1,65000,0,selesai
+2026-10-04,15,Servis Ringan,1,75000,0,selesai
+2026-10-04,15,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-04,16,Ganti Oli,1,65000,0,selesai
+2026-10-04,16,Servis Ringan,1,75000,0,selesai
+2026-10-05,8,Servis Ringan,1,75000,0,selesai
+2026-10-05,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-05,8,Tambal Ban,1,15000,0,selesai
+2026-10-05,9,Ganti Oli,3,65000,0,selesai
+2026-10-05,10,Ganti Oli,3,65000,0,selesai
+2026-10-05,10,Servis Ringan,1,75000,0,selesai
+2026-10-05,11,Ganti Oli,1,65000,0,selesai
+2026-10-05,11,Servis Ringan,1,75000,0,selesai
+2026-10-05,11,Ganti Ban,1,235000,0,selesai
+2026-10-05,11,Tambal Ban,2,15000,0,selesai
+2026-10-05,12,Ganti Oli,1,65000,0,selesai
+2026-10-05,12,Servis Ringan,1,75000,0,selesai
+2026-10-05,12,Tambal Ban,1,15000,0,selesai
+2026-10-05,13,Ganti Ban,1,235000,0,selesai
+2026-10-05,14,Servis Ringan,1,75000,0,selesai
+2026-10-05,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-05,15,Ganti Oli,1,65000,0,selesai
+2026-10-05,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-05,15,Tambal Ban,3,15000,0,selesai
+2026-10-05,16,Tambal Ban,1,15000,0,selesai
+2026-10-06,8,Ganti Oli,1,65000,0,selesai
+2026-10-06,8,Servis Ringan,1,75000,0,selesai
+2026-10-06,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-06,8,Tambal Ban,1,15000,0,selesai
+2026-10-06,9,Ganti Oli,2,65000,0,selesai
+2026-10-06,9,Tambal Ban,1,15000,0,selesai
+2026-10-06,10,Ganti Oli,3,65000,0,selesai
+2026-10-06,10,Servis Ringan,1,75000,0,selesai
+2026-10-06,10,Tambal Ban,1,15000,0,selesai
+2026-10-06,11,Ganti Oli,1,65000,0,selesai
+2026-10-06,11,Servis Ringan,1,75000,0,selesai
+2026-10-06,11,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-06,11,Ganti Kampas Rem,1,75000,0,batal
+2026-10-06,11,Tambal Ban,1,15000,0,selesai
+2026-10-06,12,Ganti Oli,2,65000,0,selesai
+2026-10-06,13,Ganti Oli,1,65000,0,selesai
+2026-10-06,13,Tambal Ban,1,15000,0,selesai
+2026-10-06,14,Tambal Ban,1,15000,0,selesai
+2026-10-06,15,Servis Ringan,1,75000,0,selesai
+2026-10-06,15,Ganti Ban,1,235000,0,selesai
+2026-10-06,16,Servis Ringan,2,75000,0,selesai
+2026-10-06,16,Ganti Ban,1,235000,0,selesai
+2026-10-06,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-06,16,Tambal Ban,2,15000,0,selesai
+2026-10-07,8,Ganti Oli,1,65000,0,selesai
+2026-10-07,9,Ganti Oli,3,65000,0,selesai
+2026-10-07,9,Servis Ringan,2,75000,0,selesai
+2026-10-07,9,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-07,9,Tambal Ban,1,15000,0,selesai
+2026-10-07,10,Ganti Oli,2,65000,0,selesai
+2026-10-07,10,Tambal Ban,3,15000,0,selesai
+2026-10-07,11,Ganti Oli,1,65000,0,selesai
+2026-10-07,11,Tambal Ban,1,15000,0,selesai
+2026-10-07,12,Servis Ringan,1,75000,0,selesai
+2026-10-07,12,Tambal Ban,1,15000,0,selesai
+2026-10-07,13,Ganti Oli,1,65000,0,selesai
+2026-10-07,13,Tambal Ban,1,15000,0,selesai
+2026-10-07,14,Ganti Oli,1,65000,0,selesai
+2026-10-07,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-07,14,Tambal Ban,1,15000,0,selesai
+2026-10-07,15,Ganti Oli,1,65000,0,selesai
+2026-10-07,15,Servis Ringan,3,75000,0,selesai
+2026-10-07,15,Ganti Ban,1,235000,0,selesai
+2026-10-07,16,Ganti Ban,1,235000,0,selesai
+2026-10-08,8,Servis Ringan,1,75000,0,selesai
+2026-10-08,8,Ganti Ban,1,235000,0,selesai
+2026-10-08,8,Tambal Ban,1,15000,0,selesai
+2026-10-08,9,Ganti Oli,2,65000,0,selesai
+2026-10-08,9,Ganti Ban,1,235000,0,selesai
+2026-10-08,10,Ganti Oli,1,65000,0,selesai
+2026-10-08,11,Ganti Oli,1,65000,0,selesai
+2026-10-08,11,Servis Ringan,1,75000,0,selesai
+2026-10-08,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-08,11,Tambal Ban,1,15000,0,selesai
+2026-10-08,12,Servis Ringan,1,75000,0,selesai
+2026-10-08,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-08,12,Tambal Ban,1,15000,0,selesai
+2026-10-08,13,Ganti Oli,2,65000,0,selesai
+2026-10-08,14,Ganti Oli,2,65000,0,selesai
+2026-10-08,14,Tambal Ban,3,15000,0,selesai
+2026-10-08,15,Ganti Oli,1,65000,0,selesai
+2026-10-08,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-08,15,Tambal Ban,1,15000,0,selesai
+2026-10-08,16,Servis Ringan,2,75000,0,selesai
+2026-10-08,16,Tambal Ban,1,15000,0,selesai
+2026-10-09,8,Ganti Oli,4,65000,0,selesai
+2026-10-09,8,Servis Ringan,2,75000,0,selesai
+2026-10-09,8,Ganti Ban,1,235000,0,selesai
+2026-10-09,9,Ganti Oli,2,65000,0,selesai
+2026-10-09,9,Servis Ringan,1,75000,0,selesai
+2026-10-09,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-09,9,Tambal Ban,2,15000,0,selesai
+2026-10-09,10,Servis Ringan,1,75000,0,selesai
+2026-10-09,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-09,10,Tambal Ban,1,15000,0,selesai
+2026-10-09,11,Ganti Oli,1,65000,0,selesai
+2026-10-09,11,Ganti Ban,1,235000,0,selesai
+2026-10-09,11,Tambal Ban,2,15000,0,selesai
+2026-10-09,12,Ganti Oli,2,65000,0,selesai
+2026-10-09,14,Servis Ringan,1,75000,0,selesai
+2026-10-09,14,Tambal Ban,2,15000,0,selesai
+2026-10-09,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-09,16,Tambal Ban,1,15000,0,selesai
+2026-10-10,8,Tambal Ban,2,15000,0,selesai
+2026-10-10,9,Ganti Oli,1,65000,0,selesai
+2026-10-10,9,Servis Ringan,1,75000,0,selesai
+2026-10-10,9,Tambal Ban,2,15000,0,selesai
+2026-10-10,10,Ganti Oli,2,65000,0,selesai
+2026-10-10,10,Ganti Kampas Rem,3,75000,0,selesai
+2026-10-10,10,Tambal Ban,3,15000,0,selesai
+2026-10-10,11,Ganti Oli,1,65000,0,selesai
+2026-10-10,12,Ganti Oli,3,65000,0,selesai
+2026-10-10,12,Servis Ringan,2,75000,0,selesai
+2026-10-10,13,Ganti Oli,2,65000,0,selesai
+2026-10-10,13,Servis Ringan,2,75000,0,selesai
+2026-10-10,13,Ganti Ban,1,235000,0,selesai
+2026-10-10,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-10,13,Tambal Ban,2,15000,0,selesai
+2026-10-10,14,Servis Ringan,1,75000,0,selesai
+2026-10-10,14,Tambal Ban,1,15000,0,selesai
+2026-10-10,15,Ganti Oli,1,65000,0,selesai
+2026-10-10,15,Ganti Ban,1,235000,0,selesai
+2026-10-10,16,Ganti Oli,2,65000,0,selesai
+2026-10-10,16,Servis Ringan,1,75000,0,selesai
+2026-10-11,8,Ganti Oli,2,65000,0,selesai
+2026-10-11,8,Servis Ringan,1,75000,0,selesai
+2026-10-11,8,Ganti Ban,1,235000,0,selesai
+2026-10-11,8,Tambal Ban,3,15000,0,selesai
+2026-10-11,9,Servis Ringan,1,75000,0,selesai
+2026-10-11,9,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-11,10,Ganti Oli,1,65000,0,selesai
+2026-10-11,10,Servis Ringan,1,75000,0,selesai
+2026-10-11,11,Ganti Oli,2,65000,0,selesai
+2026-10-11,11,Servis Ringan,1,75000,0,selesai
+2026-10-11,11,Ganti Ban,1,235000,0,selesai
+2026-10-11,11,Tambal Ban,1,15000,0,selesai
+2026-10-11,12,Ganti Oli,1,65000,0,selesai
+2026-10-11,13,Servis Ringan,1,75000,0,selesai
+2026-10-11,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-11,13,Tambal Ban,1,15000,0,selesai
+2026-10-11,14,Ganti Oli,4,65000,0,selesai
+2026-10-11,14,Servis Ringan,2,75000,0,selesai
+2026-10-11,14,Tambal Ban,1,15000,0,selesai
+2026-10-11,15,Ganti Oli,1,65000,0,selesai
+2026-10-11,15,Tambal Ban,1,15000,0,selesai
+2026-10-11,16,Ganti Oli,1,65000,0,selesai
+2026-10-11,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-11,16,Tambal Ban,3,15000,0,selesai
+2026-10-12,8,Ganti Oli,2,65000,0,selesai
+2026-10-12,8,Tambal Ban,3,15000,0,selesai
+2026-10-12,9,Ganti Oli,1,65000,0,selesai
+2026-10-12,9,Servis Ringan,1,75000,0,selesai
+2026-10-12,10,Servis Ringan,1,75000,0,selesai
+2026-10-12,10,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-12,10,Tambal Ban,2,15000,0,selesai
+2026-10-12,11,Servis Ringan,1,75000,0,selesai
+2026-10-12,11,Tambal Ban,1,15000,0,selesai
+2026-10-12,12,Ganti Oli,2,65000,0,selesai
+2026-10-12,12,Servis Ringan,1,75000,0,selesai
+2026-10-12,12,Ganti Ban,2,235000,0,selesai
+2026-10-12,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-12,13,Tambal Ban,1,15000,0,selesai
+2026-10-12,14,Ganti Oli,2,65000,0,selesai
+2026-10-12,14,Ganti Oli,1,65000,0,batal
+2026-10-12,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-12,14,Tambal Ban,1,15000,0,selesai
+2026-10-12,15,Ganti Oli,2,65000,0,selesai
+2026-10-12,15,Servis Ringan,2,75000,0,selesai
+2026-10-12,15,Servis Ringan,1,75000,0,batal
+2026-10-12,15,Tambal Ban,1,15000,0,selesai
+2026-10-12,16,Ganti Oli,2,65000,0,selesai
+2026-10-13,8,Tambal Ban,1,15000,0,selesai
+2026-10-13,9,Ganti Oli,1,65000,0,selesai
+2026-10-13,9,Servis Ringan,1,75000,0,selesai
+2026-10-13,9,Tambal Ban,3,15000,0,selesai
+2026-10-13,10,Ganti Oli,4,65000,0,selesai
+2026-10-13,10,Servis Ringan,1,75000,0,selesai
+2026-10-13,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-13,10,Tambal Ban,1,15000,0,selesai
+2026-10-13,11,Ganti Oli,1,65000,0,selesai
+2026-10-13,11,Servis Ringan,1,75000,0,selesai
+2026-10-13,11,Ganti Ban,1,235000,0,selesai
+2026-10-13,11,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-13,12,Ganti Oli,1,65000,0,selesai
+2026-10-13,13,Ganti Oli,1,65000,0,selesai
+2026-10-13,13,Tambal Ban,2,15000,0,selesai
+2026-10-13,14,Ganti Oli,2,65000,0,selesai
+2026-10-13,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-13,14,Tambal Ban,1,15000,0,selesai
+2026-10-13,15,Servis Ringan,1,75000,0,selesai
+2026-10-13,15,Ganti Ban,1,235000,0,selesai
+2026-10-13,16,Servis Ringan,2,75000,0,selesai
+2026-10-14,8,Ganti Oli,4,65000,0,selesai
+2026-10-14,8,Servis Ringan,2,75000,0,selesai
+2026-10-14,9,Ganti Oli,2,65000,0,selesai
+2026-10-14,9,Ganti Ban,1,235000,0,selesai
+2026-10-14,9,Tambal Ban,3,15000,0,selesai
+2026-10-14,10,Ganti Oli,2,65000,0,selesai
+2026-10-14,10,Ganti Ban,1,235000,0,selesai
+2026-10-14,11,Servis Ringan,1,75000,0,selesai
+2026-10-14,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-14,14,Ganti Oli,1,65000,0,selesai
+2026-10-14,14,Servis Ringan,1,75000,0,selesai
+2026-10-14,15,Servis Ringan,1,75000,0,selesai
+2026-10-14,15,Tambal Ban,1,15000,0,selesai
+2026-10-14,16,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-14,16,Tambal Ban,3,15000,0,selesai
+2026-10-15,8,Ganti Oli,1,65000,0,selesai
+2026-10-15,8,Servis Ringan,1,75000,0,selesai
+2026-10-15,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-15,9,Ganti Oli,2,65000,0,selesai
+2026-10-15,9,Servis Ringan,1,75000,0,selesai
+2026-10-15,9,Tambal Ban,2,15000,0,selesai
+2026-10-15,10,Ganti Oli,1,65000,0,selesai
+2026-10-15,10,Ganti Ban,1,235000,0,selesai
+2026-10-15,10,Tambal Ban,1,15000,0,selesai
+2026-10-15,11,Tambal Ban,1,15000,0,selesai
+2026-10-15,12,Tambal Ban,1,15000,0,selesai
+2026-10-15,13,Ganti Oli,1,65000,0,selesai
+2026-10-15,13,Servis Ringan,2,75000,0,selesai
+2026-10-15,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-15,13,Tambal Ban,1,15000,0,selesai
+2026-10-15,14,Ganti Oli,2,65000,0,selesai
+2026-10-15,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-15,14,Tambal Ban,1,15000,0,selesai
+2026-10-15,15,Ganti Oli,3,65000,0,selesai
+2026-10-15,15,Tambal Ban,1,15000,0,selesai
+2026-10-15,16,Servis Ringan,1,75000,0,selesai
+2026-10-15,16,Ganti Ban,1,235000,0,selesai
+2026-10-16,8,Ganti Oli,1,65000,0,selesai
+2026-10-16,8,Servis Ringan,2,75000,0,selesai
+2026-10-16,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-16,8,Tambal Ban,1,15000,0,selesai
+2026-10-16,9,Ganti Oli,2,65000,0,selesai
+2026-10-16,9,Servis Ringan,1,75000,0,selesai
+2026-10-16,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-16,10,Ganti Oli,1,65000,0,selesai
+2026-10-16,10,Tambal Ban,1,15000,0,selesai
+2026-10-16,11,Tambal Ban,2,15000,0,selesai
+2026-10-16,11,Tambal Ban,1,15000,0,batal
+2026-10-16,12,Ganti Oli,1,65000,0,selesai
+2026-10-16,12,Servis Ringan,1,75000,0,selesai
+2026-10-16,12,Ganti Ban,1,235000,0,selesai
+2026-10-16,12,Tambal Ban,1,15000,0,selesai
+2026-10-16,13,Ganti Oli,1,65000,0,selesai
+2026-10-16,13,Servis Ringan,1,75000,0,selesai
+2026-10-16,14,Ganti Oli,1,65000,0,selesai
+2026-10-16,15,Ganti Oli,1,65000,0,selesai
+2026-10-16,15,Ganti Ban,1,235000,0,selesai
+2026-10-16,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-16,15,Tambal Ban,2,15000,0,selesai
+2026-10-16,16,Ganti Oli,2,65000,0,selesai
+2026-10-16,16,Tambal Ban,1,15000,0,selesai
+2026-10-17,8,Ganti Oli,3,65000,0,selesai
+2026-10-17,8,Servis Ringan,2,75000,0,selesai
+2026-10-17,9,Ganti Oli,1,65000,0,selesai
+2026-10-17,9,Servis Ringan,3,75000,0,selesai
+2026-10-17,9,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-17,10,Servis Ringan,1,75000,0,selesai
+2026-10-17,10,Tambal Ban,1,15000,0,selesai
+2026-10-17,11,Ganti Oli,4,65000,0,selesai
+2026-10-17,11,Tambal Ban,2,15000,0,selesai
+2026-10-17,12,Tambal Ban,3,15000,0,selesai
+2026-10-17,13,Servis Ringan,1,75000,0,selesai
+2026-10-17,14,Ganti Oli,1,65000,0,selesai
+2026-10-17,14,Tambal Ban,2,15000,0,selesai
+2026-10-17,15,Ganti Oli,3,65000,0,selesai
+2026-10-17,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-17,15,Tambal Ban,2,15000,0,selesai
+2026-10-17,16,Ganti Oli,1,65000,0,selesai
+2026-10-17,16,Ganti Ban,2,235000,0,selesai
+2026-10-17,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-18,8,Ganti Oli,2,65000,0,selesai
+2026-10-18,8,Servis Ringan,1,75000,0,selesai
+2026-10-18,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-18,8,Tambal Ban,1,15000,0,selesai
+2026-10-18,9,Ganti Oli,2,65000,0,selesai
+2026-10-18,9,Servis Ringan,2,75000,0,selesai
+2026-10-18,9,Ganti Ban,1,235000,0,selesai
+2026-10-18,9,Tambal Ban,1,15000,0,selesai
+2026-10-18,10,Ganti Oli,1,65000,0,selesai
+2026-10-18,10,Servis Ringan,1,75000,0,selesai
+2026-10-18,10,Tambal Ban,2,15000,0,selesai
+2026-10-18,11,Ganti Oli,1,65000,0,selesai
+2026-10-18,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-18,11,Tambal Ban,1,15000,0,selesai
+2026-10-18,12,Ganti Oli,1,65000,0,selesai
+2026-10-18,12,Servis Ringan,2,75000,0,selesai
+2026-10-18,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-18,12,Tambal Ban,1,15000,0,selesai
+2026-10-18,13,Ganti Oli,2,65000,0,selesai
+2026-10-18,14,Ganti Ban,1,235000,0,selesai
+2026-10-18,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-18,15,Ganti Oli,2,65000,0,selesai
+2026-10-18,15,Servis Ringan,1,75000,0,selesai
+2026-10-18,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-18,15,Tambal Ban,2,15000,0,selesai
+2026-10-18,16,Ganti Oli,2,65000,0,selesai
+2026-10-18,16,Servis Ringan,1,75000,0,selesai
+2026-10-18,16,Tambal Ban,3,15000,0,selesai
+2026-10-19,8,Ganti Oli,2,65000,0,selesai
+2026-10-19,8,Servis Ringan,1,75000,0,selesai
+2026-10-19,9,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-19,9,Tambal Ban,1,15000,0,selesai
+2026-10-19,10,Ganti Oli,1,65000,0,selesai
+2026-10-19,10,Servis Ringan,2,75000,0,selesai
+2026-10-19,10,Ganti Ban,1,235000,0,selesai
+2026-10-19,10,Tambal Ban,1,15000,0,selesai
+2026-10-19,11,Servis Ringan,1,75000,0,selesai
+2026-10-19,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-19,11,Tambal Ban,3,15000,0,selesai
+2026-10-19,12,Tambal Ban,1,15000,0,selesai
+2026-10-19,13,Ganti Oli,1,65000,0,selesai
+2026-10-19,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-19,13,Tambal Ban,1,15000,0,selesai
+2026-10-19,14,Ganti Oli,2,65000,0,selesai
+2026-10-19,14,Servis Ringan,1,75000,0,selesai
+2026-10-19,14,Ganti Ban,1,235000,0,selesai
+2026-10-19,14,Tambal Ban,2,15000,0,selesai
+2026-10-19,15,Ganti Oli,2,65000,0,selesai
+2026-10-19,15,Ganti Oli,1,65000,0,batal
+2026-10-19,16,Ganti Oli,3,65000,0,selesai
+2026-10-19,16,Servis Ringan,1,75000,0,selesai
+2026-10-20,8,Ganti Oli,1,65000,0,selesai
+2026-10-20,8,Tambal Ban,2,15000,0,selesai
+2026-10-20,9,Ganti Oli,2,65000,0,selesai
+2026-10-20,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-20,9,Tambal Ban,2,15000,0,selesai
+2026-10-20,10,Servis Ringan,3,75000,0,selesai
+2026-10-20,10,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-20,10,Tambal Ban,1,15000,0,selesai
+2026-10-20,11,Ganti Oli,3,65000,0,selesai
+2026-10-20,11,Ganti Ban,1,235000,0,selesai
+2026-10-20,11,Tambal Ban,1,15000,0,selesai
+2026-10-20,12,Ganti Oli,1,65000,0,selesai
+2026-10-20,12,Ganti Ban,1,235000,0,selesai
+2026-10-20,13,Servis Ringan,1,75000,0,selesai
+2026-10-20,13,Tambal Ban,1,15000,0,selesai
+2026-10-20,14,Ganti Oli,2,65000,0,selesai
+2026-10-20,15,Ganti Oli,2,65000,0,selesai
+2026-10-20,15,Servis Ringan,2,75000,0,selesai
+2026-10-20,15,Tambal Ban,2,15000,0,selesai
+2026-10-20,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-21,8,Ganti Oli,2,65000,0,selesai
+2026-10-21,8,Servis Ringan,1,75000,0,selesai
+2026-10-21,8,Tambal Ban,1,15000,0,selesai
+2026-10-21,9,Ganti Oli,3,65000,0,selesai
+2026-10-21,9,Ganti Ban,1,235000,0,selesai
+2026-10-21,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-21,9,Tambal Ban,1,15000,0,selesai
+2026-10-21,10,Ganti Oli,1,65000,0,selesai
+2026-10-21,10,Servis Ringan,1,75000,0,selesai
+2026-10-21,10,Tambal Ban,1,15000,0,selesai
+2026-10-21,11,Servis Ringan,1,75000,0,selesai
+2026-10-21,11,Tambal Ban,1,15000,0,selesai
+2026-10-21,12,Servis Ringan,1,75000,0,selesai
+2026-10-21,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-21,13,Servis Ringan,1,75000,0,selesai
+2026-10-21,14,Ganti Ban,1,235000,0,selesai
+2026-10-21,14,Tambal Ban,1,15000,0,selesai
+2026-10-21,15,Ganti Oli,2,65000,0,selesai
+2026-10-21,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-21,15,Tambal Ban,2,15000,0,selesai
+2026-10-21,16,Ganti Oli,2,65000,0,selesai
+2026-10-21,16,Servis Ringan,1,75000,0,selesai
+2026-10-21,16,Tambal Ban,1,15000,0,selesai
+2026-10-22,8,Tambal Ban,1,15000,0,selesai
+2026-10-22,9,Servis Ringan,1,75000,0,selesai
+2026-10-22,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-22,9,Tambal Ban,2,15000,0,selesai
+2026-10-22,10,Servis Ringan,1,75000,0,selesai
+2026-10-22,10,Ganti Ban,1,235000,0,selesai
+2026-10-22,11,Ganti Oli,2,65000,0,selesai
+2026-10-22,11,Tambal Ban,1,15000,0,selesai
+2026-10-22,12,Ganti Oli,3,65000,0,selesai
+2026-10-22,12,Tambal Ban,1,15000,0,selesai
+2026-10-22,14,Ganti Oli,3,65000,0,selesai
+2026-10-22,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-22,14,Tambal Ban,1,15000,0,selesai
+2026-10-22,15,Ganti Oli,1,65000,0,selesai
+2026-10-22,15,Servis Ringan,2,75000,0,selesai
+2026-10-22,15,Tambal Ban,1,15000,0,selesai
+2026-10-22,16,Ganti Oli,1,65000,0,selesai
+2026-10-22,16,Servis Ringan,1,75000,0,selesai
+2026-10-22,16,Ganti Ban,1,235000,0,selesai
+2026-10-22,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-22,16,Tambal Ban,1,15000,0,selesai
+2026-10-23,8,Ganti Oli,1,65000,0,selesai
+2026-10-23,8,Ganti Ban,1,235000,0,selesai
+2026-10-23,9,Ganti Oli,3,65000,0,selesai
+2026-10-23,9,Servis Ringan,1,75000,0,selesai
+2026-10-23,9,Tambal Ban,1,15000,0,selesai
+2026-10-23,10,Ganti Oli,1,65000,0,selesai
+2026-10-23,10,Ganti Ban,1,235000,0,selesai
+2026-10-23,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-23,10,Tambal Ban,2,15000,0,selesai
+2026-10-23,11,Ganti Oli,1,65000,0,selesai
+2026-10-23,11,Servis Ringan,1,75000,0,selesai
+2026-10-23,11,Tambal Ban,1,15000,0,selesai
+2026-10-23,12,Servis Ringan,1,75000,0,selesai
+2026-10-23,13,Ganti Oli,1,65000,0,selesai
+2026-10-23,13,Servis Ringan,1,75000,0,selesai
+2026-10-23,13,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-23,14,Tambal Ban,1,15000,0,selesai
+2026-10-23,15,Ganti Oli,1,65000,0,selesai
+2026-10-23,15,Servis Ringan,1,75000,0,selesai
+2026-10-23,15,Tambal Ban,1,15000,0,selesai
+2026-10-23,16,Ganti Oli,2,65000,0,selesai
+2026-10-23,16,Servis Ringan,1,75000,0,selesai
+2026-10-23,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-23,16,Tambal Ban,2,15000,0,selesai
+2026-10-24,8,Ganti Oli,2,65000,0,selesai
+2026-10-24,8,Servis Ringan,1,75000,0,selesai
+2026-10-24,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-24,8,Tambal Ban,2,15000,0,selesai
+2026-10-24,9,Servis Ringan,1,75000,0,selesai
+2026-10-24,9,Tambal Ban,2,15000,0,selesai
+2026-10-24,10,Ganti Oli,3,65000,0,selesai
+2026-10-24,10,Servis Ringan,2,75000,0,selesai
+2026-10-24,10,Ganti Ban,1,235000,0,selesai
+2026-10-24,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-24,10,Tambal Ban,1,15000,0,selesai
+2026-10-24,11,Servis Ringan,2,75000,0,selesai
+2026-10-24,13,Ganti Oli,2,65000,0,selesai
+2026-10-24,13,Ganti Ban,1,235000,0,selesai
+2026-10-24,13,Tambal Ban,1,15000,0,selesai
+2026-10-24,14,Ganti Oli,2,65000,0,selesai
+2026-10-24,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-24,14,Tambal Ban,1,15000,0,selesai
+2026-10-24,15,Ganti Oli,1,65000,0,selesai
+2026-10-24,15,Servis Ringan,1,75000,0,selesai
+2026-10-24,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-24,15,Tambal Ban,1,15000,0,selesai
+2026-10-24,16,Ganti Oli,2,65000,0,selesai
+2026-10-24,16,Tambal Ban,1,15000,0,selesai
+2026-10-25,8,Tambal Ban,1,15000,0,selesai
+2026-10-25,9,Ganti Oli,4,65000,0,selesai
+2026-10-25,9,Servis Ringan,1,75000,0,selesai
+2026-10-25,10,Ganti Oli,1,65000,0,selesai
+2026-10-25,10,Servis Ringan,2,75000,0,selesai
+2026-10-25,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-25,10,Tambal Ban,1,15000,0,selesai
+2026-10-25,11,Ganti Oli,1,65000,0,selesai
+2026-10-25,11,Servis Ringan,3,75000,0,selesai
+2026-10-25,11,Ganti Ban,1,235000,0,selesai
+2026-10-25,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-25,11,Tambal Ban,3,15000,0,selesai
+2026-10-25,12,Ganti Oli,1,65000,0,selesai
+2026-10-25,12,Servis Ringan,1,75000,0,selesai
+2026-10-25,13,Ganti Oli,1,65000,0,selesai
+2026-10-25,13,Tambal Ban,1,15000,0,selesai
+2026-10-25,14,Ganti Oli,1,65000,0,selesai
+2026-10-25,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-25,15,Ganti Oli,2,65000,0,selesai
+2026-10-25,15,Ganti Ban,1,235000,0,selesai
+2026-10-25,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-25,15,Tambal Ban,2,15000,0,selesai
+2026-10-25,16,Ganti Oli,2,65000,0,selesai
+2026-10-25,16,Tambal Ban,2,15000,0,selesai
+2026-10-26,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-26,9,Tambal Ban,2,15000,0,selesai
+2026-10-26,10,Ganti Oli,2,65000,0,selesai
+2026-10-26,10,Ganti Ban,1,235000,0,selesai
+2026-10-26,10,Tambal Ban,1,15000,0,selesai
+2026-10-26,11,Ganti Oli,1,65000,0,selesai
+2026-10-26,11,Tambal Ban,1,15000,0,selesai
+2026-10-26,12,Ganti Oli,2,65000,0,selesai
+2026-10-26,12,Servis Ringan,2,75000,0,selesai
+2026-10-26,12,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-26,12,Tambal Ban,1,15000,0,selesai
+2026-10-26,13,Ganti Oli,2,65000,0,selesai
+2026-10-26,13,Tambal Ban,1,15000,0,selesai
+2026-10-26,14,Ganti Oli,1,65000,0,selesai
+2026-10-26,14,Servis Ringan,1,75000,0,selesai
+2026-10-26,14,Ganti Ban,1,235000,0,selesai
+2026-10-26,14,Tambal Ban,1,15000,0,selesai
+2026-10-26,15,Ganti Oli,1,65000,0,selesai
+2026-10-26,15,Servis Ringan,1,75000,0,selesai
+2026-10-26,15,Tambal Ban,1,15000,0,selesai
+2026-10-26,16,Ganti Oli,1,65000,0,selesai
+2026-10-26,16,Servis Ringan,1,75000,0,selesai
+2026-10-27,8,Servis Ringan,2,75000,0,selesai
+2026-10-27,9,Ganti Oli,2,65000,0,selesai
+2026-10-27,9,Servis Ringan,1,75000,0,selesai
+2026-10-27,9,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-27,9,Tambal Ban,1,15000,0,selesai
+2026-10-27,10,Ganti Oli,1,65000,0,selesai
+2026-10-27,10,Servis Ringan,1,75000,0,selesai
+2026-10-27,10,Tambal Ban,1,15000,0,selesai
+2026-10-27,11,Ganti Oli,3,65000,0,selesai
+2026-10-27,11,Servis Ringan,1,75000,0,selesai
+2026-10-27,11,Tambal Ban,1,15000,0,selesai
+2026-10-27,12,Ganti Oli,2,65000,0,selesai
+2026-10-27,12,Tambal Ban,4,15000,0,selesai
+2026-10-27,14,Ganti Oli,1,65000,0,selesai
+2026-10-27,14,Tambal Ban,2,15000,0,selesai
+2026-10-27,15,Ganti Oli,2,65000,0,selesai
+2026-10-27,15,Servis Ringan,1,75000,0,selesai
+2026-10-27,15,Servis Ringan,1,75000,0,batal
+2026-10-27,15,Ganti Ban,1,235000,0,selesai
+2026-10-27,15,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-27,16,Ganti Ban,1,235000,0,selesai
+2026-10-28,8,Ganti Oli,5,65000,0,selesai
+2026-10-28,8,Servis Ringan,1,75000,0,selesai
+2026-10-28,8,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-28,8,Tambal Ban,1,15000,0,selesai
+2026-10-28,9,Ganti Oli,1,65000,0,selesai
+2026-10-28,9,Servis Ringan,2,75000,0,selesai
+2026-10-28,9,Ganti Ban,1,235000,0,selesai
+2026-10-28,9,Tambal Ban,1,15000,0,selesai
+2026-10-28,10,Ganti Oli,1,65000,0,selesai
+2026-10-28,10,Ganti Ban,1,235000,0,selesai
+2026-10-28,10,Ganti Ban,1,235000,0,batal
+2026-10-28,10,Tambal Ban,2,15000,0,selesai
+2026-10-28,11,Tambal Ban,1,15000,0,selesai
+2026-10-28,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-28,12,Tambal Ban,1,15000,0,selesai
+2026-10-28,13,Servis Ringan,3,75000,0,selesai
+2026-10-28,14,Ganti Oli,1,65000,0,selesai
+2026-10-28,14,Tambal Ban,2,15000,0,selesai
+2026-10-28,15,Ganti Oli,1,65000,0,selesai
+2026-10-28,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-28,15,Tambal Ban,1,15000,0,selesai
+2026-10-28,16,Ganti Oli,2,65000,0,selesai
+2026-10-29,8,Ganti Oli,1,65000,0,selesai
+2026-10-29,9,Ganti Oli,1,65000,0,selesai
+2026-10-29,9,Servis Ringan,1,75000,0,selesai
+2026-10-29,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-29,9,Tambal Ban,1,15000,0,selesai
+2026-10-29,10,Ganti Oli,3,65000,0,selesai
+2026-10-29,10,Tambal Ban,3,15000,0,selesai
+2026-10-29,11,Ganti Ban,1,235000,0,selesai
+2026-10-29,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-29,12,Ganti Oli,3,65000,0,selesai
+2026-10-29,12,Tambal Ban,1,15000,0,selesai
+2026-10-29,13,Servis Ringan,2,75000,0,selesai
+2026-10-29,14,Ganti Oli,1,65000,0,selesai
+2026-10-29,15,Ganti Oli,1,65000,0,selesai
+2026-10-29,15,Servis Ringan,1,75000,0,selesai
+2026-10-29,15,Ganti Ban,1,235000,0,selesai
+2026-10-29,15,Tambal Ban,1,15000,0,selesai
+2026-10-29,16,Servis Ringan,2,75000,0,selesai
+2026-10-29,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-29,16,Tambal Ban,2,15000,0,selesai
+2026-10-30,8,Servis Ringan,1,75000,0,selesai
+2026-10-30,8,Tambal Ban,1,15000,0,selesai
+2026-10-30,9,Ganti Oli,2,65000,0,selesai
+2026-10-30,9,Servis Ringan,1,75000,0,selesai
+2026-10-30,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-30,10,Tambal Ban,2,15000,0,selesai
+2026-10-30,11,Ganti Oli,4,65000,0,selesai
+2026-10-30,11,Servis Ringan,1,75000,0,selesai
+2026-10-30,11,Tambal Ban,2,15000,0,selesai
+2026-10-30,12,Ganti Ban,1,235000,0,selesai
+2026-10-30,12,Tambal Ban,1,15000,0,selesai
+2026-10-30,12,Tambal Ban,1,15000,0,batal
+2026-10-30,13,Ganti Oli,1,65000,0,selesai
+2026-10-30,13,Ganti Kampas Rem,2,75000,0,selesai
+2026-10-30,14,Ganti Oli,2,65000,0,selesai
+2026-10-30,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-30,14,Tambal Ban,1,15000,0,selesai
+2026-10-30,15,Ganti Oli,1,65000,0,selesai
+2026-10-30,15,Servis Ringan,1,75000,0,selesai
+2026-10-30,15,Ganti Ban,1,235000,0,selesai
+2026-10-30,15,Tambal Ban,1,15000,0,selesai
+2026-10-30,16,Servis Ringan,2,75000,0,selesai
+2026-10-31,8,Ganti Oli,1,65000,0,selesai
+2026-10-31,8,Servis Ringan,1,75000,0,selesai
+2026-10-31,8,Tambal Ban,2,15000,0,selesai
+2026-10-31,8,Tambal Ban,1,15000,0,batal
+2026-10-31,9,Ganti Oli,3,65000,0,selesai
+2026-10-31,9,Servis Ringan,1,75000,0,selesai
+2026-10-31,9,Ganti Ban,1,235000,0,selesai
+2026-10-31,9,Tambal Ban,2,15000,0,selesai
+2026-10-31,10,Ganti Oli,1,65000,0,selesai
+2026-10-31,10,Servis Ringan,1,75000,0,selesai
+2026-10-31,10,Tambal Ban,1,15000,0,selesai
+2026-10-31,11,Ganti Oli,3,65000,0,selesai
+2026-10-31,11,Servis Ringan,1,75000,0,selesai
+2026-10-31,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-31,11,Tambal Ban,1,15000,0,selesai
+2026-10-31,12,Servis Ringan,1,75000,0,selesai
+2026-10-31,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-31,12,Tambal Ban,1,15000,0,selesai
+2026-10-31,13,Ganti Oli,1,65000,0,selesai
+2026-10-31,13,Ganti Ban,1,235000,0,selesai
+2026-10-31,13,Tambal Ban,2,15000,0,selesai
+2026-10-31,14,Servis Ringan,1,75000,0,selesai
+2026-10-31,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-10-31,15,Ganti Oli,2,65000,0,selesai
+2026-10-31,15,Servis Ringan,1,75000,0,selesai
+2026-10-31,15,Tambal Ban,1,15000,0,selesai
+2026-10-31,16,Ganti Oli,1,65000,0,selesai
+2026-10-31,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-01,8,Ganti Oli,1,65000,0,selesai
+2026-11-01,8,Servis Ringan,1,75000,0,selesai
+2026-11-01,9,Ganti Oli,1,65000,0,selesai
+2026-11-01,9,Servis Ringan,1,75000,0,selesai
+2026-11-01,9,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-01,9,Tambal Ban,4,15000,0,selesai
+2026-11-01,10,Ganti Oli,3,65000,0,selesai
+2026-11-01,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-01,10,Tambal Ban,2,15000,0,selesai
+2026-11-01,11,Ganti Oli,1,65000,0,selesai
+2026-11-01,11,Ganti Ban,1,235000,0,selesai
+2026-11-01,12,Ganti Oli,1,65000,0,selesai
+2026-11-01,12,Servis Ringan,1,75000,0,selesai
+2026-11-01,12,Ganti Ban,1,235000,0,selesai
+2026-11-01,13,Ganti Oli,2,65000,0,selesai
+2026-11-01,13,Servis Ringan,1,75000,0,selesai
+2026-11-01,13,Tambal Ban,1,15000,0,selesai
+2026-11-01,14,Ganti Oli,1,65000,0,selesai
+2026-11-01,14,Tambal Ban,2,15000,0,selesai
+2026-11-01,15,Ganti Oli,2,65000,0,selesai
+2026-11-01,15,Servis Ringan,1,75000,0,selesai
+2026-11-01,16,Servis Ringan,2,75000,0,selesai
+2026-11-01,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-01,16,Tambal Ban,1,15000,0,selesai
+2026-11-02,8,Ganti Oli,2,65000,0,selesai
+2026-11-02,8,Tambal Ban,2,15000,0,selesai
+2026-11-02,9,Ganti Oli,2,65000,0,selesai
+2026-11-02,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-02,10,Ganti Oli,2,65000,0,selesai
+2026-11-02,10,Servis Ringan,3,75000,0,selesai
+2026-11-02,10,Ganti Ban,1,235000,0,selesai
+2026-11-02,11,Servis Ringan,2,75000,0,selesai
+2026-11-02,11,Ganti Ban,1,235000,0,selesai
+2026-11-02,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-02,13,Tambal Ban,3,15000,0,selesai
+2026-11-02,14,Servis Ringan,1,75000,0,selesai
+2026-11-02,14,Tambal Ban,2,15000,0,selesai
+2026-11-02,15,Ganti Oli,2,65000,0,selesai
+2026-11-02,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-02,16,Ganti Oli,2,65000,0,selesai
+2026-11-02,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-02,16,Tambal Ban,1,15000,0,selesai
+2026-11-03,8,Ganti Oli,1,65000,0,selesai
+2026-11-03,8,Tambal Ban,2,15000,0,selesai
+2026-11-03,9,Ganti Oli,3,65000,0,selesai
+2026-11-03,9,Servis Ringan,1,75000,0,selesai
+2026-11-03,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-03,10,Ganti Oli,1,65000,0,selesai
+2026-11-03,10,Tambal Ban,2,15000,0,selesai
+2026-11-03,11,Servis Ringan,2,75000,0,selesai
+2026-11-03,11,Tambal Ban,1,15000,0,selesai
+2026-11-03,12,Ganti Oli,1,65000,0,selesai
+2026-11-03,12,Ganti Ban,2,235000,0,selesai
+2026-11-03,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-03,13,Ganti Oli,1,65000,0,selesai
+2026-11-03,13,Tambal Ban,2,15000,0,selesai
+2026-11-03,14,Ganti Oli,1,65000,0,selesai
+2026-11-03,14,Servis Ringan,2,75000,0,selesai
+2026-11-03,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-03,16,Ganti Oli,1,65000,0,selesai
+2026-11-03,16,Tambal Ban,1,15000,0,selesai
+2026-11-04,8,Ganti Oli,2,65000,0,selesai
+2026-11-04,8,Servis Ringan,1,75000,0,selesai
+2026-11-04,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-04,8,Tambal Ban,5,15000,0,selesai
+2026-11-04,9,Ganti Oli,1,65000,0,selesai
+2026-11-04,9,Servis Ringan,1,75000,0,selesai
+2026-11-04,10,Ganti Oli,1,65000,0,selesai
+2026-11-04,11,Tambal Ban,1,15000,0,selesai
+2026-11-04,12,Ganti Oli,2,65000,0,selesai
+2026-11-04,12,Servis Ringan,2,75000,0,selesai
+2026-11-04,12,Ganti Ban,1,235000,0,selesai
+2026-11-04,12,Tambal Ban,1,15000,0,selesai
+2026-11-04,14,Ganti Oli,1,65000,0,selesai
+2026-11-04,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-04,15,Ganti Oli,2,65000,0,selesai
+2026-11-04,15,Servis Ringan,1,75000,0,selesai
+2026-11-04,16,Ganti Oli,2,65000,0,selesai
+2026-11-04,16,Servis Ringan,1,75000,0,selesai
+2026-11-04,16,Ganti Ban,1,235000,0,selesai
+2026-11-04,16,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-04,16,Tambal Ban,2,15000,0,selesai
+2026-11-05,8,Ganti Oli,1,65000,0,selesai
+2026-11-05,8,Servis Ringan,1,75000,0,selesai
+2026-11-05,8,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-05,8,Tambal Ban,2,15000,0,selesai
+2026-11-05,9,Ganti Oli,1,65000,0,selesai
+2026-11-05,9,Servis Ringan,1,75000,0,selesai
+2026-11-05,10,Ganti Oli,2,65000,0,selesai
+2026-11-05,10,Ganti Ban,1,235000,0,selesai
+2026-11-05,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-05,11,Ganti Oli,2,65000,0,selesai
+2026-11-05,11,Ganti Ban,1,235000,0,selesai
+2026-11-05,11,Tambal Ban,2,15000,0,selesai
+2026-11-05,12,Ganti Oli,1,65000,0,selesai
+2026-11-05,13,Ganti Oli,1,65000,0,selesai
+2026-11-05,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-05,14,Ganti Oli,2,65000,0,selesai
+2026-11-05,14,Servis Ringan,1,75000,0,selesai
+2026-11-05,14,Tambal Ban,3,15000,0,selesai
+2026-11-05,15,Servis Ringan,2,75000,0,selesai
+2026-11-05,16,Ganti Oli,1,65000,0,selesai
+2026-11-05,16,Servis Ringan,1,75000,0,selesai
+2026-11-05,16,Tambal Ban,2,15000,0,selesai
+2026-11-06,8,Ganti Oli,3,65000,0,selesai
+2026-11-06,8,Servis Ringan,1,75000,0,selesai
+2026-11-06,8,Tambal Ban,1,15000,0,selesai
+2026-11-06,9,Servis Ringan,1,75000,0,selesai
+2026-11-06,9,Tambal Ban,1,15000,0,selesai
+2026-11-06,10,Ganti Oli,1,65000,0,selesai
+2026-11-06,10,Tambal Ban,2,15000,0,selesai
+2026-11-06,11,Ganti Oli,1,65000,0,selesai
+2026-11-06,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-06,13,Ganti Oli,3,65000,0,selesai
+2026-11-06,13,Servis Ringan,1,75000,0,selesai
+2026-11-06,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-06,13,Tambal Ban,1,15000,0,selesai
+2026-11-06,14,Ganti Oli,1,65000,0,selesai
+2026-11-06,14,Servis Ringan,2,75000,0,selesai
+2026-11-06,14,Ganti Ban,1,235000,0,selesai
+2026-11-06,14,Tambal Ban,1,15000,0,selesai
+2026-11-06,15,Servis Ringan,1,75000,0,selesai
+2026-11-06,15,Ganti Ban,1,235000,0,selesai
+2026-11-06,15,Tambal Ban,1,15000,0,selesai
+2026-11-06,16,Ganti Oli,1,65000,0,selesai
+2026-11-06,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-06,16,Tambal Ban,1,15000,0,selesai
+2026-11-07,8,Ganti Oli,1,65000,0,selesai
+2026-11-07,8,Servis Ringan,1,75000,0,selesai
+2026-11-07,8,Tambal Ban,2,15000,0,selesai
+2026-11-07,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-07,10,Ganti Oli,3,65000,0,selesai
+2026-11-07,10,Servis Ringan,1,75000,0,selesai
+2026-11-07,10,Tambal Ban,1,15000,0,selesai
+2026-11-07,11,Servis Ringan,1,75000,0,selesai
+2026-11-07,11,Ganti Ban,1,235000,0,selesai
+2026-11-07,12,Tambal Ban,2,15000,0,selesai
+2026-11-07,13,Ganti Oli,2,65000,0,selesai
+2026-11-07,13,Tambal Ban,1,15000,0,selesai
+2026-11-07,14,Ganti Oli,3,65000,0,selesai
+2026-11-07,14,Servis Ringan,1,75000,0,selesai
+2026-11-07,14,Ganti Ban,1,235000,0,selesai
+2026-11-07,14,Ganti Kampas Rem,3,75000,0,selesai
+2026-11-07,15,Ganti Oli,1,65000,0,selesai
+2026-11-07,15,Tambal Ban,3,15000,0,selesai
+2026-11-07,16,Ganti Oli,1,65000,0,selesai
+2026-11-07,16,Servis Ringan,2,75000,0,selesai
+2026-11-08,8,Ganti Oli,2,65000,0,selesai
+2026-11-08,8,Servis Ringan,2,75000,0,selesai
+2026-11-08,8,Ganti Ban,2,235000,0,selesai
+2026-11-08,9,Ganti Oli,2,65000,0,selesai
+2026-11-08,9,Servis Ringan,1,75000,0,selesai
+2026-11-08,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-08,9,Tambal Ban,2,15000,0,selesai
+2026-11-08,10,Ganti Oli,4,65000,0,selesai
+2026-11-08,10,Tambal Ban,2,15000,0,selesai
+2026-11-08,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-08,11,Tambal Ban,2,15000,0,selesai
+2026-11-08,14,Ganti Oli,2,65000,0,selesai
+2026-11-08,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-08,15,Ganti Oli,2,65000,0,selesai
+2026-11-08,15,Servis Ringan,2,75000,0,selesai
+2026-11-08,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-08,15,Tambal Ban,2,15000,0,selesai
+2026-11-08,15,Tambal Ban,1,15000,0,batal
+2026-11-08,16,Servis Ringan,2,75000,0,selesai
+2026-11-08,16,Tambal Ban,2,15000,0,selesai
+2026-11-09,8,Ganti Oli,2,65000,0,selesai
+2026-11-09,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-09,8,Tambal Ban,1,15000,0,selesai
+2026-11-09,9,Servis Ringan,3,75000,0,selesai
+2026-11-09,9,Ganti Ban,1,235000,0,selesai
+2026-11-09,9,Tambal Ban,1,15000,0,selesai
+2026-11-09,10,Tambal Ban,1,15000,0,selesai
+2026-11-09,11,Ganti Oli,3,65000,0,selesai
+2026-11-09,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-09,12,Servis Ringan,1,75000,0,selesai
+2026-11-09,13,Servis Ringan,1,75000,0,selesai
+2026-11-09,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-09,14,Ganti Oli,1,65000,0,selesai
+2026-11-09,15,Ganti Oli,3,65000,0,selesai
+2026-11-09,15,Tambal Ban,3,15000,0,selesai
+2026-11-09,16,Ganti Oli,1,65000,0,selesai
+2026-11-09,16,Servis Ringan,1,75000,0,selesai
+2026-11-09,16,Ganti Ban,1,235000,0,selesai
+2026-11-09,16,Tambal Ban,2,15000,0,selesai
+2026-11-10,8,Ganti Oli,1,65000,0,selesai
+2026-11-10,8,Ganti Ban,1,235000,0,selesai
+2026-11-10,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-10,8,Tambal Ban,1,15000,0,selesai
+2026-11-10,9,Ganti Oli,3,65000,0,selesai
+2026-11-10,9,Ganti Ban,1,235000,0,selesai
+2026-11-10,10,Ganti Oli,1,65000,0,selesai
+2026-11-10,10,Servis Ringan,2,75000,0,selesai
+2026-11-10,10,Tambal Ban,2,15000,0,selesai
+2026-11-10,11,Ganti Oli,1,65000,0,selesai
+2026-11-10,11,Servis Ringan,2,75000,0,selesai
+2026-11-10,12,Ganti Oli,2,65000,0,selesai
+2026-11-10,12,Tambal Ban,1,15000,0,selesai
+2026-11-10,13,Ganti Oli,1,65000,0,selesai
+2026-11-10,13,Servis Ringan,2,75000,0,selesai
+2026-11-10,13,Tambal Ban,1,15000,0,selesai
+2026-11-10,14,Ganti Oli,1,65000,0,selesai
+2026-11-10,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-10,14,Tambal Ban,1,15000,0,selesai
+2026-11-10,15,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-10,15,Tambal Ban,1,15000,0,selesai
+2026-11-10,16,Ganti Oli,1,65000,0,selesai
+2026-11-10,16,Tambal Ban,1,15000,0,selesai
+2026-11-11,8,Servis Ringan,1,75000,0,selesai
+2026-11-11,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-11,9,Ganti Oli,1,65000,0,selesai
+2026-11-11,9,Tambal Ban,3,15000,0,selesai
+2026-11-11,10,Servis Ringan,1,75000,0,selesai
+2026-11-11,10,Ganti Ban,2,235000,0,selesai
+2026-11-11,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-11,11,Ganti Oli,1,65000,0,selesai
+2026-11-11,11,Servis Ringan,1,75000,0,selesai
+2026-11-11,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-11,12,Ganti Oli,2,65000,0,selesai
+2026-11-11,12,Servis Ringan,1,75000,0,selesai
+2026-11-11,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-11,13,Servis Ringan,1,75000,0,selesai
+2026-11-11,13,Tambal Ban,1,15000,0,selesai
+2026-11-11,14,Ganti Oli,2,65000,0,selesai
+2026-11-11,14,Tambal Ban,2,15000,0,selesai
+2026-11-11,15,Ganti Oli,2,65000,0,selesai
+2026-11-11,15,Tambal Ban,3,15000,0,selesai
+2026-11-11,16,Ganti Oli,3,65000,0,selesai
+2026-11-11,16,Servis Ringan,1,75000,0,selesai
+2026-11-12,8,Ganti Oli,1,65000,0,selesai
+2026-11-12,8,Ganti Ban,1,235000,0,selesai
+2026-11-12,8,Tambal Ban,1,15000,0,selesai
+2026-11-12,9,Ganti Oli,1,65000,0,selesai
+2026-11-12,9,Servis Ringan,1,75000,0,selesai
+2026-11-12,9,Tambal Ban,1,15000,0,selesai
+2026-11-12,10,Servis Ringan,1,75000,0,selesai
+2026-11-12,10,Ganti Ban,1,235000,0,selesai
+2026-11-12,10,Tambal Ban,2,15000,0,selesai
+2026-11-12,11,Ganti Oli,1,65000,0,selesai
+2026-11-12,11,Servis Ringan,1,75000,0,selesai
+2026-11-12,11,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-12,11,Tambal Ban,1,15000,0,selesai
+2026-11-12,12,Ganti Oli,1,65000,0,selesai
+2026-11-12,12,Servis Ringan,1,75000,0,selesai
+2026-11-12,13,Ganti Oli,2,65000,0,selesai
+2026-11-12,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-12,14,Servis Ringan,1,75000,0,selesai
+2026-11-12,14,Tambal Ban,2,15000,0,selesai
+2026-11-12,15,Ganti Oli,1,65000,0,selesai
+2026-11-12,16,Ganti Oli,2,65000,0,selesai
+2026-11-13,8,Ganti Oli,2,65000,0,selesai
+2026-11-13,8,Servis Ringan,1,75000,0,selesai
+2026-11-13,8,Tambal Ban,1,15000,0,selesai
+2026-11-13,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-13,9,Tambal Ban,1,15000,0,selesai
+2026-11-13,10,Ganti Oli,2,65000,0,selesai
+2026-11-13,10,Servis Ringan,1,75000,0,selesai
+2026-11-13,10,Tambal Ban,2,15000,0,selesai
+2026-11-13,11,Ganti Oli,2,65000,0,selesai
+2026-11-13,11,Ganti Ban,1,235000,0,selesai
+2026-11-13,13,Ganti Oli,1,65000,0,selesai
+2026-11-13,13,Ganti Ban,1,235000,0,selesai
+2026-11-13,13,Tambal Ban,1,15000,0,selesai
+2026-11-13,14,Servis Ringan,1,75000,0,selesai
+2026-11-13,15,Ganti Oli,1,65000,0,selesai
+2026-11-13,15,Servis Ringan,1,75000,0,selesai
+2026-11-13,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-13,16,Ganti Oli,1,65000,0,selesai
+2026-11-13,16,Servis Ringan,1,75000,0,selesai
+2026-11-13,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-13,16,Tambal Ban,2,15000,0,selesai
+2026-11-14,8,Ganti Oli,2,65000,0,selesai
+2026-11-14,8,Servis Ringan,1,75000,0,selesai
+2026-11-14,8,Ganti Ban,1,235000,0,selesai
+2026-11-14,8,Tambal Ban,3,15000,0,selesai
+2026-11-14,9,Ganti Oli,2,65000,0,selesai
+2026-11-14,9,Ganti Ban,1,235000,0,selesai
+2026-11-14,9,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-14,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-14,10,Tambal Ban,1,15000,0,selesai
+2026-11-14,11,Ganti Oli,2,65000,0,selesai
+2026-11-14,12,Ganti Oli,2,65000,0,selesai
+2026-11-14,12,Tambal Ban,2,15000,0,selesai
+2026-11-14,13,Ganti Oli,1,65000,0,selesai
+2026-11-14,13,Servis Ringan,1,75000,0,selesai
+2026-11-14,14,Servis Ringan,1,75000,0,selesai
+2026-11-14,15,Ganti Oli,1,65000,0,selesai
+2026-11-14,15,Servis Ringan,2,75000,0,selesai
+2026-11-14,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-14,15,Tambal Ban,2,15000,0,selesai
+2026-11-14,16,Ganti Oli,1,65000,0,selesai
+2026-11-14,16,Servis Ringan,1,75000,0,selesai
+2026-11-14,16,Tambal Ban,1,15000,0,selesai
+2026-11-15,8,Ganti Oli,2,65000,0,selesai
+2026-11-15,8,Tambal Ban,2,15000,0,selesai
+2026-11-15,9,Ganti Oli,2,65000,0,selesai
+2026-11-15,9,Servis Ringan,1,75000,0,selesai
+2026-11-15,9,Ganti Ban,1,235000,0,selesai
+2026-11-15,9,Tambal Ban,1,15000,0,selesai
+2026-11-15,10,Ganti Oli,1,65000,0,selesai
+2026-11-15,10,Tambal Ban,1,15000,0,selesai
+2026-11-15,11,Servis Ringan,1,75000,0,selesai
+2026-11-15,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-15,11,Tambal Ban,2,15000,0,selesai
+2026-11-15,12,Ganti Oli,2,65000,0,selesai
+2026-11-15,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-15,12,Tambal Ban,1,15000,0,selesai
+2026-11-15,13,Ganti Oli,2,65000,0,selesai
+2026-11-15,14,Ganti Oli,1,65000,0,selesai
+2026-11-15,14,Servis Ringan,2,75000,0,selesai
+2026-11-15,15,Servis Ringan,1,75000,0,selesai
+2026-11-15,15,Ganti Ban,1,235000,0,selesai
+2026-11-15,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-15,15,Tambal Ban,2,15000,0,selesai
+2026-11-15,16,Ganti Oli,1,65000,0,selesai
+2026-11-15,16,Servis Ringan,1,75000,0,selesai
+2026-11-15,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-16,8,Ganti Oli,2,65000,0,selesai
+2026-11-16,8,Servis Ringan,2,75000,0,selesai
+2026-11-16,8,Ganti Ban,1,235000,0,selesai
+2026-11-16,8,Tambal Ban,1,15000,0,selesai
+2026-11-16,9,Ganti Oli,1,65000,0,selesai
+2026-11-16,9,Servis Ringan,1,75000,0,selesai
+2026-11-16,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-16,10,Ganti Oli,2,65000,0,selesai
+2026-11-16,10,Servis Ringan,3,75000,0,selesai
+2026-11-16,10,Ganti Ban,1,235000,0,selesai
+2026-11-16,10,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-16,11,Ganti Oli,3,65000,0,selesai
+2026-11-16,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-16,11,Tambal Ban,2,15000,0,selesai
+2026-11-16,13,Tambal Ban,2,15000,0,selesai
+2026-11-16,14,Tambal Ban,1,15000,0,selesai
+2026-11-16,15,Ganti Oli,1,65000,0,selesai
+2026-11-16,15,Tambal Ban,1,15000,0,selesai
+2026-11-16,16,Ganti Oli,2,65000,0,selesai
+2026-11-16,16,Tambal Ban,2,15000,0,selesai
+2026-11-17,8,Ganti Oli,2,65000,0,selesai
+2026-11-17,8,Servis Ringan,2,75000,0,selesai
+2026-11-17,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-17,8,Tambal Ban,1,15000,0,selesai
+2026-11-17,9,Tambal Ban,2,15000,0,selesai
+2026-11-17,10,Ganti Oli,3,65000,0,selesai
+2026-11-17,10,Servis Ringan,1,75000,0,selesai
+2026-11-17,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-17,11,Ganti Oli,1,65000,0,selesai
+2026-11-17,11,Servis Ringan,1,75000,0,selesai
+2026-11-17,11,Tambal Ban,3,15000,0,selesai
+2026-11-17,12,Ganti Oli,1,65000,0,selesai
+2026-11-17,13,Ganti Oli,1,65000,0,selesai
+2026-11-17,13,Tambal Ban,1,15000,0,selesai
+2026-11-17,14,Ganti Oli,1,65000,0,selesai
+2026-11-17,14,Servis Ringan,1,75000,0,selesai
+2026-11-17,14,Ganti Ban,1,235000,0,selesai
+2026-11-17,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-17,15,Ganti Oli,2,65000,0,selesai
+2026-11-17,15,Servis Ringan,1,75000,0,selesai
+2026-11-17,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-17,15,Tambal Ban,1,15000,0,selesai
+2026-11-17,16,Ganti Ban,1,235000,0,selesai
+2026-11-17,16,Tambal Ban,1,15000,0,selesai
+2026-11-18,8,Ganti Oli,2,65000,0,selesai
+2026-11-18,8,Servis Ringan,2,75000,0,selesai
+2026-11-18,8,Tambal Ban,1,15000,0,selesai
+2026-11-18,9,Servis Ringan,1,75000,0,selesai
+2026-11-18,9,Ganti Kampas Rem,3,75000,0,selesai
+2026-11-18,9,Tambal Ban,2,15000,0,selesai
+2026-11-18,10,Ganti Oli,2,65000,0,selesai
+2026-11-18,10,Servis Ringan,1,75000,0,selesai
+2026-11-18,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-18,11,Tambal Ban,3,15000,0,selesai
+2026-11-18,12,Ganti Oli,1,65000,0,selesai
+2026-11-18,13,Ganti Ban,1,235000,0,selesai
+2026-11-18,13,Tambal Ban,1,15000,0,selesai
+2026-11-18,14,Ganti Oli,1,65000,0,selesai
+2026-11-18,14,Servis Ringan,1,75000,0,selesai
+2026-11-18,14,Ganti Ban,1,235000,0,selesai
+2026-11-18,15,Ganti Oli,3,65000,0,selesai
+2026-11-18,15,Servis Ringan,1,75000,0,selesai
+2026-11-18,16,Ganti Oli,1,65000,0,selesai
+2026-11-18,16,Tambal Ban,1,15000,0,selesai
+2026-11-19,8,Ganti Oli,1,65000,0,selesai
+2026-11-19,8,Servis Ringan,1,75000,0,selesai
+2026-11-19,8,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-19,8,Tambal Ban,1,15000,0,selesai
+2026-11-19,9,Ganti Oli,1,65000,0,selesai
+2026-11-19,9,Servis Ringan,2,75000,0,selesai
+2026-11-19,9,Servis Ringan,1,75000,0,batal
+2026-11-19,9,Tambal Ban,1,15000,0,selesai
+2026-11-19,10,Servis Ringan,1,75000,0,selesai
+2026-11-19,10,Tambal Ban,2,15000,0,selesai
+2026-11-19,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-19,12,Ganti Oli,1,65000,0,selesai
+2026-11-19,12,Servis Ringan,1,75000,0,selesai
+2026-11-19,12,Tambal Ban,1,15000,0,selesai
+2026-11-19,13,Ganti Ban,1,235000,0,selesai
+2026-11-19,14,Ganti Oli,2,65000,0,selesai
+2026-11-19,14,Tambal Ban,3,15000,0,selesai
+2026-11-19,15,Ganti Oli,1,65000,0,selesai
+2026-11-19,15,Servis Ringan,1,75000,0,selesai
+2026-11-19,16,Ganti Oli,4,65000,0,selesai
+2026-11-19,16,Ganti Ban,1,235000,0,selesai
+2026-11-20,8,Ganti Oli,3,65000,0,selesai
+2026-11-20,8,Ganti Ban,1,235000,0,selesai
+2026-11-20,9,Ganti Oli,3,65000,0,selesai
+2026-11-20,9,Ganti Ban,1,235000,0,selesai
+2026-11-20,9,Tambal Ban,2,15000,0,selesai
+2026-11-20,10,Servis Ringan,1,75000,0,selesai
+2026-11-20,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-20,11,Ganti Oli,1,65000,0,selesai
+2026-11-20,11,Servis Ringan,1,75000,0,selesai
+2026-11-20,11,Tambal Ban,1,15000,0,selesai
+2026-11-20,12,Ganti Oli,1,65000,0,selesai
+2026-11-20,12,Servis Ringan,1,75000,0,selesai
+2026-11-20,12,Tambal Ban,3,15000,0,selesai
+2026-11-20,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-20,14,Servis Ringan,1,75000,0,selesai
+2026-11-20,14,Tambal Ban,1,15000,0,selesai
+2026-11-20,15,Ganti Oli,1,65000,0,selesai
+2026-11-20,15,Servis Ringan,1,75000,0,selesai
+2026-11-20,15,Tambal Ban,1,15000,0,selesai
+2026-11-20,16,Ganti Oli,1,65000,0,selesai
+2026-11-20,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-21,8,Servis Ringan,1,75000,0,selesai
+2026-11-21,8,Ganti Ban,1,235000,0,selesai
+2026-11-21,8,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-21,9,Ganti Oli,3,65000,0,selesai
+2026-11-21,9,Tambal Ban,4,15000,0,selesai
+2026-11-21,10,Ganti Oli,3,65000,0,selesai
+2026-11-21,10,Servis Ringan,2,75000,0,selesai
+2026-11-21,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-21,10,Tambal Ban,2,15000,0,selesai
+2026-11-21,11,Ganti Oli,2,65000,0,selesai
+2026-11-21,11,Servis Ringan,2,75000,0,selesai
+2026-11-21,12,Tambal Ban,1,15000,0,selesai
+2026-11-21,13,Ganti Oli,1,65000,0,selesai
+2026-11-21,13,Servis Ringan,1,75000,0,selesai
+2026-11-21,13,Ganti Ban,1,235000,0,selesai
+2026-11-21,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-21,14,Ganti Oli,2,65000,0,selesai
+2026-11-21,15,Ganti Oli,1,65000,0,selesai
+2026-11-21,15,Servis Ringan,1,75000,0,selesai
+2026-11-21,15,Tambal Ban,2,15000,0,selesai
+2026-11-21,16,Tambal Ban,1,15000,0,selesai
+2026-11-22,8,Ganti Oli,1,65000,0,selesai
+2026-11-22,8,Tambal Ban,1,15000,0,selesai
+2026-11-22,9,Ganti Oli,3,65000,0,selesai
+2026-11-22,9,Servis Ringan,1,75000,0,selesai
+2026-11-22,9,Ganti Ban,1,235000,0,selesai
+2026-11-22,9,Tambal Ban,2,15000,0,selesai
+2026-11-22,10,Ganti Oli,1,65000,0,selesai
+2026-11-22,10,Servis Ringan,1,75000,0,selesai
+2026-11-22,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-22,10,Tambal Ban,1,15000,0,selesai
+2026-11-22,11,Ganti Oli,1,65000,0,selesai
+2026-11-22,11,Tambal Ban,1,15000,0,selesai
+2026-11-22,12,Servis Ringan,2,75000,0,selesai
+2026-11-22,12,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-22,13,Ganti Oli,1,65000,0,selesai
+2026-11-22,13,Servis Ringan,1,75000,0,selesai
+2026-11-22,13,Tambal Ban,2,15000,0,selesai
+2026-11-22,14,Ganti Oli,1,65000,0,selesai
+2026-11-22,14,Servis Ringan,1,75000,0,selesai
+2026-11-22,14,Ganti Ban,1,235000,0,selesai
+2026-11-22,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-22,14,Tambal Ban,1,15000,0,selesai
+2026-11-22,15,Ganti Oli,2,65000,0,selesai
+2026-11-22,15,Servis Ringan,1,75000,0,selesai
+2026-11-22,15,Tambal Ban,1,15000,0,selesai
+2026-11-22,16,Ganti Oli,2,65000,0,selesai
+2026-11-22,16,Tambal Ban,1,15000,0,selesai
+2026-11-23,8,Ganti Oli,1,65000,0,selesai
+2026-11-23,8,Tambal Ban,1,15000,0,selesai
+2026-11-23,9,Ganti Oli,2,65000,0,selesai
+2026-11-23,9,Servis Ringan,2,75000,0,selesai
+2026-11-23,9,Tambal Ban,2,15000,0,selesai
+2026-11-23,10,Ganti Oli,1,65000,0,selesai
+2026-11-23,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-23,11,Ganti Oli,1,65000,0,selesai
+2026-11-23,11,Tambal Ban,1,15000,0,selesai
+2026-11-23,12,Servis Ringan,1,75000,0,selesai
+2026-11-23,13,Ganti Oli,1,65000,0,selesai
+2026-11-23,14,Ganti Oli,2,65000,0,selesai
+2026-11-23,14,Tambal Ban,1,15000,0,selesai
+2026-11-23,15,Ganti Ban,1,235000,0,selesai
+2026-11-23,15,Tambal Ban,1,15000,0,selesai
+2026-11-23,16,Ganti Oli,1,65000,0,selesai
+2026-11-23,16,Servis Ringan,2,75000,0,selesai
+2026-11-23,16,Ganti Ban,1,235000,0,selesai
+2026-11-23,16,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-23,16,Tambal Ban,2,15000,0,selesai
+2026-11-24,8,Servis Ringan,1,75000,0,selesai
+2026-11-24,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-24,8,Tambal Ban,3,15000,0,selesai
+2026-11-24,9,Ganti Oli,1,65000,0,selesai
+2026-11-24,9,Servis Ringan,2,75000,0,selesai
+2026-11-24,9,Ganti Ban,1,235000,0,selesai
+2026-11-24,9,Tambal Ban,2,15000,0,selesai
+2026-11-24,11,Ganti Oli,1,65000,0,selesai
+2026-11-24,11,Servis Ringan,1,75000,0,selesai
+2026-11-24,12,Ganti Oli,2,65000,0,selesai
+2026-11-24,12,Ganti Ban,1,235000,0,selesai
+2026-11-24,12,Tambal Ban,1,15000,0,selesai
+2026-11-24,14,Ganti Oli,1,65000,0,selesai
+2026-11-24,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-24,14,Tambal Ban,2,15000,0,selesai
+2026-11-24,15,Ganti Oli,1,65000,0,selesai
+2026-11-24,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-24,16,Ganti Oli,3,65000,0,selesai
+2026-11-24,16,Servis Ringan,1,75000,0,selesai
+2026-11-25,8,Ganti Oli,1,65000,0,selesai
+2026-11-25,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-25,8,Tambal Ban,1,15000,0,selesai
+2026-11-25,9,Ganti Ban,1,235000,0,selesai
+2026-11-25,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-25,10,Ganti Oli,2,65000,0,selesai
+2026-11-25,10,Servis Ringan,1,75000,0,selesai
+2026-11-25,10,Ganti Ban,1,235000,0,selesai
+2026-11-25,11,Ganti Oli,3,65000,0,selesai
+2026-11-25,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-25,12,Servis Ringan,1,75000,0,selesai
+2026-11-25,12,Tambal Ban,2,15000,0,selesai
+2026-11-25,13,Servis Ringan,1,75000,0,selesai
+2026-11-25,13,Tambal Ban,3,15000,0,selesai
+2026-11-25,14,Ganti Oli,2,65000,0,selesai
+2026-11-25,14,Servis Ringan,1,75000,0,selesai
+2026-11-25,15,Ganti Oli,1,65000,0,selesai
+2026-11-25,15,Servis Ringan,1,75000,0,selesai
+2026-11-25,15,Tambal Ban,1,15000,0,selesai
+2026-11-25,16,Ganti Oli,1,65000,0,selesai
+2026-11-25,16,Servis Ringan,1,75000,0,selesai
+2026-11-25,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-25,16,Tambal Ban,1,15000,0,selesai
+2026-11-26,8,Ganti Oli,2,65000,0,selesai
+2026-11-26,8,Tambal Ban,1,15000,0,selesai
+2026-11-26,9,Servis Ringan,2,75000,0,selesai
+2026-11-26,9,Ganti Ban,1,235000,0,selesai
+2026-11-26,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-26,9,Tambal Ban,3,15000,0,selesai
+2026-11-26,10,Ganti Oli,3,65000,0,selesai
+2026-11-26,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-26,10,Tambal Ban,1,15000,0,selesai
+2026-11-26,11,Ganti Oli,1,65000,0,selesai
+2026-11-26,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-26,12,Servis Ringan,1,75000,0,selesai
+2026-11-26,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-26,13,Servis Ringan,1,75000,0,selesai
+2026-11-26,13,Ganti Ban,1,235000,0,selesai
+2026-11-26,14,Ganti Oli,1,65000,0,selesai
+2026-11-26,14,Servis Ringan,1,75000,0,selesai
+2026-11-26,15,Ganti Oli,2,65000,0,selesai
+2026-11-26,15,Tambal Ban,2,15000,0,selesai
+2026-11-26,16,Ganti Oli,1,65000,0,selesai
+2026-11-26,16,Servis Ringan,1,75000,0,selesai
+2026-11-26,16,Tambal Ban,1,15000,0,selesai
+2026-11-27,8,Ganti Oli,3,65000,0,selesai
+2026-11-27,9,Ganti Oli,3,65000,0,selesai
+2026-11-27,9,Servis Ringan,1,75000,0,selesai
+2026-11-27,9,Tambal Ban,2,15000,0,selesai
+2026-11-27,10,Ganti Oli,1,65000,0,selesai
+2026-11-27,10,Servis Ringan,1,75000,0,selesai
+2026-11-27,10,Tambal Ban,1,15000,0,selesai
+2026-11-27,11,Servis Ringan,1,75000,0,selesai
+2026-11-27,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-27,11,Tambal Ban,1,15000,0,selesai
+2026-11-27,12,Ganti Oli,1,65000,0,selesai
+2026-11-27,13,Ganti Oli,1,65000,0,selesai
+2026-11-27,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-27,14,Servis Ringan,2,75000,0,selesai
+2026-11-27,14,Tambal Ban,1,15000,0,selesai
+2026-11-27,15,Ganti Oli,1,65000,0,selesai
+2026-11-27,15,Ganti Ban,1,235000,0,selesai
+2026-11-27,15,Tambal Ban,2,15000,0,selesai
+2026-11-27,16,Servis Ringan,1,75000,0,selesai
+2026-11-27,16,Ganti Ban,1,235000,0,selesai
+2026-11-27,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-27,16,Tambal Ban,1,15000,0,selesai
+2026-11-28,8,Servis Ringan,3,75000,0,selesai
+2026-11-28,8,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-28,8,Tambal Ban,2,15000,0,selesai
+2026-11-28,9,Ganti Oli,3,65000,0,selesai
+2026-11-28,9,Tambal Ban,1,15000,0,selesai
+2026-11-28,10,Ganti Oli,4,65000,0,selesai
+2026-11-28,10,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-28,10,Tambal Ban,2,15000,0,selesai
+2026-11-28,11,Ganti Oli,1,65000,0,selesai
+2026-11-28,11,Servis Ringan,2,75000,0,selesai
+2026-11-28,11,Ganti Ban,1,235000,0,selesai
+2026-11-28,11,Tambal Ban,1,15000,0,selesai
+2026-11-28,12,Ganti Oli,1,65000,0,selesai
+2026-11-28,12,Tambal Ban,1,15000,0,selesai
+2026-11-28,13,Ganti Ban,1,235000,0,selesai
+2026-11-28,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-28,14,Ganti Oli,2,65000,0,selesai
+2026-11-28,14,Servis Ringan,1,75000,0,selesai
+2026-11-28,15,Tambal Ban,3,15000,0,selesai
+2026-11-28,16,Ganti Oli,2,65000,0,selesai
+2026-11-28,16,Servis Ringan,1,75000,0,selesai
+2026-11-28,16,Tambal Ban,1,15000,0,selesai
+2026-11-29,8,Ganti Oli,1,65000,0,selesai
+2026-11-29,8,Ganti Ban,1,235000,0,selesai
+2026-11-29,8,Tambal Ban,2,15000,0,selesai
+2026-11-29,9,Ganti Oli,2,65000,0,selesai
+2026-11-29,10,Ganti Oli,1,65000,0,selesai
+2026-11-29,10,Servis Ringan,2,75000,0,selesai
+2026-11-29,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-29,10,Tambal Ban,3,15000,0,selesai
+2026-11-29,11,Ganti Oli,1,65000,0,selesai
+2026-11-29,11,Servis Ringan,3,75000,0,selesai
+2026-11-29,12,Ganti Oli,2,65000,0,selesai
+2026-11-29,13,Ganti Oli,2,65000,0,selesai
+2026-11-29,13,Tambal Ban,1,15000,0,selesai
+2026-11-29,14,Ganti Kampas Rem,2,75000,0,selesai
+2026-11-29,14,Tambal Ban,2,15000,0,selesai
+2026-11-29,15,Ganti Oli,1,65000,0,selesai
+2026-11-29,15,Ganti Ban,1,235000,0,selesai
+2026-11-29,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-29,15,Tambal Ban,1,15000,0,selesai
+2026-11-29,16,Ganti Oli,1,65000,0,selesai
+2026-11-29,16,Servis Ringan,1,75000,0,selesai
+2026-11-30,8,Ganti Oli,2,65000,0,selesai
+2026-11-30,8,Tambal Ban,2,15000,0,selesai
+2026-11-30,9,Ganti Oli,1,65000,0,selesai
+2026-11-30,9,Servis Ringan,2,75000,0,selesai
+2026-11-30,9,Tambal Ban,1,15000,0,selesai
+2026-11-30,10,Ganti Oli,2,65000,0,selesai
+2026-11-30,10,Servis Ringan,2,75000,0,selesai
+2026-11-30,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-30,10,Tambal Ban,1,15000,0,selesai
+2026-11-30,11,Ganti Ban,1,235000,0,selesai
+2026-11-30,11,Tambal Ban,1,15000,0,selesai
+2026-11-30,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-11-30,12,Tambal Ban,1,15000,0,selesai
+2026-11-30,13,Ganti Oli,2,65000,0,selesai
+2026-11-30,13,Servis Ringan,1,75000,0,selesai
+2026-11-30,13,Tambal Ban,1,15000,0,selesai
+2026-11-30,15,Ganti Oli,1,65000,0,selesai
+2026-11-30,15,Ganti Oli,1,65000,0,batal
+2026-11-30,15,Tambal Ban,1,15000,0,selesai
+2026-11-30,16,Ganti Oli,1,65000,0,selesai
+2026-11-30,16,Ganti Ban,1,235000,0,selesai
+2026-11-30,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-01,8,Ganti Oli,1,65000,0,selesai
+2026-12-01,8,Servis Ringan,1,75000,0,selesai
+2026-12-01,8,Ganti Kampas Rem,2,75000,0,selesai
+2026-12-01,9,Ganti Oli,2,65000,0,selesai
+2026-12-01,9,Servis Ringan,1,75000,0,selesai
+2026-12-01,9,Tambal Ban,2,15000,0,selesai
+2026-12-01,10,Ganti Oli,1,65000,0,selesai
+2026-12-01,10,Servis Ringan,1,75000,0,selesai
+2026-12-01,10,Ganti Ban,1,235000,0,selesai
+2026-12-01,10,Tambal Ban,3,15000,0,selesai
+2026-12-01,11,Ganti Oli,2,65000,0,selesai
+2026-12-01,11,Servis Ringan,1,75000,0,selesai
+2026-12-01,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-01,12,Servis Ringan,1,75000,0,selesai
+2026-12-01,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-01,12,Tambal Ban,1,15000,0,selesai
+2026-12-01,13,Ganti Oli,1,65000,0,selesai
+2026-12-01,13,Tambal Ban,1,15000,0,selesai
+2026-12-01,15,Ganti Ban,1,235000,0,selesai
+2026-12-01,15,Tambal Ban,1,15000,0,selesai
+2026-12-01,16,Ganti Oli,4,65000,0,selesai
+2026-12-01,16,Servis Ringan,1,75000,0,selesai
+2026-12-01,16,Tambal Ban,1,15000,0,selesai
+2026-12-02,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-02,8,Tambal Ban,1,15000,0,selesai
+2026-12-02,10,Ganti Oli,1,65000,0,selesai
+2026-12-02,10,Ganti Ban,1,235000,0,selesai
+2026-12-02,11,Servis Ringan,1,75000,0,selesai
+2026-12-02,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-02,11,Tambal Ban,2,15000,0,selesai
+2026-12-02,12,Servis Ringan,1,75000,0,selesai
+2026-12-02,12,Tambal Ban,3,15000,0,selesai
+2026-12-02,13,Ganti Oli,1,65000,0,selesai
+2026-12-02,13,Servis Ringan,1,75000,0,selesai
+2026-12-02,14,Ganti Oli,3,65000,0,selesai
+2026-12-02,14,Servis Ringan,1,75000,0,selesai
+2026-12-02,14,Ganti Ban,1,235000,0,selesai
+2026-12-02,15,Ganti Oli,4,65000,0,selesai
+2026-12-02,15,Servis Ringan,1,75000,0,selesai
+2026-12-02,15,Ganti Kampas Rem,2,75000,0,selesai
+2026-12-02,15,Tambal Ban,2,15000,0,selesai
+2026-12-02,16,Ganti Oli,1,65000,0,selesai
+2026-12-02,16,Servis Ringan,1,75000,0,selesai
+2026-12-03,8,Servis Ringan,2,75000,0,selesai
+2026-12-03,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-03,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-03,9,Tambal Ban,2,15000,0,selesai
+2026-12-03,10,Ganti Oli,1,65000,0,selesai
+2026-12-03,10,Servis Ringan,1,75000,0,selesai
+2026-12-03,10,Ganti Ban,1,235000,0,selesai
+2026-12-03,10,Tambal Ban,3,15000,0,selesai
+2026-12-03,11,Tambal Ban,1,15000,0,selesai
+2026-12-03,12,Ganti Oli,1,65000,0,selesai
+2026-12-03,13,Ganti Oli,4,65000,0,selesai
+2026-12-03,13,Tambal Ban,1,15000,0,selesai
+2026-12-03,14,Ganti Oli,2,65000,0,selesai
+2026-12-03,15,Servis Ringan,1,75000,0,selesai
+2026-12-03,15,Servis Ringan,1,75000,0,batal
+2026-12-03,16,Ganti Oli,2,65000,0,selesai
+2026-12-03,16,Servis Ringan,1,75000,0,selesai
+2026-12-03,16,Ganti Ban,1,235000,0,selesai
+2026-12-03,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-03,16,Tambal Ban,1,15000,0,selesai
+2026-12-04,8,Ganti Oli,1,65000,0,selesai
+2026-12-04,8,Servis Ringan,2,75000,0,selesai
+2026-12-04,9,Ganti Oli,3,65000,0,selesai
+2026-12-04,9,Servis Ringan,1,75000,0,selesai
+2026-12-04,9,Ganti Kampas Rem,2,75000,0,selesai
+2026-12-04,9,Tambal Ban,1,15000,0,selesai
+2026-12-04,10,Ganti Oli,1,65000,0,selesai
+2026-12-04,10,Servis Ringan,1,75000,0,selesai
+2026-12-04,10,Ganti Ban,1,235000,0,selesai
+2026-12-04,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-04,10,Tambal Ban,1,15000,0,selesai
+2026-12-04,11,Ganti Oli,1,65000,0,selesai
+2026-12-04,11,Tambal Ban,3,15000,0,selesai
+2026-12-04,12,Servis Ringan,1,75000,0,selesai
+2026-12-04,12,Tambal Ban,2,15000,0,selesai
+2026-12-04,13,Ganti Oli,2,65000,0,selesai
+2026-12-04,13,Servis Ringan,1,75000,0,selesai
+2026-12-04,14,Ganti Oli,2,65000,0,selesai
+2026-12-04,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-04,15,Ganti Oli,1,65000,0,selesai
+2026-12-04,15,Ganti Ban,1,235000,0,selesai
+2026-12-04,15,Tambal Ban,2,15000,0,selesai
+2026-12-05,8,Ganti Oli,2,65000,0,selesai
+2026-12-05,8,Servis Ringan,3,75000,0,selesai
+2026-12-05,8,Ganti Ban,1,235000,0,selesai
+2026-12-05,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-05,8,Tambal Ban,2,15000,0,selesai
+2026-12-05,9,Ganti Oli,1,65000,0,selesai
+2026-12-05,9,Servis Ringan,1,75000,0,selesai
+2026-12-05,9,Tambal Ban,1,15000,0,selesai
+2026-12-05,10,Ganti Oli,2,65000,0,selesai
+2026-12-05,10,Servis Ringan,2,75000,0,selesai
+2026-12-05,11,Ganti Oli,1,65000,0,selesai
+2026-12-05,11,Ganti Ban,1,235000,0,selesai
+2026-12-05,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-05,11,Tambal Ban,3,15000,0,selesai
+2026-12-05,12,Servis Ringan,1,75000,0,selesai
+2026-12-05,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-05,12,Tambal Ban,1,15000,0,selesai
+2026-12-05,13,Ganti Oli,2,65000,0,selesai
+2026-12-05,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-05,15,Ganti Oli,2,65000,0,selesai
+2026-12-05,16,Ganti Oli,3,65000,0,selesai
+2026-12-05,16,Tambal Ban,3,15000,0,selesai
+2026-12-06,8,Tambal Ban,1,15000,0,selesai
+2026-12-06,9,Ganti Oli,4,65000,0,selesai
+2026-12-06,10,Ganti Oli,1,65000,0,selesai
+2026-12-06,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-06,10,Tambal Ban,2,15000,0,selesai
+2026-12-06,11,Ganti Oli,1,65000,0,selesai
+2026-12-06,11,Servis Ringan,1,75000,0,selesai
+2026-12-06,12,Ganti Oli,1,65000,0,selesai
+2026-12-06,12,Servis Ringan,3,75000,0,selesai
+2026-12-06,12,Ganti Ban,1,235000,0,selesai
+2026-12-06,13,Servis Ringan,1,75000,0,selesai
+2026-12-06,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-06,13,Tambal Ban,2,15000,0,selesai
+2026-12-06,14,Ganti Oli,1,65000,0,selesai
+2026-12-06,14,Ganti Ban,1,235000,0,selesai
+2026-12-06,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-06,14,Tambal Ban,2,15000,0,selesai
+2026-12-06,15,Ganti Oli,2,65000,0,selesai
+2026-12-06,15,Servis Ringan,2,75000,0,selesai
+2026-12-06,15,Tambal Ban,1,15000,0,selesai
+2026-12-06,16,Ganti Oli,2,65000,0,selesai
+2026-12-06,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-06,16,Tambal Ban,2,15000,0,selesai
+2026-12-07,8,Ganti Oli,1,65000,0,selesai
+2026-12-07,8,Servis Ringan,1,75000,0,selesai
+2026-12-07,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-07,8,Tambal Ban,1,15000,0,selesai
+2026-12-07,9,Tambal Ban,1,15000,0,selesai
+2026-12-07,10,Ganti Oli,1,65000,0,selesai
+2026-12-07,10,Servis Ringan,1,75000,0,selesai
+2026-12-07,10,Ganti Ban,1,235000,0,selesai
+2026-12-07,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-07,10,Tambal Ban,1,15000,0,selesai
+2026-12-07,11,Ganti Oli,2,65000,0,selesai
+2026-12-07,11,Servis Ringan,1,75000,0,selesai
+2026-12-07,11,Tambal Ban,2,15000,0,selesai
+2026-12-07,12,Ganti Oli,2,65000,0,selesai
+2026-12-07,12,Servis Ringan,1,75000,0,selesai
+2026-12-07,12,Ganti Ban,1,235000,0,selesai
+2026-12-07,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-07,13,Ganti Oli,1,65000,0,selesai
+2026-12-07,14,Ganti Oli,1,65000,0,selesai
+2026-12-07,14,Servis Ringan,1,75000,0,selesai
+2026-12-07,14,Tambal Ban,2,15000,0,selesai
+2026-12-07,15,Ganti Oli,1,65000,0,selesai
+2026-12-07,15,Servis Ringan,1,75000,0,selesai
+2026-12-07,16,Ganti Oli,1,65000,0,selesai
+2026-12-07,16,Tambal Ban,1,15000,0,selesai
+2026-12-08,8,Ganti Oli,1,65000,0,selesai
+2026-12-08,8,Tambal Ban,2,15000,0,selesai
+2026-12-08,9,Servis Ringan,1,75000,0,selesai
+2026-12-08,9,Ganti Ban,1,235000,0,selesai
+2026-12-08,10,Servis Ringan,1,75000,0,selesai
+2026-12-08,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-08,11,Ganti Oli,3,65000,0,selesai
+2026-12-08,11,Servis Ringan,2,75000,0,selesai
+2026-12-08,11,Tambal Ban,1,15000,0,selesai
+2026-12-08,12,Ganti Oli,1,65000,0,selesai
+2026-12-08,12,Tambal Ban,1,15000,0,selesai
+2026-12-08,13,Ganti Oli,1,65000,0,selesai
+2026-12-08,13,Tambal Ban,1,15000,0,selesai
+2026-12-08,14,Ganti Oli,1,65000,0,selesai
+2026-12-08,14,Servis Ringan,1,75000,0,selesai
+2026-12-08,14,Ganti Ban,1,235000,0,selesai
+2026-12-08,14,Tambal Ban,1,15000,0,selesai
+2026-12-08,15,Ganti Oli,1,65000,0,selesai
+2026-12-08,15,Servis Ringan,1,75000,0,selesai
+2026-12-08,15,Tambal Ban,1,15000,0,selesai
+2026-12-08,16,Ganti Oli,2,65000,0,selesai
+2026-12-08,16,Ganti Kampas Rem,2,75000,0,selesai
+2026-12-08,16,Tambal Ban,1,15000,0,selesai
+2026-12-09,8,Ganti Oli,1,65000,0,selesai
+2026-12-09,8,Ganti Ban,1,235000,0,selesai
+2026-12-09,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-09,8,Tambal Ban,1,15000,0,selesai
+2026-12-09,9,Ganti Oli,2,65000,0,selesai
+2026-12-09,9,Tambal Ban,1,15000,0,selesai
+2026-12-09,10,Ganti Oli,1,65000,0,selesai
+2026-12-09,10,Servis Ringan,2,75000,0,selesai
+2026-12-09,10,Tambal Ban,1,15000,0,selesai
+2026-12-09,11,Ganti Oli,3,65000,0,selesai
+2026-12-09,11,Ganti Ban,1,235000,0,selesai
+2026-12-09,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-09,12,Ganti Oli,2,65000,0,selesai
+2026-12-09,12,Tambal Ban,1,15000,0,selesai
+2026-12-09,13,Ganti Oli,1,65000,0,selesai
+2026-12-09,13,Servis Ringan,1,75000,0,selesai
+2026-12-09,13,Tambal Ban,1,15000,0,selesai
+2026-12-09,14,Servis Ringan,1,75000,0,selesai
+2026-12-09,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-09,16,Servis Ringan,1,75000,0,selesai
+2026-12-09,16,Tambal Ban,3,15000,0,selesai
+2026-12-10,8,Ganti Ban,1,235000,0,selesai
+2026-12-10,9,Ganti Oli,1,65000,0,selesai
+2026-12-10,9,Servis Ringan,2,75000,0,selesai
+2026-12-10,9,Ganti Kampas Rem,2,75000,0,selesai
+2026-12-10,9,Tambal Ban,1,15000,0,selesai
+2026-12-10,10,Ganti Oli,1,65000,0,selesai
+2026-12-10,10,Tambal Ban,1,15000,0,selesai
+2026-12-10,11,Ganti Oli,3,65000,0,selesai
+2026-12-10,11,Servis Ringan,1,75000,0,selesai
+2026-12-10,11,Tambal Ban,2,15000,0,selesai
+2026-12-10,12,Ganti Oli,1,65000,0,selesai
+2026-12-10,12,Servis Ringan,1,75000,0,selesai
+2026-12-10,12,Tambal Ban,1,15000,0,selesai
+2026-12-10,13,Ganti Oli,1,65000,0,selesai
+2026-12-10,13,Tambal Ban,1,15000,0,selesai
+2026-12-10,14,Servis Ringan,1,75000,0,selesai
+2026-12-10,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-10,15,Ganti Oli,2,65000,0,selesai
+2026-12-10,15,Ganti Ban,1,235000,0,selesai
+2026-12-10,15,Tambal Ban,3,15000,0,selesai
+2026-12-10,16,Ganti Oli,2,65000,0,selesai
+2026-12-10,16,Servis Ringan,1,75000,0,selesai
+2026-12-10,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-11,8,Ganti Oli,3,65000,0,selesai
+2026-12-11,8,Servis Ringan,1,75000,0,selesai
+2026-12-11,9,Servis Ringan,1,75000,0,selesai
+2026-12-11,10,Ganti Oli,2,65000,0,selesai
+2026-12-11,10,Tambal Ban,2,15000,0,selesai
+2026-12-11,11,Ganti Oli,1,65000,0,selesai
+2026-12-11,11,Ganti Ban,2,235000,0,selesai
+2026-12-11,11,Tambal Ban,2,15000,0,selesai
+2026-12-11,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-11,13,Ganti Oli,1,65000,0,selesai
+2026-12-11,13,Servis Ringan,1,75000,0,selesai
+2026-12-11,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-11,14,Servis Ringan,1,75000,0,selesai
+2026-12-11,14,Tambal Ban,2,15000,0,selesai
+2026-12-11,15,Ganti Oli,3,65000,0,selesai
+2026-12-11,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-11,15,Tambal Ban,1,15000,0,selesai
+2026-12-11,16,Servis Ringan,2,75000,0,selesai
+2026-12-11,16,Tambal Ban,1,15000,0,selesai
+2026-12-12,8,Ganti Oli,4,65000,0,selesai
+2026-12-12,8,Servis Ringan,1,75000,0,selesai
+2026-12-12,8,Tambal Ban,1,15000,0,selesai
+2026-12-12,9,Servis Ringan,1,75000,0,selesai
+2026-12-12,9,Ganti Kampas Rem,3,75000,0,selesai
+2026-12-12,9,Tambal Ban,1,15000,0,selesai
+2026-12-12,10,Ganti Oli,2,65000,0,selesai
+2026-12-12,10,Servis Ringan,1,75000,0,selesai
+2026-12-12,10,Tambal Ban,1,15000,0,selesai
+2026-12-12,11,Servis Ringan,1,75000,0,selesai
+2026-12-12,11,Ganti Ban,1,235000,0,selesai
+2026-12-12,11,Tambal Ban,3,15000,0,selesai
+2026-12-12,12,Ganti Oli,2,65000,0,selesai
+2026-12-12,12,Servis Ringan,1,75000,0,selesai
+2026-12-12,13,Ganti Oli,1,65000,0,selesai
+2026-12-12,13,Servis Ringan,1,75000,0,selesai
+2026-12-12,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-12,13,Tambal Ban,1,15000,0,selesai
+2026-12-12,14,Ganti Oli,2,65000,0,selesai
+2026-12-12,14,Tambal Ban,1,15000,0,selesai
+2026-12-12,15,Ganti Oli,1,65000,0,selesai
+2026-12-12,15,Servis Ringan,1,75000,0,selesai
+2026-12-12,15,Tambal Ban,1,15000,0,selesai
+2026-12-12,16,Ganti Ban,1,235000,0,selesai
+2026-12-13,8,Ganti Oli,3,65000,0,selesai
+2026-12-13,8,Servis Ringan,2,75000,0,selesai
+2026-12-13,8,Tambal Ban,2,15000,0,selesai
+2026-12-13,9,Servis Ringan,1,75000,0,selesai
+2026-12-13,9,Ganti Ban,1,235000,0,selesai
+2026-12-13,9,Tambal Ban,2,15000,0,selesai
+2026-12-13,10,Ganti Oli,3,65000,0,selesai
+2026-12-13,10,Servis Ringan,1,75000,0,selesai
+2026-12-13,10,Tambal Ban,3,15000,0,selesai
+2026-12-13,11,Ganti Oli,1,65000,0,selesai
+2026-12-13,11,Servis Ringan,1,75000,0,selesai
+2026-12-13,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-13,12,Tambal Ban,1,15000,0,selesai
+2026-12-13,13,Ganti Oli,1,65000,0,selesai
+2026-12-13,13,Ganti Ban,1,235000,0,selesai
+2026-12-13,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-13,14,Ganti Oli,3,65000,0,selesai
+2026-12-13,14,Servis Ringan,1,75000,0,selesai
+2026-12-13,14,Tambal Ban,1,15000,0,selesai
+2026-12-13,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-13,16,Ganti Oli,1,65000,0,selesai
+2026-12-13,16,Servis Ringan,1,75000,0,selesai
+2026-12-13,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-13,16,Tambal Ban,1,15000,0,selesai
+2026-12-14,8,Ganti Oli,1,65000,0,selesai
+2026-12-14,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-14,9,Ganti Oli,3,65000,0,selesai
+2026-12-14,9,Servis Ringan,1,75000,0,selesai
+2026-12-14,9,Tambal Ban,1,15000,0,selesai
+2026-12-14,10,Ganti Oli,1,65000,0,selesai
+2026-12-14,10,Servis Ringan,1,75000,0,selesai
+2026-12-14,10,Ganti Ban,1,235000,0,selesai
+2026-12-14,11,Tambal Ban,1,15000,0,selesai
+2026-12-14,12,Ganti Oli,1,65000,0,selesai
+2026-12-14,12,Ganti Ban,1,235000,0,selesai
+2026-12-14,13,Tambal Ban,2,15000,0,selesai
+2026-12-14,14,Ganti Oli,1,65000,0,selesai
+2026-12-14,14,Servis Ringan,1,75000,0,selesai
+2026-12-14,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-14,14,Tambal Ban,2,15000,0,selesai
+2026-12-14,15,Ganti Oli,3,65000,0,selesai
+2026-12-14,15,Servis Ringan,2,75000,0,selesai
+2026-12-14,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-14,15,Tambal Ban,1,15000,0,selesai
+2026-12-14,16,Tambal Ban,1,15000,0,selesai
+2026-12-15,8,Ganti Oli,2,65000,0,selesai
+2026-12-15,8,Servis Ringan,1,75000,0,selesai
+2026-12-15,8,Ganti Ban,1,235000,0,selesai
+2026-12-15,9,Ganti Oli,2,65000,0,selesai
+2026-12-15,9,Tambal Ban,2,15000,0,selesai
+2026-12-15,10,Ganti Oli,1,65000,0,selesai
+2026-12-15,10,Servis Ringan,1,75000,0,selesai
+2026-12-15,10,Tambal Ban,1,15000,0,selesai
+2026-12-15,11,Ganti Oli,1,65000,0,selesai
+2026-12-15,11,Tambal Ban,2,15000,0,selesai
+2026-12-15,12,Ganti Oli,1,65000,0,selesai
+2026-12-15,12,Ganti Ban,1,235000,0,selesai
+2026-12-15,12,Ganti Kampas Rem,2,75000,0,selesai
+2026-12-15,12,Tambal Ban,1,15000,0,selesai
+2026-12-15,13,Ganti Oli,1,65000,0,selesai
+2026-12-15,14,Ganti Oli,1,65000,0,selesai
+2026-12-15,14,Servis Ringan,2,75000,0,selesai
+2026-12-15,14,Tambal Ban,2,15000,0,selesai
+2026-12-15,15,Ganti Oli,1,65000,0,selesai
+2026-12-15,15,Servis Ringan,1,75000,0,selesai
+2026-12-15,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-15,16,Servis Ringan,1,75000,0,selesai
+2026-12-16,8,Ganti Oli,2,65000,0,selesai
+2026-12-16,8,Ganti Ban,1,235000,0,selesai
+2026-12-16,9,Ganti Oli,4,65000,0,selesai
+2026-12-16,9,Servis Ringan,1,75000,0,selesai
+2026-12-16,9,Tambal Ban,3,15000,0,selesai
+2026-12-16,10,Tambal Ban,1,15000,0,selesai
+2026-12-16,12,Ganti Oli,1,65000,0,selesai
+2026-12-16,12,Servis Ringan,1,75000,0,selesai
+2026-12-16,13,Servis Ringan,1,75000,0,selesai
+2026-12-16,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-16,13,Tambal Ban,2,15000,0,selesai
+2026-12-16,14,Ganti Kampas Rem,2,75000,0,selesai
+2026-12-16,15,Ganti Oli,1,65000,0,selesai
+2026-12-16,15,Servis Ringan,1,75000,0,selesai
+2026-12-16,16,Ganti Oli,1,65000,0,selesai
+2026-12-16,16,Servis Ringan,1,75000,0,selesai
+2026-12-16,16,Ganti Ban,1,235000,0,selesai
+2026-12-16,16,Tambal Ban,1,15000,0,selesai
+2026-12-17,8,Ganti Oli,3,65000,0,selesai
+2026-12-17,9,Ganti Oli,2,65000,0,selesai
+2026-12-17,9,Servis Ringan,2,75000,0,selesai
+2026-12-17,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-17,9,Tambal Ban,2,15000,0,selesai
+2026-12-17,12,Ganti Oli,1,65000,0,selesai
+2026-12-17,12,Servis Ringan,1,75000,0,selesai
+2026-12-17,12,Tambal Ban,1,15000,0,selesai
+2026-12-17,13,Ganti Oli,1,65000,0,selesai
+2026-12-17,13,Ganti Ban,1,235000,0,selesai
+2026-12-17,13,Tambal Ban,1,15000,0,selesai
+2026-12-17,14,Tambal Ban,1,15000,0,selesai
+2026-12-17,15,Ganti Oli,2,65000,0,selesai
+2026-12-17,15,Servis Ringan,2,75000,0,selesai
+2026-12-17,15,Ganti Ban,1,235000,0,selesai
+2026-12-17,15,Tambal Ban,1,15000,0,selesai
+2026-12-17,16,Ganti Oli,1,65000,0,selesai
+2026-12-17,16,Ganti Kampas Rem,2,75000,0,selesai
+2026-12-17,16,Tambal Ban,2,15000,0,selesai
+2026-12-18,8,Ganti Oli,2,65000,0,selesai
+2026-12-18,8,Tambal Ban,1,15000,0,selesai
+2026-12-18,9,Ganti Oli,2,65000,0,selesai
+2026-12-18,9,Servis Ringan,1,75000,0,selesai
+2026-12-18,9,Ganti Ban,1,235000,0,selesai
+2026-12-18,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-18,9,Tambal Ban,1,15000,0,selesai
+2026-12-18,10,Ganti Oli,1,65000,0,selesai
+2026-12-18,10,Servis Ringan,1,75000,0,selesai
+2026-12-18,10,Ganti Ban,1,235000,0,selesai
+2026-12-18,10,Ganti Kampas Rem,2,75000,0,selesai
+2026-12-18,12,Ganti Oli,1,65000,0,selesai
+2026-12-18,12,Servis Ringan,1,75000,0,selesai
+2026-12-18,12,Tambal Ban,2,15000,0,selesai
+2026-12-18,13,Ganti Oli,1,65000,0,selesai
+2026-12-18,13,Servis Ringan,1,75000,0,selesai
+2026-12-18,13,Tambal Ban,1,15000,0,selesai
+2026-12-18,14,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-18,14,Tambal Ban,1,15000,0,selesai
+2026-12-18,15,Ganti Oli,2,65000,0,selesai
+2026-12-18,15,Servis Ringan,1,75000,0,selesai
+2026-12-18,16,Ganti Oli,1,65000,0,selesai
+2026-12-18,16,Servis Ringan,1,75000,0,selesai
+2026-12-18,16,Tambal Ban,2,15000,0,selesai
+2026-12-19,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-19,8,Tambal Ban,2,15000,0,selesai
+2026-12-19,9,Ganti Oli,3,65000,0,selesai
+2026-12-19,9,Servis Ringan,2,75000,0,selesai
+2026-12-19,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-19,9,Tambal Ban,3,15000,0,selesai
+2026-12-19,10,Ganti Oli,3,65000,0,selesai
+2026-12-19,10,Servis Ringan,1,75000,0,selesai
+2026-12-19,10,Tambal Ban,4,15000,0,selesai
+2026-12-19,11,Ganti Oli,2,65000,0,selesai
+2026-12-19,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-19,11,Tambal Ban,1,15000,0,selesai
+2026-12-19,13,Servis Ringan,1,75000,0,selesai
+2026-12-19,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-19,14,Ganti Oli,2,65000,0,selesai
+2026-12-19,14,Servis Ringan,1,75000,0,selesai
+2026-12-19,15,Ganti Oli,2,65000,0,selesai
+2026-12-19,15,Servis Ringan,2,75000,0,selesai
+2026-12-19,15,Ganti Ban,1,235000,0,selesai
+2026-12-19,16,Ganti Oli,1,65000,0,selesai
+2026-12-19,16,Ganti Ban,1,235000,0,selesai
+2026-12-19,16,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-19,16,Tambal Ban,1,15000,0,selesai
+2026-12-20,8,Ganti Oli,1,65000,0,selesai
+2026-12-20,8,Servis Ringan,3,75000,0,selesai
+2026-12-20,8,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-20,8,Tambal Ban,1,15000,0,selesai
+2026-12-20,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-20,9,Tambal Ban,2,15000,0,selesai
+2026-12-20,10,Ganti Oli,2,65000,0,selesai
+2026-12-20,10,Ganti Oli,1,65000,0,batal
+2026-12-20,10,Tambal Ban,1,15000,0,selesai
+2026-12-20,11,Ganti Oli,5,65000,0,selesai
+2026-12-20,11,Servis Ringan,1,75000,0,selesai
+2026-12-20,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-20,12,Ganti Oli,1,65000,0,selesai
+2026-12-20,12,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-20,13,Tambal Ban,2,15000,0,selesai
+2026-12-20,14,Ganti Oli,1,65000,0,selesai
+2026-12-20,14,Servis Ringan,1,75000,0,selesai
+2026-12-20,14,Ganti Ban,2,235000,0,selesai
+2026-12-20,14,Tambal Ban,3,15000,0,selesai
+2026-12-20,15,Ganti Oli,2,65000,0,selesai
+2026-12-20,15,Ganti Oli,1,65000,0,batal
+2026-12-20,15,Servis Ringan,2,75000,0,selesai
+2026-12-20,15,Tambal Ban,1,15000,0,selesai
+2026-12-20,16,Ganti Oli,1,65000,0,selesai
+2026-12-21,8,Servis Ringan,1,75000,0,selesai
+2026-12-21,8,Tambal Ban,1,15000,0,selesai
+2026-12-21,9,Ganti Oli,1,65000,0,selesai
+2026-12-21,9,Servis Ringan,1,75000,0,selesai
+2026-12-21,9,Ganti Ban,1,235000,0,selesai
+2026-12-21,10,Ganti Oli,2,65000,0,selesai
+2026-12-21,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-21,11,Ganti Oli,1,65000,0,selesai
+2026-12-21,11,Tambal Ban,2,15000,0,selesai
+2026-12-21,12,Ganti Oli,3,65000,0,selesai
+2026-12-21,12,Tambal Ban,1,15000,0,selesai
+2026-12-21,13,Servis Ringan,2,75000,0,selesai
+2026-12-21,13,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-21,14,Ganti Oli,2,65000,0,selesai
+2026-12-21,14,Ganti Ban,1,235000,0,selesai
+2026-12-21,14,Tambal Ban,2,15000,0,selesai
+2026-12-21,15,Servis Ringan,2,75000,0,selesai
+2026-12-21,15,Ganti Kampas Rem,2,75000,0,selesai
+2026-12-21,15,Tambal Ban,2,15000,0,selesai
+2026-12-21,16,Ganti Oli,1,65000,0,selesai
+2026-12-21,16,Tambal Ban,1,15000,0,selesai
+2026-12-22,8,Ganti Oli,2,65000,0,selesai
+2026-12-22,8,Servis Ringan,1,75000,0,selesai
+2026-12-22,8,Ganti Ban,2,235000,0,selesai
+2026-12-22,8,Tambal Ban,2,15000,0,selesai
+2026-12-22,8,Tambal Ban,1,15000,0,batal
+2026-12-22,9,Ganti Oli,3,65000,0,selesai
+2026-12-22,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-22,9,Tambal Ban,1,15000,0,selesai
+2026-12-22,10,Ganti Oli,2,65000,0,selesai
+2026-12-22,10,Servis Ringan,1,75000,0,selesai
+2026-12-22,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-22,10,Tambal Ban,1,15000,0,selesai
+2026-12-22,11,Ganti Oli,1,65000,0,selesai
+2026-12-22,11,Servis Ringan,2,75000,0,selesai
+2026-12-22,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-22,14,Ganti Oli,1,65000,0,selesai
+2026-12-22,15,Ganti Oli,1,65000,0,selesai
+2026-12-22,15,Servis Ringan,1,75000,0,selesai
+2026-12-22,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-22,15,Ganti Kampas Rem,1,75000,0,batal
+2026-12-22,15,Tambal Ban,4,15000,0,selesai
+2026-12-22,16,Ganti Oli,1,65000,0,selesai
+2026-12-22,16,Servis Ringan,1,75000,0,selesai
+2026-12-22,16,Tambal Ban,1,15000,0,selesai
+2026-12-23,8,Ganti Oli,3,65000,0,selesai
+2026-12-23,8,Tambal Ban,5,15000,0,selesai
+2026-12-23,9,Ganti Oli,2,65000,0,selesai
+2026-12-23,9,Servis Ringan,1,75000,0,selesai
+2026-12-23,9,Ganti Ban,1,235000,0,selesai
+2026-12-23,9,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-23,10,Servis Ringan,1,75000,0,selesai
+2026-12-23,10,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-23,11,Servis Ringan,1,75000,0,selesai
+2026-12-23,11,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-23,11,Tambal Ban,1,15000,0,selesai
+2026-12-23,12,Ganti Oli,1,65000,0,selesai
+2026-12-23,13,Ganti Ban,1,235000,0,selesai
+2026-12-23,13,Ganti Ban,1,235000,0,batal
+2026-12-23,14,Ganti Oli,3,65000,0,selesai
+2026-12-23,14,Servis Ringan,1,75000,0,selesai
+2026-12-23,14,Tambal Ban,1,15000,0,selesai
+2026-12-23,15,Ganti Kampas Rem,1,75000,0,selesai
+2026-12-23,16,Ganti Oli,1,65000,0,selesai
+2026-12-23,16,Servis Ringan,2,75000,0,selesai
+2026-12-23,16,Tambal Ban,1,15000,0,selesai

@@ -1,0 +1,1185 @@
+tanggal,jam,produk,jumlah,harga_satuan,diskon,status
+2026-11-24,10,Kopi Susu,1,20000,0,selesai
+2026-11-24,10,Kopi Gula Aren,2,22000,0,selesai
+2026-11-24,11,Kopi Susu,3,20000,0,selesai
+2026-11-24,11,Latte,2,25000,0,selesai
+2026-11-24,11,Kopi Gula Aren,1,22000,0,selesai
+2026-11-24,12,Latte,2,25000,0,selesai
+2026-11-24,12,Kopi Gula Aren,2,22000,0,selesai
+2026-11-24,12,Teh Lemon,1,12000,0,selesai
+2026-11-24,12,Croissant,1,20000,0,selesai
+2026-11-24,13,Kopi Susu,2,20000,0,selesai
+2026-11-24,13,Kopi Gula Aren,1,22000,0,selesai
+2026-11-24,13,Croissant,1,20000,0,selesai
+2026-11-24,14,Kopi Gula Aren,1,22000,0,selesai
+2026-11-24,14,Croissant,1,20000,0,selesai
+2026-11-24,15,Teh Lemon,2,12000,0,selesai
+2026-11-24,15,Croissant,1,20000,0,selesai
+2026-11-24,16,Kopi Susu,2,20000,0,selesai
+2026-11-24,16,Kopi Gula Aren,1,22000,0,selesai
+2026-11-24,17,Kopi Susu,1,20000,0,selesai
+2026-11-24,17,Latte,1,25000,0,selesai
+2026-11-24,17,Kopi Gula Aren,2,22000,0,selesai
+2026-11-24,17,Teh Lemon,1,12000,0,selesai
+2026-11-24,17,Croissant,2,20000,0,selesai
+2026-11-24,18,Kopi Susu,2,20000,0,selesai
+2026-11-24,18,Latte,2,25000,0,selesai
+2026-11-24,18,Kopi Gula Aren,3,22000,0,selesai
+2026-11-24,18,Croissant,1,20000,0,selesai
+2026-11-24,19,Kopi Susu,2,20000,0,selesai
+2026-11-24,19,Latte,1,25000,0,selesai
+2026-11-24,19,Kopi Gula Aren,1,22000,0,selesai
+2026-11-24,19,Teh Lemon,1,12000,0,selesai
+2026-11-24,20,Kopi Susu,2,20000,0,selesai
+2026-11-24,20,Latte,2,25000,0,selesai
+2026-11-24,20,Kopi Gula Aren,1,22000,0,selesai
+2026-11-24,20,Teh Lemon,2,12000,0,selesai
+2026-11-24,21,Kopi Susu,5,20000,0,selesai
+2026-11-24,21,Teh Lemon,1,12000,0,selesai
+2026-11-24,22,Kopi Susu,1,20000,0,selesai
+2026-11-24,22,Latte,2,25000,0,selesai
+2026-11-24,22,Kopi Gula Aren,3,22000,0,selesai
+2026-11-24,22,Teh Lemon,3,12000,0,selesai
+2026-11-25,10,Kopi Gula Aren,1,22000,0,selesai
+2026-11-25,11,Kopi Susu,1,20000,0,selesai
+2026-11-25,12,Latte,1,25000,0,selesai
+2026-11-25,12,Teh Lemon,2,12000,0,selesai
+2026-11-25,13,Kopi Susu,4,20000,0,selesai
+2026-11-25,13,Kopi Gula Aren,5,22000,0,selesai
+2026-11-25,13,Teh Lemon,2,12000,0,selesai
+2026-11-25,13,Croissant,2,20000,0,selesai
+2026-11-25,14,Kopi Susu,2,20000,0,selesai
+2026-11-25,14,Latte,3,25000,0,selesai
+2026-11-25,14,Teh Lemon,1,12000,0,selesai
+2026-11-25,14,Croissant,1,20000,0,selesai
+2026-11-25,15,Teh Lemon,1,12000,0,selesai
+2026-11-25,16,Kopi Susu,3,20000,0,selesai
+2026-11-25,16,Latte,1,25000,0,selesai
+2026-11-25,16,Kopi Gula Aren,2,22000,0,selesai
+2026-11-25,17,Latte,1,25000,0,selesai
+2026-11-25,17,Kopi Gula Aren,3,22000,0,selesai
+2026-11-25,17,Teh Lemon,1,12000,0,selesai
+2026-11-25,18,Kopi Susu,2,20000,0,selesai
+2026-11-25,18,Croissant,2,20000,0,selesai
+2026-11-25,19,Kopi Susu,3,20000,0,selesai
+2026-11-25,19,Kopi Gula Aren,2,22000,0,selesai
+2026-11-25,19,Croissant,1,20000,0,selesai
+2026-11-25,20,Kopi Susu,3,20000,0,selesai
+2026-11-25,20,Latte,2,25000,0,selesai
+2026-11-25,20,Kopi Gula Aren,2,22000,0,selesai
+2026-11-25,20,Teh Lemon,2,12000,0,selesai
+2026-11-25,20,Croissant,1,20000,0,selesai
+2026-11-25,21,Kopi Susu,3,20000,0,selesai
+2026-11-25,21,Latte,2,25000,0,selesai
+2026-11-25,21,Kopi Gula Aren,1,22000,0,selesai
+2026-11-25,21,Teh Lemon,1,12000,0,selesai
+2026-11-25,22,Latte,2,25000,0,selesai
+2026-11-25,22,Kopi Gula Aren,1,22000,0,selesai
+2026-11-26,10,Kopi Susu,1,20000,0,selesai
+2026-11-26,10,Latte,1,25000,0,selesai
+2026-11-26,10,Kopi Gula Aren,1,22000,0,selesai
+2026-11-26,10,Teh Lemon,1,12000,0,selesai
+2026-11-26,10,Croissant,1,20000,0,selesai
+2026-11-26,11,Kopi Susu,2,20000,0,selesai
+2026-11-26,11,Kopi Gula Aren,3,22000,0,selesai
+2026-11-26,12,Kopi Susu,2,20000,0,selesai
+2026-11-26,12,Latte,1,25000,0,selesai
+2026-11-26,12,Kopi Gula Aren,4,22000,0,selesai
+2026-11-26,12,Croissant,1,20000,0,selesai
+2026-11-26,13,Kopi Susu,1,20000,0,selesai
+2026-11-26,13,Teh Lemon,2,12000,0,selesai
+2026-11-26,14,Latte,1,25000,0,selesai
+2026-11-26,14,Teh Lemon,1,12000,0,selesai
+2026-11-26,15,Kopi Gula Aren,1,22000,0,selesai
+2026-11-26,16,Latte,3,25000,0,selesai
+2026-11-26,16,Kopi Gula Aren,1,22000,0,selesai
+2026-11-26,16,Teh Lemon,1,12000,0,selesai
+2026-11-26,17,Kopi Susu,5,20000,0,selesai
+2026-11-26,17,Latte,1,25000,0,selesai
+2026-11-26,18,Latte,1,25000,0,selesai
+2026-11-26,18,Kopi Gula Aren,1,22000,0,selesai
+2026-11-26,18,Teh Lemon,3,12000,0,selesai
+2026-11-26,19,Kopi Susu,5,20000,0,selesai
+2026-11-26,19,Latte,1,25000,0,selesai
+2026-11-26,19,Kopi Gula Aren,3,22000,0,selesai
+2026-11-26,19,Croissant,3,20000,0,selesai
+2026-11-26,20,Latte,2,25000,0,selesai
+2026-11-26,20,Kopi Gula Aren,2,22000,0,selesai
+2026-11-26,20,Teh Lemon,2,12000,0,selesai
+2026-11-26,21,Kopi Susu,2,20000,0,selesai
+2026-11-26,21,Latte,2,25000,0,selesai
+2026-11-26,21,Kopi Gula Aren,1,22000,0,selesai
+2026-11-26,21,Croissant,1,20000,0,selesai
+2026-11-26,22,Kopi Susu,4,20000,0,selesai
+2026-11-26,22,Kopi Gula Aren,1,22000,0,selesai
+2026-11-26,22,Teh Lemon,1,12000,0,selesai
+2026-11-26,22,Croissant,1,20000,0,selesai
+2026-11-27,10,Kopi Susu,1,20000,0,selesai
+2026-11-27,10,Kopi Gula Aren,2,22000,0,selesai
+2026-11-27,11,Kopi Susu,2,20000,0,selesai
+2026-11-27,11,Latte,2,25000,0,selesai
+2026-11-27,11,Kopi Gula Aren,1,22000,0,selesai
+2026-11-27,11,Croissant,1,20000,0,selesai
+2026-11-27,12,Kopi Susu,5,20000,0,selesai
+2026-11-27,12,Latte,2,25000,0,selesai
+2026-11-27,12,Kopi Gula Aren,1,22000,0,selesai
+2026-11-27,12,Teh Lemon,1,12000,0,selesai
+2026-11-27,13,Kopi Susu,2,20000,0,selesai
+2026-11-27,13,Latte,1,25000,0,selesai
+2026-11-27,13,Kopi Gula Aren,3,22000,0,selesai
+2026-11-27,13,Teh Lemon,2,12000,0,selesai
+2026-11-27,14,Kopi Susu,1,20000,0,selesai
+2026-11-27,14,Croissant,1,20000,0,selesai
+2026-11-27,15,Croissant,1,20000,0,selesai
+2026-11-27,16,Kopi Susu,1,20000,0,selesai
+2026-11-27,16,Latte,1,25000,0,selesai
+2026-11-27,16,Kopi Gula Aren,1,22000,0,selesai
+2026-11-27,16,Teh Lemon,2,12000,0,selesai
+2026-11-27,16,Croissant,1,20000,0,selesai
+2026-11-27,17,Kopi Susu,2,20000,0,selesai
+2026-11-27,17,Latte,1,25000,0,selesai
+2026-11-27,17,Kopi Gula Aren,1,22000,0,selesai
+2026-11-27,17,Teh Lemon,1,12000,0,selesai
+2026-11-27,18,Kopi Susu,2,20000,0,selesai
+2026-11-27,18,Latte,2,25000,0,selesai
+2026-11-27,18,Teh Lemon,1,12000,0,selesai
+2026-11-27,18,Croissant,3,20000,0,selesai
+2026-11-27,19,Kopi Susu,1,20000,0,selesai
+2026-11-27,19,Kopi Gula Aren,2,22000,0,selesai
+2026-11-27,19,Teh Lemon,1,12000,0,selesai
+2026-11-27,20,Kopi Susu,1,20000,0,selesai
+2026-11-27,20,Latte,3,25000,0,selesai
+2026-11-27,20,Kopi Gula Aren,3,22000,0,selesai
+2026-11-27,20,Teh Lemon,1,12000,0,selesai
+2026-11-27,21,Kopi Susu,3,20000,0,selesai
+2026-11-27,21,Latte,1,25000,0,selesai
+2026-11-27,21,Kopi Gula Aren,4,22000,0,selesai
+2026-11-27,21,Teh Lemon,1,12000,0,selesai
+2026-11-27,22,Kopi Susu,1,20000,0,selesai
+2026-11-27,22,Teh Lemon,1,12000,0,selesai
+2026-11-28,10,Kopi Susu,1,20000,0,selesai
+2026-11-28,11,Kopi Susu,2,20000,0,selesai
+2026-11-28,11,Kopi Gula Aren,2,22000,0,selesai
+2026-11-28,11,Teh Lemon,1,12000,0,selesai
+2026-11-28,12,Latte,1,25000,0,selesai
+2026-11-28,12,Teh Lemon,1,12000,0,selesai
+2026-11-28,13,Kopi Susu,1,20000,0,selesai
+2026-11-28,13,Kopi Gula Aren,4,22000,0,selesai
+2026-11-28,13,Croissant,1,20000,0,selesai
+2026-11-28,14,Kopi Susu,1,20000,0,selesai
+2026-11-28,14,Latte,1,25000,0,selesai
+2026-11-28,14,Kopi Gula Aren,2,22000,0,selesai
+2026-11-28,15,Kopi Gula Aren,1,22000,0,selesai
+2026-11-28,16,Kopi Susu,1,20000,0,selesai
+2026-11-28,16,Kopi Gula Aren,1,22000,0,selesai
+2026-11-28,17,Kopi Susu,1,20000,0,selesai
+2026-11-28,17,Latte,1,25000,0,selesai
+2026-11-28,17,Teh Lemon,1,12000,0,selesai
+2026-11-28,17,Croissant,1,20000,0,selesai
+2026-11-28,18,Kopi Susu,2,20000,0,selesai
+2026-11-28,18,Latte,1,25000,0,selesai
+2026-11-28,18,Kopi Gula Aren,1,22000,0,selesai
+2026-11-28,18,Teh Lemon,1,12000,0,selesai
+2026-11-28,18,Croissant,1,20000,0,selesai
+2026-11-28,19,Kopi Susu,2,20000,0,selesai
+2026-11-28,19,Latte,3,25000,0,selesai
+2026-11-28,19,Kopi Gula Aren,1,22000,0,selesai
+2026-11-28,20,Kopi Susu,3,20000,0,selesai
+2026-11-28,20,Latte,1,25000,0,selesai
+2026-11-28,20,Kopi Gula Aren,1,22000,0,selesai
+2026-11-28,20,Teh Lemon,1,12000,0,selesai
+2026-11-28,21,Kopi Susu,2,20000,0,selesai
+2026-11-28,21,Latte,1,25000,0,selesai
+2026-11-28,21,Teh Lemon,2,12000,0,selesai
+2026-11-28,21,Croissant,1,20000,0,selesai
+2026-11-28,22,Teh Lemon,1,12000,0,selesai
+2026-11-28,22,Croissant,1,20000,0,selesai
+2026-11-29,10,Latte,1,25000,0,selesai
+2026-11-29,11,Latte,1,25000,0,selesai
+2026-11-29,11,Teh Lemon,1,12000,0,selesai
+2026-11-29,12,Kopi Susu,4,20000,0,selesai
+2026-11-29,12,Latte,1,25000,0,selesai
+2026-11-29,12,Kopi Gula Aren,1,22000,0,selesai
+2026-11-29,12,Teh Lemon,1,12000,0,selesai
+2026-11-29,13,Kopi Susu,1,20000,0,selesai
+2026-11-29,13,Kopi Gula Aren,2,22000,0,selesai
+2026-11-29,13,Croissant,1,20000,0,selesai
+2026-11-29,14,Kopi Susu,3,20000,0,selesai
+2026-11-29,14,Latte,1,25000,0,selesai
+2026-11-29,14,Teh Lemon,1,12000,0,selesai
+2026-11-29,15,Latte,1,25000,0,selesai
+2026-11-29,15,Kopi Gula Aren,1,22000,0,selesai
+2026-11-29,16,Kopi Susu,1,20000,0,selesai
+2026-11-29,17,Kopi Susu,1,20000,0,selesai
+2026-11-29,17,Kopi Gula Aren,2,22000,0,selesai
+2026-11-29,17,Croissant,1,20000,0,selesai
+2026-11-29,18,Kopi Susu,2,20000,0,selesai
+2026-11-29,18,Latte,1,25000,0,selesai
+2026-11-29,18,Kopi Gula Aren,2,22000,0,selesai
+2026-11-29,18,Teh Lemon,1,12000,0,selesai
+2026-11-29,19,Kopi Susu,1,20000,0,selesai
+2026-11-29,19,Latte,1,25000,0,selesai
+2026-11-29,19,Kopi Gula Aren,2,22000,0,selesai
+2026-11-29,19,Teh Lemon,3,12000,0,selesai
+2026-11-29,19,Croissant,1,20000,0,selesai
+2026-11-29,20,Kopi Gula Aren,2,22000,0,selesai
+2026-11-29,20,Croissant,1,20000,0,selesai
+2026-11-29,21,Kopi Susu,3,20000,0,selesai
+2026-11-29,21,Latte,1,25000,0,selesai
+2026-11-29,21,Kopi Gula Aren,1,22000,0,selesai
+2026-11-29,21,Croissant,1,20000,0,selesai
+2026-11-29,22,Latte,1,25000,0,selesai
+2026-11-29,22,Kopi Gula Aren,1,22000,0,selesai
+2026-11-29,22,Teh Lemon,1,12000,0,selesai
+2026-11-30,10,Latte,1,25000,0,selesai
+2026-11-30,10,Kopi Gula Aren,1,22000,0,selesai
+2026-11-30,11,Kopi Susu,1,20000,0,selesai
+2026-11-30,11,Latte,3,25000,0,selesai
+2026-11-30,11,Kopi Gula Aren,1,22000,0,selesai
+2026-11-30,11,Kopi Gula Aren,1,22000,0,batal
+2026-11-30,11,Teh Lemon,1,12000,0,selesai
+2026-11-30,11,Croissant,1,20000,0,selesai
+2026-11-30,12,Kopi Susu,2,20000,0,selesai
+2026-11-30,12,Latte,1,25000,0,selesai
+2026-11-30,12,Kopi Gula Aren,2,22000,0,selesai
+2026-11-30,13,Latte,1,25000,0,selesai
+2026-11-30,13,Teh Lemon,2,12000,0,selesai
+2026-11-30,14,Kopi Gula Aren,2,22000,0,selesai
+2026-11-30,14,Croissant,1,20000,0,selesai
+2026-11-30,14,Croissant,1,20000,0,batal
+2026-11-30,15,Kopi Susu,1,20000,0,selesai
+2026-11-30,15,Latte,2,25000,0,selesai
+2026-11-30,15,Kopi Gula Aren,1,22000,0,selesai
+2026-11-30,16,Kopi Susu,2,20000,0,selesai
+2026-11-30,16,Teh Lemon,1,12000,0,selesai
+2026-11-30,17,Kopi Susu,3,20000,0,selesai
+2026-11-30,17,Latte,1,25000,0,selesai
+2026-11-30,17,Kopi Gula Aren,1,22000,0,selesai
+2026-11-30,18,Kopi Susu,1,20000,0,selesai
+2026-11-30,18,Latte,1,25000,0,selesai
+2026-11-30,18,Kopi Gula Aren,3,22000,0,selesai
+2026-11-30,18,Teh Lemon,2,12000,0,selesai
+2026-11-30,19,Kopi Susu,2,20000,0,selesai
+2026-11-30,19,Kopi Gula Aren,2,22000,0,selesai
+2026-11-30,19,Teh Lemon,3,12000,0,selesai
+2026-11-30,19,Croissant,2,20000,0,selesai
+2026-11-30,20,Kopi Susu,4,20000,0,selesai
+2026-11-30,20,Kopi Gula Aren,1,22000,0,selesai
+2026-11-30,20,Teh Lemon,1,12000,0,selesai
+2026-11-30,21,Kopi Susu,5,20000,0,selesai
+2026-11-30,21,Latte,1,25000,0,selesai
+2026-11-30,21,Kopi Gula Aren,3,22000,0,selesai
+2026-11-30,21,Teh Lemon,1,12000,0,selesai
+2026-11-30,21,Croissant,1,20000,0,selesai
+2026-11-30,22,Kopi Susu,1,20000,0,selesai
+2026-11-30,22,Latte,2,25000,0,selesai
+2026-11-30,22,Kopi Gula Aren,2,22000,0,selesai
+2026-11-30,22,Croissant,2,20000,0,selesai
+2026-12-01,10,Latte,1,25000,0,selesai
+2026-12-01,10,Kopi Gula Aren,2,22000,0,selesai
+2026-12-01,10,Teh Lemon,1,12000,0,selesai
+2026-12-01,10,Croissant,1,20000,0,selesai
+2026-12-01,11,Latte,1,25000,0,selesai
+2026-12-01,11,Kopi Gula Aren,1,22000,0,selesai
+2026-12-01,11,Teh Lemon,1,12000,0,selesai
+2026-12-01,12,Kopi Susu,3,20000,0,selesai
+2026-12-01,12,Croissant,1,20000,0,selesai
+2026-12-01,13,Kopi Susu,3,20000,0,selesai
+2026-12-01,13,Latte,2,25000,0,selesai
+2026-12-01,13,Kopi Gula Aren,2,22000,0,selesai
+2026-12-01,13,Teh Lemon,2,12000,0,selesai
+2026-12-01,13,Croissant,1,20000,0,selesai
+2026-12-01,14,Kopi Susu,2,20000,0,selesai
+2026-12-01,14,Latte,4,25000,0,selesai
+2026-12-01,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-01,14,Croissant,2,20000,0,selesai
+2026-12-01,15,Kopi Susu,1,20000,0,selesai
+2026-12-01,15,Kopi Gula Aren,2,22000,0,selesai
+2026-12-01,16,Kopi Susu,2,20000,0,selesai
+2026-12-01,16,Latte,1,25000,0,selesai
+2026-12-01,16,Kopi Gula Aren,1,22000,0,selesai
+2026-12-01,17,Kopi Susu,2,20000,0,selesai
+2026-12-01,17,Latte,2,25000,0,selesai
+2026-12-01,17,Kopi Gula Aren,2,22000,0,selesai
+2026-12-01,18,Kopi Susu,1,20000,0,selesai
+2026-12-01,18,Kopi Gula Aren,3,22000,0,selesai
+2026-12-01,18,Teh Lemon,1,12000,0,selesai
+2026-12-01,19,Kopi Susu,2,20000,0,selesai
+2026-12-01,19,Latte,2,25000,0,selesai
+2026-12-01,19,Kopi Gula Aren,2,22000,0,selesai
+2026-12-01,19,Teh Lemon,3,12000,0,selesai
+2026-12-01,19,Croissant,1,20000,0,selesai
+2026-12-01,20,Kopi Susu,2,20000,0,selesai
+2026-12-01,20,Kopi Gula Aren,2,22000,0,selesai
+2026-12-01,20,Teh Lemon,1,12000,0,selesai
+2026-12-01,20,Croissant,1,20000,0,selesai
+2026-12-01,21,Kopi Susu,2,20000,0,selesai
+2026-12-01,21,Teh Lemon,1,12000,0,selesai
+2026-12-01,21,Croissant,1,20000,0,selesai
+2026-12-01,22,Kopi Susu,3,20000,0,selesai
+2026-12-01,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-01,22,Teh Lemon,1,12000,0,selesai
+2026-12-02,11,Kopi Susu,2,20000,0,selesai
+2026-12-02,11,Latte,1,25000,0,selesai
+2026-12-02,11,Kopi Gula Aren,1,22000,0,selesai
+2026-12-02,12,Kopi Gula Aren,1,22000,0,selesai
+2026-12-02,12,Teh Lemon,1,12000,0,selesai
+2026-12-02,13,Kopi Susu,3,20000,0,selesai
+2026-12-02,13,Teh Lemon,1,12000,0,selesai
+2026-12-02,13,Croissant,1,20000,0,selesai
+2026-12-02,14,Kopi Susu,2,20000,0,selesai
+2026-12-02,14,Teh Lemon,1,12000,0,selesai
+2026-12-02,14,Croissant,1,20000,0,selesai
+2026-12-02,15,Kopi Susu,1,20000,0,selesai
+2026-12-02,15,Latte,1,25000,0,selesai
+2026-12-02,15,Kopi Gula Aren,2,22000,0,selesai
+2026-12-02,15,Croissant,1,20000,0,selesai
+2026-12-02,16,Kopi Gula Aren,2,22000,0,selesai
+2026-12-02,16,Teh Lemon,1,12000,0,selesai
+2026-12-02,16,Croissant,1,20000,0,selesai
+2026-12-02,17,Kopi Susu,1,20000,0,selesai
+2026-12-02,17,Latte,2,25000,0,selesai
+2026-12-02,17,Kopi Gula Aren,1,22000,0,selesai
+2026-12-02,17,Teh Lemon,2,12000,0,selesai
+2026-12-02,17,Croissant,1,20000,0,selesai
+2026-12-02,18,Kopi Susu,3,20000,0,selesai
+2026-12-02,18,Latte,1,25000,0,selesai
+2026-12-02,18,Kopi Gula Aren,3,22000,0,selesai
+2026-12-02,19,Kopi Susu,5,20000,0,selesai
+2026-12-02,19,Latte,4,25000,0,selesai
+2026-12-02,19,Kopi Gula Aren,2,22000,0,selesai
+2026-12-02,20,Kopi Susu,2,20000,0,selesai
+2026-12-02,20,Kopi Gula Aren,4,22000,0,selesai
+2026-12-02,20,Teh Lemon,1,12000,0,selesai
+2026-12-02,20,Croissant,2,20000,0,selesai
+2026-12-02,21,Kopi Susu,2,20000,0,selesai
+2026-12-02,21,Latte,1,25000,0,selesai
+2026-12-02,21,Teh Lemon,2,12000,0,selesai
+2026-12-02,22,Latte,2,25000,0,selesai
+2026-12-02,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-02,22,Teh Lemon,1,12000,0,selesai
+2026-12-03,10,Kopi Susu,3,20000,0,selesai
+2026-12-03,10,Kopi Gula Aren,1,22000,0,selesai
+2026-12-03,11,Latte,1,25000,0,selesai
+2026-12-03,11,Teh Lemon,1,12000,0,selesai
+2026-12-03,11,Croissant,1,20000,0,selesai
+2026-12-03,12,Kopi Susu,1,20000,0,selesai
+2026-12-03,12,Latte,3,25000,0,selesai
+2026-12-03,12,Kopi Gula Aren,2,22000,0,selesai
+2026-12-03,13,Latte,1,25000,0,selesai
+2026-12-03,13,Kopi Gula Aren,1,22000,0,selesai
+2026-12-03,13,Teh Lemon,1,12000,0,selesai
+2026-12-03,13,Croissant,2,20000,0,selesai
+2026-12-03,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-03,14,Teh Lemon,1,12000,0,selesai
+2026-12-03,15,Kopi Susu,1,20000,0,selesai
+2026-12-03,16,Kopi Susu,1,20000,0,selesai
+2026-12-03,16,Kopi Gula Aren,1,22000,0,selesai
+2026-12-03,16,Croissant,1,20000,0,selesai
+2026-12-03,17,Kopi Susu,2,20000,0,selesai
+2026-12-03,17,Latte,1,25000,0,selesai
+2026-12-03,17,Kopi Gula Aren,1,22000,0,selesai
+2026-12-03,17,Teh Lemon,1,12000,0,selesai
+2026-12-03,18,Kopi Susu,3,20000,0,selesai
+2026-12-03,18,Latte,2,25000,0,selesai
+2026-12-03,18,Kopi Gula Aren,2,22000,0,selesai
+2026-12-03,18,Teh Lemon,1,12000,0,selesai
+2026-12-03,19,Kopi Susu,3,20000,0,selesai
+2026-12-03,19,Latte,2,25000,0,selesai
+2026-12-03,19,Kopi Gula Aren,2,22000,0,selesai
+2026-12-03,19,Teh Lemon,1,12000,0,selesai
+2026-12-03,20,Kopi Susu,4,20000,0,selesai
+2026-12-03,20,Latte,1,25000,0,selesai
+2026-12-03,20,Teh Lemon,1,12000,0,selesai
+2026-12-03,20,Croissant,1,20000,0,selesai
+2026-12-03,21,Kopi Susu,1,20000,0,selesai
+2026-12-03,21,Kopi Gula Aren,3,22000,0,selesai
+2026-12-03,21,Teh Lemon,2,12000,0,selesai
+2026-12-03,21,Croissant,1,20000,0,selesai
+2026-12-03,22,Kopi Gula Aren,2,22000,0,selesai
+2026-12-03,22,Teh Lemon,1,12000,0,selesai
+2026-12-04,10,Latte,1,25000,0,selesai
+2026-12-04,11,Latte,1,25000,0,selesai
+2026-12-04,11,Kopi Gula Aren,1,22000,0,selesai
+2026-12-04,11,Teh Lemon,2,12000,0,selesai
+2026-12-04,11,Croissant,1,20000,0,selesai
+2026-12-04,12,Kopi Susu,2,20000,0,selesai
+2026-12-04,12,Latte,2,25000,0,selesai
+2026-12-04,12,Kopi Gula Aren,1,22000,0,selesai
+2026-12-04,12,Teh Lemon,1,12000,0,selesai
+2026-12-04,13,Kopi Susu,1,20000,0,selesai
+2026-12-04,13,Latte,1,25000,0,selesai
+2026-12-04,13,Kopi Gula Aren,1,22000,0,selesai
+2026-12-04,14,Kopi Susu,1,20000,0,selesai
+2026-12-04,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-04,15,Kopi Susu,2,20000,0,selesai
+2026-12-04,15,Kopi Gula Aren,1,22000,0,selesai
+2026-12-04,16,Kopi Susu,3,20000,0,selesai
+2026-12-04,16,Kopi Gula Aren,1,22000,0,selesai
+2026-12-04,16,Teh Lemon,1,12000,0,selesai
+2026-12-04,17,Kopi Gula Aren,2,22000,0,selesai
+2026-12-04,17,Teh Lemon,1,12000,0,selesai
+2026-12-04,18,Kopi Susu,1,20000,0,selesai
+2026-12-04,18,Latte,2,25000,0,selesai
+2026-12-04,18,Kopi Gula Aren,3,22000,0,selesai
+2026-12-04,18,Teh Lemon,1,12000,0,selesai
+2026-12-04,18,Teh Lemon,1,12000,0,batal
+2026-12-04,18,Croissant,1,20000,0,selesai
+2026-12-04,19,Kopi Susu,3,20000,0,selesai
+2026-12-04,19,Latte,1,25000,0,selesai
+2026-12-04,19,Kopi Gula Aren,3,22000,0,selesai
+2026-12-04,19,Teh Lemon,1,12000,0,selesai
+2026-12-04,20,Kopi Susu,3,20000,0,selesai
+2026-12-04,20,Latte,1,25000,0,selesai
+2026-12-04,20,Kopi Gula Aren,2,22000,0,selesai
+2026-12-04,20,Teh Lemon,1,12000,0,selesai
+2026-12-04,21,Kopi Susu,1,20000,0,selesai
+2026-12-04,21,Latte,1,25000,0,selesai
+2026-12-04,21,Teh Lemon,1,12000,0,selesai
+2026-12-04,21,Croissant,3,20000,0,selesai
+2026-12-04,22,Kopi Susu,3,20000,0,selesai
+2026-12-04,22,Latte,1,25000,0,selesai
+2026-12-04,22,Teh Lemon,1,12000,0,selesai
+2026-12-04,22,Croissant,1,20000,0,selesai
+2026-12-05,10,Kopi Susu,3,20000,0,selesai
+2026-12-05,10,Kopi Gula Aren,1,22000,0,selesai
+2026-12-05,10,Teh Lemon,1,12000,0,selesai
+2026-12-05,11,Kopi Susu,1,20000,0,selesai
+2026-12-05,11,Teh Lemon,1,12000,0,selesai
+2026-12-05,12,Latte,2,25000,0,selesai
+2026-12-05,12,Latte,1,25000,0,batal
+2026-12-05,12,Kopi Gula Aren,1,22000,0,selesai
+2026-12-05,12,Croissant,2,20000,0,selesai
+2026-12-05,13,Kopi Susu,1,20000,0,selesai
+2026-12-05,13,Latte,3,25000,0,selesai
+2026-12-05,13,Kopi Gula Aren,1,22000,0,selesai
+2026-12-05,14,Kopi Susu,1,20000,0,selesai
+2026-12-05,14,Latte,1,25000,0,selesai
+2026-12-05,14,Teh Lemon,2,12000,0,selesai
+2026-12-05,14,Teh Lemon,1,12000,0,batal
+2026-12-05,15,Kopi Gula Aren,3,22000,0,selesai
+2026-12-05,16,Latte,1,25000,0,selesai
+2026-12-05,17,Kopi Susu,2,20000,0,selesai
+2026-12-05,18,Latte,1,25000,0,selesai
+2026-12-05,18,Kopi Gula Aren,3,22000,0,selesai
+2026-12-05,19,Kopi Susu,5,20000,0,selesai
+2026-12-05,19,Latte,2,25000,0,selesai
+2026-12-05,19,Kopi Gula Aren,1,22000,0,selesai
+2026-12-05,19,Teh Lemon,1,12000,0,selesai
+2026-12-05,19,Croissant,1,20000,0,selesai
+2026-12-05,20,Kopi Susu,1,20000,0,selesai
+2026-12-05,20,Kopi Gula Aren,1,22000,0,selesai
+2026-12-05,20,Teh Lemon,1,12000,0,selesai
+2026-12-05,20,Croissant,1,20000,0,selesai
+2026-12-05,21,Kopi Susu,2,20000,0,selesai
+2026-12-05,21,Kopi Gula Aren,3,22000,0,selesai
+2026-12-05,21,Teh Lemon,2,12000,0,selesai
+2026-12-05,21,Croissant,1,20000,0,selesai
+2026-12-05,22,Kopi Susu,2,20000,0,selesai
+2026-12-05,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-05,22,Teh Lemon,1,12000,0,selesai
+2026-12-05,22,Croissant,1,20000,0,selesai
+2026-12-06,10,Kopi Gula Aren,3,22000,0,selesai
+2026-12-06,10,Teh Lemon,1,12000,0,selesai
+2026-12-06,11,Kopi Gula Aren,1,22000,0,selesai
+2026-12-06,12,Kopi Susu,3,20000,0,selesai
+2026-12-06,12,Kopi Gula Aren,1,22000,0,selesai
+2026-12-06,12,Teh Lemon,1,12000,0,selesai
+2026-12-06,12,Croissant,1,20000,0,selesai
+2026-12-06,13,Latte,1,25000,0,selesai
+2026-12-06,14,Kopi Susu,1,20000,0,selesai
+2026-12-06,14,Teh Lemon,1,12000,0,selesai
+2026-12-06,15,Kopi Susu,2,20000,0,selesai
+2026-12-06,15,Kopi Gula Aren,1,22000,0,selesai
+2026-12-06,15,Teh Lemon,1,12000,0,selesai
+2026-12-06,16,Latte,3,25000,0,selesai
+2026-12-06,16,Kopi Gula Aren,2,22000,0,selesai
+2026-12-06,16,Croissant,2,20000,0,selesai
+2026-12-06,17,Kopi Susu,2,20000,0,selesai
+2026-12-06,18,Kopi Susu,1,20000,0,selesai
+2026-12-06,18,Teh Lemon,1,12000,0,selesai
+2026-12-06,19,Kopi Susu,1,20000,0,selesai
+2026-12-06,19,Latte,2,25000,0,selesai
+2026-12-06,19,Kopi Gula Aren,1,22000,0,selesai
+2026-12-06,19,Teh Lemon,1,12000,0,selesai
+2026-12-06,19,Croissant,2,20000,0,selesai
+2026-12-06,20,Kopi Susu,4,20000,0,selesai
+2026-12-06,20,Latte,4,25000,0,selesai
+2026-12-06,20,Kopi Gula Aren,1,22000,0,selesai
+2026-12-06,20,Croissant,1,20000,0,selesai
+2026-12-06,21,Kopi Susu,3,20000,0,selesai
+2026-12-06,21,Kopi Gula Aren,4,22000,0,selesai
+2026-12-06,21,Teh Lemon,2,12000,0,selesai
+2026-12-07,10,Kopi Susu,1,20000,0,selesai
+2026-12-07,10,Latte,1,25000,0,selesai
+2026-12-07,11,Kopi Susu,2,20000,0,selesai
+2026-12-07,11,Latte,1,25000,0,selesai
+2026-12-07,11,Teh Lemon,2,12000,0,selesai
+2026-12-07,11,Croissant,1,20000,0,selesai
+2026-12-07,12,Kopi Susu,4,20000,0,selesai
+2026-12-07,12,Kopi Gula Aren,1,22000,0,selesai
+2026-12-07,12,Croissant,1,20000,0,selesai
+2026-12-07,13,Kopi Susu,2,20000,0,selesai
+2026-12-07,13,Latte,3,25000,0,selesai
+2026-12-07,13,Kopi Gula Aren,3,22000,0,selesai
+2026-12-07,14,Kopi Susu,1,20000,0,selesai
+2026-12-07,14,Kopi Gula Aren,2,22000,0,selesai
+2026-12-07,14,Teh Lemon,1,12000,0,selesai
+2026-12-07,15,Croissant,1,20000,0,selesai
+2026-12-07,16,Kopi Susu,1,20000,0,selesai
+2026-12-07,16,Kopi Gula Aren,1,22000,0,selesai
+2026-12-07,16,Teh Lemon,1,12000,0,selesai
+2026-12-07,17,Kopi Susu,1,20000,0,selesai
+2026-12-07,17,Latte,1,25000,0,selesai
+2026-12-07,17,Kopi Gula Aren,1,22000,0,selesai
+2026-12-07,17,Teh Lemon,2,12000,0,selesai
+2026-12-07,17,Croissant,1,20000,0,selesai
+2026-12-07,18,Latte,2,25000,0,selesai
+2026-12-07,18,Teh Lemon,1,12000,0,selesai
+2026-12-07,18,Croissant,1,20000,0,selesai
+2026-12-07,19,Kopi Susu,3,20000,0,selesai
+2026-12-07,19,Latte,1,25000,0,selesai
+2026-12-07,19,Kopi Gula Aren,3,22000,0,selesai
+2026-12-07,19,Croissant,1,20000,0,selesai
+2026-12-07,20,Kopi Susu,2,20000,0,selesai
+2026-12-07,20,Latte,1,25000,0,selesai
+2026-12-07,20,Kopi Gula Aren,2,22000,0,selesai
+2026-12-07,20,Teh Lemon,2,12000,0,selesai
+2026-12-07,21,Kopi Susu,3,20000,0,selesai
+2026-12-07,21,Latte,2,25000,0,selesai
+2026-12-07,21,Kopi Gula Aren,2,22000,0,selesai
+2026-12-07,21,Croissant,1,20000,0,selesai
+2026-12-07,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-07,22,Teh Lemon,1,12000,0,selesai
+2026-12-08,10,Kopi Susu,1,20000,0,selesai
+2026-12-08,10,Teh Lemon,1,12000,0,selesai
+2026-12-08,10,Croissant,2,20000,0,selesai
+2026-12-08,11,Kopi Susu,2,20000,0,selesai
+2026-12-08,12,Kopi Susu,1,20000,0,selesai
+2026-12-08,12,Latte,2,25000,0,selesai
+2026-12-08,12,Kopi Gula Aren,2,22000,0,selesai
+2026-12-08,12,Teh Lemon,1,12000,0,selesai
+2026-12-08,13,Kopi Susu,1,20000,0,selesai
+2026-12-08,13,Latte,1,25000,0,selesai
+2026-12-08,13,Kopi Gula Aren,1,22000,0,selesai
+2026-12-08,13,Croissant,1,20000,0,selesai
+2026-12-08,14,Latte,1,25000,0,selesai
+2026-12-08,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-08,15,Kopi Susu,1,20000,0,selesai
+2026-12-08,15,Latte,1,25000,0,selesai
+2026-12-08,15,Kopi Gula Aren,1,22000,0,selesai
+2026-12-08,15,Teh Lemon,1,12000,0,selesai
+2026-12-08,16,Kopi Susu,3,20000,0,selesai
+2026-12-08,16,Kopi Gula Aren,1,22000,0,selesai
+2026-12-08,16,Teh Lemon,1,12000,0,selesai
+2026-12-08,17,Kopi Susu,1,20000,0,selesai
+2026-12-08,17,Latte,1,25000,0,selesai
+2026-12-08,17,Teh Lemon,1,12000,0,selesai
+2026-12-08,17,Croissant,1,20000,0,selesai
+2026-12-08,18,Kopi Susu,2,20000,0,selesai
+2026-12-08,18,Kopi Gula Aren,2,22000,0,selesai
+2026-12-08,18,Croissant,1,20000,0,selesai
+2026-12-08,19,Kopi Susu,2,20000,0,selesai
+2026-12-08,19,Kopi Gula Aren,2,22000,0,selesai
+2026-12-08,19,Teh Lemon,2,12000,0,selesai
+2026-12-08,19,Croissant,1,20000,0,selesai
+2026-12-08,20,Kopi Susu,2,20000,0,selesai
+2026-12-08,20,Latte,2,25000,0,selesai
+2026-12-08,20,Kopi Gula Aren,3,22000,0,selesai
+2026-12-08,20,Teh Lemon,2,12000,0,selesai
+2026-12-08,20,Croissant,1,20000,0,selesai
+2026-12-08,21,Kopi Susu,1,20000,0,selesai
+2026-12-08,21,Latte,3,25000,0,selesai
+2026-12-08,21,Kopi Gula Aren,3,22000,0,selesai
+2026-12-08,21,Teh Lemon,1,12000,0,selesai
+2026-12-08,22,Kopi Susu,3,20000,0,selesai
+2026-12-08,22,Latte,1,25000,0,selesai
+2026-12-08,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-09,10,Kopi Susu,2,20000,0,selesai
+2026-12-09,10,Latte,2,25000,0,selesai
+2026-12-09,10,Croissant,1,20000,0,selesai
+2026-12-09,11,Latte,1,25000,0,selesai
+2026-12-09,12,Kopi Susu,2,20000,0,selesai
+2026-12-09,12,Kopi Gula Aren,2,22000,0,selesai
+2026-12-09,13,Kopi Susu,1,20000,0,selesai
+2026-12-09,13,Latte,3,25000,0,selesai
+2026-12-09,13,Kopi Gula Aren,2,22000,0,selesai
+2026-12-09,14,Kopi Susu,1,20000,0,selesai
+2026-12-09,15,Kopi Susu,1,20000,0,selesai
+2026-12-09,15,Kopi Gula Aren,1,22000,0,selesai
+2026-12-09,15,Croissant,1,20000,0,selesai
+2026-12-09,16,Kopi Susu,1,20000,0,selesai
+2026-12-09,16,Latte,2,25000,0,selesai
+2026-12-09,16,Kopi Gula Aren,2,22000,0,selesai
+2026-12-09,16,Teh Lemon,2,12000,0,selesai
+2026-12-09,16,Croissant,3,20000,0,selesai
+2026-12-09,17,Kopi Susu,1,20000,0,selesai
+2026-12-09,17,Kopi Gula Aren,2,22000,0,selesai
+2026-12-09,18,Kopi Susu,1,20000,0,selesai
+2026-12-09,18,Latte,1,25000,0,selesai
+2026-12-09,18,Kopi Gula Aren,1,22000,0,selesai
+2026-12-09,18,Teh Lemon,3,12000,0,selesai
+2026-12-09,19,Kopi Susu,2,20000,0,selesai
+2026-12-09,19,Kopi Gula Aren,3,22000,0,selesai
+2026-12-09,19,Teh Lemon,2,12000,0,selesai
+2026-12-09,20,Kopi Susu,6,20000,0,selesai
+2026-12-09,20,Latte,1,25000,0,selesai
+2026-12-09,20,Teh Lemon,1,12000,0,selesai
+2026-12-09,21,Kopi Susu,2,20000,0,selesai
+2026-12-09,21,Latte,1,25000,0,selesai
+2026-12-09,21,Kopi Gula Aren,2,22000,0,selesai
+2026-12-09,21,Teh Lemon,1,12000,0,selesai
+2026-12-09,22,Kopi Susu,1,20000,0,selesai
+2026-12-09,22,Latte,1,25000,0,selesai
+2026-12-09,22,Kopi Gula Aren,2,22000,0,selesai
+2026-12-09,22,Teh Lemon,1,12000,0,selesai
+2026-12-09,22,Croissant,2,20000,0,selesai
+2026-12-10,10,Kopi Gula Aren,1,22000,0,selesai
+2026-12-10,10,Teh Lemon,1,12000,0,selesai
+2026-12-10,11,Kopi Susu,1,20000,0,selesai
+2026-12-10,11,Kopi Gula Aren,1,22000,0,selesai
+2026-12-10,12,Kopi Susu,2,20000,0,selesai
+2026-12-10,12,Latte,2,25000,0,selesai
+2026-12-10,12,Kopi Gula Aren,1,22000,0,selesai
+2026-12-10,12,Croissant,1,20000,0,selesai
+2026-12-10,13,Kopi Susu,1,20000,0,selesai
+2026-12-10,13,Latte,2,25000,0,selesai
+2026-12-10,13,Teh Lemon,1,12000,0,selesai
+2026-12-10,14,Kopi Susu,1,20000,0,selesai
+2026-12-10,14,Kopi Gula Aren,3,22000,0,selesai
+2026-12-10,14,Croissant,1,20000,0,selesai
+2026-12-10,15,Kopi Susu,2,20000,0,selesai
+2026-12-10,16,Teh Lemon,1,12000,0,selesai
+2026-12-10,17,Kopi Susu,1,20000,0,selesai
+2026-12-10,17,Kopi Gula Aren,1,22000,0,selesai
+2026-12-10,17,Teh Lemon,2,12000,0,selesai
+2026-12-10,17,Croissant,1,20000,0,selesai
+2026-12-10,18,Kopi Susu,3,20000,0,selesai
+2026-12-10,18,Latte,2,25000,0,selesai
+2026-12-10,18,Kopi Gula Aren,1,22000,0,selesai
+2026-12-10,18,Teh Lemon,2,12000,0,selesai
+2026-12-10,19,Kopi Susu,5,20000,0,selesai
+2026-12-10,19,Latte,2,25000,0,selesai
+2026-12-10,19,Kopi Gula Aren,2,22000,0,selesai
+2026-12-10,19,Teh Lemon,2,12000,0,selesai
+2026-12-10,20,Kopi Susu,1,20000,0,selesai
+2026-12-10,20,Latte,2,25000,0,selesai
+2026-12-10,20,Kopi Gula Aren,3,22000,0,selesai
+2026-12-10,20,Croissant,2,20000,0,selesai
+2026-12-10,21,Kopi Susu,3,20000,0,selesai
+2026-12-10,21,Kopi Gula Aren,2,22000,0,selesai
+2026-12-10,21,Teh Lemon,1,12000,0,selesai
+2026-12-10,21,Croissant,2,20000,0,selesai
+2026-12-10,22,Kopi Susu,1,20000,0,selesai
+2026-12-10,22,Latte,2,25000,0,selesai
+2026-12-10,22,Kopi Gula Aren,3,22000,0,selesai
+2026-12-11,10,Kopi Susu,2,20000,0,selesai
+2026-12-11,10,Teh Lemon,1,12000,0,selesai
+2026-12-11,11,Kopi Susu,2,20000,0,selesai
+2026-12-11,11,Latte,1,25000,0,selesai
+2026-12-11,11,Kopi Gula Aren,1,22000,0,selesai
+2026-12-11,11,Teh Lemon,1,12000,0,selesai
+2026-12-11,11,Croissant,1,20000,0,selesai
+2026-12-11,12,Kopi Susu,1,20000,0,selesai
+2026-12-11,12,Latte,1,25000,0,selesai
+2026-12-11,12,Kopi Gula Aren,3,22000,0,selesai
+2026-12-11,12,Croissant,1,20000,0,selesai
+2026-12-11,13,Kopi Susu,2,20000,0,selesai
+2026-12-11,13,Kopi Gula Aren,1,22000,0,selesai
+2026-12-11,13,Teh Lemon,1,12000,0,selesai
+2026-12-11,14,Kopi Susu,1,20000,0,selesai
+2026-12-11,14,Latte,1,25000,0,selesai
+2026-12-11,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-11,15,Kopi Susu,2,20000,0,selesai
+2026-12-11,15,Latte,2,25000,0,selesai
+2026-12-11,15,Kopi Gula Aren,1,22000,0,selesai
+2026-12-11,15,Teh Lemon,1,12000,0,selesai
+2026-12-11,16,Kopi Susu,1,20000,0,selesai
+2026-12-11,16,Latte,1,25000,0,selesai
+2026-12-11,16,Croissant,1,20000,0,selesai
+2026-12-11,17,Latte,2,25000,0,selesai
+2026-12-11,17,Kopi Gula Aren,3,22000,0,selesai
+2026-12-11,17,Teh Lemon,1,12000,0,selesai
+2026-12-11,18,Kopi Susu,4,20000,0,selesai
+2026-12-11,18,Latte,1,25000,0,selesai
+2026-12-11,18,Kopi Gula Aren,2,22000,0,selesai
+2026-12-11,18,Croissant,1,20000,0,selesai
+2026-12-11,19,Kopi Susu,5,20000,0,selesai
+2026-12-11,19,Latte,1,25000,0,selesai
+2026-12-11,19,Kopi Gula Aren,2,22000,0,selesai
+2026-12-11,19,Teh Lemon,1,12000,0,selesai
+2026-12-11,19,Croissant,2,20000,0,selesai
+2026-12-11,20,Kopi Susu,3,20000,0,selesai
+2026-12-11,20,Latte,1,25000,0,selesai
+2026-12-11,20,Kopi Gula Aren,2,22000,0,selesai
+2026-12-11,20,Teh Lemon,2,12000,0,selesai
+2026-12-11,20,Croissant,2,20000,0,selesai
+2026-12-11,21,Latte,2,25000,0,selesai
+2026-12-11,21,Kopi Gula Aren,1,22000,0,selesai
+2026-12-11,21,Teh Lemon,3,12000,0,selesai
+2026-12-11,22,Latte,1,25000,0,selesai
+2026-12-11,22,Kopi Gula Aren,2,22000,0,selesai
+2026-12-11,22,Teh Lemon,1,12000,0,selesai
+2026-12-12,11,Croissant,1,20000,0,selesai
+2026-12-12,12,Kopi Susu,2,20000,0,selesai
+2026-12-12,13,Kopi Susu,4,20000,0,selesai
+2026-12-12,13,Latte,1,25000,0,selesai
+2026-12-12,13,Croissant,2,20000,0,selesai
+2026-12-12,14,Teh Lemon,1,12000,0,selesai
+2026-12-12,15,Croissant,1,20000,0,selesai
+2026-12-12,16,Teh Lemon,1,12000,0,selesai
+2026-12-12,17,Kopi Susu,2,20000,0,selesai
+2026-12-12,17,Latte,2,25000,0,selesai
+2026-12-12,17,Kopi Gula Aren,3,22000,0,selesai
+2026-12-12,17,Teh Lemon,1,12000,0,selesai
+2026-12-12,18,Kopi Susu,2,20000,0,selesai
+2026-12-12,18,Latte,2,25000,0,selesai
+2026-12-12,18,Latte,1,25000,0,batal
+2026-12-12,18,Kopi Gula Aren,1,22000,0,selesai
+2026-12-12,18,Croissant,1,20000,0,selesai
+2026-12-12,19,Kopi Susu,2,20000,0,selesai
+2026-12-12,19,Latte,1,25000,0,selesai
+2026-12-12,19,Kopi Gula Aren,3,22000,0,selesai
+2026-12-12,19,Teh Lemon,2,12000,0,selesai
+2026-12-12,20,Kopi Susu,2,20000,0,selesai
+2026-12-12,20,Latte,3,25000,0,selesai
+2026-12-12,20,Kopi Gula Aren,2,22000,0,selesai
+2026-12-12,20,Teh Lemon,2,12000,0,selesai
+2026-12-12,21,Kopi Susu,1,20000,0,selesai
+2026-12-12,21,Kopi Gula Aren,5,22000,0,selesai
+2026-12-12,21,Teh Lemon,2,12000,0,selesai
+2026-12-12,21,Croissant,1,20000,0,selesai
+2026-12-12,22,Kopi Susu,2,20000,0,selesai
+2026-12-12,22,Latte,1,25000,0,selesai
+2026-12-13,10,Kopi Gula Aren,1,22000,0,selesai
+2026-12-13,11,Kopi Gula Aren,1,22000,0,selesai
+2026-12-13,12,Kopi Susu,1,20000,0,selesai
+2026-12-13,12,Latte,1,25000,0,selesai
+2026-12-13,12,Kopi Gula Aren,2,22000,0,selesai
+2026-12-13,12,Teh Lemon,2,12000,0,selesai
+2026-12-13,12,Croissant,2,20000,0,selesai
+2026-12-13,13,Kopi Susu,2,20000,0,selesai
+2026-12-13,13,Teh Lemon,1,12000,0,selesai
+2026-12-13,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-13,15,Latte,1,25000,0,selesai
+2026-12-13,15,Latte,1,25000,0,batal
+2026-12-13,16,Kopi Susu,2,20000,0,selesai
+2026-12-13,16,Latte,1,25000,0,selesai
+2026-12-13,16,Kopi Gula Aren,1,22000,0,selesai
+2026-12-13,17,Kopi Susu,1,20000,0,selesai
+2026-12-13,17,Latte,1,25000,0,selesai
+2026-12-13,17,Kopi Gula Aren,2,22000,0,selesai
+2026-12-13,17,Teh Lemon,2,12000,0,selesai
+2026-12-13,17,Croissant,1,20000,0,selesai
+2026-12-13,18,Kopi Susu,2,20000,0,selesai
+2026-12-13,18,Kopi Gula Aren,1,22000,0,selesai
+2026-12-13,19,Kopi Susu,3,20000,0,selesai
+2026-12-13,19,Latte,2,25000,0,selesai
+2026-12-13,19,Teh Lemon,1,12000,0,selesai
+2026-12-13,19,Croissant,1,20000,0,selesai
+2026-12-13,20,Kopi Susu,1,20000,0,selesai
+2026-12-13,20,Latte,1,25000,0,selesai
+2026-12-13,20,Kopi Gula Aren,2,22000,0,selesai
+2026-12-13,21,Kopi Susu,1,20000,0,selesai
+2026-12-13,21,Latte,2,25000,0,selesai
+2026-12-13,21,Kopi Gula Aren,1,22000,0,selesai
+2026-12-13,21,Teh Lemon,1,12000,0,selesai
+2026-12-13,22,Kopi Susu,2,20000,0,selesai
+2026-12-13,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-13,22,Teh Lemon,1,12000,0,selesai
+2026-12-13,22,Croissant,1,20000,0,selesai
+2026-12-14,10,Latte,1,25000,0,selesai
+2026-12-14,10,Kopi Gula Aren,1,22000,0,selesai
+2026-12-14,11,Kopi Susu,1,20000,0,selesai
+2026-12-14,11,Latte,1,25000,0,selesai
+2026-12-14,12,Kopi Gula Aren,4,22000,0,selesai
+2026-12-14,12,Croissant,1,20000,0,selesai
+2026-12-14,13,Latte,1,25000,0,selesai
+2026-12-14,13,Kopi Gula Aren,1,22000,0,selesai
+2026-12-14,13,Teh Lemon,1,12000,0,selesai
+2026-12-14,13,Croissant,1,20000,0,selesai
+2026-12-14,14,Kopi Susu,1,20000,0,selesai
+2026-12-14,14,Teh Lemon,1,12000,0,selesai
+2026-12-14,15,Kopi Susu,2,20000,0,selesai
+2026-12-14,15,Latte,2,25000,0,selesai
+2026-12-14,15,Teh Lemon,1,12000,0,selesai
+2026-12-14,16,Latte,1,25000,0,selesai
+2026-12-14,16,Kopi Gula Aren,2,22000,0,selesai
+2026-12-14,17,Kopi Susu,2,20000,0,selesai
+2026-12-14,17,Latte,1,25000,0,selesai
+2026-12-14,17,Kopi Gula Aren,1,22000,0,selesai
+2026-12-14,17,Teh Lemon,1,12000,0,selesai
+2026-12-14,17,Croissant,1,20000,0,selesai
+2026-12-14,18,Kopi Susu,5,20000,0,selesai
+2026-12-14,18,Latte,1,25000,0,selesai
+2026-12-14,18,Kopi Gula Aren,1,22000,0,selesai
+2026-12-14,18,Teh Lemon,1,12000,0,selesai
+2026-12-14,19,Kopi Susu,3,20000,0,selesai
+2026-12-14,19,Kopi Gula Aren,2,22000,0,selesai
+2026-12-14,19,Teh Lemon,1,12000,0,selesai
+2026-12-14,19,Croissant,3,20000,0,selesai
+2026-12-14,20,Kopi Susu,2,20000,0,selesai
+2026-12-14,20,Latte,3,25000,0,selesai
+2026-12-14,20,Kopi Gula Aren,1,22000,0,selesai
+2026-12-14,20,Teh Lemon,3,12000,0,selesai
+2026-12-14,20,Croissant,1,20000,0,selesai
+2026-12-14,21,Kopi Susu,2,20000,0,selesai
+2026-12-14,21,Latte,1,25000,0,selesai
+2026-12-14,21,Kopi Gula Aren,3,22000,0,selesai
+2026-12-14,22,Kopi Susu,2,20000,0,selesai
+2026-12-14,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-14,22,Teh Lemon,1,12000,0,selesai
+2026-12-15,10,Kopi Susu,1,20000,0,selesai
+2026-12-15,10,Latte,1,25000,0,selesai
+2026-12-15,10,Croissant,1,20000,0,selesai
+2026-12-15,11,Kopi Susu,2,20000,0,selesai
+2026-12-15,12,Kopi Susu,1,20000,0,selesai
+2026-12-15,12,Latte,2,25000,0,selesai
+2026-12-15,12,Kopi Gula Aren,2,22000,0,selesai
+2026-12-15,12,Teh Lemon,2,12000,0,selesai
+2026-12-15,12,Croissant,2,20000,0,selesai
+2026-12-15,13,Kopi Susu,3,20000,0,selesai
+2026-12-15,13,Teh Lemon,1,12000,0,selesai
+2026-12-15,14,Kopi Susu,1,20000,0,selesai
+2026-12-15,14,Latte,1,25000,0,selesai
+2026-12-15,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-15,14,Teh Lemon,1,12000,0,selesai
+2026-12-15,15,Kopi Susu,1,20000,0,selesai
+2026-12-15,15,Kopi Gula Aren,1,22000,0,selesai
+2026-12-15,16,Kopi Susu,1,20000,0,selesai
+2026-12-15,16,Teh Lemon,1,12000,0,selesai
+2026-12-15,18,Kopi Susu,1,20000,0,selesai
+2026-12-15,18,Latte,1,25000,0,selesai
+2026-12-15,18,Kopi Gula Aren,1,22000,0,selesai
+2026-12-15,18,Teh Lemon,2,12000,0,selesai
+2026-12-15,18,Croissant,1,20000,0,selesai
+2026-12-15,19,Latte,1,25000,0,selesai
+2026-12-15,19,Kopi Gula Aren,4,22000,0,selesai
+2026-12-15,19,Croissant,1,20000,0,selesai
+2026-12-15,20,Kopi Susu,4,20000,0,selesai
+2026-12-15,20,Latte,2,25000,0,selesai
+2026-12-15,20,Kopi Gula Aren,6,22000,0,selesai
+2026-12-15,20,Kopi Gula Aren,1,22000,0,batal
+2026-12-15,20,Teh Lemon,1,12000,0,selesai
+2026-12-15,20,Croissant,1,20000,0,selesai
+2026-12-15,21,Kopi Susu,2,20000,0,selesai
+2026-12-15,21,Latte,4,25000,0,selesai
+2026-12-15,21,Kopi Gula Aren,1,22000,0,selesai
+2026-12-15,21,Teh Lemon,1,12000,0,selesai
+2026-12-15,21,Croissant,1,20000,0,selesai
+2026-12-15,22,Kopi Susu,3,20000,0,selesai
+2026-12-15,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-15,22,Teh Lemon,1,12000,0,selesai
+2026-12-16,10,Kopi Gula Aren,1,22000,0,selesai
+2026-12-16,11,Kopi Susu,1,20000,0,selesai
+2026-12-16,11,Kopi Gula Aren,4,22000,0,selesai
+2026-12-16,11,Teh Lemon,2,12000,0,selesai
+2026-12-16,11,Croissant,2,20000,0,selesai
+2026-12-16,12,Kopi Susu,3,20000,0,selesai
+2026-12-16,12,Croissant,1,20000,0,selesai
+2026-12-16,13,Kopi Susu,2,20000,0,selesai
+2026-12-16,13,Teh Lemon,3,12000,0,selesai
+2026-12-16,13,Croissant,1,20000,0,selesai
+2026-12-16,14,Kopi Susu,2,20000,0,selesai
+2026-12-16,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-16,16,Kopi Susu,2,20000,0,selesai
+2026-12-16,16,Latte,1,25000,0,selesai
+2026-12-16,16,Teh Lemon,1,12000,0,selesai
+2026-12-16,17,Kopi Susu,1,20000,0,selesai
+2026-12-16,17,Latte,1,25000,0,selesai
+2026-12-16,17,Kopi Gula Aren,2,22000,0,selesai
+2026-12-16,17,Teh Lemon,1,12000,0,selesai
+2026-12-16,18,Kopi Susu,4,20000,0,selesai
+2026-12-16,18,Latte,1,25000,0,selesai
+2026-12-16,18,Kopi Gula Aren,1,22000,0,selesai
+2026-12-16,18,Teh Lemon,1,12000,0,selesai
+2026-12-16,19,Kopi Susu,3,20000,0,selesai
+2026-12-16,19,Latte,3,25000,0,selesai
+2026-12-16,19,Kopi Gula Aren,2,22000,0,selesai
+2026-12-16,20,Kopi Susu,3,20000,0,selesai
+2026-12-16,20,Latte,3,25000,0,selesai
+2026-12-16,20,Kopi Gula Aren,4,22000,0,selesai
+2026-12-16,20,Teh Lemon,3,12000,0,selesai
+2026-12-16,20,Croissant,1,20000,0,selesai
+2026-12-16,21,Kopi Susu,1,20000,0,selesai
+2026-12-16,21,Latte,4,25000,0,selesai
+2026-12-16,21,Kopi Gula Aren,2,22000,0,selesai
+2026-12-16,21,Croissant,2,20000,0,selesai
+2026-12-16,22,Kopi Susu,1,20000,0,selesai
+2026-12-16,22,Kopi Susu,1,20000,0,batal
+2026-12-16,22,Kopi Gula Aren,2,22000,0,selesai
+2026-12-17,10,Latte,1,25000,0,selesai
+2026-12-17,10,Teh Lemon,1,12000,0,selesai
+2026-12-17,11,Kopi Susu,2,20000,0,selesai
+2026-12-17,11,Latte,1,25000,0,selesai
+2026-12-17,11,Kopi Gula Aren,1,22000,0,selesai
+2026-12-17,12,Kopi Susu,2,20000,0,selesai
+2026-12-17,12,Latte,2,25000,0,selesai
+2026-12-17,12,Kopi Gula Aren,2,22000,0,selesai
+2026-12-17,12,Croissant,1,20000,0,selesai
+2026-12-17,13,Kopi Susu,2,20000,0,selesai
+2026-12-17,13,Latte,1,25000,0,selesai
+2026-12-17,13,Kopi Gula Aren,1,22000,0,selesai
+2026-12-17,13,Croissant,1,20000,0,selesai
+2026-12-17,14,Kopi Susu,2,20000,0,selesai
+2026-12-17,14,Latte,2,25000,0,selesai
+2026-12-17,14,Teh Lemon,1,12000,0,selesai
+2026-12-17,15,Kopi Susu,3,20000,0,selesai
+2026-12-17,15,Kopi Gula Aren,1,22000,0,selesai
+2026-12-17,16,Kopi Susu,1,20000,0,selesai
+2026-12-17,16,Latte,1,25000,0,selesai
+2026-12-17,16,Teh Lemon,1,12000,0,selesai
+2026-12-17,17,Kopi Susu,2,20000,0,selesai
+2026-12-17,17,Kopi Gula Aren,1,22000,0,selesai
+2026-12-17,18,Kopi Susu,2,20000,0,selesai
+2026-12-17,18,Teh Lemon,1,12000,0,selesai
+2026-12-17,19,Kopi Susu,1,20000,0,selesai
+2026-12-17,19,Latte,2,25000,0,selesai
+2026-12-17,19,Kopi Gula Aren,3,22000,0,selesai
+2026-12-17,19,Teh Lemon,3,12000,0,selesai
+2026-12-17,19,Croissant,2,20000,0,selesai
+2026-12-17,20,Kopi Susu,4,20000,0,selesai
+2026-12-17,20,Latte,3,25000,0,selesai
+2026-12-17,20,Kopi Gula Aren,4,22000,0,selesai
+2026-12-17,20,Teh Lemon,3,12000,0,selesai
+2026-12-17,20,Croissant,3,20000,0,selesai
+2026-12-17,21,Kopi Susu,1,20000,0,selesai
+2026-12-17,21,Kopi Gula Aren,5,22000,0,selesai
+2026-12-17,21,Teh Lemon,1,12000,0,selesai
+2026-12-17,21,Croissant,1,20000,0,selesai
+2026-12-17,22,Kopi Susu,1,20000,0,selesai
+2026-12-17,22,Latte,1,25000,0,selesai
+2026-12-17,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-17,22,Teh Lemon,1,12000,0,selesai
+2026-12-18,10,Kopi Susu,1,20000,0,selesai
+2026-12-18,10,Croissant,1,20000,0,selesai
+2026-12-18,11,Kopi Susu,3,20000,0,selesai
+2026-12-18,11,Latte,1,25000,0,selesai
+2026-12-18,11,Kopi Gula Aren,1,22000,0,selesai
+2026-12-18,11,Croissant,1,20000,0,selesai
+2026-12-18,12,Kopi Susu,4,20000,0,selesai
+2026-12-18,12,Latte,3,25000,0,selesai
+2026-12-18,12,Kopi Gula Aren,3,22000,0,selesai
+2026-12-18,12,Teh Lemon,3,12000,0,selesai
+2026-12-18,13,Kopi Susu,3,20000,0,selesai
+2026-12-18,13,Latte,1,25000,0,selesai
+2026-12-18,13,Kopi Gula Aren,2,22000,0,selesai
+2026-12-18,14,Kopi Susu,1,20000,0,selesai
+2026-12-18,14,Latte,1,25000,0,selesai
+2026-12-18,14,Kopi Gula Aren,2,22000,0,selesai
+2026-12-18,15,Latte,1,25000,0,selesai
+2026-12-18,15,Teh Lemon,2,12000,0,selesai
+2026-12-18,15,Croissant,2,20000,0,selesai
+2026-12-18,16,Kopi Susu,1,20000,0,selesai
+2026-12-18,16,Kopi Gula Aren,2,22000,0,selesai
+2026-12-18,17,Kopi Susu,1,20000,0,selesai
+2026-12-18,17,Latte,3,25000,0,selesai
+2026-12-18,17,Kopi Gula Aren,1,22000,0,selesai
+2026-12-18,17,Teh Lemon,1,12000,0,selesai
+2026-12-18,17,Croissant,1,20000,0,selesai
+2026-12-18,18,Kopi Susu,1,20000,0,selesai
+2026-12-18,18,Latte,1,25000,0,selesai
+2026-12-18,18,Kopi Gula Aren,2,22000,0,selesai
+2026-12-18,18,Teh Lemon,1,12000,0,selesai
+2026-12-18,19,Kopi Susu,2,20000,0,selesai
+2026-12-18,19,Latte,1,25000,0,selesai
+2026-12-18,19,Kopi Gula Aren,2,22000,0,selesai
+2026-12-18,19,Teh Lemon,3,12000,0,selesai
+2026-12-18,19,Croissant,1,20000,0,selesai
+2026-12-18,20,Kopi Susu,4,20000,0,selesai
+2026-12-18,20,Kopi Gula Aren,2,22000,0,selesai
+2026-12-18,20,Teh Lemon,2,12000,0,selesai
+2026-12-18,20,Croissant,1,20000,0,selesai
+2026-12-18,21,Kopi Susu,2,20000,0,selesai
+2026-12-18,21,Latte,1,25000,0,selesai
+2026-12-18,21,Croissant,1,20000,0,selesai
+2026-12-18,22,Latte,1,25000,0,selesai
+2026-12-18,22,Kopi Gula Aren,2,22000,0,selesai
+2026-12-18,22,Kopi Gula Aren,1,22000,0,batal
+2026-12-19,10,Latte,2,25000,0,selesai
+2026-12-19,11,Kopi Susu,2,20000,0,selesai
+2026-12-19,11,Latte,1,25000,0,selesai
+2026-12-19,11,Kopi Gula Aren,2,22000,0,selesai
+2026-12-19,11,Kopi Gula Aren,1,22000,0,batal
+2026-12-19,11,Teh Lemon,2,12000,0,selesai
+2026-12-19,11,Croissant,1,20000,0,selesai
+2026-12-19,12,Kopi Susu,4,20000,0,selesai
+2026-12-19,12,Latte,2,25000,0,selesai
+2026-12-19,12,Kopi Gula Aren,2,22000,0,selesai
+2026-12-19,12,Teh Lemon,3,12000,0,selesai
+2026-12-19,12,Croissant,1,20000,0,selesai
+2026-12-19,13,Kopi Susu,1,20000,0,selesai
+2026-12-19,13,Kopi Gula Aren,2,22000,0,selesai
+2026-12-19,13,Teh Lemon,2,12000,0,selesai
+2026-12-19,14,Kopi Susu,3,20000,0,selesai
+2026-12-19,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-19,14,Teh Lemon,1,12000,0,selesai
+2026-12-19,15,Kopi Susu,1,20000,0,selesai
+2026-12-19,15,Teh Lemon,1,12000,0,selesai
+2026-12-19,16,Kopi Gula Aren,1,22000,0,selesai
+2026-12-19,17,Kopi Gula Aren,1,22000,0,selesai
+2026-12-19,18,Kopi Susu,3,20000,0,selesai
+2026-12-19,18,Kopi Gula Aren,2,22000,0,selesai
+2026-12-19,20,Kopi Susu,2,20000,0,selesai
+2026-12-19,20,Latte,2,25000,0,selesai
+2026-12-19,20,Kopi Gula Aren,2,22000,0,selesai
+2026-12-19,20,Croissant,2,20000,0,selesai
+2026-12-19,21,Kopi Susu,1,20000,0,selesai
+2026-12-19,21,Latte,3,25000,0,selesai
+2026-12-19,21,Kopi Gula Aren,1,22000,0,selesai
+2026-12-19,21,Croissant,1,20000,0,selesai
+2026-12-19,22,Kopi Susu,1,20000,0,selesai
+2026-12-19,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-19,22,Croissant,1,20000,0,selesai
+2026-12-20,10,Kopi Susu,1,20000,0,selesai
+2026-12-20,10,Croissant,1,20000,0,selesai
+2026-12-20,11,Kopi Susu,1,20000,0,selesai
+2026-12-20,11,Latte,1,25000,0,selesai
+2026-12-20,11,Kopi Gula Aren,4,22000,0,selesai
+2026-12-20,11,Teh Lemon,1,12000,0,selesai
+2026-12-20,12,Teh Lemon,1,12000,0,selesai
+2026-12-20,12,Croissant,1,20000,0,selesai
+2026-12-20,13,Kopi Susu,2,20000,0,selesai
+2026-12-20,13,Latte,2,25000,0,selesai
+2026-12-20,13,Kopi Gula Aren,3,22000,0,selesai
+2026-12-20,13,Croissant,1,20000,0,selesai
+2026-12-20,14,Kopi Susu,1,20000,0,selesai
+2026-12-20,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-20,15,Teh Lemon,1,12000,0,selesai
+2026-12-20,17,Kopi Susu,3,20000,0,selesai
+2026-12-20,17,Teh Lemon,1,12000,0,selesai
+2026-12-20,18,Kopi Susu,1,20000,0,selesai
+2026-12-20,18,Teh Lemon,2,12000,0,selesai
+2026-12-20,18,Croissant,1,20000,0,selesai
+2026-12-20,19,Kopi Susu,1,20000,0,selesai
+2026-12-20,19,Latte,3,25000,0,selesai
+2026-12-20,19,Kopi Gula Aren,1,22000,0,selesai
+2026-12-20,19,Teh Lemon,1,12000,0,selesai
+2026-12-20,20,Kopi Susu,4,20000,0,selesai
+2026-12-20,20,Latte,1,25000,0,selesai
+2026-12-20,20,Kopi Gula Aren,4,22000,0,selesai
+2026-12-20,21,Kopi Susu,1,20000,0,selesai
+2026-12-20,21,Latte,2,25000,0,selesai
+2026-12-20,21,Teh Lemon,1,12000,0,selesai
+2026-12-20,22,Kopi Susu,1,20000,0,selesai
+2026-12-20,22,Latte,1,25000,0,selesai
+2026-12-20,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-20,22,Croissant,1,20000,0,selesai
+2026-12-21,10,Kopi Susu,3,20000,0,selesai
+2026-12-21,10,Latte,1,25000,0,selesai
+2026-12-21,10,Teh Lemon,1,12000,0,selesai
+2026-12-21,12,Latte,1,25000,0,selesai
+2026-12-21,12,Kopi Gula Aren,1,22000,0,selesai
+2026-12-21,12,Teh Lemon,1,12000,0,selesai
+2026-12-21,13,Kopi Susu,2,20000,0,selesai
+2026-12-21,13,Latte,2,25000,0,selesai
+2026-12-21,13,Kopi Gula Aren,2,22000,0,selesai
+2026-12-21,13,Teh Lemon,1,12000,0,selesai
+2026-12-21,14,Latte,1,25000,0,selesai
+2026-12-21,14,Kopi Gula Aren,2,22000,0,selesai
+2026-12-21,14,Croissant,1,20000,0,selesai
+2026-12-21,15,Kopi Gula Aren,1,22000,0,selesai
+2026-12-21,15,Teh Lemon,1,12000,0,selesai
+2026-12-21,16,Croissant,1,20000,0,selesai
+2026-12-21,17,Kopi Susu,1,20000,0,selesai
+2026-12-21,17,Latte,1,25000,0,selesai
+2026-12-21,17,Croissant,1,20000,0,selesai
+2026-12-21,18,Kopi Susu,2,20000,0,selesai
+2026-12-21,18,Kopi Gula Aren,4,22000,0,selesai
+2026-12-21,19,Kopi Gula Aren,1,22000,0,selesai
+2026-12-21,19,Teh Lemon,1,12000,0,selesai
+2026-12-21,20,Kopi Susu,3,20000,0,selesai
+2026-12-21,20,Latte,2,25000,0,selesai
+2026-12-21,20,Kopi Gula Aren,4,22000,0,selesai
+2026-12-21,20,Teh Lemon,2,12000,0,selesai
+2026-12-21,20,Croissant,2,20000,0,selesai
+2026-12-21,21,Kopi Susu,6,20000,0,selesai
+2026-12-21,21,Latte,1,25000,0,selesai
+2026-12-21,21,Kopi Gula Aren,1,22000,0,selesai
+2026-12-21,21,Teh Lemon,3,12000,0,selesai
+2026-12-21,21,Croissant,1,20000,0,selesai
+2026-12-21,22,Kopi Susu,3,20000,0,selesai
+2026-12-21,22,Latte,3,25000,0,selesai
+2026-12-21,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-21,22,Croissant,1,20000,0,selesai
+2026-12-22,10,Kopi Susu,1,20000,0,selesai
+2026-12-22,10,Kopi Gula Aren,1,22000,0,selesai
+2026-12-22,10,Teh Lemon,2,12000,0,selesai
+2026-12-22,11,Kopi Susu,1,20000,0,selesai
+2026-12-22,11,Kopi Gula Aren,1,22000,0,selesai
+2026-12-22,12,Kopi Susu,4,20000,0,selesai
+2026-12-22,12,Kopi Gula Aren,3,22000,0,selesai
+2026-12-22,12,Teh Lemon,2,12000,0,selesai
+2026-12-22,13,Kopi Gula Aren,2,22000,0,selesai
+2026-12-22,13,Teh Lemon,1,12000,0,selesai
+2026-12-22,14,Teh Lemon,1,12000,0,selesai
+2026-12-22,14,Croissant,1,20000,0,selesai
+2026-12-22,15,Kopi Susu,1,20000,0,selesai
+2026-12-22,15,Latte,1,25000,0,selesai
+2026-12-22,16,Latte,1,25000,0,selesai
+2026-12-22,16,Kopi Gula Aren,2,22000,0,selesai
+2026-12-22,17,Kopi Susu,2,20000,0,selesai
+2026-12-22,17,Kopi Gula Aren,2,22000,0,selesai
+2026-12-22,17,Croissant,1,20000,0,selesai
+2026-12-22,18,Kopi Susu,1,20000,0,selesai
+2026-12-22,18,Latte,5,25000,0,selesai
+2026-12-22,18,Croissant,1,20000,0,selesai
+2026-12-22,19,Kopi Susu,3,20000,0,selesai
+2026-12-22,19,Latte,2,25000,0,selesai
+2026-12-22,19,Kopi Gula Aren,3,22000,0,selesai
+2026-12-22,19,Teh Lemon,1,12000,0,selesai
+2026-12-22,20,Kopi Susu,3,20000,0,selesai
+2026-12-22,20,Latte,1,25000,0,selesai
+2026-12-22,20,Teh Lemon,1,12000,0,selesai
+2026-12-22,20,Croissant,2,20000,0,selesai
+2026-12-22,21,Kopi Susu,3,20000,0,selesai
+2026-12-22,21,Latte,2,25000,0,selesai
+2026-12-22,21,Kopi Gula Aren,3,22000,0,selesai
+2026-12-22,21,Teh Lemon,2,12000,0,selesai
+2026-12-22,21,Croissant,1,20000,0,selesai
+2026-12-22,22,Kopi Susu,2,20000,0,selesai
+2026-12-22,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-22,22,Teh Lemon,1,12000,0,selesai
+2026-12-22,22,Croissant,1,20000,0,selesai
+2026-12-23,10,Kopi Susu,1,20000,0,selesai
+2026-12-23,10,Kopi Gula Aren,1,22000,0,selesai
+2026-12-23,10,Teh Lemon,1,12000,0,selesai
+2026-12-23,11,Kopi Susu,2,20000,0,selesai
+2026-12-23,11,Latte,1,25000,0,selesai
+2026-12-23,11,Kopi Gula Aren,2,22000,0,selesai
+2026-12-23,11,Teh Lemon,2,12000,0,selesai
+2026-12-23,11,Croissant,1,20000,0,selesai
+2026-12-23,12,Kopi Susu,1,20000,0,selesai
+2026-12-23,12,Kopi Gula Aren,1,22000,0,selesai
+2026-12-23,12,Teh Lemon,3,12000,0,selesai
+2026-12-23,13,Kopi Susu,1,20000,0,selesai
+2026-12-23,13,Latte,1,25000,0,selesai
+2026-12-23,14,Kopi Susu,1,20000,0,selesai
+2026-12-23,14,Kopi Gula Aren,1,22000,0,selesai
+2026-12-23,15,Kopi Susu,2,20000,0,selesai
+2026-12-23,15,Latte,2,25000,0,selesai
+2026-12-23,15,Kopi Gula Aren,1,22000,0,selesai
+2026-12-23,16,Kopi Susu,1,20000,0,selesai
+2026-12-23,17,Kopi Susu,1,20000,0,selesai
+2026-12-23,17,Latte,1,25000,0,selesai
+2026-12-23,17,Croissant,1,20000,0,selesai
+2026-12-23,18,Kopi Gula Aren,2,22000,0,selesai
+2026-12-23,18,Teh Lemon,1,12000,0,selesai
+2026-12-23,18,Croissant,3,20000,0,selesai
+2026-12-23,19,Kopi Susu,2,20000,0,selesai
+2026-12-23,19,Latte,4,25000,0,selesai
+2026-12-23,19,Kopi Gula Aren,3,22000,0,selesai
+2026-12-23,19,Teh Lemon,1,12000,0,selesai
+2026-12-23,19,Croissant,1,20000,0,selesai
+2026-12-23,20,Kopi Susu,3,20000,0,selesai
+2026-12-23,20,Latte,1,25000,0,selesai
+2026-12-23,20,Latte,1,25000,0,batal
+2026-12-23,20,Kopi Gula Aren,2,22000,0,selesai
+2026-12-23,20,Teh Lemon,1,12000,0,selesai
+2026-12-23,21,Kopi Susu,2,20000,0,selesai
+2026-12-23,21,Kopi Gula Aren,3,22000,0,selesai
+2026-12-23,22,Kopi Susu,4,20000,0,selesai
+2026-12-23,22,Latte,2,25000,0,selesai
+2026-12-23,22,Kopi Gula Aren,1,22000,0,selesai
+2026-12-23,22,Teh Lemon,1,12000,0,selesai
+2026-12-23,22,Croissant,1,20000,0,selesai

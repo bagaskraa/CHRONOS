@@ -1,0 +1,3451 @@
+tanggal,jam,produk,jumlah,harga_satuan,diskon,status
+2026-09-25,8,Fotokopi (10 lembar),24,3000,0,selesai
+2026-09-25,8,Cetak Warna,9,2500,0,selesai
+2026-09-25,8,Jilid,1,9000,0,selesai
+2026-09-25,8,Spanduk (meter),1,35000,0,selesai
+2026-09-25,9,Fotokopi (10 lembar),34,3000,0,selesai
+2026-09-25,9,Cetak Warna,20,2500,0,selesai
+2026-09-25,9,Jilid,1,9000,0,selesai
+2026-09-25,9,Spanduk (meter),2,35000,0,selesai
+2026-09-25,9,Stiker (lembar),3,15000,0,selesai
+2026-09-25,10,Fotokopi (10 lembar),25,3000,0,selesai
+2026-09-25,10,Cetak Warna,23,2500,0,selesai
+2026-09-25,10,Cetak Warna,1,2500,0,batal
+2026-09-25,10,Jilid,2,9000,0,selesai
+2026-09-25,10,Spanduk (meter),2,35000,0,selesai
+2026-09-25,10,Stiker (lembar),3,15000,0,selesai
+2026-09-25,11,Fotokopi (10 lembar),21,3000,0,selesai
+2026-09-25,11,Cetak Warna,13,2500,0,selesai
+2026-09-25,11,Jilid,1,9000,0,selesai
+2026-09-25,11,Stiker (lembar),2,15000,0,selesai
+2026-09-25,12,Fotokopi (10 lembar),17,3000,0,selesai
+2026-09-25,12,Cetak Warna,14,2500,0,selesai
+2026-09-25,12,Jilid,3,9000,0,selesai
+2026-09-25,13,Fotokopi (10 lembar),21,3000,0,selesai
+2026-09-25,13,Cetak Warna,13,2500,0,selesai
+2026-09-25,13,Stiker (lembar),2,15000,0,selesai
+2026-09-25,14,Fotokopi (10 lembar),22,3000,0,selesai
+2026-09-25,14,Cetak Warna,16,2500,0,selesai
+2026-09-25,14,Jilid,3,9000,0,selesai
+2026-09-25,14,Stiker (lembar),1,15000,0,selesai
+2026-09-25,15,Fotokopi (10 lembar),23,3000,0,selesai
+2026-09-25,15,Cetak Warna,16,2500,0,selesai
+2026-09-25,15,Jilid,3,9000,0,selesai
+2026-09-25,15,Spanduk (meter),1,35000,0,selesai
+2026-09-25,15,Stiker (lembar),1,15000,0,selesai
+2026-09-25,16,Fotokopi (10 lembar),15,3000,0,selesai
+2026-09-25,16,Cetak Warna,6,2500,0,selesai
+2026-09-25,16,Jilid,2,9000,0,selesai
+2026-09-25,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-09-25,17,Cetak Warna,1,2500,0,selesai
+2026-09-25,17,Jilid,1,9000,0,selesai
+2026-09-25,17,Spanduk (meter),1,35000,0,selesai
+2026-09-26,8,Fotokopi (10 lembar),9,3000,0,selesai
+2026-09-26,8,Cetak Warna,4,2500,0,selesai
+2026-09-26,8,Jilid,1,9000,0,selesai
+2026-09-26,8,Stiker (lembar),2,15000,0,selesai
+2026-09-26,9,Fotokopi (10 lembar),4,3000,0,selesai
+2026-09-26,9,Cetak Warna,3,2500,0,selesai
+2026-09-26,9,Stiker (lembar),1,15000,0,selesai
+2026-09-26,10,Fotokopi (10 lembar),15,3000,0,selesai
+2026-09-26,10,Cetak Warna,10,2500,0,selesai
+2026-09-26,10,Jilid,1,9000,0,selesai
+2026-09-26,10,Spanduk (meter),1,35000,0,selesai
+2026-09-26,11,Fotokopi (10 lembar),10,3000,0,selesai
+2026-09-26,11,Cetak Warna,4,2500,0,selesai
+2026-09-26,11,Jilid,1,9000,0,selesai
+2026-09-26,11,Stiker (lembar),1,15000,0,selesai
+2026-09-26,12,Fotokopi (10 lembar),6,3000,0,selesai
+2026-09-26,12,Cetak Warna,5,2500,0,selesai
+2026-09-26,13,Fotokopi (10 lembar),9,3000,0,selesai
+2026-09-26,13,Cetak Warna,10,2500,0,selesai
+2026-09-26,13,Spanduk (meter),1,35000,0,selesai
+2026-09-26,14,Fotokopi (10 lembar),13,3000,0,selesai
+2026-09-26,14,Cetak Warna,5,2500,0,selesai
+2026-09-26,14,Jilid,2,9000,0,selesai
+2026-09-26,14,Spanduk (meter),1,35000,0,selesai
+2026-09-26,14,Stiker (lembar),1,15000,0,selesai
+2026-09-26,15,Fotokopi (10 lembar),5,3000,0,selesai
+2026-09-26,15,Cetak Warna,5,2500,0,selesai
+2026-09-26,15,Jilid,1,9000,0,selesai
+2026-09-26,16,Fotokopi (10 lembar),8,3000,0,selesai
+2026-09-26,16,Cetak Warna,3,2500,0,selesai
+2026-09-26,16,Jilid,1,9000,0,selesai
+2026-09-26,17,Fotokopi (10 lembar),3,3000,0,selesai
+2026-09-26,17,Cetak Warna,2,2500,0,selesai
+2026-09-27,8,Fotokopi (10 lembar),8,3000,0,selesai
+2026-09-27,8,Cetak Warna,2,2500,0,selesai
+2026-09-27,8,Stiker (lembar),1,15000,0,selesai
+2026-09-27,9,Fotokopi (10 lembar),13,3000,0,selesai
+2026-09-27,9,Cetak Warna,10,2500,0,selesai
+2026-09-27,9,Jilid,3,9000,0,selesai
+2026-09-27,9,Spanduk (meter),1,35000,0,selesai
+2026-09-27,9,Stiker (lembar),1,15000,0,selesai
+2026-09-27,10,Fotokopi (10 lembar),8,3000,0,selesai
+2026-09-27,10,Cetak Warna,4,2500,0,selesai
+2026-09-27,10,Jilid,1,9000,0,selesai
+2026-09-27,11,Fotokopi (10 lembar),7,3000,0,selesai
+2026-09-27,11,Cetak Warna,4,2500,0,selesai
+2026-09-27,12,Fotokopi (10 lembar),11,3000,0,selesai
+2026-09-27,12,Cetak Warna,7,2500,0,selesai
+2026-09-27,12,Spanduk (meter),2,35000,0,selesai
+2026-09-27,13,Fotokopi (10 lembar),13,3000,0,selesai
+2026-09-27,13,Cetak Warna,8,2500,0,selesai
+2026-09-27,13,Stiker (lembar),2,15000,0,selesai
+2026-09-27,14,Fotokopi (10 lembar),8,3000,0,selesai
+2026-09-27,14,Cetak Warna,7,2500,0,selesai
+2026-09-27,14,Jilid,2,9000,0,selesai
+2026-09-27,14,Stiker (lembar),1,15000,0,selesai
+2026-09-27,15,Fotokopi (10 lembar),10,3000,0,selesai
+2026-09-27,15,Cetak Warna,7,2500,0,selesai
+2026-09-27,15,Jilid,1,9000,0,selesai
+2026-09-27,16,Fotokopi (10 lembar),9,3000,0,selesai
+2026-09-27,16,Cetak Warna,3,2500,0,selesai
+2026-09-27,17,Fotokopi (10 lembar),2,3000,0,selesai
+2026-09-27,17,Cetak Warna,2,2500,0,selesai
+2026-09-28,8,Fotokopi (10 lembar),17,3000,0,selesai
+2026-09-28,8,Cetak Warna,15,2500,0,selesai
+2026-09-28,8,Spanduk (meter),1,35000,0,selesai
+2026-09-28,8,Stiker (lembar),2,15000,0,selesai
+2026-09-28,9,Fotokopi (10 lembar),23,3000,0,selesai
+2026-09-28,9,Cetak Warna,16,2500,0,selesai
+2026-09-28,9,Spanduk (meter),1,35000,0,selesai
+2026-09-28,9,Stiker (lembar),1,15000,0,selesai
+2026-09-28,10,Fotokopi (10 lembar),32,3000,0,selesai
+2026-09-28,10,Cetak Warna,14,2500,0,selesai
+2026-09-28,10,Cetak Warna,1,2500,0,batal
+2026-09-28,10,Jilid,5,9000,0,selesai
+2026-09-28,10,Spanduk (meter),1,35000,0,selesai
+2026-09-28,10,Stiker (lembar),3,15000,0,selesai
+2026-09-28,11,Fotokopi (10 lembar),31,3000,0,selesai
+2026-09-28,11,Cetak Warna,23,2500,0,selesai
+2026-09-28,11,Jilid,1,9000,0,selesai
+2026-09-28,11,Spanduk (meter),3,35000,0,selesai
+2026-09-28,11,Stiker (lembar),1,15000,0,selesai
+2026-09-28,12,Fotokopi (10 lembar),22,3000,0,selesai
+2026-09-28,12,Cetak Warna,14,2500,0,selesai
+2026-09-28,12,Jilid,3,9000,0,selesai
+2026-09-28,13,Fotokopi (10 lembar),26,3000,0,selesai
+2026-09-28,13,Cetak Warna,11,2500,0,selesai
+2026-09-28,13,Jilid,3,9000,0,selesai
+2026-09-28,13,Stiker (lembar),2,15000,0,selesai
+2026-09-28,14,Fotokopi (10 lembar),23,3000,0,selesai
+2026-09-28,14,Cetak Warna,15,2500,0,selesai
+2026-09-28,14,Jilid,4,9000,0,selesai
+2026-09-28,15,Fotokopi (10 lembar),17,3000,0,selesai
+2026-09-28,15,Cetak Warna,10,2500,0,selesai
+2026-09-28,15,Spanduk (meter),1,35000,0,selesai
+2026-09-28,15,Stiker (lembar),2,15000,0,selesai
+2026-09-28,16,Fotokopi (10 lembar),16,3000,0,selesai
+2026-09-28,16,Cetak Warna,12,2500,0,selesai
+2026-09-28,16,Jilid,1,9000,0,selesai
+2026-09-28,16,Stiker (lembar),1,15000,0,selesai
+2026-09-28,17,Fotokopi (10 lembar),12,3000,0,selesai
+2026-09-28,17,Cetak Warna,5,2500,0,selesai
+2026-09-28,17,Jilid,1,9000,0,selesai
+2026-09-28,17,Stiker (lembar),1,15000,0,selesai
+2026-09-29,8,Fotokopi (10 lembar),15,3000,0,selesai
+2026-09-29,8,Cetak Warna,14,2500,0,selesai
+2026-09-29,8,Jilid,3,9000,0,selesai
+2026-09-29,8,Stiker (lembar),3,15000,0,selesai
+2026-09-29,9,Fotokopi (10 lembar),24,3000,0,selesai
+2026-09-29,9,Fotokopi (10 lembar),1,3000,0,batal
+2026-09-29,9,Cetak Warna,19,2500,0,selesai
+2026-09-29,9,Jilid,3,9000,0,selesai
+2026-09-29,9,Spanduk (meter),2,35000,0,selesai
+2026-09-29,10,Fotokopi (10 lembar),21,3000,0,selesai
+2026-09-29,10,Cetak Warna,13,2500,0,selesai
+2026-09-29,10,Jilid,2,9000,0,selesai
+2026-09-29,10,Stiker (lembar),1,15000,0,selesai
+2026-09-29,11,Fotokopi (10 lembar),19,3000,0,selesai
+2026-09-29,11,Cetak Warna,18,2500,0,selesai
+2026-09-29,11,Jilid,2,9000,0,selesai
+2026-09-29,11,Spanduk (meter),2,35000,0,selesai
+2026-09-29,11,Stiker (lembar),2,15000,0,selesai
+2026-09-29,12,Fotokopi (10 lembar),12,3000,0,selesai
+2026-09-29,12,Cetak Warna,8,2500,0,selesai
+2026-09-29,12,Jilid,1,9000,0,selesai
+2026-09-29,13,Fotokopi (10 lembar),23,3000,0,selesai
+2026-09-29,13,Cetak Warna,12,2500,0,selesai
+2026-09-29,13,Jilid,1,9000,0,selesai
+2026-09-29,13,Spanduk (meter),1,35000,0,selesai
+2026-09-29,14,Fotokopi (10 lembar),30,3000,0,selesai
+2026-09-29,14,Cetak Warna,8,2500,0,selesai
+2026-09-29,14,Stiker (lembar),3,15000,0,selesai
+2026-09-29,15,Fotokopi (10 lembar),29,3000,0,selesai
+2026-09-29,15,Cetak Warna,14,2500,0,selesai
+2026-09-29,15,Jilid,1,9000,0,selesai
+2026-09-29,15,Spanduk (meter),2,35000,0,selesai
+2026-09-29,16,Fotokopi (10 lembar),16,3000,0,selesai
+2026-09-29,16,Cetak Warna,10,2500,0,selesai
+2026-09-29,16,Stiker (lembar),1,15000,0,selesai
+2026-09-29,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-09-29,17,Cetak Warna,7,2500,0,selesai
+2026-09-29,17,Jilid,3,9000,0,selesai
+2026-09-29,17,Stiker (lembar),1,15000,0,selesai
+2026-09-30,8,Fotokopi (10 lembar),27,3000,0,selesai
+2026-09-30,8,Cetak Warna,9,2500,0,selesai
+2026-09-30,8,Jilid,2,9000,0,selesai
+2026-09-30,8,Stiker (lembar),1,15000,0,selesai
+2026-09-30,9,Fotokopi (10 lembar),24,3000,0,selesai
+2026-09-30,9,Cetak Warna,12,2500,0,selesai
+2026-09-30,9,Jilid,1,9000,0,selesai
+2026-09-30,9,Spanduk (meter),1,35000,0,selesai
+2026-09-30,9,Stiker (lembar),3,15000,0,selesai
+2026-09-30,10,Fotokopi (10 lembar),25,3000,0,selesai
+2026-09-30,10,Cetak Warna,24,2500,0,selesai
+2026-09-30,10,Jilid,1,9000,0,selesai
+2026-09-30,10,Stiker (lembar),2,15000,0,selesai
+2026-09-30,11,Fotokopi (10 lembar),18,3000,0,selesai
+2026-09-30,11,Cetak Warna,12,2500,0,selesai
+2026-09-30,11,Jilid,3,9000,0,selesai
+2026-09-30,11,Jilid,1,9000,0,batal
+2026-09-30,11,Spanduk (meter),1,35000,0,selesai
+2026-09-30,12,Fotokopi (10 lembar),18,3000,0,selesai
+2026-09-30,12,Cetak Warna,12,2500,0,selesai
+2026-09-30,12,Jilid,1,9000,0,selesai
+2026-09-30,12,Stiker (lembar),1,15000,0,selesai
+2026-09-30,13,Fotokopi (10 lembar),21,3000,0,selesai
+2026-09-30,13,Cetak Warna,19,2500,0,selesai
+2026-09-30,13,Jilid,2,9000,0,selesai
+2026-09-30,13,Spanduk (meter),1,35000,0,selesai
+2026-09-30,13,Stiker (lembar),2,15000,0,selesai
+2026-09-30,14,Fotokopi (10 lembar),20,3000,0,selesai
+2026-09-30,14,Cetak Warna,10,2500,0,selesai
+2026-09-30,14,Jilid,3,9000,0,selesai
+2026-09-30,14,Spanduk (meter),1,35000,0,selesai
+2026-09-30,15,Fotokopi (10 lembar),19,3000,0,selesai
+2026-09-30,15,Cetak Warna,14,2500,0,selesai
+2026-09-30,15,Spanduk (meter),2,35000,0,selesai
+2026-09-30,15,Stiker (lembar),2,15000,0,selesai
+2026-09-30,16,Fotokopi (10 lembar),18,3000,0,selesai
+2026-09-30,16,Cetak Warna,6,2500,0,selesai
+2026-09-30,16,Jilid,1,9000,0,selesai
+2026-09-30,16,Spanduk (meter),1,35000,0,selesai
+2026-09-30,17,Fotokopi (10 lembar),12,3000,0,selesai
+2026-09-30,17,Cetak Warna,7,2500,0,selesai
+2026-09-30,17,Jilid,2,9000,0,selesai
+2026-09-30,17,Stiker (lembar),1,15000,0,selesai
+2026-10-01,8,Fotokopi (10 lembar),19,3000,0,selesai
+2026-10-01,8,Cetak Warna,6,2500,0,selesai
+2026-10-01,8,Jilid,2,9000,0,selesai
+2026-10-01,9,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-01,9,Cetak Warna,16,2500,0,selesai
+2026-10-01,9,Jilid,1,9000,0,selesai
+2026-10-01,9,Spanduk (meter),1,35000,0,selesai
+2026-10-01,9,Stiker (lembar),1,15000,0,selesai
+2026-10-01,10,Fotokopi (10 lembar),33,3000,0,selesai
+2026-10-01,10,Cetak Warna,20,2500,0,selesai
+2026-10-01,10,Jilid,3,9000,0,selesai
+2026-10-01,10,Spanduk (meter),1,35000,0,selesai
+2026-10-01,10,Stiker (lembar),3,15000,0,selesai
+2026-10-01,11,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-01,11,Cetak Warna,19,2500,0,selesai
+2026-10-01,11,Jilid,2,9000,0,selesai
+2026-10-01,11,Stiker (lembar),1,15000,0,selesai
+2026-10-01,12,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-01,12,Cetak Warna,16,2500,0,selesai
+2026-10-01,12,Jilid,4,9000,0,selesai
+2026-10-01,12,Spanduk (meter),3,35000,0,selesai
+2026-10-01,12,Stiker (lembar),4,15000,0,selesai
+2026-10-01,13,Fotokopi (10 lembar),25,3000,0,selesai
+2026-10-01,13,Cetak Warna,17,2500,0,selesai
+2026-10-01,13,Jilid,2,9000,0,selesai
+2026-10-01,13,Stiker (lembar),2,15000,0,selesai
+2026-10-01,14,Fotokopi (10 lembar),33,3000,0,selesai
+2026-10-01,14,Cetak Warna,13,2500,0,selesai
+2026-10-01,14,Jilid,3,9000,0,selesai
+2026-10-01,14,Spanduk (meter),1,35000,0,selesai
+2026-10-01,15,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-01,15,Cetak Warna,12,2500,0,selesai
+2026-10-01,15,Spanduk (meter),1,35000,0,selesai
+2026-10-01,15,Stiker (lembar),1,15000,0,selesai
+2026-10-01,16,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-01,16,Cetak Warna,11,2500,0,selesai
+2026-10-01,16,Jilid,1,9000,0,selesai
+2026-10-01,16,Stiker (lembar),1,15000,0,selesai
+2026-10-01,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-01,17,Cetak Warna,7,2500,0,selesai
+2026-10-01,17,Spanduk (meter),1,35000,0,selesai
+2026-10-02,8,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-02,8,Cetak Warna,16,2500,0,selesai
+2026-10-02,9,Fotokopi (10 lembar),25,3000,0,selesai
+2026-10-02,9,Cetak Warna,23,2500,0,selesai
+2026-10-02,9,Jilid,3,9000,0,selesai
+2026-10-02,9,Spanduk (meter),1,35000,0,selesai
+2026-10-02,9,Stiker (lembar),1,15000,0,selesai
+2026-10-02,10,Fotokopi (10 lembar),33,3000,0,selesai
+2026-10-02,10,Cetak Warna,19,2500,0,selesai
+2026-10-02,10,Spanduk (meter),1,35000,0,selesai
+2026-10-02,10,Stiker (lembar),1,15000,0,selesai
+2026-10-02,11,Fotokopi (10 lembar),29,3000,0,selesai
+2026-10-02,11,Cetak Warna,7,2500,0,selesai
+2026-10-02,11,Jilid,3,9000,0,selesai
+2026-10-02,11,Spanduk (meter),1,35000,0,selesai
+2026-10-02,11,Stiker (lembar),1,15000,0,selesai
+2026-10-02,12,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-02,12,Fotokopi (10 lembar),1,3000,0,batal
+2026-10-02,12,Cetak Warna,11,2500,0,selesai
+2026-10-02,12,Jilid,1,9000,0,selesai
+2026-10-02,12,Stiker (lembar),2,15000,0,selesai
+2026-10-02,13,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-02,13,Cetak Warna,15,2500,0,selesai
+2026-10-02,13,Jilid,2,9000,0,selesai
+2026-10-02,13,Spanduk (meter),2,35000,0,selesai
+2026-10-02,13,Stiker (lembar),1,15000,0,selesai
+2026-10-02,14,Fotokopi (10 lembar),30,3000,0,selesai
+2026-10-02,14,Cetak Warna,17,2500,0,selesai
+2026-10-02,14,Jilid,3,9000,0,selesai
+2026-10-02,14,Stiker (lembar),1,15000,0,selesai
+2026-10-02,15,Fotokopi (10 lembar),17,3000,0,selesai
+2026-10-02,15,Cetak Warna,12,2500,0,selesai
+2026-10-02,15,Jilid,5,9000,0,selesai
+2026-10-02,15,Spanduk (meter),1,35000,0,selesai
+2026-10-02,15,Stiker (lembar),3,15000,0,selesai
+2026-10-02,16,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-02,16,Cetak Warna,13,2500,0,selesai
+2026-10-02,16,Jilid,1,9000,0,selesai
+2026-10-02,16,Spanduk (meter),1,35000,0,selesai
+2026-10-02,16,Spanduk (meter),1,35000,0,batal
+2026-10-02,16,Stiker (lembar),2,15000,0,selesai
+2026-10-02,17,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-02,17,Cetak Warna,7,2500,0,selesai
+2026-10-02,17,Spanduk (meter),1,35000,0,selesai
+2026-10-02,17,Stiker (lembar),1,15000,0,selesai
+2026-10-03,8,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-03,8,Cetak Warna,2,2500,0,selesai
+2026-10-03,9,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-03,9,Cetak Warna,8,2500,0,selesai
+2026-10-03,9,Jilid,1,9000,0,selesai
+2026-10-03,10,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-03,10,Cetak Warna,8,2500,0,selesai
+2026-10-03,10,Jilid,2,9000,0,selesai
+2026-10-03,10,Spanduk (meter),1,35000,0,selesai
+2026-10-03,10,Stiker (lembar),1,15000,0,selesai
+2026-10-03,11,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-03,11,Cetak Warna,8,2500,0,selesai
+2026-10-03,11,Jilid,1,9000,0,selesai
+2026-10-03,12,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-03,12,Cetak Warna,6,2500,0,selesai
+2026-10-03,13,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-03,13,Cetak Warna,4,2500,0,selesai
+2026-10-03,13,Jilid,1,9000,0,selesai
+2026-10-03,13,Stiker (lembar),1,15000,0,selesai
+2026-10-03,14,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-03,14,Cetak Warna,5,2500,0,selesai
+2026-10-03,14,Jilid,1,9000,0,selesai
+2026-10-03,14,Spanduk (meter),1,35000,0,selesai
+2026-10-03,15,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-03,15,Cetak Warna,5,2500,0,selesai
+2026-10-03,15,Jilid,1,9000,0,selesai
+2026-10-03,15,Spanduk (meter),1,35000,0,selesai
+2026-10-03,16,Fotokopi (10 lembar),6,3000,0,selesai
+2026-10-03,16,Cetak Warna,3,2500,0,selesai
+2026-10-03,16,Stiker (lembar),3,15000,0,selesai
+2026-10-03,17,Fotokopi (10 lembar),3,3000,0,selesai
+2026-10-03,17,Cetak Warna,1,2500,0,selesai
+2026-10-04,8,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-04,8,Cetak Warna,6,2500,0,selesai
+2026-10-04,8,Jilid,1,9000,0,selesai
+2026-10-04,9,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-04,9,Cetak Warna,3,2500,0,selesai
+2026-10-04,10,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-04,10,Cetak Warna,10,2500,0,selesai
+2026-10-04,10,Spanduk (meter),1,35000,0,selesai
+2026-10-04,10,Stiker (lembar),1,15000,0,selesai
+2026-10-04,11,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-04,11,Cetak Warna,2,2500,0,selesai
+2026-10-04,11,Spanduk (meter),1,35000,0,selesai
+2026-10-04,12,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-04,12,Jilid,1,9000,0,selesai
+2026-10-04,13,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-04,13,Cetak Warna,7,2500,0,selesai
+2026-10-04,13,Jilid,2,9000,0,selesai
+2026-10-04,14,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-04,14,Cetak Warna,9,2500,0,selesai
+2026-10-04,14,Stiker (lembar),2,15000,0,selesai
+2026-10-04,15,Fotokopi (10 lembar),4,3000,0,selesai
+2026-10-04,15,Cetak Warna,6,2500,0,selesai
+2026-10-04,16,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-04,16,Cetak Warna,3,2500,0,selesai
+2026-10-04,16,Jilid,1,9000,0,selesai
+2026-10-04,16,Spanduk (meter),1,35000,0,selesai
+2026-10-04,16,Stiker (lembar),1,15000,0,selesai
+2026-10-04,17,Fotokopi (10 lembar),3,3000,0,selesai
+2026-10-04,17,Cetak Warna,2,2500,0,selesai
+2026-10-04,17,Jilid,1,9000,0,selesai
+2026-10-05,8,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-05,8,Cetak Warna,16,2500,0,selesai
+2026-10-05,8,Jilid,3,9000,0,selesai
+2026-10-05,9,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-05,9,Cetak Warna,18,2500,0,selesai
+2026-10-05,9,Jilid,1,9000,0,selesai
+2026-10-05,9,Stiker (lembar),2,15000,0,selesai
+2026-10-05,10,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-05,10,Cetak Warna,14,2500,0,selesai
+2026-10-05,10,Jilid,1,9000,0,selesai
+2026-10-05,10,Spanduk (meter),2,35000,0,selesai
+2026-10-05,10,Stiker (lembar),1,15000,0,selesai
+2026-10-05,11,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-05,11,Cetak Warna,10,2500,0,selesai
+2026-10-05,11,Stiker (lembar),1,15000,0,selesai
+2026-10-05,12,Fotokopi (10 lembar),17,3000,0,selesai
+2026-10-05,12,Cetak Warna,10,2500,0,selesai
+2026-10-05,12,Jilid,2,9000,0,selesai
+2026-10-05,12,Spanduk (meter),1,35000,0,selesai
+2026-10-05,12,Stiker (lembar),3,15000,0,selesai
+2026-10-05,13,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-05,13,Cetak Warna,8,2500,0,selesai
+2026-10-05,13,Jilid,1,9000,0,selesai
+2026-10-05,13,Stiker (lembar),1,15000,0,selesai
+2026-10-05,14,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-05,14,Cetak Warna,17,2500,0,selesai
+2026-10-05,14,Jilid,3,9000,0,selesai
+2026-10-05,14,Spanduk (meter),1,35000,0,selesai
+2026-10-05,14,Stiker (lembar),1,15000,0,selesai
+2026-10-05,15,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-05,15,Cetak Warna,16,2500,0,selesai
+2026-10-05,15,Jilid,1,9000,0,selesai
+2026-10-05,15,Spanduk (meter),1,35000,0,selesai
+2026-10-05,15,Stiker (lembar),2,15000,0,selesai
+2026-10-05,16,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-05,16,Cetak Warna,8,2500,0,selesai
+2026-10-05,16,Jilid,1,9000,0,selesai
+2026-10-05,16,Spanduk (meter),1,35000,0,selesai
+2026-10-05,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-05,17,Cetak Warna,3,2500,0,selesai
+2026-10-05,17,Jilid,3,9000,0,selesai
+2026-10-05,17,Spanduk (meter),1,35000,0,selesai
+2026-10-06,8,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-06,8,Cetak Warna,10,2500,0,selesai
+2026-10-06,8,Jilid,2,9000,0,selesai
+2026-10-06,8,Spanduk (meter),1,35000,0,selesai
+2026-10-06,8,Stiker (lembar),3,15000,0,selesai
+2026-10-06,9,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-06,9,Cetak Warna,7,2500,0,selesai
+2026-10-06,9,Jilid,1,9000,0,selesai
+2026-10-06,9,Spanduk (meter),1,35000,0,selesai
+2026-10-06,9,Stiker (lembar),3,15000,0,selesai
+2026-10-06,10,Fotokopi (10 lembar),33,3000,0,selesai
+2026-10-06,10,Cetak Warna,20,2500,0,selesai
+2026-10-06,10,Jilid,1,9000,0,selesai
+2026-10-06,10,Spanduk (meter),1,35000,0,selesai
+2026-10-06,10,Stiker (lembar),1,15000,0,selesai
+2026-10-06,11,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-06,11,Cetak Warna,21,2500,0,selesai
+2026-10-06,11,Jilid,4,9000,0,selesai
+2026-10-06,11,Spanduk (meter),1,35000,0,selesai
+2026-10-06,11,Stiker (lembar),1,15000,0,selesai
+2026-10-06,12,Fotokopi (10 lembar),29,3000,0,selesai
+2026-10-06,12,Cetak Warna,12,2500,0,selesai
+2026-10-06,12,Stiker (lembar),1,15000,0,selesai
+2026-10-06,13,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-06,13,Cetak Warna,18,2500,0,selesai
+2026-10-06,13,Jilid,3,9000,0,selesai
+2026-10-06,13,Spanduk (meter),1,35000,0,selesai
+2026-10-06,14,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-06,14,Cetak Warna,15,2500,0,selesai
+2026-10-06,14,Jilid,1,9000,0,selesai
+2026-10-06,14,Spanduk (meter),2,35000,0,selesai
+2026-10-06,14,Stiker (lembar),1,15000,0,selesai
+2026-10-06,15,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-06,15,Cetak Warna,16,2500,0,selesai
+2026-10-06,15,Jilid,5,9000,0,selesai
+2026-10-06,15,Stiker (lembar),1,15000,0,selesai
+2026-10-06,16,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-06,16,Cetak Warna,11,2500,0,selesai
+2026-10-06,16,Jilid,1,9000,0,selesai
+2026-10-06,16,Stiker (lembar),1,15000,0,selesai
+2026-10-06,17,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-06,17,Cetak Warna,5,2500,0,selesai
+2026-10-06,17,Spanduk (meter),1,35000,0,selesai
+2026-10-06,17,Stiker (lembar),1,15000,0,selesai
+2026-10-07,8,Fotokopi (10 lembar),19,3000,0,selesai
+2026-10-07,8,Cetak Warna,19,2500,0,selesai
+2026-10-07,8,Jilid,3,9000,0,selesai
+2026-10-07,8,Spanduk (meter),2,35000,0,selesai
+2026-10-07,8,Stiker (lembar),2,15000,0,selesai
+2026-10-07,9,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-07,9,Cetak Warna,15,2500,0,selesai
+2026-10-07,9,Jilid,1,9000,0,selesai
+2026-10-07,9,Stiker (lembar),3,15000,0,selesai
+2026-10-07,10,Fotokopi (10 lembar),39,3000,0,selesai
+2026-10-07,10,Cetak Warna,14,2500,0,selesai
+2026-10-07,10,Jilid,5,9000,0,selesai
+2026-10-07,10,Spanduk (meter),1,35000,0,selesai
+2026-10-07,10,Stiker (lembar),1,15000,0,selesai
+2026-10-07,11,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-07,11,Cetak Warna,18,2500,0,selesai
+2026-10-07,11,Jilid,2,9000,0,selesai
+2026-10-07,11,Spanduk (meter),1,35000,0,selesai
+2026-10-07,11,Stiker (lembar),1,15000,0,selesai
+2026-10-07,12,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-07,12,Cetak Warna,9,2500,0,selesai
+2026-10-07,13,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-07,13,Cetak Warna,10,2500,0,selesai
+2026-10-07,13,Jilid,1,9000,0,selesai
+2026-10-07,13,Spanduk (meter),1,35000,0,selesai
+2026-10-07,13,Stiker (lembar),1,15000,0,selesai
+2026-10-07,14,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-07,14,Cetak Warna,18,2500,0,selesai
+2026-10-07,14,Jilid,1,9000,0,selesai
+2026-10-07,14,Spanduk (meter),1,35000,0,selesai
+2026-10-07,15,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-07,15,Cetak Warna,10,2500,0,selesai
+2026-10-07,15,Jilid,2,9000,0,selesai
+2026-10-07,15,Stiker (lembar),1,15000,0,selesai
+2026-10-07,16,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-07,16,Cetak Warna,8,2500,0,selesai
+2026-10-07,16,Jilid,2,9000,0,selesai
+2026-10-07,16,Spanduk (meter),1,35000,0,selesai
+2026-10-07,16,Stiker (lembar),3,15000,0,selesai
+2026-10-07,17,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-07,17,Cetak Warna,8,2500,0,selesai
+2026-10-08,8,Fotokopi (10 lembar),19,3000,0,selesai
+2026-10-08,8,Cetak Warna,11,2500,0,selesai
+2026-10-08,8,Jilid,4,9000,0,selesai
+2026-10-08,8,Spanduk (meter),1,35000,0,selesai
+2026-10-08,8,Stiker (lembar),1,15000,0,selesai
+2026-10-08,9,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-08,9,Cetak Warna,15,2500,0,selesai
+2026-10-08,9,Jilid,1,9000,0,selesai
+2026-10-08,10,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-08,10,Cetak Warna,10,2500,0,selesai
+2026-10-08,10,Jilid,3,9000,0,selesai
+2026-10-08,10,Stiker (lembar),2,15000,0,selesai
+2026-10-08,11,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-08,11,Cetak Warna,16,2500,0,selesai
+2026-10-08,11,Jilid,1,9000,0,selesai
+2026-10-08,11,Spanduk (meter),1,35000,0,selesai
+2026-10-08,11,Stiker (lembar),2,15000,0,selesai
+2026-10-08,12,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-08,12,Cetak Warna,9,2500,0,selesai
+2026-10-08,12,Jilid,1,9000,0,selesai
+2026-10-08,12,Stiker (lembar),1,15000,0,selesai
+2026-10-08,13,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-08,13,Cetak Warna,14,2500,0,selesai
+2026-10-08,13,Jilid,2,9000,0,selesai
+2026-10-08,13,Stiker (lembar),2,15000,0,selesai
+2026-10-08,14,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-08,14,Cetak Warna,22,2500,0,selesai
+2026-10-08,14,Spanduk (meter),3,35000,0,selesai
+2026-10-08,14,Stiker (lembar),2,15000,0,selesai
+2026-10-08,15,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-08,15,Cetak Warna,12,2500,0,selesai
+2026-10-08,15,Jilid,3,9000,0,selesai
+2026-10-08,15,Stiker (lembar),1,15000,0,selesai
+2026-10-08,16,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-08,16,Cetak Warna,6,2500,0,selesai
+2026-10-08,16,Spanduk (meter),1,35000,0,selesai
+2026-10-08,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-08,17,Cetak Warna,7,2500,0,selesai
+2026-10-08,17,Jilid,1,9000,0,selesai
+2026-10-08,17,Spanduk (meter),1,35000,0,selesai
+2026-10-09,8,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-09,8,Cetak Warna,15,2500,0,selesai
+2026-10-09,8,Jilid,3,9000,0,selesai
+2026-10-09,8,Spanduk (meter),1,35000,0,selesai
+2026-10-09,8,Stiker (lembar),2,15000,0,selesai
+2026-10-09,9,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-09,9,Cetak Warna,16,2500,0,selesai
+2026-10-09,9,Jilid,1,9000,0,selesai
+2026-10-09,10,Fotokopi (10 lembar),28,3000,0,selesai
+2026-10-09,10,Cetak Warna,8,2500,0,selesai
+2026-10-09,10,Jilid,1,9000,0,selesai
+2026-10-09,10,Spanduk (meter),1,35000,0,selesai
+2026-10-09,10,Stiker (lembar),1,15000,0,selesai
+2026-10-09,11,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-09,11,Cetak Warna,13,2500,0,selesai
+2026-10-09,11,Jilid,2,9000,0,selesai
+2026-10-09,11,Spanduk (meter),1,35000,0,selesai
+2026-10-09,12,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-09,12,Cetak Warna,10,2500,0,selesai
+2026-10-09,12,Jilid,1,9000,0,selesai
+2026-10-09,12,Spanduk (meter),1,35000,0,selesai
+2026-10-09,12,Stiker (lembar),1,15000,0,selesai
+2026-10-09,13,Fotokopi (10 lembar),25,3000,0,selesai
+2026-10-09,13,Cetak Warna,10,2500,0,selesai
+2026-10-09,13,Jilid,4,9000,0,selesai
+2026-10-09,13,Spanduk (meter),1,35000,0,selesai
+2026-10-09,13,Stiker (lembar),3,15000,0,selesai
+2026-10-09,14,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-09,14,Cetak Warna,20,2500,0,selesai
+2026-10-09,14,Jilid,2,9000,0,selesai
+2026-10-09,14,Spanduk (meter),1,35000,0,selesai
+2026-10-09,14,Stiker (lembar),2,15000,0,selesai
+2026-10-09,15,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-09,15,Cetak Warna,13,2500,0,selesai
+2026-10-09,15,Jilid,1,9000,0,selesai
+2026-10-09,15,Spanduk (meter),1,35000,0,selesai
+2026-10-09,16,Fotokopi (10 lembar),17,3000,0,selesai
+2026-10-09,16,Cetak Warna,9,2500,0,selesai
+2026-10-09,16,Jilid,1,9000,0,selesai
+2026-10-09,16,Stiker (lembar),1,15000,0,selesai
+2026-10-09,17,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-09,17,Cetak Warna,9,2500,0,selesai
+2026-10-09,17,Stiker (lembar),2,15000,0,selesai
+2026-10-10,8,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-10,8,Cetak Warna,5,2500,0,selesai
+2026-10-10,9,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-10,9,Cetak Warna,12,2500,0,selesai
+2026-10-10,9,Stiker (lembar),2,15000,0,selesai
+2026-10-10,10,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-10,10,Cetak Warna,6,2500,0,selesai
+2026-10-10,10,Jilid,1,9000,0,selesai
+2026-10-10,11,Fotokopi (10 lembar),6,3000,0,selesai
+2026-10-10,11,Cetak Warna,7,2500,0,selesai
+2026-10-10,11,Jilid,2,9000,0,selesai
+2026-10-10,11,Spanduk (meter),1,35000,0,selesai
+2026-10-10,11,Stiker (lembar),1,15000,0,selesai
+2026-10-10,12,Fotokopi (10 lembar),6,3000,0,selesai
+2026-10-10,12,Cetak Warna,3,2500,0,selesai
+2026-10-10,13,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-10,13,Cetak Warna,5,2500,0,selesai
+2026-10-10,13,Spanduk (meter),1,35000,0,selesai
+2026-10-10,14,Fotokopi (10 lembar),16,3000,0,selesai
+2026-10-10,14,Cetak Warna,4,2500,0,selesai
+2026-10-10,14,Jilid,3,9000,0,selesai
+2026-10-10,15,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-10,15,Cetak Warna,6,2500,0,selesai
+2026-10-10,15,Jilid,1,9000,0,selesai
+2026-10-10,15,Spanduk (meter),1,35000,0,selesai
+2026-10-10,15,Stiker (lembar),1,15000,0,selesai
+2026-10-10,16,Fotokopi (10 lembar),4,3000,0,selesai
+2026-10-10,16,Cetak Warna,1,2500,0,selesai
+2026-10-10,16,Stiker (lembar),1,15000,0,selesai
+2026-10-10,17,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-10,17,Cetak Warna,2,2500,0,selesai
+2026-10-11,8,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-11,8,Cetak Warna,4,2500,0,selesai
+2026-10-11,8,Spanduk (meter),1,35000,0,selesai
+2026-10-11,8,Stiker (lembar),1,15000,0,selesai
+2026-10-11,9,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-11,9,Cetak Warna,6,2500,0,selesai
+2026-10-11,10,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-11,10,Fotokopi (10 lembar),1,3000,0,batal
+2026-10-11,10,Cetak Warna,8,2500,0,selesai
+2026-10-11,10,Jilid,3,9000,0,selesai
+2026-10-11,10,Spanduk (meter),1,35000,0,selesai
+2026-10-11,11,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-11,11,Cetak Warna,10,2500,0,selesai
+2026-10-11,11,Stiker (lembar),1,15000,0,selesai
+2026-10-11,12,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-11,12,Cetak Warna,6,2500,0,selesai
+2026-10-11,13,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-11,13,Cetak Warna,3,2500,0,selesai
+2026-10-11,13,Jilid,2,9000,0,selesai
+2026-10-11,14,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-11,14,Cetak Warna,4,2500,0,selesai
+2026-10-11,14,Stiker (lembar),1,15000,0,selesai
+2026-10-11,15,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-11,15,Cetak Warna,6,2500,0,selesai
+2026-10-11,15,Jilid,1,9000,0,selesai
+2026-10-11,15,Stiker (lembar),2,15000,0,selesai
+2026-10-11,16,Fotokopi (10 lembar),4,3000,0,selesai
+2026-10-11,16,Cetak Warna,3,2500,0,selesai
+2026-10-11,16,Jilid,1,9000,0,selesai
+2026-10-11,17,Fotokopi (10 lembar),6,3000,0,selesai
+2026-10-11,17,Cetak Warna,2,2500,0,selesai
+2026-10-11,17,Spanduk (meter),1,35000,0,selesai
+2026-10-12,8,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-12,8,Cetak Warna,13,2500,0,selesai
+2026-10-12,8,Stiker (lembar),1,15000,0,selesai
+2026-10-12,9,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-12,9,Cetak Warna,20,2500,0,selesai
+2026-10-12,9,Jilid,3,9000,0,selesai
+2026-10-12,9,Spanduk (meter),2,35000,0,selesai
+2026-10-12,10,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-12,10,Cetak Warna,15,2500,0,selesai
+2026-10-12,10,Jilid,3,9000,0,selesai
+2026-10-12,10,Spanduk (meter),1,35000,0,selesai
+2026-10-12,10,Stiker (lembar),1,15000,0,selesai
+2026-10-12,11,Fotokopi (10 lembar),32,3000,0,selesai
+2026-10-12,11,Cetak Warna,18,2500,0,selesai
+2026-10-12,11,Jilid,2,9000,0,selesai
+2026-10-12,11,Spanduk (meter),1,35000,0,selesai
+2026-10-12,11,Stiker (lembar),4,15000,0,selesai
+2026-10-12,12,Fotokopi (10 lembar),14,3000,0,selesai
+2026-10-12,12,Cetak Warna,12,2500,0,selesai
+2026-10-12,12,Jilid,4,9000,0,selesai
+2026-10-12,12,Spanduk (meter),1,35000,0,selesai
+2026-10-12,12,Stiker (lembar),2,15000,0,selesai
+2026-10-12,13,Fotokopi (10 lembar),30,3000,0,selesai
+2026-10-12,13,Cetak Warna,15,2500,0,selesai
+2026-10-12,13,Jilid,2,9000,0,selesai
+2026-10-12,13,Spanduk (meter),1,35000,0,selesai
+2026-10-12,13,Stiker (lembar),1,15000,0,selesai
+2026-10-12,14,Fotokopi (10 lembar),33,3000,0,selesai
+2026-10-12,14,Cetak Warna,19,2500,0,selesai
+2026-10-12,14,Jilid,1,9000,0,selesai
+2026-10-12,14,Spanduk (meter),2,35000,0,selesai
+2026-10-12,14,Stiker (lembar),2,15000,0,selesai
+2026-10-12,15,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-12,15,Cetak Warna,11,2500,0,selesai
+2026-10-12,15,Stiker (lembar),1,15000,0,selesai
+2026-10-12,16,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-12,16,Cetak Warna,12,2500,0,selesai
+2026-10-12,16,Jilid,3,9000,0,selesai
+2026-10-12,17,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-12,17,Cetak Warna,8,2500,0,selesai
+2026-10-12,17,Jilid,1,9000,0,selesai
+2026-10-12,17,Stiker (lembar),1,15000,0,selesai
+2026-10-13,8,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-13,8,Cetak Warna,18,2500,0,selesai
+2026-10-13,8,Spanduk (meter),1,35000,0,selesai
+2026-10-13,9,Fotokopi (10 lembar),25,3000,0,selesai
+2026-10-13,9,Cetak Warna,17,2500,0,selesai
+2026-10-13,9,Jilid,3,9000,0,selesai
+2026-10-13,9,Spanduk (meter),2,35000,0,selesai
+2026-10-13,9,Stiker (lembar),3,15000,0,selesai
+2026-10-13,10,Fotokopi (10 lembar),29,3000,0,selesai
+2026-10-13,10,Cetak Warna,18,2500,0,selesai
+2026-10-13,10,Jilid,3,9000,0,selesai
+2026-10-13,10,Spanduk (meter),1,35000,0,selesai
+2026-10-13,10,Stiker (lembar),2,15000,0,selesai
+2026-10-13,11,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-13,11,Cetak Warna,12,2500,0,selesai
+2026-10-13,11,Jilid,3,9000,0,selesai
+2026-10-13,11,Stiker (lembar),1,15000,0,selesai
+2026-10-13,12,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-13,12,Cetak Warna,14,2500,0,selesai
+2026-10-13,12,Jilid,1,9000,0,selesai
+2026-10-13,12,Stiker (lembar),1,15000,0,selesai
+2026-10-13,13,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-13,13,Cetak Warna,11,2500,0,selesai
+2026-10-13,13,Spanduk (meter),1,35000,0,selesai
+2026-10-13,13,Stiker (lembar),1,15000,0,selesai
+2026-10-13,14,Fotokopi (10 lembar),29,3000,0,selesai
+2026-10-13,14,Cetak Warna,15,2500,0,selesai
+2026-10-13,14,Jilid,4,9000,0,selesai
+2026-10-13,14,Stiker (lembar),3,15000,0,selesai
+2026-10-13,15,Fotokopi (10 lembar),16,3000,0,selesai
+2026-10-13,15,Cetak Warna,9,2500,0,selesai
+2026-10-13,15,Jilid,3,9000,0,selesai
+2026-10-13,15,Stiker (lembar),1,15000,0,selesai
+2026-10-13,16,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-13,16,Cetak Warna,13,2500,0,selesai
+2026-10-13,16,Spanduk (meter),2,35000,0,selesai
+2026-10-13,17,Fotokopi (10 lembar),14,3000,0,selesai
+2026-10-13,17,Cetak Warna,7,2500,0,selesai
+2026-10-13,17,Stiker (lembar),1,15000,0,selesai
+2026-10-14,8,Fotokopi (10 lembar),19,3000,0,selesai
+2026-10-14,8,Cetak Warna,8,2500,0,selesai
+2026-10-14,8,Jilid,3,9000,0,selesai
+2026-10-14,8,Spanduk (meter),2,35000,0,selesai
+2026-10-14,8,Stiker (lembar),1,15000,0,selesai
+2026-10-14,9,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-14,9,Cetak Warna,17,2500,0,selesai
+2026-10-14,9,Jilid,2,9000,0,selesai
+2026-10-14,9,Spanduk (meter),1,35000,0,selesai
+2026-10-14,9,Stiker (lembar),2,15000,0,selesai
+2026-10-14,10,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-14,10,Cetak Warna,15,2500,0,selesai
+2026-10-14,10,Jilid,2,9000,0,selesai
+2026-10-14,11,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-14,11,Cetak Warna,14,2500,0,selesai
+2026-10-14,11,Jilid,1,9000,0,selesai
+2026-10-14,11,Spanduk (meter),2,35000,0,selesai
+2026-10-14,11,Stiker (lembar),2,15000,0,selesai
+2026-10-14,12,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-14,12,Cetak Warna,14,2500,0,selesai
+2026-10-14,12,Jilid,1,9000,0,selesai
+2026-10-14,13,Fotokopi (10 lembar),25,3000,0,selesai
+2026-10-14,13,Cetak Warna,9,2500,0,selesai
+2026-10-14,13,Jilid,2,9000,0,selesai
+2026-10-14,13,Spanduk (meter),1,35000,0,selesai
+2026-10-14,13,Stiker (lembar),2,15000,0,selesai
+2026-10-14,14,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-14,14,Cetak Warna,16,2500,0,selesai
+2026-10-14,14,Jilid,1,9000,0,selesai
+2026-10-14,14,Stiker (lembar),1,15000,0,selesai
+2026-10-14,15,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-14,15,Cetak Warna,11,2500,0,selesai
+2026-10-14,15,Jilid,2,9000,0,selesai
+2026-10-14,15,Stiker (lembar),1,15000,0,selesai
+2026-10-14,16,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-14,16,Cetak Warna,6,2500,0,selesai
+2026-10-14,16,Cetak Warna,1,2500,0,batal
+2026-10-14,16,Jilid,2,9000,0,selesai
+2026-10-14,16,Spanduk (meter),1,35000,0,selesai
+2026-10-14,17,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-14,17,Cetak Warna,9,2500,0,selesai
+2026-10-14,17,Stiker (lembar),2,15000,0,selesai
+2026-10-15,8,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-15,8,Cetak Warna,14,2500,0,selesai
+2026-10-15,8,Jilid,1,9000,0,selesai
+2026-10-15,8,Stiker (lembar),3,15000,0,selesai
+2026-10-15,9,Fotokopi (10 lembar),30,3000,0,selesai
+2026-10-15,9,Cetak Warna,11,2500,0,selesai
+2026-10-15,9,Jilid,2,9000,0,selesai
+2026-10-15,9,Spanduk (meter),1,35000,0,selesai
+2026-10-15,9,Stiker (lembar),2,15000,0,selesai
+2026-10-15,10,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-15,10,Cetak Warna,17,2500,0,selesai
+2026-10-15,10,Jilid,2,9000,0,selesai
+2026-10-15,10,Stiker (lembar),2,15000,0,selesai
+2026-10-15,11,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-15,11,Cetak Warna,12,2500,0,selesai
+2026-10-15,11,Jilid,2,9000,0,selesai
+2026-10-15,11,Spanduk (meter),2,35000,0,selesai
+2026-10-15,11,Stiker (lembar),1,15000,0,selesai
+2026-10-15,12,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-15,12,Cetak Warna,8,2500,0,selesai
+2026-10-15,12,Jilid,3,9000,0,selesai
+2026-10-15,12,Spanduk (meter),1,35000,0,selesai
+2026-10-15,12,Stiker (lembar),2,15000,0,selesai
+2026-10-15,13,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-15,13,Cetak Warna,21,2500,0,selesai
+2026-10-15,13,Spanduk (meter),1,35000,0,selesai
+2026-10-15,14,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-15,14,Cetak Warna,17,2500,0,selesai
+2026-10-15,14,Jilid,1,9000,0,selesai
+2026-10-15,14,Spanduk (meter),1,35000,0,selesai
+2026-10-15,14,Stiker (lembar),1,15000,0,selesai
+2026-10-15,15,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-15,15,Cetak Warna,10,2500,0,selesai
+2026-10-15,15,Jilid,1,9000,0,selesai
+2026-10-15,15,Stiker (lembar),1,15000,0,selesai
+2026-10-15,16,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-15,16,Cetak Warna,6,2500,0,selesai
+2026-10-15,16,Jilid,3,9000,0,selesai
+2026-10-15,16,Spanduk (meter),1,35000,0,selesai
+2026-10-15,17,Fotokopi (10 lembar),14,3000,0,selesai
+2026-10-15,17,Cetak Warna,8,2500,0,selesai
+2026-10-15,17,Jilid,1,9000,0,selesai
+2026-10-16,8,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-16,8,Cetak Warna,20,2500,0,selesai
+2026-10-16,8,Stiker (lembar),1,15000,0,selesai
+2026-10-16,9,Fotokopi (10 lembar),28,3000,0,selesai
+2026-10-16,9,Cetak Warna,11,2500,0,selesai
+2026-10-16,9,Jilid,3,9000,0,selesai
+2026-10-16,9,Spanduk (meter),1,35000,0,selesai
+2026-10-16,9,Stiker (lembar),1,15000,0,selesai
+2026-10-16,10,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-16,10,Cetak Warna,22,2500,0,selesai
+2026-10-16,10,Jilid,2,9000,0,selesai
+2026-10-16,10,Spanduk (meter),1,35000,0,selesai
+2026-10-16,10,Stiker (lembar),2,15000,0,selesai
+2026-10-16,11,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-16,11,Cetak Warna,11,2500,0,selesai
+2026-10-16,11,Stiker (lembar),2,15000,0,selesai
+2026-10-16,12,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-16,12,Cetak Warna,9,2500,0,selesai
+2026-10-16,12,Jilid,2,9000,0,selesai
+2026-10-16,12,Spanduk (meter),2,35000,0,selesai
+2026-10-16,12,Stiker (lembar),2,15000,0,selesai
+2026-10-16,13,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-16,13,Cetak Warna,14,2500,0,selesai
+2026-10-16,13,Jilid,2,9000,0,selesai
+2026-10-16,13,Stiker (lembar),1,15000,0,selesai
+2026-10-16,14,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-16,14,Cetak Warna,11,2500,0,selesai
+2026-10-16,14,Jilid,2,9000,0,selesai
+2026-10-16,15,Fotokopi (10 lembar),16,3000,0,selesai
+2026-10-16,15,Cetak Warna,14,2500,0,selesai
+2026-10-16,15,Jilid,3,9000,0,selesai
+2026-10-16,15,Spanduk (meter),1,35000,0,selesai
+2026-10-16,15,Stiker (lembar),3,15000,0,selesai
+2026-10-16,16,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-16,16,Cetak Warna,6,2500,0,selesai
+2026-10-16,16,Jilid,2,9000,0,selesai
+2026-10-16,16,Spanduk (meter),1,35000,0,selesai
+2026-10-16,17,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-16,17,Cetak Warna,8,2500,0,selesai
+2026-10-16,17,Spanduk (meter),1,35000,0,selesai
+2026-10-17,8,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-17,8,Cetak Warna,5,2500,0,selesai
+2026-10-17,9,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-17,9,Fotokopi (10 lembar),1,3000,0,batal
+2026-10-17,9,Cetak Warna,7,2500,0,selesai
+2026-10-17,9,Jilid,2,9000,0,selesai
+2026-10-17,9,Spanduk (meter),1,35000,0,selesai
+2026-10-17,10,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-17,10,Cetak Warna,5,2500,0,selesai
+2026-10-17,10,Stiker (lembar),2,15000,0,selesai
+2026-10-17,11,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-17,11,Cetak Warna,8,2500,0,selesai
+2026-10-17,11,Jilid,1,9000,0,selesai
+2026-10-17,11,Spanduk (meter),2,35000,0,selesai
+2026-10-17,12,Fotokopi (10 lembar),3,3000,0,selesai
+2026-10-17,12,Cetak Warna,7,2500,0,selesai
+2026-10-17,12,Jilid,1,9000,0,selesai
+2026-10-17,13,Fotokopi (10 lembar),2,3000,0,selesai
+2026-10-17,13,Cetak Warna,6,2500,0,selesai
+2026-10-17,13,Jilid,2,9000,0,selesai
+2026-10-17,13,Stiker (lembar),1,15000,0,selesai
+2026-10-17,14,Fotokopi (10 lembar),14,3000,0,selesai
+2026-10-17,14,Cetak Warna,7,2500,0,selesai
+2026-10-17,14,Stiker (lembar),1,15000,0,selesai
+2026-10-17,15,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-17,15,Cetak Warna,7,2500,0,selesai
+2026-10-17,15,Jilid,1,9000,0,selesai
+2026-10-17,16,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-17,16,Cetak Warna,2,2500,0,selesai
+2026-10-17,17,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-17,17,Cetak Warna,2,2500,0,selesai
+2026-10-17,17,Stiker (lembar),1,15000,0,selesai
+2026-10-18,8,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-18,8,Cetak Warna,5,2500,0,selesai
+2026-10-18,8,Jilid,1,9000,0,selesai
+2026-10-18,9,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-18,9,Cetak Warna,5,2500,0,selesai
+2026-10-18,9,Spanduk (meter),1,35000,0,selesai
+2026-10-18,10,Fotokopi (10 lembar),17,3000,0,selesai
+2026-10-18,10,Cetak Warna,4,2500,0,selesai
+2026-10-18,10,Jilid,1,9000,0,selesai
+2026-10-18,10,Stiker (lembar),1,15000,0,selesai
+2026-10-18,11,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-18,11,Cetak Warna,6,2500,0,selesai
+2026-10-18,11,Jilid,1,9000,0,selesai
+2026-10-18,12,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-18,12,Cetak Warna,7,2500,0,selesai
+2026-10-18,12,Jilid,2,9000,0,selesai
+2026-10-18,13,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-18,13,Cetak Warna,8,2500,0,selesai
+2026-10-18,13,Jilid,1,9000,0,selesai
+2026-10-18,13,Spanduk (meter),1,35000,0,selesai
+2026-10-18,14,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-18,14,Cetak Warna,5,2500,0,selesai
+2026-10-18,14,Stiker (lembar),2,15000,0,selesai
+2026-10-18,15,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-18,15,Cetak Warna,10,2500,0,selesai
+2026-10-18,15,Spanduk (meter),1,35000,0,selesai
+2026-10-18,15,Stiker (lembar),1,15000,0,selesai
+2026-10-18,16,Fotokopi (10 lembar),6,3000,0,selesai
+2026-10-18,16,Cetak Warna,6,2500,0,selesai
+2026-10-18,16,Stiker (lembar),1,15000,0,selesai
+2026-10-18,17,Fotokopi (10 lembar),4,3000,0,selesai
+2026-10-18,17,Cetak Warna,1,2500,0,selesai
+2026-10-18,17,Jilid,2,9000,0,selesai
+2026-10-19,8,Fotokopi (10 lembar),25,3000,0,selesai
+2026-10-19,8,Cetak Warna,15,2500,0,selesai
+2026-10-19,8,Jilid,2,9000,0,selesai
+2026-10-19,8,Spanduk (meter),1,35000,0,selesai
+2026-10-19,8,Stiker (lembar),1,15000,0,selesai
+2026-10-19,9,Fotokopi (10 lembar),32,3000,0,selesai
+2026-10-19,9,Cetak Warna,18,2500,0,selesai
+2026-10-19,9,Jilid,2,9000,0,selesai
+2026-10-19,9,Stiker (lembar),1,15000,0,selesai
+2026-10-19,10,Fotokopi (10 lembar),25,3000,0,selesai
+2026-10-19,10,Cetak Warna,17,2500,0,selesai
+2026-10-19,10,Jilid,3,9000,0,selesai
+2026-10-19,10,Spanduk (meter),2,35000,0,selesai
+2026-10-19,10,Stiker (lembar),1,15000,0,selesai
+2026-10-19,11,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-19,11,Cetak Warna,15,2500,0,selesai
+2026-10-19,11,Jilid,4,9000,0,selesai
+2026-10-19,11,Stiker (lembar),1,15000,0,selesai
+2026-10-19,12,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-19,12,Cetak Warna,15,2500,0,selesai
+2026-10-19,12,Stiker (lembar),2,15000,0,selesai
+2026-10-19,13,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-19,13,Cetak Warna,20,2500,0,selesai
+2026-10-19,13,Jilid,2,9000,0,selesai
+2026-10-19,13,Spanduk (meter),1,35000,0,selesai
+2026-10-19,13,Stiker (lembar),2,15000,0,selesai
+2026-10-19,14,Fotokopi (10 lembar),33,3000,0,selesai
+2026-10-19,14,Cetak Warna,8,2500,0,selesai
+2026-10-19,14,Jilid,2,9000,0,selesai
+2026-10-19,14,Spanduk (meter),2,35000,0,selesai
+2026-10-19,14,Stiker (lembar),3,15000,0,selesai
+2026-10-19,15,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-19,15,Cetak Warna,18,2500,0,selesai
+2026-10-19,15,Spanduk (meter),1,35000,0,selesai
+2026-10-19,16,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-19,16,Cetak Warna,13,2500,0,selesai
+2026-10-19,16,Jilid,2,9000,0,selesai
+2026-10-19,16,Spanduk (meter),1,35000,0,selesai
+2026-10-19,17,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-19,17,Cetak Warna,5,2500,0,selesai
+2026-10-19,17,Jilid,2,9000,0,selesai
+2026-10-19,17,Stiker (lembar),2,15000,0,selesai
+2026-10-20,8,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-20,8,Cetak Warna,17,2500,0,selesai
+2026-10-20,8,Jilid,2,9000,0,selesai
+2026-10-20,8,Stiker (lembar),2,15000,0,selesai
+2026-10-20,9,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-20,9,Cetak Warna,16,2500,0,selesai
+2026-10-20,9,Jilid,3,9000,0,selesai
+2026-10-20,9,Spanduk (meter),1,35000,0,selesai
+2026-10-20,9,Stiker (lembar),1,15000,0,selesai
+2026-10-20,10,Fotokopi (10 lembar),28,3000,0,selesai
+2026-10-20,10,Cetak Warna,24,2500,0,selesai
+2026-10-20,10,Jilid,3,9000,0,selesai
+2026-10-20,10,Spanduk (meter),2,35000,0,selesai
+2026-10-20,11,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-20,11,Cetak Warna,9,2500,0,selesai
+2026-10-20,11,Jilid,1,9000,0,selesai
+2026-10-20,11,Stiker (lembar),4,15000,0,selesai
+2026-10-20,12,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-20,12,Cetak Warna,15,2500,0,selesai
+2026-10-20,12,Jilid,2,9000,0,selesai
+2026-10-20,12,Spanduk (meter),2,35000,0,selesai
+2026-10-20,12,Stiker (lembar),1,15000,0,selesai
+2026-10-20,13,Fotokopi (10 lembar),29,3000,0,selesai
+2026-10-20,13,Cetak Warna,13,2500,0,selesai
+2026-10-20,13,Jilid,3,9000,0,selesai
+2026-10-20,13,Spanduk (meter),1,35000,0,selesai
+2026-10-20,13,Stiker (lembar),1,15000,0,selesai
+2026-10-20,14,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-20,14,Cetak Warna,20,2500,0,selesai
+2026-10-20,14,Jilid,2,9000,0,selesai
+2026-10-20,14,Spanduk (meter),2,35000,0,selesai
+2026-10-20,14,Stiker (lembar),3,15000,0,selesai
+2026-10-20,15,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-20,15,Cetak Warna,6,2500,0,selesai
+2026-10-20,15,Jilid,2,9000,0,selesai
+2026-10-20,16,Fotokopi (10 lembar),16,3000,0,selesai
+2026-10-20,16,Cetak Warna,9,2500,0,selesai
+2026-10-20,16,Stiker (lembar),1,15000,0,selesai
+2026-10-20,17,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-20,17,Cetak Warna,10,2500,0,selesai
+2026-10-21,8,Fotokopi (10 lembar),17,3000,0,selesai
+2026-10-21,8,Cetak Warna,13,2500,0,selesai
+2026-10-21,8,Jilid,1,9000,0,selesai
+2026-10-21,8,Stiker (lembar),1,15000,0,selesai
+2026-10-21,9,Fotokopi (10 lembar),32,3000,0,selesai
+2026-10-21,9,Cetak Warna,16,2500,0,selesai
+2026-10-21,9,Jilid,6,9000,0,selesai
+2026-10-21,9,Spanduk (meter),2,35000,0,selesai
+2026-10-21,9,Stiker (lembar),1,15000,0,selesai
+2026-10-21,10,Fotokopi (10 lembar),33,3000,0,selesai
+2026-10-21,10,Cetak Warna,11,2500,0,selesai
+2026-10-21,10,Jilid,2,9000,0,selesai
+2026-10-21,10,Spanduk (meter),1,35000,0,selesai
+2026-10-21,10,Stiker (lembar),1,15000,0,selesai
+2026-10-21,11,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-21,11,Cetak Warna,13,2500,0,selesai
+2026-10-21,11,Stiker (lembar),1,15000,0,selesai
+2026-10-21,12,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-21,12,Cetak Warna,10,2500,0,selesai
+2026-10-21,12,Spanduk (meter),1,35000,0,selesai
+2026-10-21,12,Stiker (lembar),3,15000,0,selesai
+2026-10-21,13,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-21,13,Cetak Warna,19,2500,0,selesai
+2026-10-21,13,Jilid,2,9000,0,selesai
+2026-10-21,13,Spanduk (meter),1,35000,0,selesai
+2026-10-21,13,Stiker (lembar),1,15000,0,selesai
+2026-10-21,14,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-21,14,Cetak Warna,17,2500,0,selesai
+2026-10-21,14,Jilid,2,9000,0,selesai
+2026-10-21,14,Spanduk (meter),2,35000,0,selesai
+2026-10-21,14,Stiker (lembar),1,15000,0,selesai
+2026-10-21,15,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-21,15,Cetak Warna,12,2500,0,selesai
+2026-10-21,15,Jilid,1,9000,0,selesai
+2026-10-21,15,Stiker (lembar),1,15000,0,selesai
+2026-10-21,16,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-21,16,Cetak Warna,11,2500,0,selesai
+2026-10-21,16,Jilid,2,9000,0,selesai
+2026-10-21,16,Stiker (lembar),1,15000,0,selesai
+2026-10-21,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-21,17,Cetak Warna,4,2500,0,selesai
+2026-10-21,17,Jilid,1,9000,0,selesai
+2026-10-21,17,Stiker (lembar),1,15000,0,selesai
+2026-10-22,8,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-22,8,Cetak Warna,10,2500,0,selesai
+2026-10-22,8,Jilid,3,9000,0,selesai
+2026-10-22,8,Spanduk (meter),4,35000,0,selesai
+2026-10-22,8,Stiker (lembar),1,15000,0,selesai
+2026-10-22,9,Fotokopi (10 lembar),17,3000,0,selesai
+2026-10-22,9,Cetak Warna,13,2500,0,selesai
+2026-10-22,9,Jilid,4,9000,0,selesai
+2026-10-22,9,Stiker (lembar),4,15000,0,selesai
+2026-10-22,10,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-22,10,Cetak Warna,19,2500,0,selesai
+2026-10-22,10,Jilid,1,9000,0,selesai
+2026-10-22,10,Stiker (lembar),2,15000,0,selesai
+2026-10-22,11,Fotokopi (10 lembar),34,3000,0,selesai
+2026-10-22,11,Cetak Warna,14,2500,0,selesai
+2026-10-22,11,Jilid,3,9000,0,selesai
+2026-10-22,11,Stiker (lembar),1,15000,0,selesai
+2026-10-22,12,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-22,12,Cetak Warna,11,2500,0,selesai
+2026-10-22,12,Jilid,1,9000,0,selesai
+2026-10-22,12,Spanduk (meter),1,35000,0,selesai
+2026-10-22,13,Fotokopi (10 lembar),16,3000,0,selesai
+2026-10-22,13,Cetak Warna,11,2500,0,selesai
+2026-10-22,13,Jilid,1,9000,0,selesai
+2026-10-22,13,Stiker (lembar),1,15000,0,selesai
+2026-10-22,14,Fotokopi (10 lembar),28,3000,0,selesai
+2026-10-22,14,Cetak Warna,18,2500,0,selesai
+2026-10-22,15,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-22,15,Cetak Warna,9,2500,0,selesai
+2026-10-22,15,Jilid,1,9000,0,selesai
+2026-10-22,15,Spanduk (meter),2,35000,0,selesai
+2026-10-22,15,Stiker (lembar),3,15000,0,selesai
+2026-10-22,16,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-22,16,Cetak Warna,14,2500,0,selesai
+2026-10-22,16,Jilid,1,9000,0,selesai
+2026-10-22,17,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-22,17,Cetak Warna,7,2500,0,selesai
+2026-10-22,17,Jilid,1,9000,0,selesai
+2026-10-23,8,Fotokopi (10 lembar),16,3000,0,selesai
+2026-10-23,8,Cetak Warna,15,2500,0,selesai
+2026-10-23,8,Jilid,2,9000,0,selesai
+2026-10-23,8,Spanduk (meter),1,35000,0,selesai
+2026-10-23,8,Stiker (lembar),1,15000,0,selesai
+2026-10-23,9,Fotokopi (10 lembar),33,3000,0,selesai
+2026-10-23,9,Cetak Warna,9,2500,0,selesai
+2026-10-23,9,Jilid,3,9000,0,selesai
+2026-10-23,10,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-23,10,Cetak Warna,15,2500,0,selesai
+2026-10-23,10,Jilid,1,9000,0,selesai
+2026-10-23,10,Stiker (lembar),4,15000,0,selesai
+2026-10-23,11,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-23,11,Cetak Warna,10,2500,0,selesai
+2026-10-23,11,Jilid,2,9000,0,selesai
+2026-10-23,11,Stiker (lembar),1,15000,0,selesai
+2026-10-23,12,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-23,12,Cetak Warna,12,2500,0,selesai
+2026-10-23,12,Jilid,2,9000,0,selesai
+2026-10-23,12,Stiker (lembar),1,15000,0,selesai
+2026-10-23,13,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-23,13,Cetak Warna,11,2500,0,selesai
+2026-10-23,13,Jilid,2,9000,0,selesai
+2026-10-23,13,Spanduk (meter),3,35000,0,selesai
+2026-10-23,13,Stiker (lembar),1,15000,0,selesai
+2026-10-23,14,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-23,14,Cetak Warna,23,2500,0,selesai
+2026-10-23,14,Jilid,4,9000,0,selesai
+2026-10-23,14,Spanduk (meter),1,35000,0,selesai
+2026-10-23,14,Stiker (lembar),2,15000,0,selesai
+2026-10-23,15,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-23,15,Cetak Warna,19,2500,0,selesai
+2026-10-23,15,Jilid,1,9000,0,selesai
+2026-10-23,15,Spanduk (meter),1,35000,0,selesai
+2026-10-23,15,Spanduk (meter),1,35000,0,batal
+2026-10-23,16,Fotokopi (10 lembar),17,3000,0,selesai
+2026-10-23,16,Cetak Warna,5,2500,0,selesai
+2026-10-23,16,Cetak Warna,1,2500,0,batal
+2026-10-23,16,Stiker (lembar),2,15000,0,selesai
+2026-10-23,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-23,17,Cetak Warna,11,2500,0,selesai
+2026-10-23,17,Spanduk (meter),1,35000,0,selesai
+2026-10-24,8,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-24,8,Cetak Warna,4,2500,0,selesai
+2026-10-24,8,Jilid,2,9000,0,selesai
+2026-10-24,8,Spanduk (meter),1,35000,0,selesai
+2026-10-24,9,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-24,9,Cetak Warna,5,2500,0,selesai
+2026-10-24,10,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-24,10,Cetak Warna,9,2500,0,selesai
+2026-10-24,10,Spanduk (meter),1,35000,0,selesai
+2026-10-24,11,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-24,11,Cetak Warna,5,2500,0,selesai
+2026-10-24,11,Jilid,1,9000,0,selesai
+2026-10-24,12,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-24,12,Cetak Warna,2,2500,0,selesai
+2026-10-24,12,Jilid,1,9000,0,selesai
+2026-10-24,12,Spanduk (meter),1,35000,0,selesai
+2026-10-24,13,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-24,13,Cetak Warna,10,2500,0,selesai
+2026-10-24,13,Jilid,1,9000,0,selesai
+2026-10-24,13,Stiker (lembar),2,15000,0,selesai
+2026-10-24,14,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-24,14,Cetak Warna,3,2500,0,selesai
+2026-10-24,14,Stiker (lembar),1,15000,0,selesai
+2026-10-24,15,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-24,15,Cetak Warna,4,2500,0,selesai
+2026-10-24,15,Jilid,1,9000,0,selesai
+2026-10-24,15,Stiker (lembar),1,15000,0,selesai
+2026-10-24,16,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-24,16,Cetak Warna,5,2500,0,selesai
+2026-10-24,16,Stiker (lembar),1,15000,0,selesai
+2026-10-24,17,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-24,17,Cetak Warna,3,2500,0,selesai
+2026-10-24,17,Jilid,1,9000,0,selesai
+2026-10-25,8,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-25,8,Cetak Warna,4,2500,0,selesai
+2026-10-25,8,Stiker (lembar),1,15000,0,selesai
+2026-10-25,9,Fotokopi (10 lembar),13,3000,0,selesai
+2026-10-25,9,Fotokopi (10 lembar),1,3000,0,batal
+2026-10-25,9,Cetak Warna,3,2500,0,selesai
+2026-10-25,9,Spanduk (meter),1,35000,0,selesai
+2026-10-25,9,Stiker (lembar),1,15000,0,selesai
+2026-10-25,10,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-25,10,Cetak Warna,8,2500,0,selesai
+2026-10-25,10,Spanduk (meter),1,35000,0,selesai
+2026-10-25,10,Stiker (lembar),1,15000,0,selesai
+2026-10-25,11,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-25,11,Cetak Warna,6,2500,0,selesai
+2026-10-25,12,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-25,12,Cetak Warna,4,2500,0,selesai
+2026-10-25,12,Jilid,1,9000,0,selesai
+2026-10-25,13,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-25,13,Cetak Warna,8,2500,0,selesai
+2026-10-25,13,Jilid,3,9000,0,selesai
+2026-10-25,14,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-25,14,Cetak Warna,7,2500,0,selesai
+2026-10-25,15,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-25,15,Cetak Warna,3,2500,0,selesai
+2026-10-25,15,Jilid,1,9000,0,selesai
+2026-10-25,16,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-25,16,Cetak Warna,4,2500,0,selesai
+2026-10-25,16,Jilid,2,9000,0,selesai
+2026-10-25,16,Spanduk (meter),1,35000,0,selesai
+2026-10-25,16,Stiker (lembar),2,15000,0,selesai
+2026-10-25,17,Fotokopi (10 lembar),6,3000,0,selesai
+2026-10-25,17,Cetak Warna,8,2500,0,selesai
+2026-10-26,8,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-26,8,Cetak Warna,20,2500,0,selesai
+2026-10-26,8,Jilid,3,9000,0,selesai
+2026-10-26,8,Spanduk (meter),1,35000,0,selesai
+2026-10-26,8,Stiker (lembar),1,15000,0,selesai
+2026-10-26,9,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-26,9,Cetak Warna,13,2500,0,selesai
+2026-10-26,10,Fotokopi (10 lembar),34,3000,0,selesai
+2026-10-26,10,Cetak Warna,15,2500,0,selesai
+2026-10-26,10,Jilid,1,9000,0,selesai
+2026-10-26,10,Spanduk (meter),1,35000,0,selesai
+2026-10-26,10,Stiker (lembar),1,15000,0,selesai
+2026-10-26,11,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-26,11,Cetak Warna,15,2500,0,selesai
+2026-10-26,11,Jilid,2,9000,0,selesai
+2026-10-26,11,Spanduk (meter),1,35000,0,selesai
+2026-10-26,12,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-26,12,Cetak Warna,12,2500,0,selesai
+2026-10-26,12,Jilid,3,9000,0,selesai
+2026-10-26,12,Spanduk (meter),1,35000,0,selesai
+2026-10-26,12,Stiker (lembar),1,15000,0,selesai
+2026-10-26,13,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-26,13,Cetak Warna,11,2500,0,selesai
+2026-10-26,13,Jilid,3,9000,0,selesai
+2026-10-26,13,Stiker (lembar),4,15000,0,selesai
+2026-10-26,14,Fotokopi (10 lembar),19,3000,0,selesai
+2026-10-26,14,Cetak Warna,20,2500,0,selesai
+2026-10-26,14,Jilid,1,9000,0,selesai
+2026-10-26,14,Spanduk (meter),1,35000,0,selesai
+2026-10-26,14,Stiker (lembar),3,15000,0,selesai
+2026-10-26,15,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-26,15,Cetak Warna,12,2500,0,selesai
+2026-10-26,15,Jilid,2,9000,0,selesai
+2026-10-26,15,Spanduk (meter),2,35000,0,selesai
+2026-10-26,15,Stiker (lembar),1,15000,0,selesai
+2026-10-26,16,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-26,16,Cetak Warna,6,2500,0,selesai
+2026-10-26,16,Jilid,2,9000,0,selesai
+2026-10-26,16,Stiker (lembar),1,15000,0,selesai
+2026-10-26,17,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-26,17,Cetak Warna,5,2500,0,selesai
+2026-10-27,8,Fotokopi (10 lembar),21,3000,0,selesai
+2026-10-27,8,Cetak Warna,8,2500,0,selesai
+2026-10-27,8,Jilid,2,9000,0,selesai
+2026-10-27,8,Spanduk (meter),1,35000,0,selesai
+2026-10-27,8,Stiker (lembar),1,15000,0,selesai
+2026-10-27,9,Fotokopi (10 lembar),25,3000,0,selesai
+2026-10-27,9,Cetak Warna,22,2500,0,selesai
+2026-10-27,9,Jilid,2,9000,0,selesai
+2026-10-27,10,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-27,10,Cetak Warna,14,2500,0,selesai
+2026-10-27,10,Jilid,2,9000,0,selesai
+2026-10-27,10,Spanduk (meter),1,35000,0,selesai
+2026-10-27,11,Fotokopi (10 lembar),17,3000,0,selesai
+2026-10-27,11,Cetak Warna,9,2500,0,selesai
+2026-10-27,11,Jilid,3,9000,0,selesai
+2026-10-27,11,Spanduk (meter),1,35000,0,selesai
+2026-10-27,11,Stiker (lembar),1,15000,0,selesai
+2026-10-27,12,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-27,12,Cetak Warna,16,2500,0,selesai
+2026-10-27,12,Spanduk (meter),1,35000,0,selesai
+2026-10-27,12,Stiker (lembar),1,15000,0,selesai
+2026-10-27,13,Fotokopi (10 lembar),24,3000,0,selesai
+2026-10-27,13,Cetak Warna,11,2500,0,selesai
+2026-10-27,13,Jilid,1,9000,0,selesai
+2026-10-27,13,Spanduk (meter),3,35000,0,selesai
+2026-10-27,13,Stiker (lembar),2,15000,0,selesai
+2026-10-27,14,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-27,14,Cetak Warna,16,2500,0,selesai
+2026-10-27,14,Jilid,5,9000,0,selesai
+2026-10-27,14,Stiker (lembar),2,15000,0,selesai
+2026-10-27,15,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-27,15,Cetak Warna,15,2500,0,selesai
+2026-10-27,15,Stiker (lembar),1,15000,0,selesai
+2026-10-27,16,Fotokopi (10 lembar),10,3000,0,selesai
+2026-10-27,16,Cetak Warna,7,2500,0,selesai
+2026-10-27,16,Stiker (lembar),2,15000,0,selesai
+2026-10-27,17,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-27,17,Cetak Warna,3,2500,0,selesai
+2026-10-27,17,Jilid,1,9000,0,selesai
+2026-10-27,17,Stiker (lembar),1,15000,0,selesai
+2026-10-28,8,Fotokopi (10 lembar),16,3000,0,selesai
+2026-10-28,8,Cetak Warna,13,2500,0,selesai
+2026-10-28,8,Jilid,3,9000,0,selesai
+2026-10-28,8,Stiker (lembar),1,15000,0,selesai
+2026-10-28,9,Fotokopi (10 lembar),27,3000,0,selesai
+2026-10-28,9,Cetak Warna,16,2500,0,selesai
+2026-10-28,9,Jilid,3,9000,0,selesai
+2026-10-28,9,Spanduk (meter),1,35000,0,selesai
+2026-10-28,9,Stiker (lembar),3,15000,0,selesai
+2026-10-28,10,Fotokopi (10 lembar),26,3000,0,selesai
+2026-10-28,10,Cetak Warna,14,2500,0,selesai
+2026-10-28,10,Jilid,5,9000,0,selesai
+2026-10-28,11,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-28,11,Cetak Warna,16,2500,0,selesai
+2026-10-28,11,Jilid,3,9000,0,selesai
+2026-10-28,12,Fotokopi (10 lembar),19,3000,0,selesai
+2026-10-28,12,Cetak Warna,10,2500,0,selesai
+2026-10-28,12,Jilid,1,9000,0,selesai
+2026-10-28,12,Spanduk (meter),1,35000,0,selesai
+2026-10-28,12,Stiker (lembar),2,15000,0,selesai
+2026-10-28,13,Fotokopi (10 lembar),20,3000,0,selesai
+2026-10-28,13,Cetak Warna,14,2500,0,selesai
+2026-10-28,13,Jilid,1,9000,0,selesai
+2026-10-28,13,Stiker (lembar),2,15000,0,selesai
+2026-10-28,14,Fotokopi (10 lembar),18,3000,0,selesai
+2026-10-28,14,Cetak Warna,18,2500,0,selesai
+2026-10-28,14,Spanduk (meter),4,35000,0,selesai
+2026-10-28,14,Stiker (lembar),1,15000,0,selesai
+2026-10-28,15,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-28,15,Cetak Warna,12,2500,0,selesai
+2026-10-28,15,Stiker (lembar),1,15000,0,selesai
+2026-10-28,16,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-28,16,Cetak Warna,8,2500,0,selesai
+2026-10-28,16,Spanduk (meter),1,35000,0,selesai
+2026-10-28,16,Stiker (lembar),2,15000,0,selesai
+2026-10-28,17,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-28,17,Cetak Warna,4,2500,0,selesai
+2026-10-29,8,Fotokopi (10 lembar),25,3000,0,selesai
+2026-10-29,8,Cetak Warna,10,2500,0,selesai
+2026-10-29,8,Jilid,3,9000,0,selesai
+2026-10-29,8,Spanduk (meter),1,35000,0,selesai
+2026-10-29,8,Stiker (lembar),2,15000,0,selesai
+2026-10-29,9,Fotokopi (10 lembar),25,3000,0,selesai
+2026-10-29,9,Cetak Warna,11,2500,0,selesai
+2026-10-29,9,Jilid,3,9000,0,selesai
+2026-10-29,9,Stiker (lembar),1,15000,0,selesai
+2026-10-29,10,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-29,10,Cetak Warna,19,2500,0,selesai
+2026-10-29,10,Jilid,2,9000,0,selesai
+2026-10-29,10,Spanduk (meter),1,35000,0,selesai
+2026-10-29,10,Stiker (lembar),2,15000,0,selesai
+2026-10-29,11,Fotokopi (10 lembar),33,3000,0,selesai
+2026-10-29,11,Cetak Warna,13,2500,0,selesai
+2026-10-29,11,Jilid,3,9000,0,selesai
+2026-10-29,11,Spanduk (meter),1,35000,0,selesai
+2026-10-29,11,Stiker (lembar),2,15000,0,selesai
+2026-10-29,12,Fotokopi (10 lembar),14,3000,0,selesai
+2026-10-29,12,Cetak Warna,17,2500,0,selesai
+2026-10-29,12,Jilid,2,9000,0,selesai
+2026-10-29,13,Fotokopi (10 lembar),19,3000,0,selesai
+2026-10-29,13,Cetak Warna,18,2500,0,selesai
+2026-10-29,13,Spanduk (meter),2,35000,0,selesai
+2026-10-29,14,Fotokopi (10 lembar),32,3000,0,selesai
+2026-10-29,14,Cetak Warna,20,2500,0,selesai
+2026-10-29,14,Jilid,1,9000,0,selesai
+2026-10-29,14,Stiker (lembar),3,15000,0,selesai
+2026-10-29,15,Fotokopi (10 lembar),28,3000,0,selesai
+2026-10-29,15,Cetak Warna,12,2500,0,selesai
+2026-10-29,15,Jilid,2,9000,0,selesai
+2026-10-29,15,Stiker (lembar),1,15000,0,selesai
+2026-10-29,16,Fotokopi (10 lembar),14,3000,0,selesai
+2026-10-29,16,Cetak Warna,12,2500,0,selesai
+2026-10-29,16,Jilid,1,9000,0,selesai
+2026-10-29,16,Spanduk (meter),2,35000,0,selesai
+2026-10-29,16,Stiker (lembar),1,15000,0,selesai
+2026-10-29,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-29,17,Cetak Warna,6,2500,0,selesai
+2026-10-29,17,Jilid,1,9000,0,selesai
+2026-10-29,17,Spanduk (meter),1,35000,0,selesai
+2026-10-29,17,Stiker (lembar),1,15000,0,selesai
+2026-10-30,8,Fotokopi (10 lembar),17,3000,0,selesai
+2026-10-30,8,Cetak Warna,9,2500,0,selesai
+2026-10-30,8,Jilid,1,9000,0,selesai
+2026-10-30,8,Spanduk (meter),1,35000,0,selesai
+2026-10-30,8,Stiker (lembar),1,15000,0,selesai
+2026-10-30,9,Fotokopi (10 lembar),23,3000,0,selesai
+2026-10-30,9,Cetak Warna,17,2500,0,selesai
+2026-10-30,9,Jilid,2,9000,0,selesai
+2026-10-30,9,Stiker (lembar),2,15000,0,selesai
+2026-10-30,10,Fotokopi (10 lembar),22,3000,0,selesai
+2026-10-30,10,Cetak Warna,8,2500,0,selesai
+2026-10-30,10,Jilid,3,9000,0,selesai
+2026-10-30,10,Stiker (lembar),2,15000,0,selesai
+2026-10-30,10,Stiker (lembar),1,15000,0,batal
+2026-10-30,11,Fotokopi (10 lembar),30,3000,0,selesai
+2026-10-30,11,Cetak Warna,11,2500,0,selesai
+2026-10-30,11,Jilid,1,9000,0,selesai
+2026-10-30,11,Spanduk (meter),2,35000,0,selesai
+2026-10-30,11,Stiker (lembar),1,15000,0,selesai
+2026-10-30,12,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-30,12,Cetak Warna,13,2500,0,selesai
+2026-10-30,12,Jilid,2,9000,0,selesai
+2026-10-30,12,Spanduk (meter),1,35000,0,selesai
+2026-10-30,12,Stiker (lembar),1,15000,0,selesai
+2026-10-30,13,Fotokopi (10 lembar),28,3000,0,selesai
+2026-10-30,13,Cetak Warna,21,2500,0,selesai
+2026-10-30,13,Jilid,1,9000,0,selesai
+2026-10-30,13,Spanduk (meter),1,35000,0,selesai
+2026-10-30,14,Fotokopi (10 lembar),29,3000,0,selesai
+2026-10-30,14,Cetak Warna,16,2500,0,selesai
+2026-10-30,14,Jilid,1,9000,0,selesai
+2026-10-30,14,Stiker (lembar),1,15000,0,selesai
+2026-10-30,15,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-30,15,Cetak Warna,5,2500,0,selesai
+2026-10-30,15,Jilid,3,9000,0,selesai
+2026-10-30,15,Stiker (lembar),2,15000,0,selesai
+2026-10-30,16,Fotokopi (10 lembar),14,3000,0,selesai
+2026-10-30,16,Cetak Warna,10,2500,0,selesai
+2026-10-30,16,Spanduk (meter),1,35000,0,selesai
+2026-10-30,16,Stiker (lembar),1,15000,0,selesai
+2026-10-30,17,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-30,17,Cetak Warna,7,2500,0,selesai
+2026-10-30,17,Jilid,1,9000,0,selesai
+2026-10-31,8,Fotokopi (10 lembar),9,3000,0,selesai
+2026-10-31,8,Cetak Warna,2,2500,0,selesai
+2026-10-31,8,Stiker (lembar),1,15000,0,selesai
+2026-10-31,9,Fotokopi (10 lembar),6,3000,0,selesai
+2026-10-31,9,Cetak Warna,7,2500,0,selesai
+2026-10-31,9,Jilid,1,9000,0,selesai
+2026-10-31,10,Fotokopi (10 lembar),15,3000,0,selesai
+2026-10-31,10,Cetak Warna,9,2500,0,selesai
+2026-10-31,10,Jilid,2,9000,0,selesai
+2026-10-31,11,Fotokopi (10 lembar),7,3000,0,selesai
+2026-10-31,11,Cetak Warna,5,2500,0,selesai
+2026-10-31,11,Spanduk (meter),2,35000,0,selesai
+2026-10-31,12,Fotokopi (10 lembar),12,3000,0,selesai
+2026-10-31,12,Cetak Warna,4,2500,0,selesai
+2026-10-31,12,Jilid,1,9000,0,selesai
+2026-10-31,13,Fotokopi (10 lembar),5,3000,0,selesai
+2026-10-31,13,Cetak Warna,5,2500,0,selesai
+2026-10-31,13,Jilid,1,9000,0,selesai
+2026-10-31,13,Spanduk (meter),1,35000,0,selesai
+2026-10-31,14,Fotokopi (10 lembar),3,3000,0,selesai
+2026-10-31,14,Cetak Warna,6,2500,0,selesai
+2026-10-31,14,Jilid,1,9000,0,selesai
+2026-10-31,15,Fotokopi (10 lembar),11,3000,0,selesai
+2026-10-31,15,Cetak Warna,6,2500,0,selesai
+2026-10-31,15,Stiker (lembar),1,15000,0,selesai
+2026-10-31,16,Fotokopi (10 lembar),8,3000,0,selesai
+2026-10-31,16,Cetak Warna,1,2500,0,selesai
+2026-10-31,16,Stiker (lembar),1,15000,0,selesai
+2026-10-31,17,Fotokopi (10 lembar),3,3000,0,selesai
+2026-10-31,17,Cetak Warna,4,2500,0,selesai
+2026-10-31,17,Stiker (lembar),1,15000,0,selesai
+2026-11-01,8,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-01,8,Cetak Warna,4,2500,0,selesai
+2026-11-01,8,Jilid,1,9000,0,selesai
+2026-11-01,9,Fotokopi (10 lembar),6,3000,0,selesai
+2026-11-01,9,Cetak Warna,6,2500,0,selesai
+2026-11-01,9,Jilid,1,9000,0,selesai
+2026-11-01,9,Stiker (lembar),1,15000,0,selesai
+2026-11-01,10,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-01,10,Cetak Warna,8,2500,0,selesai
+2026-11-01,10,Jilid,1,9000,0,selesai
+2026-11-01,10,Spanduk (meter),1,35000,0,selesai
+2026-11-01,11,Fotokopi (10 lembar),5,3000,0,selesai
+2026-11-01,11,Cetak Warna,7,2500,0,selesai
+2026-11-01,11,Cetak Warna,1,2500,0,batal
+2026-11-01,11,Stiker (lembar),1,15000,0,selesai
+2026-11-01,12,Fotokopi (10 lembar),3,3000,0,selesai
+2026-11-01,12,Cetak Warna,4,2500,0,selesai
+2026-11-01,13,Fotokopi (10 lembar),5,3000,0,selesai
+2026-11-01,13,Cetak Warna,3,2500,0,selesai
+2026-11-01,13,Spanduk (meter),1,35000,0,selesai
+2026-11-01,14,Fotokopi (10 lembar),15,3000,0,selesai
+2026-11-01,14,Cetak Warna,5,2500,0,selesai
+2026-11-01,15,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-01,15,Cetak Warna,4,2500,0,selesai
+2026-11-01,15,Jilid,3,9000,0,selesai
+2026-11-01,15,Stiker (lembar),1,15000,0,selesai
+2026-11-01,16,Fotokopi (10 lembar),5,3000,0,selesai
+2026-11-01,16,Cetak Warna,2,2500,0,selesai
+2026-11-01,16,Spanduk (meter),1,35000,0,selesai
+2026-11-01,17,Fotokopi (10 lembar),5,3000,0,selesai
+2026-11-01,17,Cetak Warna,4,2500,0,selesai
+2026-11-01,17,Stiker (lembar),1,15000,0,selesai
+2026-11-02,8,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-02,8,Cetak Warna,17,2500,0,selesai
+2026-11-02,8,Jilid,5,9000,0,selesai
+2026-11-02,8,Spanduk (meter),2,35000,0,selesai
+2026-11-02,8,Stiker (lembar),4,15000,0,selesai
+2026-11-02,9,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-02,9,Cetak Warna,16,2500,0,selesai
+2026-11-02,9,Jilid,1,9000,0,selesai
+2026-11-02,9,Stiker (lembar),1,15000,0,selesai
+2026-11-02,10,Fotokopi (10 lembar),33,3000,0,selesai
+2026-11-02,10,Cetak Warna,18,2500,0,selesai
+2026-11-02,10,Jilid,2,9000,0,selesai
+2026-11-02,10,Spanduk (meter),1,35000,0,selesai
+2026-11-02,11,Fotokopi (10 lembar),34,3000,0,selesai
+2026-11-02,11,Cetak Warna,18,2500,0,selesai
+2026-11-02,11,Jilid,2,9000,0,selesai
+2026-11-02,11,Stiker (lembar),2,15000,0,selesai
+2026-11-02,12,Fotokopi (10 lembar),16,3000,0,selesai
+2026-11-02,12,Cetak Warna,10,2500,0,selesai
+2026-11-02,12,Jilid,3,9000,0,selesai
+2026-11-02,12,Spanduk (meter),1,35000,0,selesai
+2026-11-02,12,Stiker (lembar),1,15000,0,selesai
+2026-11-02,13,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-02,13,Cetak Warna,11,2500,0,selesai
+2026-11-02,13,Jilid,1,9000,0,selesai
+2026-11-02,14,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-02,14,Cetak Warna,11,2500,0,selesai
+2026-11-02,14,Jilid,1,9000,0,selesai
+2026-11-02,14,Stiker (lembar),3,15000,0,selesai
+2026-11-02,15,Fotokopi (10 lembar),30,3000,0,selesai
+2026-11-02,15,Cetak Warna,15,2500,0,selesai
+2026-11-02,15,Spanduk (meter),1,35000,0,selesai
+2026-11-02,15,Stiker (lembar),2,15000,0,selesai
+2026-11-02,16,Fotokopi (10 lembar),17,3000,0,selesai
+2026-11-02,16,Cetak Warna,8,2500,0,selesai
+2026-11-02,16,Jilid,2,9000,0,selesai
+2026-11-02,16,Spanduk (meter),1,35000,0,selesai
+2026-11-02,17,Fotokopi (10 lembar),4,3000,0,selesai
+2026-11-02,17,Cetak Warna,11,2500,0,selesai
+2026-11-02,17,Jilid,1,9000,0,selesai
+2026-11-02,17,Spanduk (meter),1,35000,0,selesai
+2026-11-03,8,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-03,8,Cetak Warna,9,2500,0,selesai
+2026-11-03,8,Stiker (lembar),3,15000,0,selesai
+2026-11-03,9,Fotokopi (10 lembar),27,3000,0,selesai
+2026-11-03,9,Cetak Warna,21,2500,0,selesai
+2026-11-03,9,Jilid,3,9000,0,selesai
+2026-11-03,9,Spanduk (meter),2,35000,0,selesai
+2026-11-03,10,Fotokopi (10 lembar),26,3000,0,selesai
+2026-11-03,10,Cetak Warna,18,2500,0,selesai
+2026-11-03,10,Jilid,1,9000,0,selesai
+2026-11-03,10,Spanduk (meter),1,35000,0,selesai
+2026-11-03,10,Stiker (lembar),2,15000,0,selesai
+2026-11-03,11,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-03,11,Cetak Warna,12,2500,0,selesai
+2026-11-03,11,Jilid,2,9000,0,selesai
+2026-11-03,11,Stiker (lembar),1,15000,0,selesai
+2026-11-03,12,Fotokopi (10 lembar),26,3000,0,selesai
+2026-11-03,12,Cetak Warna,8,2500,0,selesai
+2026-11-03,12,Jilid,2,9000,0,selesai
+2026-11-03,13,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-03,13,Cetak Warna,11,2500,0,selesai
+2026-11-03,13,Jilid,6,9000,0,selesai
+2026-11-03,13,Stiker (lembar),3,15000,0,selesai
+2026-11-03,14,Fotokopi (10 lembar),34,3000,0,selesai
+2026-11-03,14,Cetak Warna,24,2500,0,selesai
+2026-11-03,14,Jilid,3,9000,0,selesai
+2026-11-03,14,Spanduk (meter),2,35000,0,selesai
+2026-11-03,15,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-03,15,Cetak Warna,14,2500,0,selesai
+2026-11-03,15,Jilid,1,9000,0,selesai
+2026-11-03,15,Spanduk (meter),1,35000,0,selesai
+2026-11-03,15,Stiker (lembar),2,15000,0,selesai
+2026-11-03,16,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-03,16,Cetak Warna,11,2500,0,selesai
+2026-11-03,16,Spanduk (meter),1,35000,0,selesai
+2026-11-03,16,Stiker (lembar),1,15000,0,selesai
+2026-11-03,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-03,17,Cetak Warna,8,2500,0,selesai
+2026-11-03,17,Spanduk (meter),1,35000,0,selesai
+2026-11-03,17,Stiker (lembar),1,15000,0,selesai
+2026-11-04,8,Fotokopi (10 lembar),31,3000,0,selesai
+2026-11-04,8,Cetak Warna,16,2500,0,selesai
+2026-11-04,8,Jilid,3,9000,0,selesai
+2026-11-04,9,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-04,9,Cetak Warna,13,2500,0,selesai
+2026-11-04,9,Jilid,2,9000,0,selesai
+2026-11-04,9,Spanduk (meter),1,35000,0,selesai
+2026-11-04,10,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-04,10,Cetak Warna,21,2500,0,selesai
+2026-11-04,10,Cetak Warna,1,2500,0,batal
+2026-11-04,10,Jilid,2,9000,0,selesai
+2026-11-04,10,Stiker (lembar),3,15000,0,selesai
+2026-11-04,11,Fotokopi (10 lembar),24,3000,0,selesai
+2026-11-04,11,Cetak Warna,10,2500,0,selesai
+2026-11-04,11,Jilid,3,9000,0,selesai
+2026-11-04,11,Spanduk (meter),1,35000,0,selesai
+2026-11-04,11,Stiker (lembar),1,15000,0,selesai
+2026-11-04,12,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-04,12,Cetak Warna,4,2500,0,selesai
+2026-11-04,12,Spanduk (meter),1,35000,0,selesai
+2026-11-04,13,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-04,13,Cetak Warna,12,2500,0,selesai
+2026-11-04,13,Jilid,2,9000,0,selesai
+2026-11-04,13,Spanduk (meter),1,35000,0,selesai
+2026-11-04,13,Stiker (lembar),3,15000,0,selesai
+2026-11-04,14,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-04,14,Cetak Warna,15,2500,0,selesai
+2026-11-04,14,Jilid,1,9000,0,selesai
+2026-11-04,14,Spanduk (meter),2,35000,0,selesai
+2026-11-04,14,Stiker (lembar),3,15000,0,selesai
+2026-11-04,15,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-04,15,Cetak Warna,14,2500,0,selesai
+2026-11-04,15,Jilid,3,9000,0,selesai
+2026-11-04,15,Stiker (lembar),2,15000,0,selesai
+2026-11-04,16,Fotokopi (10 lembar),13,3000,0,selesai
+2026-11-04,16,Cetak Warna,10,2500,0,selesai
+2026-11-04,16,Cetak Warna,1,2500,0,batal
+2026-11-04,16,Spanduk (meter),1,35000,0,selesai
+2026-11-04,17,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-04,17,Cetak Warna,12,2500,0,selesai
+2026-11-04,17,Jilid,1,9000,0,selesai
+2026-11-05,8,Fotokopi (10 lembar),13,3000,0,selesai
+2026-11-05,8,Cetak Warna,14,2500,0,selesai
+2026-11-05,8,Jilid,1,9000,0,selesai
+2026-11-05,8,Spanduk (meter),1,35000,0,selesai
+2026-11-05,9,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-05,9,Cetak Warna,14,2500,0,selesai
+2026-11-05,9,Jilid,2,9000,0,selesai
+2026-11-05,9,Spanduk (meter),2,35000,0,selesai
+2026-11-05,9,Stiker (lembar),2,15000,0,selesai
+2026-11-05,10,Fotokopi (10 lembar),27,3000,0,selesai
+2026-11-05,10,Cetak Warna,13,2500,0,selesai
+2026-11-05,10,Jilid,1,9000,0,selesai
+2026-11-05,10,Stiker (lembar),2,15000,0,selesai
+2026-11-05,11,Fotokopi (10 lembar),16,3000,0,selesai
+2026-11-05,11,Cetak Warna,11,2500,0,selesai
+2026-11-05,11,Jilid,3,9000,0,selesai
+2026-11-05,12,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-05,12,Cetak Warna,12,2500,0,selesai
+2026-11-05,12,Jilid,2,9000,0,selesai
+2026-11-05,12,Spanduk (meter),1,35000,0,selesai
+2026-11-05,12,Stiker (lembar),1,15000,0,selesai
+2026-11-05,13,Fotokopi (10 lembar),27,3000,0,selesai
+2026-11-05,13,Cetak Warna,10,2500,0,selesai
+2026-11-05,13,Stiker (lembar),2,15000,0,selesai
+2026-11-05,14,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-05,14,Cetak Warna,13,2500,0,selesai
+2026-11-05,14,Jilid,2,9000,0,selesai
+2026-11-05,14,Spanduk (meter),1,35000,0,selesai
+2026-11-05,14,Stiker (lembar),2,15000,0,selesai
+2026-11-05,15,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-05,15,Cetak Warna,15,2500,0,selesai
+2026-11-05,15,Jilid,2,9000,0,selesai
+2026-11-05,15,Spanduk (meter),1,35000,0,selesai
+2026-11-05,16,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-05,16,Cetak Warna,6,2500,0,selesai
+2026-11-05,16,Jilid,2,9000,0,selesai
+2026-11-05,17,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-05,17,Cetak Warna,9,2500,0,selesai
+2026-11-05,17,Stiker (lembar),2,15000,0,selesai
+2026-11-06,8,Fotokopi (10 lembar),26,3000,0,selesai
+2026-11-06,8,Cetak Warna,16,2500,0,selesai
+2026-11-06,8,Stiker (lembar),2,15000,0,selesai
+2026-11-06,9,Fotokopi (10 lembar),24,3000,0,selesai
+2026-11-06,9,Cetak Warna,15,2500,0,selesai
+2026-11-06,9,Jilid,2,9000,0,selesai
+2026-11-06,9,Spanduk (meter),2,35000,0,selesai
+2026-11-06,9,Stiker (lembar),2,15000,0,selesai
+2026-11-06,10,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-06,10,Cetak Warna,26,2500,0,selesai
+2026-11-06,10,Jilid,6,9000,0,selesai
+2026-11-06,10,Stiker (lembar),2,15000,0,selesai
+2026-11-06,10,Stiker (lembar),1,15000,0,batal
+2026-11-06,11,Fotokopi (10 lembar),24,3000,0,selesai
+2026-11-06,11,Cetak Warna,15,2500,0,selesai
+2026-11-06,11,Spanduk (meter),1,35000,0,selesai
+2026-11-06,11,Stiker (lembar),1,15000,0,selesai
+2026-11-06,12,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-06,12,Cetak Warna,15,2500,0,selesai
+2026-11-06,12,Spanduk (meter),2,35000,0,selesai
+2026-11-06,12,Stiker (lembar),1,15000,0,selesai
+2026-11-06,13,Fotokopi (10 lembar),28,3000,0,selesai
+2026-11-06,13,Cetak Warna,17,2500,0,selesai
+2026-11-06,13,Jilid,3,9000,0,selesai
+2026-11-06,13,Spanduk (meter),1,35000,0,selesai
+2026-11-06,14,Fotokopi (10 lembar),30,3000,0,selesai
+2026-11-06,14,Cetak Warna,14,2500,0,selesai
+2026-11-06,14,Jilid,3,9000,0,selesai
+2026-11-06,14,Spanduk (meter),1,35000,0,selesai
+2026-11-06,14,Stiker (lembar),2,15000,0,selesai
+2026-11-06,15,Fotokopi (10 lembar),17,3000,0,selesai
+2026-11-06,15,Cetak Warna,11,2500,0,selesai
+2026-11-06,15,Jilid,4,9000,0,selesai
+2026-11-06,15,Stiker (lembar),1,15000,0,selesai
+2026-11-06,16,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-06,16,Cetak Warna,7,2500,0,selesai
+2026-11-06,16,Stiker (lembar),1,15000,0,selesai
+2026-11-06,17,Fotokopi (10 lembar),17,3000,0,selesai
+2026-11-06,17,Cetak Warna,4,2500,0,selesai
+2026-11-06,17,Spanduk (meter),1,35000,0,selesai
+2026-11-06,17,Stiker (lembar),1,15000,0,selesai
+2026-11-07,8,Fotokopi (10 lembar),6,3000,0,selesai
+2026-11-07,8,Cetak Warna,6,2500,0,selesai
+2026-11-07,8,Cetak Warna,1,2500,0,batal
+2026-11-07,8,Jilid,1,9000,0,selesai
+2026-11-07,9,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-07,9,Cetak Warna,5,2500,0,selesai
+2026-11-07,9,Stiker (lembar),2,15000,0,selesai
+2026-11-07,10,Fotokopi (10 lembar),8,3000,0,selesai
+2026-11-07,10,Cetak Warna,4,2500,0,selesai
+2026-11-07,10,Jilid,3,9000,0,selesai
+2026-11-07,11,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-07,11,Cetak Warna,6,2500,0,selesai
+2026-11-07,11,Jilid,1,9000,0,selesai
+2026-11-07,11,Spanduk (meter),1,35000,0,selesai
+2026-11-07,11,Stiker (lembar),2,15000,0,selesai
+2026-11-07,12,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-07,12,Cetak Warna,9,2500,0,selesai
+2026-11-07,13,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-07,13,Cetak Warna,5,2500,0,selesai
+2026-11-07,13,Spanduk (meter),2,35000,0,selesai
+2026-11-07,14,Fotokopi (10 lembar),9,3000,0,selesai
+2026-11-07,14,Cetak Warna,6,2500,0,selesai
+2026-11-07,14,Jilid,1,9000,0,selesai
+2026-11-07,15,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-07,15,Cetak Warna,3,2500,0,selesai
+2026-11-07,15,Stiker (lembar),1,15000,0,selesai
+2026-11-07,16,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-07,16,Cetak Warna,6,2500,0,selesai
+2026-11-07,16,Jilid,1,9000,0,selesai
+2026-11-07,17,Fotokopi (10 lembar),3,3000,0,selesai
+2026-11-07,17,Cetak Warna,2,2500,0,selesai
+2026-11-08,8,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-08,8,Cetak Warna,2,2500,0,selesai
+2026-11-08,8,Jilid,1,9000,0,selesai
+2026-11-08,8,Spanduk (meter),1,35000,0,selesai
+2026-11-08,9,Fotokopi (10 lembar),8,3000,0,selesai
+2026-11-08,9,Cetak Warna,6,2500,0,selesai
+2026-11-08,9,Jilid,2,9000,0,selesai
+2026-11-08,9,Spanduk (meter),1,35000,0,selesai
+2026-11-08,10,Fotokopi (10 lembar),15,3000,0,selesai
+2026-11-08,10,Cetak Warna,8,2500,0,selesai
+2026-11-08,10,Jilid,2,9000,0,selesai
+2026-11-08,10,Stiker (lembar),1,15000,0,selesai
+2026-11-08,11,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-08,11,Cetak Warna,3,2500,0,selesai
+2026-11-08,12,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-08,12,Cetak Warna,5,2500,0,selesai
+2026-11-08,12,Spanduk (meter),1,35000,0,selesai
+2026-11-08,13,Fotokopi (10 lembar),6,3000,0,selesai
+2026-11-08,13,Cetak Warna,6,2500,0,selesai
+2026-11-08,13,Stiker (lembar),2,15000,0,selesai
+2026-11-08,14,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-08,14,Cetak Warna,7,2500,0,selesai
+2026-11-08,14,Stiker (lembar),1,15000,0,selesai
+2026-11-08,15,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-08,15,Cetak Warna,3,2500,0,selesai
+2026-11-08,15,Jilid,2,9000,0,selesai
+2026-11-08,15,Stiker (lembar),1,15000,0,selesai
+2026-11-08,16,Fotokopi (10 lembar),3,3000,0,selesai
+2026-11-08,16,Cetak Warna,6,2500,0,selesai
+2026-11-08,17,Fotokopi (10 lembar),4,3000,0,selesai
+2026-11-08,17,Cetak Warna,4,2500,0,selesai
+2026-11-09,8,Fotokopi (10 lembar),26,3000,0,selesai
+2026-11-09,8,Cetak Warna,18,2500,0,selesai
+2026-11-09,8,Jilid,4,9000,0,selesai
+2026-11-09,8,Spanduk (meter),1,35000,0,selesai
+2026-11-09,9,Fotokopi (10 lembar),31,3000,0,selesai
+2026-11-09,9,Cetak Warna,22,2500,0,selesai
+2026-11-09,9,Jilid,5,9000,0,selesai
+2026-11-09,9,Jilid,1,9000,0,batal
+2026-11-09,9,Spanduk (meter),1,35000,0,selesai
+2026-11-09,9,Stiker (lembar),1,15000,0,selesai
+2026-11-09,10,Fotokopi (10 lembar),40,3000,0,selesai
+2026-11-09,10,Cetak Warna,24,2500,0,selesai
+2026-11-09,10,Spanduk (meter),1,35000,0,selesai
+2026-11-09,10,Stiker (lembar),3,15000,0,selesai
+2026-11-09,11,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-09,11,Cetak Warna,14,2500,0,selesai
+2026-11-09,11,Jilid,2,9000,0,selesai
+2026-11-09,11,Spanduk (meter),1,35000,0,selesai
+2026-11-09,11,Stiker (lembar),2,15000,0,selesai
+2026-11-09,12,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-09,12,Cetak Warna,9,2500,0,selesai
+2026-11-09,12,Jilid,1,9000,0,selesai
+2026-11-09,12,Stiker (lembar),1,15000,0,selesai
+2026-11-09,13,Fotokopi (10 lembar),24,3000,0,selesai
+2026-11-09,13,Cetak Warna,14,2500,0,selesai
+2026-11-09,13,Jilid,1,9000,0,selesai
+2026-11-09,13,Spanduk (meter),1,35000,0,selesai
+2026-11-09,13,Stiker (lembar),2,15000,0,selesai
+2026-11-09,14,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-09,14,Cetak Warna,12,2500,0,selesai
+2026-11-09,14,Jilid,1,9000,0,selesai
+2026-11-09,14,Spanduk (meter),1,35000,0,selesai
+2026-11-09,14,Stiker (lembar),1,15000,0,selesai
+2026-11-09,15,Fotokopi (10 lembar),29,3000,0,selesai
+2026-11-09,15,Cetak Warna,13,2500,0,selesai
+2026-11-09,15,Jilid,1,9000,0,selesai
+2026-11-09,15,Stiker (lembar),1,15000,0,selesai
+2026-11-09,16,Fotokopi (10 lembar),6,3000,0,selesai
+2026-11-09,16,Cetak Warna,6,2500,0,selesai
+2026-11-09,16,Jilid,3,9000,0,selesai
+2026-11-09,16,Stiker (lembar),2,15000,0,selesai
+2026-11-09,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-09,17,Cetak Warna,4,2500,0,selesai
+2026-11-09,17,Spanduk (meter),2,35000,0,selesai
+2026-11-10,8,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-10,8,Cetak Warna,18,2500,0,selesai
+2026-11-10,8,Jilid,1,9000,0,selesai
+2026-11-10,8,Spanduk (meter),1,35000,0,selesai
+2026-11-10,9,Fotokopi (10 lembar),24,3000,0,selesai
+2026-11-10,9,Cetak Warna,21,2500,0,selesai
+2026-11-10,9,Jilid,1,9000,0,selesai
+2026-11-10,9,Spanduk (meter),2,35000,0,selesai
+2026-11-10,10,Fotokopi (10 lembar),26,3000,0,selesai
+2026-11-10,10,Cetak Warna,22,2500,0,selesai
+2026-11-10,10,Jilid,2,9000,0,selesai
+2026-11-10,10,Stiker (lembar),2,15000,0,selesai
+2026-11-10,11,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-10,11,Cetak Warna,13,2500,0,selesai
+2026-11-10,11,Jilid,2,9000,0,selesai
+2026-11-10,11,Spanduk (meter),2,35000,0,selesai
+2026-11-10,11,Stiker (lembar),3,15000,0,selesai
+2026-11-10,12,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-10,12,Cetak Warna,6,2500,0,selesai
+2026-11-10,12,Jilid,1,9000,0,selesai
+2026-11-10,12,Stiker (lembar),1,15000,0,selesai
+2026-11-10,13,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-10,13,Cetak Warna,15,2500,0,selesai
+2026-11-10,13,Jilid,2,9000,0,selesai
+2026-11-10,13,Stiker (lembar),2,15000,0,selesai
+2026-11-10,14,Fotokopi (10 lembar),28,3000,0,selesai
+2026-11-10,14,Cetak Warna,13,2500,0,selesai
+2026-11-10,14,Jilid,5,9000,0,selesai
+2026-11-10,14,Spanduk (meter),1,35000,0,selesai
+2026-11-10,14,Stiker (lembar),2,15000,0,selesai
+2026-11-10,15,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-10,15,Cetak Warna,12,2500,0,selesai
+2026-11-10,15,Jilid,1,9000,0,selesai
+2026-11-10,15,Spanduk (meter),1,35000,0,selesai
+2026-11-10,15,Stiker (lembar),3,15000,0,selesai
+2026-11-10,16,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-10,16,Cetak Warna,12,2500,0,selesai
+2026-11-10,16,Jilid,3,9000,0,selesai
+2026-11-10,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-10,17,Cetak Warna,4,2500,0,selesai
+2026-11-10,17,Spanduk (meter),1,35000,0,selesai
+2026-11-11,8,Fotokopi (10 lembar),26,3000,0,selesai
+2026-11-11,8,Cetak Warna,15,2500,0,selesai
+2026-11-11,8,Jilid,2,9000,0,selesai
+2026-11-11,8,Spanduk (meter),1,35000,0,selesai
+2026-11-11,8,Stiker (lembar),2,15000,0,selesai
+2026-11-11,9,Fotokopi (10 lembar),27,3000,0,selesai
+2026-11-11,9,Cetak Warna,14,2500,0,selesai
+2026-11-11,9,Jilid,3,9000,0,selesai
+2026-11-11,9,Spanduk (meter),1,35000,0,selesai
+2026-11-11,10,Fotokopi (10 lembar),30,3000,0,selesai
+2026-11-11,10,Cetak Warna,14,2500,0,selesai
+2026-11-11,10,Jilid,2,9000,0,selesai
+2026-11-11,10,Stiker (lembar),2,15000,0,selesai
+2026-11-11,11,Fotokopi (10 lembar),28,3000,0,selesai
+2026-11-11,11,Cetak Warna,21,2500,0,selesai
+2026-11-11,11,Jilid,1,9000,0,selesai
+2026-11-11,11,Spanduk (meter),1,35000,0,selesai
+2026-11-11,11,Stiker (lembar),2,15000,0,selesai
+2026-11-11,12,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-11,12,Cetak Warna,15,2500,0,selesai
+2026-11-11,12,Spanduk (meter),1,35000,0,selesai
+2026-11-11,12,Stiker (lembar),3,15000,0,selesai
+2026-11-11,13,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-11,13,Cetak Warna,16,2500,0,selesai
+2026-11-11,13,Jilid,4,9000,0,selesai
+2026-11-11,13,Spanduk (meter),1,35000,0,selesai
+2026-11-11,13,Stiker (lembar),1,15000,0,selesai
+2026-11-11,14,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-11,14,Cetak Warna,21,2500,0,selesai
+2026-11-11,14,Jilid,2,9000,0,selesai
+2026-11-11,14,Spanduk (meter),1,35000,0,selesai
+2026-11-11,14,Stiker (lembar),2,15000,0,selesai
+2026-11-11,15,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-11,15,Cetak Warna,10,2500,0,selesai
+2026-11-11,15,Jilid,4,9000,0,selesai
+2026-11-11,15,Spanduk (meter),2,35000,0,selesai
+2026-11-11,16,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-11,16,Cetak Warna,9,2500,0,selesai
+2026-11-11,16,Jilid,1,9000,0,selesai
+2026-11-11,16,Stiker (lembar),1,15000,0,selesai
+2026-11-11,17,Fotokopi (10 lembar),15,3000,0,selesai
+2026-11-11,17,Cetak Warna,6,2500,0,selesai
+2026-11-12,8,Fotokopi (10 lembar),24,3000,0,selesai
+2026-11-12,8,Cetak Warna,10,2500,0,selesai
+2026-11-12,8,Jilid,1,9000,0,selesai
+2026-11-12,8,Stiker (lembar),2,15000,0,selesai
+2026-11-12,9,Fotokopi (10 lembar),33,3000,0,selesai
+2026-11-12,9,Cetak Warna,15,2500,0,selesai
+2026-11-12,9,Jilid,3,9000,0,selesai
+2026-11-12,9,Spanduk (meter),1,35000,0,selesai
+2026-11-12,9,Stiker (lembar),3,15000,0,selesai
+2026-11-12,10,Fotokopi (10 lembar),30,3000,0,selesai
+2026-11-12,10,Cetak Warna,16,2500,0,selesai
+2026-11-12,10,Spanduk (meter),1,35000,0,selesai
+2026-11-12,11,Fotokopi (10 lembar),28,3000,0,selesai
+2026-11-12,11,Cetak Warna,16,2500,0,selesai
+2026-11-12,11,Cetak Warna,1,2500,0,batal
+2026-11-12,11,Jilid,2,9000,0,selesai
+2026-11-12,11,Stiker (lembar),1,15000,0,selesai
+2026-11-12,12,Fotokopi (10 lembar),24,3000,0,selesai
+2026-11-12,12,Cetak Warna,7,2500,0,selesai
+2026-11-12,12,Jilid,4,9000,0,selesai
+2026-11-12,12,Stiker (lembar),3,15000,0,selesai
+2026-11-12,13,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-12,13,Cetak Warna,18,2500,0,selesai
+2026-11-12,13,Jilid,1,9000,0,selesai
+2026-11-12,14,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-12,14,Cetak Warna,19,2500,0,selesai
+2026-11-12,14,Spanduk (meter),1,35000,0,selesai
+2026-11-12,15,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-12,15,Cetak Warna,17,2500,0,selesai
+2026-11-12,15,Jilid,3,9000,0,selesai
+2026-11-12,15,Spanduk (meter),3,35000,0,selesai
+2026-11-12,15,Stiker (lembar),1,15000,0,selesai
+2026-11-12,16,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-12,16,Cetak Warna,12,2500,0,selesai
+2026-11-12,16,Jilid,1,9000,0,selesai
+2026-11-12,16,Stiker (lembar),2,15000,0,selesai
+2026-11-12,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-12,17,Cetak Warna,4,2500,0,selesai
+2026-11-12,17,Jilid,3,9000,0,selesai
+2026-11-12,17,Spanduk (meter),1,35000,0,selesai
+2026-11-12,17,Stiker (lembar),1,15000,0,selesai
+2026-11-13,8,Fotokopi (10 lembar),27,3000,0,selesai
+2026-11-13,8,Cetak Warna,10,2500,0,selesai
+2026-11-13,8,Jilid,1,9000,0,selesai
+2026-11-13,8,Spanduk (meter),2,35000,0,selesai
+2026-11-13,9,Fotokopi (10 lembar),35,3000,0,selesai
+2026-11-13,9,Cetak Warna,17,2500,0,selesai
+2026-11-13,9,Jilid,4,9000,0,selesai
+2026-11-13,9,Stiker (lembar),1,15000,0,selesai
+2026-11-13,10,Fotokopi (10 lembar),28,3000,0,selesai
+2026-11-13,10,Cetak Warna,19,2500,0,selesai
+2026-11-13,10,Jilid,4,9000,0,selesai
+2026-11-13,10,Spanduk (meter),3,35000,0,selesai
+2026-11-13,10,Stiker (lembar),2,15000,0,selesai
+2026-11-13,11,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-13,11,Cetak Warna,11,2500,0,selesai
+2026-11-13,11,Jilid,2,9000,0,selesai
+2026-11-13,11,Stiker (lembar),1,15000,0,selesai
+2026-11-13,12,Fotokopi (10 lembar),22,3000,0,selesai
+2026-11-13,12,Cetak Warna,14,2500,0,selesai
+2026-11-13,12,Stiker (lembar),4,15000,0,selesai
+2026-11-13,13,Fotokopi (10 lembar),22,3000,0,selesai
+2026-11-13,13,Cetak Warna,16,2500,0,selesai
+2026-11-13,13,Jilid,1,9000,0,selesai
+2026-11-13,13,Spanduk (meter),1,35000,0,selesai
+2026-11-13,13,Stiker (lembar),1,15000,0,selesai
+2026-11-13,14,Fotokopi (10 lembar),27,3000,0,selesai
+2026-11-13,14,Cetak Warna,10,2500,0,selesai
+2026-11-13,14,Jilid,2,9000,0,selesai
+2026-11-13,14,Stiker (lembar),2,15000,0,selesai
+2026-11-13,15,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-13,15,Cetak Warna,20,2500,0,selesai
+2026-11-13,15,Jilid,2,9000,0,selesai
+2026-11-13,15,Spanduk (meter),1,35000,0,selesai
+2026-11-13,16,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-13,16,Cetak Warna,12,2500,0,selesai
+2026-11-13,16,Jilid,2,9000,0,selesai
+2026-11-13,16,Stiker (lembar),1,15000,0,selesai
+2026-11-13,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-13,17,Cetak Warna,10,2500,0,selesai
+2026-11-13,17,Spanduk (meter),1,35000,0,selesai
+2026-11-13,17,Stiker (lembar),1,15000,0,selesai
+2026-11-14,8,Fotokopi (10 lembar),4,3000,0,selesai
+2026-11-14,8,Cetak Warna,6,2500,0,selesai
+2026-11-14,9,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-14,9,Cetak Warna,6,2500,0,selesai
+2026-11-14,9,Jilid,2,9000,0,selesai
+2026-11-14,9,Spanduk (meter),1,35000,0,selesai
+2026-11-14,10,Fotokopi (10 lembar),13,3000,0,selesai
+2026-11-14,10,Cetak Warna,5,2500,0,selesai
+2026-11-14,10,Jilid,1,9000,0,selesai
+2026-11-14,10,Stiker (lembar),2,15000,0,selesai
+2026-11-14,11,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-14,11,Cetak Warna,8,2500,0,selesai
+2026-11-14,11,Jilid,1,9000,0,selesai
+2026-11-14,11,Spanduk (meter),1,35000,0,selesai
+2026-11-14,11,Stiker (lembar),1,15000,0,selesai
+2026-11-14,12,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-14,12,Cetak Warna,3,2500,0,selesai
+2026-11-14,13,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-14,13,Cetak Warna,5,2500,0,selesai
+2026-11-14,14,Fotokopi (10 lembar),9,3000,0,selesai
+2026-11-14,14,Fotokopi (10 lembar),1,3000,0,batal
+2026-11-14,14,Cetak Warna,9,2500,0,selesai
+2026-11-14,14,Jilid,2,9000,0,selesai
+2026-11-14,15,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-14,15,Cetak Warna,6,2500,0,selesai
+2026-11-14,15,Spanduk (meter),1,35000,0,selesai
+2026-11-14,15,Stiker (lembar),1,15000,0,selesai
+2026-11-14,16,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-14,16,Cetak Warna,3,2500,0,selesai
+2026-11-14,17,Fotokopi (10 lembar),4,3000,0,selesai
+2026-11-14,17,Cetak Warna,4,2500,0,selesai
+2026-11-14,17,Jilid,1,9000,0,selesai
+2026-11-14,17,Stiker (lembar),1,15000,0,selesai
+2026-11-15,8,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-15,8,Cetak Warna,5,2500,0,selesai
+2026-11-15,8,Stiker (lembar),1,15000,0,selesai
+2026-11-15,9,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-15,9,Cetak Warna,5,2500,0,selesai
+2026-11-15,9,Jilid,1,9000,0,selesai
+2026-11-15,9,Spanduk (meter),1,35000,0,selesai
+2026-11-15,10,Fotokopi (10 lembar),13,3000,0,selesai
+2026-11-15,10,Cetak Warna,7,2500,0,selesai
+2026-11-15,10,Spanduk (meter),2,35000,0,selesai
+2026-11-15,11,Fotokopi (10 lembar),8,3000,0,selesai
+2026-11-15,11,Cetak Warna,7,2500,0,selesai
+2026-11-15,12,Fotokopi (10 lembar),8,3000,0,selesai
+2026-11-15,12,Cetak Warna,3,2500,0,selesai
+2026-11-15,12,Jilid,2,9000,0,selesai
+2026-11-15,12,Stiker (lembar),1,15000,0,selesai
+2026-11-15,13,Fotokopi (10 lembar),6,3000,0,selesai
+2026-11-15,13,Cetak Warna,6,2500,0,selesai
+2026-11-15,13,Jilid,2,9000,0,selesai
+2026-11-15,14,Fotokopi (10 lembar),9,3000,0,selesai
+2026-11-15,14,Cetak Warna,4,2500,0,selesai
+2026-11-15,14,Stiker (lembar),1,15000,0,selesai
+2026-11-15,15,Fotokopi (10 lembar),8,3000,0,selesai
+2026-11-15,15,Cetak Warna,6,2500,0,selesai
+2026-11-15,15,Jilid,1,9000,0,selesai
+2026-11-15,16,Fotokopi (10 lembar),3,3000,0,selesai
+2026-11-15,16,Cetak Warna,3,2500,0,selesai
+2026-11-15,16,Stiker (lembar),1,15000,0,selesai
+2026-11-15,17,Fotokopi (10 lembar),3,3000,0,selesai
+2026-11-15,17,Cetak Warna,1,2500,0,selesai
+2026-11-16,8,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-16,8,Cetak Warna,12,2500,0,selesai
+2026-11-16,8,Jilid,1,9000,0,selesai
+2026-11-16,8,Stiker (lembar),1,15000,0,selesai
+2026-11-16,9,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-16,9,Cetak Warna,17,2500,0,selesai
+2026-11-16,9,Jilid,1,9000,0,selesai
+2026-11-16,9,Spanduk (meter),1,35000,0,selesai
+2026-11-16,9,Stiker (lembar),1,15000,0,selesai
+2026-11-16,10,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-16,10,Cetak Warna,14,2500,0,selesai
+2026-11-16,10,Spanduk (meter),2,35000,0,selesai
+2026-11-16,10,Stiker (lembar),1,15000,0,selesai
+2026-11-16,11,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-16,11,Cetak Warna,13,2500,0,selesai
+2026-11-16,11,Jilid,2,9000,0,selesai
+2026-11-16,11,Spanduk (meter),1,35000,0,selesai
+2026-11-16,11,Stiker (lembar),2,15000,0,selesai
+2026-11-16,12,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-16,12,Cetak Warna,9,2500,0,selesai
+2026-11-16,12,Jilid,1,9000,0,selesai
+2026-11-16,12,Stiker (lembar),3,15000,0,selesai
+2026-11-16,13,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-16,13,Cetak Warna,12,2500,0,selesai
+2026-11-16,13,Jilid,2,9000,0,selesai
+2026-11-16,13,Spanduk (meter),2,35000,0,selesai
+2026-11-16,14,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-16,14,Cetak Warna,13,2500,0,selesai
+2026-11-16,14,Jilid,1,9000,0,selesai
+2026-11-16,14,Stiker (lembar),1,15000,0,selesai
+2026-11-16,15,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-16,15,Cetak Warna,12,2500,0,selesai
+2026-11-16,15,Jilid,3,9000,0,selesai
+2026-11-16,15,Stiker (lembar),2,15000,0,selesai
+2026-11-16,16,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-16,16,Cetak Warna,9,2500,0,selesai
+2026-11-16,16,Jilid,3,9000,0,selesai
+2026-11-16,16,Spanduk (meter),1,35000,0,selesai
+2026-11-16,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-16,17,Cetak Warna,7,2500,0,selesai
+2026-11-16,17,Jilid,2,9000,0,selesai
+2026-11-17,8,Fotokopi (10 lembar),16,3000,0,selesai
+2026-11-17,8,Cetak Warna,15,2500,0,selesai
+2026-11-17,8,Jilid,1,9000,0,selesai
+2026-11-17,8,Spanduk (meter),2,35000,0,selesai
+2026-11-17,8,Stiker (lembar),2,15000,0,selesai
+2026-11-17,9,Fotokopi (10 lembar),31,3000,0,selesai
+2026-11-17,9,Cetak Warna,17,2500,0,selesai
+2026-11-17,9,Jilid,1,9000,0,selesai
+2026-11-17,9,Spanduk (meter),2,35000,0,selesai
+2026-11-17,9,Stiker (lembar),2,15000,0,selesai
+2026-11-17,10,Fotokopi (10 lembar),30,3000,0,selesai
+2026-11-17,10,Cetak Warna,22,2500,0,selesai
+2026-11-17,10,Jilid,1,9000,0,selesai
+2026-11-17,10,Spanduk (meter),2,35000,0,selesai
+2026-11-17,10,Stiker (lembar),3,15000,0,selesai
+2026-11-17,11,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-17,11,Cetak Warna,7,2500,0,selesai
+2026-11-17,11,Jilid,3,9000,0,selesai
+2026-11-17,11,Spanduk (meter),1,35000,0,selesai
+2026-11-17,11,Stiker (lembar),2,15000,0,selesai
+2026-11-17,12,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-17,12,Cetak Warna,19,2500,0,selesai
+2026-11-17,12,Jilid,2,9000,0,selesai
+2026-11-17,13,Fotokopi (10 lembar),36,3000,0,selesai
+2026-11-17,13,Cetak Warna,17,2500,0,selesai
+2026-11-17,13,Jilid,3,9000,0,selesai
+2026-11-17,13,Spanduk (meter),1,35000,0,selesai
+2026-11-17,14,Fotokopi (10 lembar),35,3000,0,selesai
+2026-11-17,14,Cetak Warna,15,2500,0,selesai
+2026-11-17,14,Jilid,1,9000,0,selesai
+2026-11-17,14,Stiker (lembar),1,15000,0,selesai
+2026-11-17,15,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-17,15,Cetak Warna,16,2500,0,selesai
+2026-11-17,15,Stiker (lembar),2,15000,0,selesai
+2026-11-17,16,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-17,16,Cetak Warna,4,2500,0,selesai
+2026-11-17,16,Jilid,2,9000,0,selesai
+2026-11-17,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-17,17,Cetak Warna,4,2500,0,selesai
+2026-11-17,17,Jilid,4,9000,0,selesai
+2026-11-17,17,Stiker (lembar),1,15000,0,selesai
+2026-11-18,8,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-18,8,Cetak Warna,11,2500,0,selesai
+2026-11-18,8,Jilid,2,9000,0,selesai
+2026-11-18,8,Spanduk (meter),2,35000,0,selesai
+2026-11-18,9,Fotokopi (10 lembar),30,3000,0,selesai
+2026-11-18,9,Cetak Warna,15,2500,0,selesai
+2026-11-18,9,Spanduk (meter),1,35000,0,selesai
+2026-11-18,9,Stiker (lembar),7,15000,0,selesai
+2026-11-18,10,Fotokopi (10 lembar),27,3000,0,selesai
+2026-11-18,10,Cetak Warna,13,2500,0,selesai
+2026-11-18,10,Jilid,5,9000,0,selesai
+2026-11-18,10,Spanduk (meter),1,35000,0,selesai
+2026-11-18,10,Stiker (lembar),1,15000,0,selesai
+2026-11-18,11,Fotokopi (10 lembar),29,3000,0,selesai
+2026-11-18,11,Cetak Warna,21,2500,0,selesai
+2026-11-18,11,Jilid,3,9000,0,selesai
+2026-11-18,11,Stiker (lembar),2,15000,0,selesai
+2026-11-18,12,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-18,12,Cetak Warna,16,2500,0,selesai
+2026-11-18,12,Jilid,2,9000,0,selesai
+2026-11-18,12,Spanduk (meter),1,35000,0,selesai
+2026-11-18,13,Fotokopi (10 lembar),27,3000,0,selesai
+2026-11-18,13,Cetak Warna,11,2500,0,selesai
+2026-11-18,13,Jilid,3,9000,0,selesai
+2026-11-18,13,Stiker (lembar),1,15000,0,selesai
+2026-11-18,14,Fotokopi (10 lembar),26,3000,0,selesai
+2026-11-18,14,Cetak Warna,15,2500,0,selesai
+2026-11-18,14,Spanduk (meter),1,35000,0,selesai
+2026-11-18,14,Stiker (lembar),2,15000,0,selesai
+2026-11-18,15,Fotokopi (10 lembar),13,3000,0,selesai
+2026-11-18,15,Cetak Warna,16,2500,0,selesai
+2026-11-18,15,Jilid,1,9000,0,selesai
+2026-11-18,15,Spanduk (meter),2,35000,0,selesai
+2026-11-18,16,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-18,16,Cetak Warna,10,2500,0,selesai
+2026-11-18,16,Jilid,1,9000,0,selesai
+2026-11-18,17,Fotokopi (10 lembar),16,3000,0,selesai
+2026-11-18,17,Cetak Warna,7,2500,0,selesai
+2026-11-18,17,Jilid,1,9000,0,selesai
+2026-11-19,8,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-19,8,Cetak Warna,18,2500,0,selesai
+2026-11-19,8,Jilid,3,9000,0,selesai
+2026-11-19,9,Fotokopi (10 lembar),26,3000,0,selesai
+2026-11-19,9,Cetak Warna,14,2500,0,selesai
+2026-11-19,9,Jilid,2,9000,0,selesai
+2026-11-19,9,Spanduk (meter),1,35000,0,selesai
+2026-11-19,9,Stiker (lembar),1,15000,0,selesai
+2026-11-19,10,Fotokopi (10 lembar),26,3000,0,selesai
+2026-11-19,10,Cetak Warna,13,2500,0,selesai
+2026-11-19,10,Jilid,1,9000,0,selesai
+2026-11-19,10,Spanduk (meter),1,35000,0,selesai
+2026-11-19,11,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-19,11,Cetak Warna,25,2500,0,selesai
+2026-11-19,11,Stiker (lembar),1,15000,0,selesai
+2026-11-19,12,Fotokopi (10 lembar),15,3000,0,selesai
+2026-11-19,12,Cetak Warna,11,2500,0,selesai
+2026-11-19,12,Jilid,3,9000,0,selesai
+2026-11-19,12,Spanduk (meter),1,35000,0,selesai
+2026-11-19,12,Stiker (lembar),2,15000,0,selesai
+2026-11-19,13,Fotokopi (10 lembar),31,3000,0,selesai
+2026-11-19,13,Fotokopi (10 lembar),1,3000,0,batal
+2026-11-19,13,Cetak Warna,8,2500,0,selesai
+2026-11-19,13,Jilid,1,9000,0,selesai
+2026-11-19,13,Stiker (lembar),3,15000,0,selesai
+2026-11-19,14,Fotokopi (10 lembar),29,3000,0,selesai
+2026-11-19,14,Cetak Warna,10,2500,0,selesai
+2026-11-19,14,Jilid,5,9000,0,selesai
+2026-11-19,14,Spanduk (meter),3,35000,0,selesai
+2026-11-19,15,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-19,15,Cetak Warna,13,2500,0,selesai
+2026-11-19,15,Jilid,1,9000,0,selesai
+2026-11-19,15,Stiker (lembar),3,15000,0,selesai
+2026-11-19,16,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-19,16,Cetak Warna,10,2500,0,selesai
+2026-11-19,16,Spanduk (meter),1,35000,0,selesai
+2026-11-19,16,Stiker (lembar),2,15000,0,selesai
+2026-11-19,17,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-19,17,Cetak Warna,9,2500,0,selesai
+2026-11-19,17,Jilid,1,9000,0,selesai
+2026-11-20,8,Fotokopi (10 lembar),30,3000,0,selesai
+2026-11-20,8,Cetak Warna,8,2500,0,selesai
+2026-11-20,8,Jilid,1,9000,0,selesai
+2026-11-20,9,Fotokopi (10 lembar),29,3000,0,selesai
+2026-11-20,9,Cetak Warna,16,2500,0,selesai
+2026-11-20,9,Jilid,1,9000,0,selesai
+2026-11-20,9,Stiker (lembar),2,15000,0,selesai
+2026-11-20,10,Fotokopi (10 lembar),28,3000,0,selesai
+2026-11-20,10,Cetak Warna,23,2500,0,selesai
+2026-11-20,10,Jilid,1,9000,0,selesai
+2026-11-20,10,Spanduk (meter),2,35000,0,selesai
+2026-11-20,10,Stiker (lembar),4,15000,0,selesai
+2026-11-20,11,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-20,11,Cetak Warna,16,2500,0,selesai
+2026-11-20,11,Jilid,2,9000,0,selesai
+2026-11-20,11,Stiker (lembar),1,15000,0,selesai
+2026-11-20,12,Fotokopi (10 lembar),17,3000,0,selesai
+2026-11-20,12,Cetak Warna,11,2500,0,selesai
+2026-11-20,12,Jilid,3,9000,0,selesai
+2026-11-20,13,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-20,13,Cetak Warna,16,2500,0,selesai
+2026-11-20,13,Jilid,1,9000,0,selesai
+2026-11-20,13,Spanduk (meter),2,35000,0,selesai
+2026-11-20,13,Stiker (lembar),2,15000,0,selesai
+2026-11-20,14,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-20,14,Cetak Warna,19,2500,0,selesai
+2026-11-20,14,Jilid,4,9000,0,selesai
+2026-11-20,14,Stiker (lembar),1,15000,0,selesai
+2026-11-20,15,Fotokopi (10 lembar),22,3000,0,selesai
+2026-11-20,15,Cetak Warna,12,2500,0,selesai
+2026-11-20,15,Jilid,1,9000,0,selesai
+2026-11-20,15,Spanduk (meter),2,35000,0,selesai
+2026-11-20,16,Fotokopi (10 lembar),16,3000,0,selesai
+2026-11-20,16,Cetak Warna,9,2500,0,selesai
+2026-11-20,16,Jilid,1,9000,0,selesai
+2026-11-20,16,Spanduk (meter),1,35000,0,selesai
+2026-11-20,17,Fotokopi (10 lembar),9,3000,0,selesai
+2026-11-20,17,Cetak Warna,2,2500,0,selesai
+2026-11-20,17,Jilid,2,9000,0,selesai
+2026-11-20,17,Stiker (lembar),2,15000,0,selesai
+2026-11-21,8,Fotokopi (10 lembar),6,3000,0,selesai
+2026-11-21,8,Cetak Warna,7,2500,0,selesai
+2026-11-21,8,Stiker (lembar),1,15000,0,selesai
+2026-11-21,9,Fotokopi (10 lembar),5,3000,0,selesai
+2026-11-21,9,Cetak Warna,5,2500,0,selesai
+2026-11-21,9,Stiker (lembar),1,15000,0,selesai
+2026-11-21,10,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-21,10,Cetak Warna,8,2500,0,selesai
+2026-11-21,10,Jilid,1,9000,0,selesai
+2026-11-21,11,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-21,11,Cetak Warna,5,2500,0,selesai
+2026-11-21,11,Spanduk (meter),1,35000,0,selesai
+2026-11-21,11,Stiker (lembar),1,15000,0,selesai
+2026-11-21,12,Fotokopi (10 lembar),5,3000,0,selesai
+2026-11-21,12,Cetak Warna,3,2500,0,selesai
+2026-11-21,12,Jilid,1,9000,0,selesai
+2026-11-21,12,Spanduk (meter),1,35000,0,selesai
+2026-11-21,12,Stiker (lembar),1,15000,0,selesai
+2026-11-21,13,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-21,13,Cetak Warna,10,2500,0,selesai
+2026-11-21,13,Jilid,1,9000,0,selesai
+2026-11-21,14,Fotokopi (10 lembar),15,3000,0,selesai
+2026-11-21,14,Cetak Warna,4,2500,0,selesai
+2026-11-21,14,Jilid,4,9000,0,selesai
+2026-11-21,14,Spanduk (meter),1,35000,0,selesai
+2026-11-21,14,Stiker (lembar),1,15000,0,selesai
+2026-11-21,15,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-21,15,Cetak Warna,5,2500,0,selesai
+2026-11-21,16,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-21,16,Cetak Warna,6,2500,0,selesai
+2026-11-21,17,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-21,17,Cetak Warna,2,2500,0,selesai
+2026-11-22,8,Fotokopi (10 lembar),13,3000,0,selesai
+2026-11-22,8,Cetak Warna,6,2500,0,selesai
+2026-11-22,8,Stiker (lembar),2,15000,0,selesai
+2026-11-22,9,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-22,9,Cetak Warna,3,2500,0,selesai
+2026-11-22,9,Jilid,2,9000,0,selesai
+2026-11-22,10,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-22,10,Cetak Warna,1,2500,0,selesai
+2026-11-22,10,Stiker (lembar),1,15000,0,selesai
+2026-11-22,11,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-22,11,Cetak Warna,6,2500,0,selesai
+2026-11-22,11,Jilid,1,9000,0,selesai
+2026-11-22,12,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-22,12,Cetak Warna,9,2500,0,selesai
+2026-11-22,13,Fotokopi (10 lembar),5,3000,0,selesai
+2026-11-22,13,Cetak Warna,7,2500,0,selesai
+2026-11-22,13,Jilid,1,9000,0,selesai
+2026-11-22,13,Stiker (lembar),1,15000,0,selesai
+2026-11-22,14,Fotokopi (10 lembar),8,3000,0,selesai
+2026-11-22,14,Cetak Warna,6,2500,0,selesai
+2026-11-22,14,Jilid,1,9000,0,selesai
+2026-11-22,14,Spanduk (meter),2,35000,0,selesai
+2026-11-22,14,Stiker (lembar),1,15000,0,selesai
+2026-11-22,15,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-22,15,Cetak Warna,6,2500,0,selesai
+2026-11-22,15,Jilid,1,9000,0,selesai
+2026-11-22,15,Spanduk (meter),1,35000,0,selesai
+2026-11-22,16,Fotokopi (10 lembar),3,3000,0,selesai
+2026-11-22,16,Cetak Warna,4,2500,0,selesai
+2026-11-22,16,Jilid,1,9000,0,selesai
+2026-11-22,17,Cetak Warna,2,2500,0,selesai
+2026-11-23,8,Fotokopi (10 lembar),16,3000,0,selesai
+2026-11-23,8,Cetak Warna,11,2500,0,selesai
+2026-11-23,8,Jilid,1,9000,0,selesai
+2026-11-23,8,Spanduk (meter),1,35000,0,selesai
+2026-11-23,8,Stiker (lembar),2,15000,0,selesai
+2026-11-23,9,Fotokopi (10 lembar),28,3000,0,selesai
+2026-11-23,9,Cetak Warna,12,2500,0,selesai
+2026-11-23,9,Jilid,1,9000,0,selesai
+2026-11-23,9,Stiker (lembar),2,15000,0,selesai
+2026-11-23,10,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-23,10,Cetak Warna,12,2500,0,selesai
+2026-11-23,10,Jilid,4,9000,0,selesai
+2026-11-23,10,Spanduk (meter),1,35000,0,selesai
+2026-11-23,10,Stiker (lembar),2,15000,0,selesai
+2026-11-23,11,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-23,11,Cetak Warna,12,2500,0,selesai
+2026-11-23,11,Jilid,2,9000,0,selesai
+2026-11-23,11,Spanduk (meter),2,35000,0,selesai
+2026-11-23,11,Stiker (lembar),2,15000,0,selesai
+2026-11-23,12,Fotokopi (10 lembar),15,3000,0,selesai
+2026-11-23,12,Cetak Warna,10,2500,0,selesai
+2026-11-23,12,Jilid,1,9000,0,selesai
+2026-11-23,12,Spanduk (meter),2,35000,0,selesai
+2026-11-23,13,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-23,13,Cetak Warna,18,2500,0,selesai
+2026-11-23,13,Jilid,1,9000,0,selesai
+2026-11-23,13,Stiker (lembar),2,15000,0,selesai
+2026-11-23,14,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-23,14,Cetak Warna,16,2500,0,selesai
+2026-11-23,14,Jilid,2,9000,0,selesai
+2026-11-23,15,Fotokopi (10 lembar),28,3000,0,selesai
+2026-11-23,15,Cetak Warna,12,2500,0,selesai
+2026-11-23,16,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-23,16,Cetak Warna,11,2500,0,selesai
+2026-11-23,16,Jilid,1,9000,0,selesai
+2026-11-23,17,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-23,17,Cetak Warna,3,2500,0,selesai
+2026-11-23,17,Jilid,2,9000,0,selesai
+2026-11-23,17,Stiker (lembar),1,15000,0,selesai
+2026-11-24,8,Fotokopi (10 lembar),22,3000,0,selesai
+2026-11-24,8,Cetak Warna,16,2500,0,selesai
+2026-11-24,8,Jilid,1,9000,0,selesai
+2026-11-24,8,Stiker (lembar),3,15000,0,selesai
+2026-11-24,9,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-24,9,Cetak Warna,12,2500,0,selesai
+2026-11-24,9,Jilid,3,9000,0,selesai
+2026-11-24,9,Spanduk (meter),1,35000,0,selesai
+2026-11-24,10,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-24,10,Cetak Warna,10,2500,0,selesai
+2026-11-24,10,Jilid,1,9000,0,selesai
+2026-11-24,10,Spanduk (meter),1,35000,0,selesai
+2026-11-24,11,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-24,11,Cetak Warna,12,2500,0,selesai
+2026-11-24,11,Jilid,1,9000,0,selesai
+2026-11-24,12,Fotokopi (10 lembar),22,3000,0,selesai
+2026-11-24,12,Cetak Warna,12,2500,0,selesai
+2026-11-24,12,Jilid,2,9000,0,selesai
+2026-11-24,12,Spanduk (meter),2,35000,0,selesai
+2026-11-24,12,Stiker (lembar),2,15000,0,selesai
+2026-11-24,13,Fotokopi (10 lembar),29,3000,0,selesai
+2026-11-24,13,Cetak Warna,14,2500,0,selesai
+2026-11-24,13,Jilid,1,9000,0,selesai
+2026-11-24,13,Spanduk (meter),2,35000,0,selesai
+2026-11-24,13,Stiker (lembar),3,15000,0,selesai
+2026-11-24,14,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-24,14,Cetak Warna,18,2500,0,selesai
+2026-11-24,14,Jilid,1,9000,0,selesai
+2026-11-24,14,Stiker (lembar),1,15000,0,selesai
+2026-11-24,15,Fotokopi (10 lembar),16,3000,0,selesai
+2026-11-24,15,Cetak Warna,13,2500,0,selesai
+2026-11-24,15,Jilid,5,9000,0,selesai
+2026-11-24,16,Fotokopi (10 lembar),16,3000,0,selesai
+2026-11-24,16,Cetak Warna,7,2500,0,selesai
+2026-11-24,16,Jilid,1,9000,0,selesai
+2026-11-24,16,Stiker (lembar),1,15000,0,selesai
+2026-11-24,17,Fotokopi (10 lembar),9,3000,0,selesai
+2026-11-24,17,Cetak Warna,5,2500,0,selesai
+2026-11-24,17,Spanduk (meter),1,35000,0,selesai
+2026-11-24,17,Stiker (lembar),1,15000,0,selesai
+2026-11-25,8,Fotokopi (10 lembar),13,3000,0,selesai
+2026-11-25,8,Cetak Warna,17,2500,0,selesai
+2026-11-25,8,Jilid,1,9000,0,selesai
+2026-11-25,8,Stiker (lembar),1,15000,0,selesai
+2026-11-25,9,Fotokopi (10 lembar),32,3000,0,selesai
+2026-11-25,9,Cetak Warna,10,2500,0,selesai
+2026-11-25,9,Stiker (lembar),1,15000,0,selesai
+2026-11-25,10,Fotokopi (10 lembar),32,3000,0,selesai
+2026-11-25,10,Cetak Warna,17,2500,0,selesai
+2026-11-25,10,Jilid,7,9000,0,selesai
+2026-11-25,10,Stiker (lembar),1,15000,0,selesai
+2026-11-25,11,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-25,11,Cetak Warna,14,2500,0,selesai
+2026-11-25,11,Jilid,1,9000,0,selesai
+2026-11-25,11,Spanduk (meter),1,35000,0,selesai
+2026-11-25,11,Stiker (lembar),1,15000,0,selesai
+2026-11-25,12,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-25,12,Cetak Warna,11,2500,0,selesai
+2026-11-25,12,Jilid,1,9000,0,selesai
+2026-11-25,12,Spanduk (meter),1,35000,0,selesai
+2026-11-25,13,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-25,13,Cetak Warna,14,2500,0,selesai
+2026-11-25,13,Jilid,1,9000,0,selesai
+2026-11-25,13,Spanduk (meter),1,35000,0,selesai
+2026-11-25,13,Stiker (lembar),1,15000,0,selesai
+2026-11-25,14,Fotokopi (10 lembar),27,3000,0,selesai
+2026-11-25,14,Cetak Warna,26,2500,0,selesai
+2026-11-25,14,Jilid,2,9000,0,selesai
+2026-11-25,14,Stiker (lembar),3,15000,0,selesai
+2026-11-25,15,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-25,15,Cetak Warna,11,2500,0,selesai
+2026-11-25,15,Jilid,1,9000,0,selesai
+2026-11-25,15,Spanduk (meter),1,35000,0,selesai
+2026-11-25,15,Stiker (lembar),1,15000,0,selesai
+2026-11-25,16,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-25,16,Cetak Warna,5,2500,0,selesai
+2026-11-25,16,Jilid,2,9000,0,selesai
+2026-11-25,16,Spanduk (meter),1,35000,0,selesai
+2026-11-25,16,Stiker (lembar),2,15000,0,selesai
+2026-11-25,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-25,17,Cetak Warna,2,2500,0,selesai
+2026-11-25,17,Jilid,1,9000,0,selesai
+2026-11-25,17,Spanduk (meter),2,35000,0,selesai
+2026-11-25,17,Stiker (lembar),1,15000,0,selesai
+2026-11-26,8,Fotokopi (10 lembar),23,3000,0,selesai
+2026-11-26,8,Cetak Warna,14,2500,0,selesai
+2026-11-26,8,Jilid,4,9000,0,selesai
+2026-11-26,8,Stiker (lembar),1,15000,0,selesai
+2026-11-26,9,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-26,9,Cetak Warna,9,2500,0,selesai
+2026-11-26,9,Jilid,3,9000,0,selesai
+2026-11-26,9,Spanduk (meter),1,35000,0,selesai
+2026-11-26,9,Stiker (lembar),3,15000,0,selesai
+2026-11-26,10,Fotokopi (10 lembar),27,3000,0,selesai
+2026-11-26,10,Cetak Warna,14,2500,0,selesai
+2026-11-26,10,Jilid,1,9000,0,selesai
+2026-11-26,10,Spanduk (meter),2,35000,0,selesai
+2026-11-26,10,Stiker (lembar),1,15000,0,selesai
+2026-11-26,11,Fotokopi (10 lembar),29,3000,0,selesai
+2026-11-26,11,Cetak Warna,13,2500,0,selesai
+2026-11-26,11,Jilid,2,9000,0,selesai
+2026-11-26,11,Spanduk (meter),1,35000,0,selesai
+2026-11-26,11,Stiker (lembar),1,15000,0,selesai
+2026-11-26,12,Fotokopi (10 lembar),21,3000,0,selesai
+2026-11-26,12,Cetak Warna,8,2500,0,selesai
+2026-11-26,12,Jilid,2,9000,0,selesai
+2026-11-26,12,Stiker (lembar),1,15000,0,selesai
+2026-11-26,13,Fotokopi (10 lembar),22,3000,0,selesai
+2026-11-26,13,Cetak Warna,12,2500,0,selesai
+2026-11-26,13,Jilid,2,9000,0,selesai
+2026-11-26,13,Spanduk (meter),1,35000,0,selesai
+2026-11-26,13,Stiker (lembar),1,15000,0,selesai
+2026-11-26,14,Fotokopi (10 lembar),24,3000,0,selesai
+2026-11-26,14,Cetak Warna,24,2500,0,selesai
+2026-11-26,14,Jilid,2,9000,0,selesai
+2026-11-26,14,Spanduk (meter),1,35000,0,selesai
+2026-11-26,14,Stiker (lembar),1,15000,0,selesai
+2026-11-26,15,Fotokopi (10 lembar),22,3000,0,selesai
+2026-11-26,15,Cetak Warna,18,2500,0,selesai
+2026-11-26,15,Spanduk (meter),1,35000,0,selesai
+2026-11-26,15,Stiker (lembar),1,15000,0,selesai
+2026-11-26,16,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-26,16,Cetak Warna,9,2500,0,selesai
+2026-11-26,16,Jilid,1,9000,0,selesai
+2026-11-26,16,Stiker (lembar),1,15000,0,selesai
+2026-11-26,17,Fotokopi (10 lembar),9,3000,0,selesai
+2026-11-26,17,Cetak Warna,12,2500,0,selesai
+2026-11-26,17,Stiker (lembar),1,15000,0,selesai
+2026-11-27,8,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-27,8,Cetak Warna,7,2500,0,selesai
+2026-11-27,8,Jilid,4,9000,0,selesai
+2026-11-27,8,Spanduk (meter),1,35000,0,selesai
+2026-11-27,8,Stiker (lembar),2,15000,0,selesai
+2026-11-27,9,Fotokopi (10 lembar),29,3000,0,selesai
+2026-11-27,9,Cetak Warna,14,2500,0,selesai
+2026-11-27,9,Jilid,1,9000,0,selesai
+2026-11-27,10,Fotokopi (10 lembar),30,3000,0,selesai
+2026-11-27,10,Cetak Warna,12,2500,0,selesai
+2026-11-27,10,Jilid,2,9000,0,selesai
+2026-11-27,10,Spanduk (meter),2,35000,0,selesai
+2026-11-27,10,Stiker (lembar),2,15000,0,selesai
+2026-11-27,11,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-27,11,Cetak Warna,16,2500,0,selesai
+2026-11-27,11,Jilid,3,9000,0,selesai
+2026-11-27,11,Spanduk (meter),1,35000,0,selesai
+2026-11-27,11,Stiker (lembar),1,15000,0,selesai
+2026-11-27,12,Fotokopi (10 lembar),4,3000,0,selesai
+2026-11-27,12,Cetak Warna,11,2500,0,selesai
+2026-11-27,12,Spanduk (meter),1,35000,0,selesai
+2026-11-27,12,Stiker (lembar),2,15000,0,selesai
+2026-11-27,13,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-27,13,Cetak Warna,16,2500,0,selesai
+2026-11-27,13,Jilid,3,9000,0,selesai
+2026-11-27,14,Fotokopi (10 lembar),29,3000,0,selesai
+2026-11-27,14,Cetak Warna,15,2500,0,selesai
+2026-11-27,14,Jilid,1,9000,0,selesai
+2026-11-27,14,Stiker (lembar),4,15000,0,selesai
+2026-11-27,15,Fotokopi (10 lembar),14,3000,0,selesai
+2026-11-27,15,Cetak Warna,15,2500,0,selesai
+2026-11-27,15,Jilid,2,9000,0,selesai
+2026-11-27,15,Spanduk (meter),2,35000,0,selesai
+2026-11-27,16,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-27,16,Cetak Warna,13,2500,0,selesai
+2026-11-27,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-27,17,Cetak Warna,4,2500,0,selesai
+2026-11-27,17,Stiker (lembar),1,15000,0,selesai
+2026-11-28,8,Fotokopi (10 lembar),9,3000,0,selesai
+2026-11-28,8,Cetak Warna,6,2500,0,selesai
+2026-11-28,9,Fotokopi (10 lembar),8,3000,0,selesai
+2026-11-28,9,Cetak Warna,8,2500,0,selesai
+2026-11-28,9,Jilid,3,9000,0,selesai
+2026-11-28,9,Stiker (lembar),2,15000,0,selesai
+2026-11-28,10,Fotokopi (10 lembar),12,3000,0,selesai
+2026-11-28,10,Cetak Warna,2,2500,0,selesai
+2026-11-28,10,Stiker (lembar),1,15000,0,selesai
+2026-11-28,11,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-28,11,Cetak Warna,4,2500,0,selesai
+2026-11-28,11,Jilid,1,9000,0,selesai
+2026-11-28,11,Spanduk (meter),1,35000,0,selesai
+2026-11-28,12,Fotokopi (10 lembar),5,3000,0,selesai
+2026-11-28,12,Cetak Warna,4,2500,0,selesai
+2026-11-28,13,Fotokopi (10 lembar),3,3000,0,selesai
+2026-11-28,13,Cetak Warna,5,2500,0,selesai
+2026-11-28,13,Spanduk (meter),1,35000,0,selesai
+2026-11-28,14,Fotokopi (10 lembar),9,3000,0,selesai
+2026-11-28,14,Cetak Warna,8,2500,0,selesai
+2026-11-28,14,Jilid,1,9000,0,selesai
+2026-11-28,15,Fotokopi (10 lembar),9,3000,0,selesai
+2026-11-28,15,Cetak Warna,5,2500,0,selesai
+2026-11-28,15,Spanduk (meter),1,35000,0,selesai
+2026-11-28,16,Fotokopi (10 lembar),8,3000,0,selesai
+2026-11-28,16,Cetak Warna,4,2500,0,selesai
+2026-11-28,16,Jilid,1,9000,0,selesai
+2026-11-28,16,Stiker (lembar),1,15000,0,selesai
+2026-11-28,17,Fotokopi (10 lembar),3,3000,0,selesai
+2026-11-28,17,Cetak Warna,1,2500,0,selesai
+2026-11-29,8,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-29,8,Cetak Warna,4,2500,0,selesai
+2026-11-29,8,Jilid,2,9000,0,selesai
+2026-11-29,9,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-29,9,Cetak Warna,3,2500,0,selesai
+2026-11-29,9,Stiker (lembar),1,15000,0,selesai
+2026-11-29,10,Fotokopi (10 lembar),13,3000,0,selesai
+2026-11-29,10,Cetak Warna,6,2500,0,selesai
+2026-11-29,10,Spanduk (meter),1,35000,0,selesai
+2026-11-29,10,Stiker (lembar),1,15000,0,selesai
+2026-11-29,11,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-29,11,Cetak Warna,8,2500,0,selesai
+2026-11-29,12,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-29,12,Cetak Warna,5,2500,0,selesai
+2026-11-29,12,Spanduk (meter),1,35000,0,selesai
+2026-11-29,12,Stiker (lembar),1,15000,0,selesai
+2026-11-29,13,Fotokopi (10 lembar),7,3000,0,selesai
+2026-11-29,13,Fotokopi (10 lembar),1,3000,0,batal
+2026-11-29,13,Cetak Warna,5,2500,0,selesai
+2026-11-29,13,Jilid,1,9000,0,selesai
+2026-11-29,13,Stiker (lembar),2,15000,0,selesai
+2026-11-29,14,Fotokopi (10 lembar),10,3000,0,selesai
+2026-11-29,14,Cetak Warna,6,2500,0,selesai
+2026-11-29,14,Cetak Warna,1,2500,0,batal
+2026-11-29,14,Jilid,2,9000,0,selesai
+2026-11-29,14,Spanduk (meter),1,35000,0,selesai
+2026-11-29,15,Fotokopi (10 lembar),8,3000,0,selesai
+2026-11-29,15,Cetak Warna,5,2500,0,selesai
+2026-11-29,15,Jilid,1,9000,0,selesai
+2026-11-29,15,Jilid,1,9000,0,batal
+2026-11-29,16,Fotokopi (10 lembar),4,3000,0,selesai
+2026-11-29,16,Cetak Warna,6,2500,0,selesai
+2026-11-29,17,Fotokopi (10 lembar),2,3000,0,selesai
+2026-11-29,17,Cetak Warna,2,2500,0,selesai
+2026-11-29,17,Jilid,1,9000,0,selesai
+2026-11-30,8,Fotokopi (10 lembar),20,3000,0,selesai
+2026-11-30,8,Cetak Warna,15,2500,0,selesai
+2026-11-30,8,Jilid,1,9000,0,selesai
+2026-11-30,8,Spanduk (meter),1,35000,0,selesai
+2026-11-30,8,Stiker (lembar),1,15000,0,selesai
+2026-11-30,9,Fotokopi (10 lembar),26,3000,0,selesai
+2026-11-30,9,Cetak Warna,13,2500,0,selesai
+2026-11-30,9,Jilid,4,9000,0,selesai
+2026-11-30,9,Spanduk (meter),2,35000,0,selesai
+2026-11-30,9,Stiker (lembar),1,15000,0,selesai
+2026-11-30,10,Fotokopi (10 lembar),36,3000,0,selesai
+2026-11-30,10,Cetak Warna,20,2500,0,selesai
+2026-11-30,10,Jilid,2,9000,0,selesai
+2026-11-30,10,Stiker (lembar),1,15000,0,selesai
+2026-11-30,11,Fotokopi (10 lembar),22,3000,0,selesai
+2026-11-30,11,Cetak Warna,7,2500,0,selesai
+2026-11-30,11,Jilid,2,9000,0,selesai
+2026-11-30,11,Spanduk (meter),1,35000,0,selesai
+2026-11-30,11,Stiker (lembar),1,15000,0,selesai
+2026-11-30,12,Fotokopi (10 lembar),25,3000,0,selesai
+2026-11-30,12,Cetak Warna,16,2500,0,selesai
+2026-11-30,12,Jilid,2,9000,0,selesai
+2026-11-30,12,Stiker (lembar),3,15000,0,selesai
+2026-11-30,13,Fotokopi (10 lembar),18,3000,0,selesai
+2026-11-30,13,Cetak Warna,10,2500,0,selesai
+2026-11-30,13,Spanduk (meter),1,35000,0,selesai
+2026-11-30,14,Fotokopi (10 lembar),22,3000,0,selesai
+2026-11-30,14,Cetak Warna,18,2500,0,selesai
+2026-11-30,14,Jilid,1,9000,0,selesai
+2026-11-30,15,Fotokopi (10 lembar),19,3000,0,selesai
+2026-11-30,15,Cetak Warna,14,2500,0,selesai
+2026-11-30,15,Stiker (lembar),4,15000,0,selesai
+2026-11-30,16,Fotokopi (10 lembar),13,3000,0,selesai
+2026-11-30,16,Fotokopi (10 lembar),1,3000,0,batal
+2026-11-30,16,Cetak Warna,10,2500,0,selesai
+2026-11-30,16,Spanduk (meter),1,35000,0,selesai
+2026-11-30,16,Stiker (lembar),1,15000,0,selesai
+2026-11-30,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-11-30,17,Cetak Warna,8,2500,0,selesai
+2026-11-30,17,Jilid,5,9000,0,selesai
+2026-11-30,17,Spanduk (meter),1,35000,0,selesai
+2026-12-01,8,Fotokopi (10 lembar),19,3000,0,selesai
+2026-12-01,8,Cetak Warna,11,2500,0,selesai
+2026-12-01,8,Jilid,1,9000,0,selesai
+2026-12-01,8,Spanduk (meter),2,35000,0,selesai
+2026-12-01,8,Stiker (lembar),2,15000,0,selesai
+2026-12-01,9,Fotokopi (10 lembar),26,3000,0,selesai
+2026-12-01,9,Cetak Warna,17,2500,0,selesai
+2026-12-01,9,Jilid,5,9000,0,selesai
+2026-12-01,9,Spanduk (meter),2,35000,0,selesai
+2026-12-01,9,Stiker (lembar),1,15000,0,selesai
+2026-12-01,10,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-01,10,Cetak Warna,15,2500,0,selesai
+2026-12-01,10,Jilid,1,9000,0,selesai
+2026-12-01,10,Stiker (lembar),1,15000,0,selesai
+2026-12-01,11,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-01,11,Cetak Warna,19,2500,0,selesai
+2026-12-01,11,Jilid,2,9000,0,selesai
+2026-12-01,11,Stiker (lembar),1,15000,0,selesai
+2026-12-01,12,Fotokopi (10 lembar),17,3000,0,selesai
+2026-12-01,12,Cetak Warna,11,2500,0,selesai
+2026-12-01,12,Jilid,3,9000,0,selesai
+2026-12-01,12,Stiker (lembar),2,15000,0,selesai
+2026-12-01,13,Fotokopi (10 lembar),19,3000,0,selesai
+2026-12-01,13,Cetak Warna,13,2500,0,selesai
+2026-12-01,13,Jilid,1,9000,0,selesai
+2026-12-01,13,Spanduk (meter),1,35000,0,selesai
+2026-12-01,13,Stiker (lembar),2,15000,0,selesai
+2026-12-01,14,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-01,14,Cetak Warna,7,2500,0,selesai
+2026-12-01,14,Jilid,1,9000,0,selesai
+2026-12-01,14,Spanduk (meter),1,35000,0,selesai
+2026-12-01,14,Stiker (lembar),2,15000,0,selesai
+2026-12-01,15,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-01,15,Cetak Warna,17,2500,0,selesai
+2026-12-01,15,Jilid,1,9000,0,selesai
+2026-12-01,15,Spanduk (meter),1,35000,0,selesai
+2026-12-01,16,Fotokopi (10 lembar),16,3000,0,selesai
+2026-12-01,16,Cetak Warna,7,2500,0,selesai
+2026-12-01,16,Jilid,1,9000,0,selesai
+2026-12-01,16,Stiker (lembar),1,15000,0,selesai
+2026-12-01,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-01,17,Cetak Warna,8,2500,0,selesai
+2026-12-02,8,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-02,8,Cetak Warna,13,2500,0,selesai
+2026-12-02,8,Jilid,1,9000,0,selesai
+2026-12-02,8,Stiker (lembar),2,15000,0,selesai
+2026-12-02,9,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-02,9,Cetak Warna,16,2500,0,selesai
+2026-12-02,9,Jilid,1,9000,0,selesai
+2026-12-02,10,Fotokopi (10 lembar),27,3000,0,selesai
+2026-12-02,10,Cetak Warna,15,2500,0,selesai
+2026-12-02,10,Jilid,3,9000,0,selesai
+2026-12-02,10,Spanduk (meter),1,35000,0,selesai
+2026-12-02,10,Stiker (lembar),2,15000,0,selesai
+2026-12-02,11,Fotokopi (10 lembar),23,3000,0,selesai
+2026-12-02,11,Cetak Warna,13,2500,0,selesai
+2026-12-02,11,Jilid,2,9000,0,selesai
+2026-12-02,11,Spanduk (meter),1,35000,0,selesai
+2026-12-02,11,Stiker (lembar),1,15000,0,selesai
+2026-12-02,12,Fotokopi (10 lembar),27,3000,0,selesai
+2026-12-02,12,Cetak Warna,10,2500,0,selesai
+2026-12-02,12,Jilid,2,9000,0,selesai
+2026-12-02,12,Spanduk (meter),2,35000,0,selesai
+2026-12-02,13,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-02,13,Cetak Warna,14,2500,0,selesai
+2026-12-02,13,Jilid,2,9000,0,selesai
+2026-12-02,13,Stiker (lembar),2,15000,0,selesai
+2026-12-02,14,Fotokopi (10 lembar),26,3000,0,selesai
+2026-12-02,14,Cetak Warna,18,2500,0,selesai
+2026-12-02,14,Jilid,2,9000,0,selesai
+2026-12-02,14,Spanduk (meter),1,35000,0,selesai
+2026-12-02,14,Stiker (lembar),2,15000,0,selesai
+2026-12-02,15,Fotokopi (10 lembar),20,3000,0,selesai
+2026-12-02,15,Cetak Warna,11,2500,0,selesai
+2026-12-02,15,Jilid,4,9000,0,selesai
+2026-12-02,15,Spanduk (meter),1,35000,0,selesai
+2026-12-02,15,Stiker (lembar),1,15000,0,selesai
+2026-12-02,16,Fotokopi (10 lembar),10,3000,0,selesai
+2026-12-02,16,Cetak Warna,10,2500,0,selesai
+2026-12-02,17,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-02,17,Cetak Warna,11,2500,0,selesai
+2026-12-02,17,Spanduk (meter),1,35000,0,selesai
+2026-12-02,17,Stiker (lembar),2,15000,0,selesai
+2026-12-03,8,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-03,8,Cetak Warna,12,2500,0,selesai
+2026-12-03,8,Spanduk (meter),1,35000,0,selesai
+2026-12-03,8,Stiker (lembar),1,15000,0,selesai
+2026-12-03,9,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-03,9,Cetak Warna,18,2500,0,selesai
+2026-12-03,9,Jilid,3,9000,0,selesai
+2026-12-03,9,Spanduk (meter),1,35000,0,selesai
+2026-12-03,10,Fotokopi (10 lembar),30,3000,0,selesai
+2026-12-03,10,Cetak Warna,20,2500,0,selesai
+2026-12-03,10,Jilid,1,9000,0,selesai
+2026-12-03,10,Spanduk (meter),1,35000,0,selesai
+2026-12-03,10,Stiker (lembar),2,15000,0,selesai
+2026-12-03,11,Fotokopi (10 lembar),19,3000,0,selesai
+2026-12-03,11,Cetak Warna,17,2500,0,selesai
+2026-12-03,11,Jilid,3,9000,0,selesai
+2026-12-03,11,Stiker (lembar),2,15000,0,selesai
+2026-12-03,12,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-03,12,Cetak Warna,11,2500,0,selesai
+2026-12-03,12,Stiker (lembar),2,15000,0,selesai
+2026-12-03,13,Fotokopi (10 lembar),32,3000,0,selesai
+2026-12-03,13,Cetak Warna,13,2500,0,selesai
+2026-12-03,13,Jilid,3,9000,0,selesai
+2026-12-03,14,Fotokopi (10 lembar),16,3000,0,selesai
+2026-12-03,14,Cetak Warna,16,2500,0,selesai
+2026-12-03,14,Jilid,4,9000,0,selesai
+2026-12-03,14,Spanduk (meter),3,35000,0,selesai
+2026-12-03,14,Stiker (lembar),1,15000,0,selesai
+2026-12-03,15,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-03,15,Cetak Warna,8,2500,0,selesai
+2026-12-03,15,Jilid,4,9000,0,selesai
+2026-12-03,15,Spanduk (meter),1,35000,0,selesai
+2026-12-03,15,Stiker (lembar),2,15000,0,selesai
+2026-12-03,16,Fotokopi (10 lembar),20,3000,0,selesai
+2026-12-03,16,Cetak Warna,12,2500,0,selesai
+2026-12-03,16,Stiker (lembar),2,15000,0,selesai
+2026-12-03,17,Fotokopi (10 lembar),8,3000,0,selesai
+2026-12-03,17,Cetak Warna,8,2500,0,selesai
+2026-12-03,17,Stiker (lembar),1,15000,0,selesai
+2026-12-04,8,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-04,8,Cetak Warna,12,2500,0,selesai
+2026-12-04,8,Jilid,2,9000,0,selesai
+2026-12-04,9,Fotokopi (10 lembar),26,3000,0,selesai
+2026-12-04,9,Cetak Warna,16,2500,0,selesai
+2026-12-04,9,Spanduk (meter),1,35000,0,selesai
+2026-12-04,9,Stiker (lembar),2,15000,0,selesai
+2026-12-04,10,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-04,10,Cetak Warna,18,2500,0,selesai
+2026-12-04,10,Jilid,2,9000,0,selesai
+2026-12-04,10,Stiker (lembar),5,15000,0,selesai
+2026-12-04,11,Fotokopi (10 lembar),29,3000,0,selesai
+2026-12-04,11,Cetak Warna,16,2500,0,selesai
+2026-12-04,11,Jilid,1,9000,0,selesai
+2026-12-04,11,Stiker (lembar),1,15000,0,selesai
+2026-12-04,12,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-04,12,Cetak Warna,10,2500,0,selesai
+2026-12-04,12,Spanduk (meter),2,35000,0,selesai
+2026-12-04,13,Fotokopi (10 lembar),19,3000,0,selesai
+2026-12-04,13,Cetak Warna,13,2500,0,selesai
+2026-12-04,13,Jilid,4,9000,0,selesai
+2026-12-04,13,Spanduk (meter),1,35000,0,selesai
+2026-12-04,13,Stiker (lembar),1,15000,0,selesai
+2026-12-04,14,Fotokopi (10 lembar),19,3000,0,selesai
+2026-12-04,14,Cetak Warna,15,2500,0,selesai
+2026-12-04,14,Jilid,2,9000,0,selesai
+2026-12-04,14,Spanduk (meter),2,35000,0,selesai
+2026-12-04,14,Stiker (lembar),1,15000,0,selesai
+2026-12-04,15,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-04,15,Cetak Warna,14,2500,0,selesai
+2026-12-04,15,Jilid,2,9000,0,selesai
+2026-12-04,15,Spanduk (meter),1,35000,0,selesai
+2026-12-04,16,Fotokopi (10 lembar),13,3000,0,selesai
+2026-12-04,16,Cetak Warna,4,2500,0,selesai
+2026-12-04,16,Jilid,1,9000,0,selesai
+2026-12-04,17,Fotokopi (10 lembar),12,3000,0,selesai
+2026-12-04,17,Cetak Warna,5,2500,0,selesai
+2026-12-04,17,Jilid,2,9000,0,selesai
+2026-12-04,17,Stiker (lembar),2,15000,0,selesai
+2026-12-05,8,Fotokopi (10 lembar),3,3000,0,selesai
+2026-12-05,8,Cetak Warna,4,2500,0,selesai
+2026-12-05,8,Jilid,2,9000,0,selesai
+2026-12-05,8,Spanduk (meter),1,35000,0,selesai
+2026-12-05,9,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-05,9,Cetak Warna,7,2500,0,selesai
+2026-12-05,9,Jilid,1,9000,0,selesai
+2026-12-05,9,Stiker (lembar),2,15000,0,selesai
+2026-12-05,10,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-05,10,Cetak Warna,5,2500,0,selesai
+2026-12-05,10,Stiker (lembar),2,15000,0,selesai
+2026-12-05,11,Fotokopi (10 lembar),8,3000,0,selesai
+2026-12-05,11,Cetak Warna,2,2500,0,selesai
+2026-12-05,12,Fotokopi (10 lembar),7,3000,0,selesai
+2026-12-05,12,Cetak Warna,5,2500,0,selesai
+2026-12-05,13,Fotokopi (10 lembar),9,3000,0,selesai
+2026-12-05,13,Cetak Warna,5,2500,0,selesai
+2026-12-05,14,Fotokopi (10 lembar),10,3000,0,selesai
+2026-12-05,14,Cetak Warna,4,2500,0,selesai
+2026-12-05,14,Jilid,1,9000,0,selesai
+2026-12-05,14,Spanduk (meter),1,35000,0,selesai
+2026-12-05,15,Fotokopi (10 lembar),5,3000,0,selesai
+2026-12-05,15,Cetak Warna,5,2500,0,selesai
+2026-12-05,16,Fotokopi (10 lembar),4,3000,0,selesai
+2026-12-05,16,Cetak Warna,5,2500,0,selesai
+2026-12-05,16,Jilid,2,9000,0,selesai
+2026-12-05,17,Fotokopi (10 lembar),6,3000,0,selesai
+2026-12-05,17,Cetak Warna,3,2500,0,selesai
+2026-12-06,8,Fotokopi (10 lembar),6,3000,0,selesai
+2026-12-06,8,Cetak Warna,6,2500,0,selesai
+2026-12-06,8,Jilid,1,9000,0,selesai
+2026-12-06,8,Jilid,1,9000,0,batal
+2026-12-06,8,Spanduk (meter),2,35000,0,selesai
+2026-12-06,9,Fotokopi (10 lembar),10,3000,0,selesai
+2026-12-06,9,Cetak Warna,5,2500,0,selesai
+2026-12-06,9,Jilid,1,9000,0,selesai
+2026-12-06,10,Fotokopi (10 lembar),16,3000,0,selesai
+2026-12-06,10,Cetak Warna,8,2500,0,selesai
+2026-12-06,10,Jilid,1,9000,0,selesai
+2026-12-06,10,Spanduk (meter),1,35000,0,selesai
+2026-12-06,10,Stiker (lembar),2,15000,0,selesai
+2026-12-06,11,Fotokopi (10 lembar),8,3000,0,selesai
+2026-12-06,11,Cetak Warna,6,2500,0,selesai
+2026-12-06,12,Fotokopi (10 lembar),9,3000,0,selesai
+2026-12-06,12,Cetak Warna,10,2500,0,selesai
+2026-12-06,12,Jilid,1,9000,0,selesai
+2026-12-06,12,Stiker (lembar),2,15000,0,selesai
+2026-12-06,13,Fotokopi (10 lembar),13,3000,0,selesai
+2026-12-06,13,Cetak Warna,4,2500,0,selesai
+2026-12-06,13,Jilid,1,9000,0,selesai
+2026-12-06,14,Fotokopi (10 lembar),12,3000,0,selesai
+2026-12-06,14,Cetak Warna,5,2500,0,selesai
+2026-12-06,15,Fotokopi (10 lembar),6,3000,0,selesai
+2026-12-06,15,Cetak Warna,3,2500,0,selesai
+2026-12-06,15,Jilid,2,9000,0,selesai
+2026-12-06,15,Stiker (lembar),1,15000,0,selesai
+2026-12-06,16,Fotokopi (10 lembar),6,3000,0,selesai
+2026-12-06,16,Cetak Warna,5,2500,0,selesai
+2026-12-06,17,Fotokopi (10 lembar),3,3000,0,selesai
+2026-12-06,17,Cetak Warna,3,2500,0,selesai
+2026-12-07,8,Fotokopi (10 lembar),20,3000,0,selesai
+2026-12-07,8,Cetak Warna,10,2500,0,selesai
+2026-12-07,8,Jilid,1,9000,0,selesai
+2026-12-07,8,Stiker (lembar),1,15000,0,selesai
+2026-12-07,9,Fotokopi (10 lembar),20,3000,0,selesai
+2026-12-07,9,Cetak Warna,24,2500,0,selesai
+2026-12-07,9,Jilid,3,9000,0,selesai
+2026-12-07,9,Spanduk (meter),2,35000,0,selesai
+2026-12-07,9,Stiker (lembar),1,15000,0,selesai
+2026-12-07,10,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-07,10,Cetak Warna,6,2500,0,selesai
+2026-12-07,10,Jilid,2,9000,0,selesai
+2026-12-07,10,Spanduk (meter),2,35000,0,selesai
+2026-12-07,10,Stiker (lembar),1,15000,0,selesai
+2026-12-07,11,Fotokopi (10 lembar),20,3000,0,selesai
+2026-12-07,11,Cetak Warna,13,2500,0,selesai
+2026-12-07,11,Stiker (lembar),1,15000,0,selesai
+2026-12-07,12,Fotokopi (10 lembar),22,3000,0,selesai
+2026-12-07,12,Cetak Warna,14,2500,0,selesai
+2026-12-07,12,Jilid,3,9000,0,selesai
+2026-12-07,12,Stiker (lembar),1,15000,0,selesai
+2026-12-07,13,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-07,13,Cetak Warna,14,2500,0,selesai
+2026-12-07,13,Jilid,2,9000,0,selesai
+2026-12-07,13,Stiker (lembar),4,15000,0,selesai
+2026-12-07,14,Fotokopi (10 lembar),17,3000,0,selesai
+2026-12-07,14,Cetak Warna,19,2500,0,selesai
+2026-12-07,14,Jilid,3,9000,0,selesai
+2026-12-07,14,Stiker (lembar),1,15000,0,selesai
+2026-12-07,15,Fotokopi (10 lembar),26,3000,0,selesai
+2026-12-07,15,Cetak Warna,7,2500,0,selesai
+2026-12-07,15,Jilid,1,9000,0,selesai
+2026-12-07,15,Stiker (lembar),1,15000,0,selesai
+2026-12-07,16,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-07,16,Cetak Warna,13,2500,0,selesai
+2026-12-07,16,Spanduk (meter),2,35000,0,selesai
+2026-12-07,16,Stiker (lembar),1,15000,0,selesai
+2026-12-07,17,Fotokopi (10 lembar),9,3000,0,selesai
+2026-12-07,17,Cetak Warna,4,2500,0,selesai
+2026-12-07,17,Jilid,1,9000,0,selesai
+2026-12-07,17,Spanduk (meter),1,35000,0,selesai
+2026-12-08,8,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-08,8,Cetak Warna,16,2500,0,selesai
+2026-12-08,8,Jilid,2,9000,0,selesai
+2026-12-08,9,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-08,9,Cetak Warna,15,2500,0,selesai
+2026-12-08,9,Jilid,2,9000,0,selesai
+2026-12-08,9,Spanduk (meter),1,35000,0,selesai
+2026-12-08,9,Stiker (lembar),1,15000,0,selesai
+2026-12-08,10,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-08,10,Cetak Warna,17,2500,0,selesai
+2026-12-08,10,Jilid,2,9000,0,selesai
+2026-12-08,10,Spanduk (meter),1,35000,0,selesai
+2026-12-08,10,Stiker (lembar),3,15000,0,selesai
+2026-12-08,11,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-08,11,Cetak Warna,12,2500,0,selesai
+2026-12-08,11,Cetak Warna,1,2500,0,batal
+2026-12-08,11,Jilid,1,9000,0,selesai
+2026-12-08,11,Stiker (lembar),4,15000,0,selesai
+2026-12-08,12,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-08,12,Cetak Warna,9,2500,0,selesai
+2026-12-08,12,Jilid,3,9000,0,selesai
+2026-12-08,12,Spanduk (meter),1,35000,0,selesai
+2026-12-08,12,Stiker (lembar),1,15000,0,selesai
+2026-12-08,13,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-08,13,Cetak Warna,15,2500,0,selesai
+2026-12-08,13,Cetak Warna,1,2500,0,batal
+2026-12-08,13,Jilid,2,9000,0,selesai
+2026-12-08,13,Spanduk (meter),1,35000,0,selesai
+2026-12-08,14,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-08,14,Cetak Warna,13,2500,0,selesai
+2026-12-08,14,Jilid,2,9000,0,selesai
+2026-12-08,14,Spanduk (meter),1,35000,0,selesai
+2026-12-08,14,Stiker (lembar),3,15000,0,selesai
+2026-12-08,15,Fotokopi (10 lembar),20,3000,0,selesai
+2026-12-08,15,Cetak Warna,12,2500,0,selesai
+2026-12-08,15,Spanduk (meter),2,35000,0,selesai
+2026-12-08,16,Fotokopi (10 lembar),14,3000,0,selesai
+2026-12-08,16,Cetak Warna,10,2500,0,selesai
+2026-12-08,16,Jilid,1,9000,0,selesai
+2026-12-08,17,Fotokopi (10 lembar),6,3000,0,selesai
+2026-12-08,17,Cetak Warna,10,2500,0,selesai
+2026-12-08,17,Jilid,2,9000,0,selesai
+2026-12-09,8,Fotokopi (10 lembar),18,3000,0,selesai
+2026-12-09,8,Cetak Warna,8,2500,0,selesai
+2026-12-09,8,Jilid,2,9000,0,selesai
+2026-12-09,8,Spanduk (meter),2,35000,0,selesai
+2026-12-09,9,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-09,9,Cetak Warna,16,2500,0,selesai
+2026-12-09,9,Jilid,2,9000,0,selesai
+2026-12-09,9,Spanduk (meter),2,35000,0,selesai
+2026-12-09,9,Stiker (lembar),3,15000,0,selesai
+2026-12-09,10,Fotokopi (10 lembar),30,3000,0,selesai
+2026-12-09,10,Cetak Warna,17,2500,0,selesai
+2026-12-09,10,Jilid,3,9000,0,selesai
+2026-12-09,10,Stiker (lembar),2,15000,0,selesai
+2026-12-09,11,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-09,11,Cetak Warna,11,2500,0,selesai
+2026-12-09,11,Jilid,2,9000,0,selesai
+2026-12-09,11,Stiker (lembar),2,15000,0,selesai
+2026-12-09,12,Fotokopi (10 lembar),18,3000,0,selesai
+2026-12-09,12,Cetak Warna,12,2500,0,selesai
+2026-12-09,12,Jilid,3,9000,0,selesai
+2026-12-09,12,Spanduk (meter),1,35000,0,selesai
+2026-12-09,13,Fotokopi (10 lembar),14,3000,0,selesai
+2026-12-09,13,Cetak Warna,18,2500,0,selesai
+2026-12-09,13,Jilid,1,9000,0,selesai
+2026-12-09,13,Stiker (lembar),1,15000,0,selesai
+2026-12-09,14,Fotokopi (10 lembar),23,3000,0,selesai
+2026-12-09,14,Cetak Warna,15,2500,0,selesai
+2026-12-09,14,Jilid,1,9000,0,selesai
+2026-12-09,14,Spanduk (meter),2,35000,0,selesai
+2026-12-09,15,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-09,15,Cetak Warna,9,2500,0,selesai
+2026-12-09,15,Jilid,2,9000,0,selesai
+2026-12-09,15,Stiker (lembar),1,15000,0,selesai
+2026-12-09,16,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-09,16,Cetak Warna,7,2500,0,selesai
+2026-12-09,16,Stiker (lembar),2,15000,0,selesai
+2026-12-09,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-12-09,17,Cetak Warna,6,2500,0,selesai
+2026-12-10,8,Fotokopi (10 lembar),22,3000,0,selesai
+2026-12-10,8,Cetak Warna,13,2500,0,selesai
+2026-12-10,8,Jilid,1,9000,0,selesai
+2026-12-10,8,Spanduk (meter),2,35000,0,selesai
+2026-12-10,9,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-10,9,Cetak Warna,15,2500,0,selesai
+2026-12-10,9,Jilid,6,9000,0,selesai
+2026-12-10,9,Spanduk (meter),1,35000,0,selesai
+2026-12-10,9,Stiker (lembar),2,15000,0,selesai
+2026-12-10,10,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-10,10,Cetak Warna,17,2500,0,selesai
+2026-12-10,10,Jilid,1,9000,0,selesai
+2026-12-10,10,Stiker (lembar),1,15000,0,selesai
+2026-12-10,11,Fotokopi (10 lembar),20,3000,0,selesai
+2026-12-10,11,Cetak Warna,11,2500,0,selesai
+2026-12-10,11,Jilid,3,9000,0,selesai
+2026-12-10,11,Spanduk (meter),1,35000,0,selesai
+2026-12-10,11,Stiker (lembar),1,15000,0,selesai
+2026-12-10,12,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-10,12,Cetak Warna,11,2500,0,selesai
+2026-12-10,12,Jilid,2,9000,0,selesai
+2026-12-10,12,Stiker (lembar),1,15000,0,selesai
+2026-12-10,13,Fotokopi (10 lembar),13,3000,0,selesai
+2026-12-10,13,Cetak Warna,14,2500,0,selesai
+2026-12-10,13,Spanduk (meter),2,35000,0,selesai
+2026-12-10,13,Stiker (lembar),1,15000,0,selesai
+2026-12-10,14,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-10,14,Cetak Warna,19,2500,0,selesai
+2026-12-10,14,Spanduk (meter),1,35000,0,selesai
+2026-12-10,14,Stiker (lembar),2,15000,0,selesai
+2026-12-10,15,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-10,15,Cetak Warna,11,2500,0,selesai
+2026-12-10,15,Jilid,1,9000,0,selesai
+2026-12-10,15,Stiker (lembar),2,15000,0,selesai
+2026-12-10,16,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-10,16,Cetak Warna,7,2500,0,selesai
+2026-12-10,16,Jilid,2,9000,0,selesai
+2026-12-10,16,Stiker (lembar),1,15000,0,selesai
+2026-12-10,17,Fotokopi (10 lembar),12,3000,0,selesai
+2026-12-10,17,Cetak Warna,3,2500,0,selesai
+2026-12-11,8,Fotokopi (10 lembar),22,3000,0,selesai
+2026-12-11,8,Cetak Warna,14,2500,0,selesai
+2026-12-11,8,Jilid,1,9000,0,selesai
+2026-12-11,8,Spanduk (meter),1,35000,0,selesai
+2026-12-11,8,Stiker (lembar),2,15000,0,selesai
+2026-12-11,9,Fotokopi (10 lembar),19,3000,0,selesai
+2026-12-11,9,Cetak Warna,18,2500,0,selesai
+2026-12-11,9,Jilid,2,9000,0,selesai
+2026-12-11,9,Stiker (lembar),1,15000,0,selesai
+2026-12-11,10,Fotokopi (10 lembar),26,3000,0,selesai
+2026-12-11,10,Cetak Warna,21,2500,0,selesai
+2026-12-11,10,Jilid,3,9000,0,selesai
+2026-12-11,10,Spanduk (meter),2,35000,0,selesai
+2026-12-11,10,Spanduk (meter),1,35000,0,batal
+2026-12-11,10,Stiker (lembar),2,15000,0,selesai
+2026-12-11,11,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-11,11,Cetak Warna,18,2500,0,selesai
+2026-12-11,11,Jilid,2,9000,0,selesai
+2026-12-11,11,Spanduk (meter),1,35000,0,selesai
+2026-12-11,11,Stiker (lembar),1,15000,0,selesai
+2026-12-11,12,Fotokopi (10 lembar),22,3000,0,selesai
+2026-12-11,12,Cetak Warna,10,2500,0,selesai
+2026-12-11,12,Jilid,1,9000,0,selesai
+2026-12-11,13,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-11,13,Cetak Warna,12,2500,0,selesai
+2026-12-11,13,Jilid,2,9000,0,selesai
+2026-12-11,13,Spanduk (meter),1,35000,0,selesai
+2026-12-11,13,Stiker (lembar),1,15000,0,selesai
+2026-12-11,14,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-11,14,Cetak Warna,20,2500,0,selesai
+2026-12-11,14,Jilid,1,9000,0,selesai
+2026-12-11,14,Spanduk (meter),1,35000,0,selesai
+2026-12-11,15,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-11,15,Cetak Warna,10,2500,0,selesai
+2026-12-11,15,Jilid,5,9000,0,selesai
+2026-12-11,15,Spanduk (meter),1,35000,0,selesai
+2026-12-11,15,Stiker (lembar),4,15000,0,selesai
+2026-12-11,16,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-11,16,Cetak Warna,7,2500,0,selesai
+2026-12-11,16,Jilid,1,9000,0,selesai
+2026-12-11,16,Spanduk (meter),1,35000,0,selesai
+2026-12-11,16,Stiker (lembar),1,15000,0,selesai
+2026-12-11,17,Fotokopi (10 lembar),12,3000,0,selesai
+2026-12-11,17,Cetak Warna,6,2500,0,selesai
+2026-12-11,17,Stiker (lembar),1,15000,0,selesai
+2026-12-12,8,Fotokopi (10 lembar),10,3000,0,selesai
+2026-12-12,8,Cetak Warna,2,2500,0,selesai
+2026-12-12,8,Jilid,2,9000,0,selesai
+2026-12-12,9,Fotokopi (10 lembar),7,3000,0,selesai
+2026-12-12,9,Cetak Warna,5,2500,0,selesai
+2026-12-12,9,Stiker (lembar),1,15000,0,selesai
+2026-12-12,10,Fotokopi (10 lembar),12,3000,0,selesai
+2026-12-12,10,Cetak Warna,9,2500,0,selesai
+2026-12-12,10,Stiker (lembar),1,15000,0,selesai
+2026-12-12,11,Fotokopi (10 lembar),9,3000,0,selesai
+2026-12-12,11,Cetak Warna,4,2500,0,selesai
+2026-12-12,11,Spanduk (meter),1,35000,0,selesai
+2026-12-12,11,Stiker (lembar),1,15000,0,selesai
+2026-12-12,12,Fotokopi (10 lembar),9,3000,0,selesai
+2026-12-12,12,Cetak Warna,5,2500,0,selesai
+2026-12-12,13,Fotokopi (10 lembar),7,3000,0,selesai
+2026-12-12,13,Cetak Warna,6,2500,0,selesai
+2026-12-12,13,Jilid,1,9000,0,selesai
+2026-12-12,14,Fotokopi (10 lembar),8,3000,0,selesai
+2026-12-12,14,Cetak Warna,3,2500,0,selesai
+2026-12-12,14,Jilid,2,9000,0,selesai
+2026-12-12,14,Spanduk (meter),1,35000,0,selesai
+2026-12-12,14,Stiker (lembar),1,15000,0,selesai
+2026-12-12,15,Fotokopi (10 lembar),8,3000,0,selesai
+2026-12-12,15,Cetak Warna,3,2500,0,selesai
+2026-12-12,15,Spanduk (meter),1,35000,0,selesai
+2026-12-12,16,Fotokopi (10 lembar),3,3000,0,selesai
+2026-12-12,16,Cetak Warna,4,2500,0,selesai
+2026-12-12,16,Jilid,1,9000,0,selesai
+2026-12-12,17,Fotokopi (10 lembar),3,3000,0,selesai
+2026-12-12,17,Fotokopi (10 lembar),1,3000,0,batal
+2026-12-12,17,Cetak Warna,6,2500,0,selesai
+2026-12-13,8,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-13,8,Cetak Warna,6,2500,0,selesai
+2026-12-13,8,Jilid,2,9000,0,selesai
+2026-12-13,8,Spanduk (meter),1,35000,0,selesai
+2026-12-13,8,Stiker (lembar),2,15000,0,selesai
+2026-12-13,9,Fotokopi (10 lembar),12,3000,0,selesai
+2026-12-13,9,Cetak Warna,8,2500,0,selesai
+2026-12-13,9,Stiker (lembar),1,15000,0,selesai
+2026-12-13,10,Fotokopi (10 lembar),10,3000,0,selesai
+2026-12-13,10,Cetak Warna,10,2500,0,selesai
+2026-12-13,10,Jilid,1,9000,0,selesai
+2026-12-13,11,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-13,11,Cetak Warna,7,2500,0,selesai
+2026-12-13,11,Spanduk (meter),1,35000,0,selesai
+2026-12-13,12,Fotokopi (10 lembar),7,3000,0,selesai
+2026-12-13,12,Cetak Warna,6,2500,0,selesai
+2026-12-13,13,Fotokopi (10 lembar),9,3000,0,selesai
+2026-12-13,13,Cetak Warna,4,2500,0,selesai
+2026-12-13,13,Jilid,2,9000,0,selesai
+2026-12-13,14,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-13,14,Cetak Warna,2,2500,0,selesai
+2026-12-13,14,Spanduk (meter),1,35000,0,selesai
+2026-12-13,14,Stiker (lembar),1,15000,0,selesai
+2026-12-13,15,Fotokopi (10 lembar),5,3000,0,selesai
+2026-12-13,15,Cetak Warna,3,2500,0,selesai
+2026-12-13,15,Stiker (lembar),1,15000,0,selesai
+2026-12-13,16,Fotokopi (10 lembar),7,3000,0,selesai
+2026-12-13,16,Cetak Warna,4,2500,0,selesai
+2026-12-13,16,Jilid,2,9000,0,selesai
+2026-12-13,17,Fotokopi (10 lembar),5,3000,0,selesai
+2026-12-13,17,Cetak Warna,4,2500,0,selesai
+2026-12-14,8,Fotokopi (10 lembar),18,3000,0,selesai
+2026-12-14,8,Cetak Warna,10,2500,0,selesai
+2026-12-14,8,Jilid,1,9000,0,selesai
+2026-12-14,8,Stiker (lembar),1,15000,0,selesai
+2026-12-14,9,Fotokopi (10 lembar),26,3000,0,selesai
+2026-12-14,9,Cetak Warna,14,2500,0,selesai
+2026-12-14,9,Spanduk (meter),1,35000,0,selesai
+2026-12-14,9,Stiker (lembar),1,15000,0,selesai
+2026-12-14,10,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-14,10,Cetak Warna,18,2500,0,selesai
+2026-12-14,11,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-14,11,Cetak Warna,20,2500,0,selesai
+2026-12-14,11,Jilid,3,9000,0,selesai
+2026-12-14,11,Spanduk (meter),2,35000,0,selesai
+2026-12-14,11,Stiker (lembar),4,15000,0,selesai
+2026-12-14,12,Fotokopi (10 lembar),17,3000,0,selesai
+2026-12-14,12,Cetak Warna,12,2500,0,selesai
+2026-12-14,12,Jilid,4,9000,0,selesai
+2026-12-14,12,Stiker (lembar),2,15000,0,selesai
+2026-12-14,13,Fotokopi (10 lembar),30,3000,0,selesai
+2026-12-14,13,Cetak Warna,18,2500,0,selesai
+2026-12-14,13,Jilid,3,9000,0,selesai
+2026-12-14,13,Spanduk (meter),3,35000,0,selesai
+2026-12-14,13,Stiker (lembar),1,15000,0,selesai
+2026-12-14,14,Fotokopi (10 lembar),14,3000,0,selesai
+2026-12-14,14,Cetak Warna,12,2500,0,selesai
+2026-12-14,14,Jilid,4,9000,0,selesai
+2026-12-14,15,Fotokopi (10 lembar),34,3000,0,selesai
+2026-12-14,15,Cetak Warna,14,2500,0,selesai
+2026-12-14,15,Jilid,1,9000,0,selesai
+2026-12-14,15,Stiker (lembar),2,15000,0,selesai
+2026-12-14,16,Fotokopi (10 lembar),18,3000,0,selesai
+2026-12-14,16,Cetak Warna,4,2500,0,selesai
+2026-12-14,16,Jilid,1,9000,0,selesai
+2026-12-14,16,Spanduk (meter),1,35000,0,selesai
+2026-12-14,17,Fotokopi (10 lembar),9,3000,0,selesai
+2026-12-14,17,Cetak Warna,6,2500,0,selesai
+2026-12-14,17,Stiker (lembar),1,15000,0,selesai
+2026-12-15,8,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-15,8,Cetak Warna,14,2500,0,selesai
+2026-12-15,8,Spanduk (meter),1,35000,0,selesai
+2026-12-15,8,Stiker (lembar),1,15000,0,selesai
+2026-12-15,9,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-15,9,Cetak Warna,20,2500,0,selesai
+2026-12-15,9,Jilid,2,9000,0,selesai
+2026-12-15,9,Spanduk (meter),2,35000,0,selesai
+2026-12-15,9,Stiker (lembar),4,15000,0,selesai
+2026-12-15,10,Fotokopi (10 lembar),32,3000,0,selesai
+2026-12-15,10,Cetak Warna,11,2500,0,selesai
+2026-12-15,10,Jilid,3,9000,0,selesai
+2026-12-15,10,Spanduk (meter),1,35000,0,selesai
+2026-12-15,11,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-15,11,Cetak Warna,20,2500,0,selesai
+2026-12-15,11,Jilid,2,9000,0,selesai
+2026-12-15,11,Stiker (lembar),5,15000,0,selesai
+2026-12-15,11,Stiker (lembar),1,15000,0,batal
+2026-12-15,12,Fotokopi (10 lembar),16,3000,0,selesai
+2026-12-15,12,Cetak Warna,8,2500,0,selesai
+2026-12-15,12,Spanduk (meter),2,35000,0,selesai
+2026-12-15,12,Stiker (lembar),1,15000,0,selesai
+2026-12-15,13,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-15,13,Cetak Warna,10,2500,0,selesai
+2026-12-15,13,Jilid,2,9000,0,selesai
+2026-12-15,13,Stiker (lembar),1,15000,0,selesai
+2026-12-15,14,Fotokopi (10 lembar),32,3000,0,selesai
+2026-12-15,14,Cetak Warna,10,2500,0,selesai
+2026-12-15,14,Jilid,3,9000,0,selesai
+2026-12-15,15,Fotokopi (10 lembar),26,3000,0,selesai
+2026-12-15,15,Cetak Warna,18,2500,0,selesai
+2026-12-15,15,Jilid,3,9000,0,selesai
+2026-12-15,16,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-15,16,Cetak Warna,12,2500,0,selesai
+2026-12-15,16,Jilid,2,9000,0,selesai
+2026-12-15,16,Spanduk (meter),1,35000,0,selesai
+2026-12-15,17,Fotokopi (10 lembar),9,3000,0,selesai
+2026-12-15,17,Cetak Warna,6,2500,0,selesai
+2026-12-16,8,Fotokopi (10 lembar),23,3000,0,selesai
+2026-12-16,8,Cetak Warna,15,2500,0,selesai
+2026-12-16,8,Jilid,1,9000,0,selesai
+2026-12-16,8,Stiker (lembar),3,15000,0,selesai
+2026-12-16,9,Fotokopi (10 lembar),23,3000,0,selesai
+2026-12-16,9,Cetak Warna,11,2500,0,selesai
+2026-12-16,9,Jilid,2,9000,0,selesai
+2026-12-16,9,Spanduk (meter),1,35000,0,selesai
+2026-12-16,9,Stiker (lembar),1,15000,0,selesai
+2026-12-16,10,Fotokopi (10 lembar),16,3000,0,selesai
+2026-12-16,10,Cetak Warna,16,2500,0,selesai
+2026-12-16,10,Jilid,4,9000,0,selesai
+2026-12-16,10,Stiker (lembar),1,15000,0,selesai
+2026-12-16,11,Fotokopi (10 lembar),18,3000,0,selesai
+2026-12-16,11,Cetak Warna,16,2500,0,selesai
+2026-12-16,11,Jilid,2,9000,0,selesai
+2026-12-16,11,Spanduk (meter),1,35000,0,selesai
+2026-12-16,11,Stiker (lembar),1,15000,0,selesai
+2026-12-16,12,Fotokopi (10 lembar),19,3000,0,selesai
+2026-12-16,12,Cetak Warna,10,2500,0,selesai
+2026-12-16,12,Jilid,1,9000,0,selesai
+2026-12-16,13,Fotokopi (10 lembar),27,3000,0,selesai
+2026-12-16,13,Cetak Warna,11,2500,0,selesai
+2026-12-16,13,Jilid,1,9000,0,selesai
+2026-12-16,13,Spanduk (meter),2,35000,0,selesai
+2026-12-16,14,Fotokopi (10 lembar),29,3000,0,selesai
+2026-12-16,14,Cetak Warna,15,2500,0,selesai
+2026-12-16,14,Jilid,2,9000,0,selesai
+2026-12-16,14,Spanduk (meter),1,35000,0,selesai
+2026-12-16,14,Stiker (lembar),1,15000,0,selesai
+2026-12-16,15,Fotokopi (10 lembar),22,3000,0,selesai
+2026-12-16,15,Cetak Warna,12,2500,0,selesai
+2026-12-16,15,Jilid,1,9000,0,selesai
+2026-12-16,15,Stiker (lembar),2,15000,0,selesai
+2026-12-16,16,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-16,16,Cetak Warna,9,2500,0,selesai
+2026-12-16,16,Jilid,1,9000,0,selesai
+2026-12-16,16,Spanduk (meter),2,35000,0,selesai
+2026-12-16,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-12-16,17,Cetak Warna,7,2500,0,selesai
+2026-12-16,17,Jilid,1,9000,0,selesai
+2026-12-16,17,Stiker (lembar),2,15000,0,selesai
+2026-12-17,8,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-17,8,Cetak Warna,10,2500,0,selesai
+2026-12-17,8,Jilid,2,9000,0,selesai
+2026-12-17,8,Stiker (lembar),1,15000,0,selesai
+2026-12-17,9,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-17,9,Cetak Warna,20,2500,0,selesai
+2026-12-17,9,Spanduk (meter),1,35000,0,selesai
+2026-12-17,9,Stiker (lembar),1,15000,0,selesai
+2026-12-17,10,Fotokopi (10 lembar),33,3000,0,selesai
+2026-12-17,10,Cetak Warna,23,2500,0,selesai
+2026-12-17,10,Jilid,3,9000,0,selesai
+2026-12-17,10,Spanduk (meter),2,35000,0,selesai
+2026-12-17,10,Stiker (lembar),1,15000,0,selesai
+2026-12-17,11,Fotokopi (10 lembar),27,3000,0,selesai
+2026-12-17,11,Cetak Warna,15,2500,0,selesai
+2026-12-17,11,Jilid,5,9000,0,selesai
+2026-12-17,11,Spanduk (meter),1,35000,0,selesai
+2026-12-17,12,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-17,12,Cetak Warna,12,2500,0,selesai
+2026-12-17,12,Jilid,2,9000,0,selesai
+2026-12-17,12,Spanduk (meter),1,35000,0,selesai
+2026-12-17,12,Stiker (lembar),3,15000,0,selesai
+2026-12-17,13,Fotokopi (10 lembar),23,3000,0,selesai
+2026-12-17,13,Cetak Warna,17,2500,0,selesai
+2026-12-17,13,Spanduk (meter),1,35000,0,selesai
+2026-12-17,13,Stiker (lembar),2,15000,0,selesai
+2026-12-17,14,Fotokopi (10 lembar),31,3000,0,selesai
+2026-12-17,14,Cetak Warna,13,2500,0,selesai
+2026-12-17,14,Jilid,4,9000,0,selesai
+2026-12-17,14,Spanduk (meter),1,35000,0,selesai
+2026-12-17,14,Stiker (lembar),2,15000,0,selesai
+2026-12-17,15,Fotokopi (10 lembar),14,3000,0,selesai
+2026-12-17,15,Cetak Warna,12,2500,0,selesai
+2026-12-17,15,Spanduk (meter),1,35000,0,selesai
+2026-12-17,15,Stiker (lembar),2,15000,0,selesai
+2026-12-17,16,Fotokopi (10 lembar),23,3000,0,selesai
+2026-12-17,16,Cetak Warna,10,2500,0,selesai
+2026-12-17,16,Jilid,1,9000,0,selesai
+2026-12-17,16,Stiker (lembar),1,15000,0,selesai
+2026-12-17,17,Fotokopi (10 lembar),10,3000,0,selesai
+2026-12-17,17,Cetak Warna,4,2500,0,selesai
+2026-12-17,17,Jilid,1,9000,0,selesai
+2026-12-18,8,Fotokopi (10 lembar),18,3000,0,selesai
+2026-12-18,8,Cetak Warna,19,2500,0,selesai
+2026-12-18,8,Jilid,2,9000,0,selesai
+2026-12-18,8,Spanduk (meter),1,35000,0,selesai
+2026-12-18,8,Stiker (lembar),2,15000,0,selesai
+2026-12-18,9,Fotokopi (10 lembar),26,3000,0,selesai
+2026-12-18,9,Cetak Warna,17,2500,0,selesai
+2026-12-18,9,Jilid,2,9000,0,selesai
+2026-12-18,9,Spanduk (meter),2,35000,0,selesai
+2026-12-18,9,Stiker (lembar),1,15000,0,selesai
+2026-12-18,10,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-18,10,Cetak Warna,10,2500,0,selesai
+2026-12-18,10,Jilid,2,9000,0,selesai
+2026-12-18,10,Spanduk (meter),2,35000,0,selesai
+2026-12-18,10,Stiker (lembar),1,15000,0,selesai
+2026-12-18,11,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-18,11,Cetak Warna,10,2500,0,selesai
+2026-12-18,11,Jilid,3,9000,0,selesai
+2026-12-18,11,Spanduk (meter),1,35000,0,selesai
+2026-12-18,11,Stiker (lembar),1,15000,0,selesai
+2026-12-18,12,Fotokopi (10 lembar),26,3000,0,selesai
+2026-12-18,12,Cetak Warna,17,2500,0,selesai
+2026-12-18,12,Jilid,1,9000,0,selesai
+2026-12-18,12,Stiker (lembar),1,15000,0,selesai
+2026-12-18,13,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-18,13,Cetak Warna,19,2500,0,selesai
+2026-12-18,13,Jilid,1,9000,0,selesai
+2026-12-18,13,Stiker (lembar),3,15000,0,selesai
+2026-12-18,14,Fotokopi (10 lembar),23,3000,0,selesai
+2026-12-18,14,Cetak Warna,10,2500,0,selesai
+2026-12-18,14,Jilid,2,9000,0,selesai
+2026-12-18,14,Spanduk (meter),1,35000,0,selesai
+2026-12-18,14,Stiker (lembar),3,15000,0,selesai
+2026-12-18,15,Fotokopi (10 lembar),24,3000,0,selesai
+2026-12-18,15,Cetak Warna,17,2500,0,selesai
+2026-12-18,15,Jilid,1,9000,0,selesai
+2026-12-18,16,Fotokopi (10 lembar),17,3000,0,selesai
+2026-12-18,16,Cetak Warna,9,2500,0,selesai
+2026-12-18,16,Jilid,1,9000,0,selesai
+2026-12-18,16,Stiker (lembar),1,15000,0,selesai
+2026-12-18,17,Fotokopi (10 lembar),13,3000,0,selesai
+2026-12-18,17,Cetak Warna,8,2500,0,selesai
+2026-12-18,17,Jilid,3,9000,0,selesai
+2026-12-18,17,Spanduk (meter),1,35000,0,selesai
+2026-12-19,8,Fotokopi (10 lembar),8,3000,0,selesai
+2026-12-19,8,Cetak Warna,5,2500,0,selesai
+2026-12-19,8,Stiker (lembar),1,15000,0,selesai
+2026-12-19,9,Fotokopi (10 lembar),10,3000,0,selesai
+2026-12-19,9,Cetak Warna,3,2500,0,selesai
+2026-12-19,9,Jilid,1,9000,0,selesai
+2026-12-19,10,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-19,10,Cetak Warna,13,2500,0,selesai
+2026-12-19,10,Jilid,1,9000,0,selesai
+2026-12-19,11,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-19,11,Cetak Warna,5,2500,0,selesai
+2026-12-19,11,Jilid,2,9000,0,selesai
+2026-12-19,11,Spanduk (meter),1,35000,0,selesai
+2026-12-19,12,Fotokopi (10 lembar),5,3000,0,selesai
+2026-12-19,12,Cetak Warna,3,2500,0,selesai
+2026-12-19,12,Spanduk (meter),1,35000,0,selesai
+2026-12-19,12,Stiker (lembar),1,15000,0,selesai
+2026-12-19,13,Fotokopi (10 lembar),14,3000,0,selesai
+2026-12-19,13,Cetak Warna,8,2500,0,selesai
+2026-12-19,13,Jilid,1,9000,0,selesai
+2026-12-19,13,Stiker (lembar),2,15000,0,selesai
+2026-12-19,14,Fotokopi (10 lembar),8,3000,0,selesai
+2026-12-19,14,Cetak Warna,4,2500,0,selesai
+2026-12-19,14,Jilid,2,9000,0,selesai
+2026-12-19,15,Fotokopi (10 lembar),7,3000,0,selesai
+2026-12-19,15,Cetak Warna,5,2500,0,selesai
+2026-12-19,15,Cetak Warna,1,2500,0,batal
+2026-12-19,15,Spanduk (meter),1,35000,0,selesai
+2026-12-19,16,Fotokopi (10 lembar),7,3000,0,selesai
+2026-12-19,16,Cetak Warna,3,2500,0,selesai
+2026-12-19,16,Stiker (lembar),1,15000,0,selesai
+2026-12-19,17,Fotokopi (10 lembar),4,3000,0,selesai
+2026-12-19,17,Cetak Warna,3,2500,0,selesai
+2026-12-20,8,Fotokopi (10 lembar),10,3000,0,selesai
+2026-12-20,8,Cetak Warna,8,2500,0,selesai
+2026-12-20,8,Jilid,1,9000,0,selesai
+2026-12-20,8,Stiker (lembar),1,15000,0,selesai
+2026-12-20,9,Fotokopi (10 lembar),12,3000,0,selesai
+2026-12-20,9,Cetak Warna,6,2500,0,selesai
+2026-12-20,9,Jilid,1,9000,0,selesai
+2026-12-20,10,Fotokopi (10 lembar),8,3000,0,selesai
+2026-12-20,10,Cetak Warna,12,2500,0,selesai
+2026-12-20,10,Spanduk (meter),1,35000,0,selesai
+2026-12-20,11,Fotokopi (10 lembar),9,3000,0,selesai
+2026-12-20,11,Cetak Warna,4,2500,0,selesai
+2026-12-20,11,Stiker (lembar),1,15000,0,selesai
+2026-12-20,12,Fotokopi (10 lembar),4,3000,0,selesai
+2026-12-20,12,Cetak Warna,1,2500,0,selesai
+2026-12-20,13,Fotokopi (10 lembar),12,3000,0,selesai
+2026-12-20,13,Cetak Warna,5,2500,0,selesai
+2026-12-20,13,Stiker (lembar),1,15000,0,selesai
+2026-12-20,14,Fotokopi (10 lembar),12,3000,0,selesai
+2026-12-20,14,Cetak Warna,5,2500,0,selesai
+2026-12-20,14,Jilid,1,9000,0,selesai
+2026-12-20,15,Fotokopi (10 lembar),9,3000,0,selesai
+2026-12-20,15,Cetak Warna,5,2500,0,selesai
+2026-12-20,15,Jilid,2,9000,0,selesai
+2026-12-20,15,Spanduk (meter),1,35000,0,selesai
+2026-12-20,15,Stiker (lembar),2,15000,0,selesai
+2026-12-20,16,Fotokopi (10 lembar),3,3000,0,selesai
+2026-12-20,16,Cetak Warna,3,2500,0,selesai
+2026-12-20,16,Spanduk (meter),1,35000,0,selesai
+2026-12-20,17,Fotokopi (10 lembar),1,3000,0,selesai
+2026-12-20,17,Cetak Warna,1,2500,0,selesai
+2026-12-20,17,Jilid,1,9000,0,selesai
+2026-12-21,8,Fotokopi (10 lembar),23,3000,0,selesai
+2026-12-21,8,Cetak Warna,12,2500,0,selesai
+2026-12-21,8,Jilid,1,9000,0,selesai
+2026-12-21,9,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-21,9,Cetak Warna,15,2500,0,selesai
+2026-12-21,9,Jilid,2,9000,0,selesai
+2026-12-21,9,Stiker (lembar),1,15000,0,selesai
+2026-12-21,10,Fotokopi (10 lembar),23,3000,0,selesai
+2026-12-21,10,Cetak Warna,12,2500,0,selesai
+2026-12-21,10,Jilid,5,9000,0,selesai
+2026-12-21,10,Spanduk (meter),1,35000,0,selesai
+2026-12-21,10,Stiker (lembar),4,15000,0,selesai
+2026-12-21,11,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-21,11,Cetak Warna,15,2500,0,selesai
+2026-12-21,11,Jilid,1,9000,0,selesai
+2026-12-21,11,Spanduk (meter),1,35000,0,selesai
+2026-12-21,11,Stiker (lembar),1,15000,0,selesai
+2026-12-21,12,Fotokopi (10 lembar),7,3000,0,selesai
+2026-12-21,12,Cetak Warna,15,2500,0,selesai
+2026-12-21,12,Jilid,1,9000,0,selesai
+2026-12-21,13,Fotokopi (10 lembar),22,3000,0,selesai
+2026-12-21,13,Cetak Warna,13,2500,0,selesai
+2026-12-21,13,Jilid,3,9000,0,selesai
+2026-12-21,13,Stiker (lembar),2,15000,0,selesai
+2026-12-21,14,Fotokopi (10 lembar),29,3000,0,selesai
+2026-12-21,14,Cetak Warna,11,2500,0,selesai
+2026-12-21,14,Spanduk (meter),2,35000,0,selesai
+2026-12-21,14,Stiker (lembar),2,15000,0,selesai
+2026-12-21,15,Fotokopi (10 lembar),19,3000,0,selesai
+2026-12-21,15,Cetak Warna,13,2500,0,selesai
+2026-12-21,15,Jilid,1,9000,0,selesai
+2026-12-21,16,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-21,16,Cetak Warna,10,2500,0,selesai
+2026-12-21,16,Jilid,1,9000,0,selesai
+2026-12-21,16,Spanduk (meter),1,35000,0,selesai
+2026-12-21,16,Stiker (lembar),1,15000,0,selesai
+2026-12-21,17,Fotokopi (10 lembar),16,3000,0,selesai
+2026-12-21,17,Cetak Warna,7,2500,0,selesai
+2026-12-21,17,Jilid,1,9000,0,selesai
+2026-12-21,17,Spanduk (meter),2,35000,0,selesai
+2026-12-21,17,Stiker (lembar),1,15000,0,selesai
+2026-12-22,8,Fotokopi (10 lembar),28,3000,0,selesai
+2026-12-22,8,Cetak Warna,8,2500,0,selesai
+2026-12-22,8,Jilid,2,9000,0,selesai
+2026-12-22,8,Spanduk (meter),2,35000,0,selesai
+2026-12-22,8,Stiker (lembar),1,15000,0,selesai
+2026-12-22,9,Fotokopi (10 lembar),21,3000,0,selesai
+2026-12-22,9,Cetak Warna,13,2500,0,selesai
+2026-12-22,10,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-22,10,Cetak Warna,26,2500,0,selesai
+2026-12-22,10,Jilid,1,9000,0,selesai
+2026-12-22,10,Spanduk (meter),1,35000,0,selesai
+2026-12-22,10,Stiker (lembar),1,15000,0,selesai
+2026-12-22,11,Fotokopi (10 lembar),22,3000,0,selesai
+2026-12-22,11,Cetak Warna,13,2500,0,selesai
+2026-12-22,11,Jilid,1,9000,0,selesai
+2026-12-22,11,Spanduk (meter),2,35000,0,selesai
+2026-12-22,12,Fotokopi (10 lembar),25,3000,0,selesai
+2026-12-22,12,Cetak Warna,10,2500,0,selesai
+2026-12-22,12,Jilid,1,9000,0,selesai
+2026-12-22,12,Spanduk (meter),1,35000,0,selesai
+2026-12-22,12,Stiker (lembar),1,15000,0,selesai
+2026-12-22,13,Fotokopi (10 lembar),22,3000,0,selesai
+2026-12-22,13,Cetak Warna,15,2500,0,selesai
+2026-12-22,13,Jilid,2,9000,0,selesai
+2026-12-22,13,Stiker (lembar),1,15000,0,selesai
+2026-12-22,14,Fotokopi (10 lembar),30,3000,0,selesai
+2026-12-22,14,Cetak Warna,12,2500,0,selesai
+2026-12-22,14,Jilid,2,9000,0,selesai
+2026-12-22,14,Stiker (lembar),4,15000,0,selesai
+2026-12-22,15,Fotokopi (10 lembar),12,3000,0,selesai
+2026-12-22,15,Cetak Warna,7,2500,0,selesai
+2026-12-22,15,Jilid,1,9000,0,selesai
+2026-12-22,15,Spanduk (meter),1,35000,0,selesai
+2026-12-22,16,Fotokopi (10 lembar),11,3000,0,selesai
+2026-12-22,16,Cetak Warna,9,2500,0,selesai
+2026-12-22,16,Jilid,5,9000,0,selesai
+2026-12-22,16,Stiker (lembar),2,15000,0,selesai
+2026-12-22,17,Fotokopi (10 lembar),6,3000,0,selesai
+2026-12-22,17,Cetak Warna,5,2500,0,selesai
+2026-12-22,17,Jilid,1,9000,0,selesai
+2026-12-22,17,Stiker (lembar),1,15000,0,selesai
+2026-12-23,8,Fotokopi (10 lembar),16,3000,0,selesai
+2026-12-23,8,Cetak Warna,13,2500,0,selesai
+2026-12-23,8,Jilid,1,9000,0,selesai
+2026-12-23,8,Stiker (lembar),1,15000,0,selesai
+2026-12-23,9,Fotokopi (10 lembar),23,3000,0,selesai
+2026-12-23,9,Cetak Warna,16,2500,0,selesai
+2026-12-23,9,Jilid,1,9000,0,selesai
+2026-12-23,9,Spanduk (meter),1,35000,0,selesai
+2026-12-23,9,Stiker (lembar),4,15000,0,selesai
+2026-12-23,10,Fotokopi (10 lembar),27,3000,0,selesai
+2026-12-23,10,Cetak Warna,16,2500,0,selesai
+2026-12-23,10,Jilid,3,9000,0,selesai
+2026-12-23,10,Spanduk (meter),1,35000,0,selesai
+2026-12-23,11,Fotokopi (10 lembar),29,3000,0,selesai
+2026-12-23,11,Cetak Warna,11,2500,0,selesai
+2026-12-23,11,Jilid,1,9000,0,selesai
+2026-12-23,11,Spanduk (meter),1,35000,0,selesai
+2026-12-23,11,Stiker (lembar),1,15000,0,selesai
+2026-12-23,12,Fotokopi (10 lembar),15,3000,0,selesai
+2026-12-23,12,Cetak Warna,9,2500,0,selesai
+2026-12-23,12,Jilid,3,9000,0,selesai
+2026-12-23,13,Fotokopi (10 lembar),26,3000,0,selesai
+2026-12-23,13,Cetak Warna,15,2500,0,selesai
+2026-12-23,13,Jilid,4,9000,0,selesai
+2026-12-23,13,Spanduk (meter),2,35000,0,selesai
+2026-12-23,13,Stiker (lembar),1,15000,0,selesai
+2026-12-23,14,Fotokopi (10 lembar),29,3000,0,selesai
+2026-12-23,14,Cetak Warna,21,2500,0,selesai
+2026-12-23,14,Jilid,1,9000,0,selesai
+2026-12-23,14,Stiker (lembar),1,15000,0,selesai
+2026-12-23,15,Fotokopi (10 lembar),18,3000,0,selesai
+2026-12-23,15,Cetak Warna,23,2500,0,selesai
+2026-12-23,15,Jilid,1,9000,0,selesai
+2026-12-23,15,Spanduk (meter),1,35000,0,selesai
+2026-12-23,15,Stiker (lembar),3,15000,0,selesai
+2026-12-23,16,Fotokopi (10 lembar),13,3000,0,selesai
+2026-12-23,16,Cetak Warna,6,2500,0,selesai
+2026-12-23,16,Jilid,1,9000,0,selesai
+2026-12-23,16,Spanduk (meter),1,35000,0,selesai
+2026-12-23,16,Stiker (lembar),1,15000,0,selesai
+2026-12-23,17,Fotokopi (10 lembar),18,3000,0,selesai
+2026-12-23,17,Cetak Warna,2,2500,0,selesai
+2026-12-23,17,Jilid,1,9000,0,selesai

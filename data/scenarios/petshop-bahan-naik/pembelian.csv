@@ -1,0 +1,73 @@
+tanggal,bahan,pemasok,jumlah,satuan,harga_satuan,ongkir
+2026-09-25,makanan kucing,Pemasok 1,132,pcs,51000,0
+2026-09-25,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-09-25,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-09-25,tisu,Pemasok Umum,128,pcs,200,0
+2026-09-25,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-09-25,mainan,Pemasok Umum,33,pcs,14000,0
+2026-10-02,makanan kucing,Pemasok 1,132,pcs,51000,0
+2026-10-02,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-10-02,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-10-02,tisu,Pemasok Umum,128,pcs,200,0
+2026-10-02,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-10-02,mainan,Pemasok Umum,33,pcs,14000,0
+2026-10-09,makanan kucing,Pemasok 1,132,pcs,51000,0
+2026-10-09,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-10-09,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-10-09,tisu,Pemasok Umum,127,pcs,200,0
+2026-10-09,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-10-09,mainan,Pemasok Umum,32,pcs,14000,0
+2026-10-16,makanan kucing,Pemasok 1,132,pcs,51000,0
+2026-10-16,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-10-16,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-10-16,tisu,Pemasok Umum,127,pcs,200,0
+2026-10-16,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-10-16,mainan,Pemasok Umum,32,pcs,14000,0
+2026-10-25,makanan kucing,Pemasok 1,132,pcs,51000,0
+2026-10-25,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-10-25,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-10-25,tisu,Pemasok Umum,128,pcs,200,0
+2026-10-25,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-10-25,mainan,Pemasok Umum,33,pcs,14000,0
+2026-11-01,makanan kucing,Pemasok 1,132,pcs,51000,0
+2026-11-01,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-11-01,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-11-01,tisu,Pemasok Umum,128,pcs,200,0
+2026-11-01,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-11-01,mainan,Pemasok Umum,33,pcs,14000,0
+2026-11-08,makanan kucing,Pemasok 1,132,pcs,51000,0
+2026-11-08,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-11-08,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-11-08,tisu,Pemasok Umum,127,pcs,200,0
+2026-11-08,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-11-08,mainan,Pemasok Umum,32,pcs,14000,0
+2026-11-15,makanan kucing,Pemasok 1,132,pcs,51000,0
+2026-11-15,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-11-15,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-11-15,tisu,Pemasok Umum,127,pcs,200,0
+2026-11-15,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-11-15,mainan,Pemasok Umum,32,pcs,14000,0
+2026-11-24,makanan kucing,Pemasok 1,132,pcs,61200,0
+2026-11-24,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-11-24,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-11-24,tisu,Pemasok Umum,128,pcs,200,0
+2026-11-24,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-11-24,mainan,Pemasok Umum,33,pcs,14000,0
+2026-12-01,makanan kucing,Pemasok 1,132,pcs,61200,0
+2026-12-01,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-12-01,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-12-01,tisu,Pemasok Umum,128,pcs,200,0
+2026-12-01,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-12-01,mainan,Pemasok Umum,33,pcs,14000,0
+2026-12-08,makanan kucing,Pemasok 1,132,pcs,61200,0
+2026-12-08,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-12-08,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-12-08,tisu,Pemasok Umum,127,pcs,200,0
+2026-12-08,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-12-08,mainan,Pemasok Umum,32,pcs,14000,0
+2026-12-15,makanan kucing,Pemasok 1,132,pcs,61200,0
+2026-12-15,pasir kucing,Pemasok Umum,85,pcs,27000,0
+2026-12-15,sampo hewan,Pemasok Umum,1.7,L,90000,0
+2026-12-15,tisu,Pemasok Umum,127,pcs,200,0
+2026-12-15,vitamin,Pemasok Umum,29,pcs,38000,0
+2026-12-15,mainan,Pemasok Umum,32,pcs,14000,0
