@@ -22,8 +22,22 @@ Buka http://localhost:3000.
 | `npm run lint` | ESLint |
 | `npm run typecheck` | Cek tipe TypeScript |
 | `npm test` | Unit test (Vitest) |
+| `npm run data` | Buat ulang data sintetis dan ringkasannya di `data/` |
+| `npm run agent -- S1` | Coba agen di terminal dengan AI tiruan, tanpa API key. Tambah `--asli` untuk memakai AI asli |
+| `npm run eval` | Uji AI asli di 10 situasi. Butuh `LLM_API_KEY`. Tambah `-- --serangan` untuk 18 permintaan jahat dan tidak lazim, `-- --lanjutan` untuk 16 pesan lanjutan, `-- --tambahan` untuk 6 kasus Reality Monitor, MIRROR, MORPH, dan PHOENIX, `-- 3` untuk tiga putaran, atau `-- --tiruan` untuk AI tiruan |
 | `npm run build` | Build produksi |
 
 ## Struktur
 
 - `src/app`: halaman dan route (Next.js App Router)
+- `src/lib/domain`: tipe dan skema yang dipakai bersama
+- `src/lib/client`: fungsi siap pakai untuk memanggil server dari layar
+- `src/lib/data`: generator data sintetis dan pembaca CSV unggahan
+- `src/lib/engine`: mesin hitung deterministik, tanpa LLM
+- `src/lib/agent`: loop agen, alat, dan pembatasnya
+- `src/lib/policy`: aturan pemilik (ECHO), diperiksa oleh kode
+- `src/lib/suppliers`: pencarian pemasok lewat Tavily atau Exa, dengan data contoh sebagai cadangan
+- `src/lib/server`: batas percobaan, persetujuan, eksekusi, pengembalian (REWIND), unggahan, Reality Monitor, login, penyimpanan, dan log
+- `src/app/api`: [API untuk layar](docs/API-AGEN.md)
+- `supabase/migrations`: tabel dan fungsi database untuk agen
+- `data`: [ringkasan](data/README.md), CSV, dan data card usaha contoh, semuanya sintetis
