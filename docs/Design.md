@@ -16,7 +16,7 @@ Acuan awal ialah landing page pada commit `5f0c074` (26 Desember 2026). Bagian 1
 
 ## 2. Warna dan huruf
 
-Nilai berikut berasal dari [landing.module.css](../src/app/_landing/landing.module.css). Variabel masih berada di dalam `.page`. Jika layar lain mulai memakainya, pindahkan nilai bersama ke [globals.css](../src/app/globals.css) agar perubahan tema cukup dilakukan di satu tempat.
+Palet bersama berada di [globals.css](../src/app/globals.css). [Sakelar tema](../src/app/_theme.tsx) menyimpan pilihan siang atau malam di perangkat. Landing page dan ruang usaha memakai pilihan yang sama.
 
 | Variabel | Siang | Malam | Kegunaan |
 | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Font dimuat melalui [next/font](../src/app/layout.tsx). Geist Mono tersedia untu
 
 | Bagian | Yang dilihat atau dilakukan pengunjung |
 | --- | --- |
-| Pembuka | Logo, navigasi, [langit pagi](../public/dawn.webp), sakelar siang/malam, judul “Intip masa depan kedaimu hari ini.” dan tombol utama. |
+| Pembuka | Logo, navigasi, [langit pagi](../public/dawn.webp), sakelar siang/malam, judul “Intip masa depan kedaimu hari ini.” dan tombol utama. **Buka Aplikasi** di header menuju `/twin`. |
 | Pintasan | Analisis laba, Cari pemasok, Uji strategi, dan Kontrol aksi membuka langkah terkait di `#cara-kerja`. |
 | Studi kasus | Di `#studi-kasus`, ikuti masalah Bu Rina dari harga susu yang naik hingga perbandingan dua pemasok. Selang-selingkan struk atau grafik dengan penjelasan dan satu angka penting. |
 | Simulasi | Tombol utama langsung menuju `#simulasi` tanpa login. Letakkan hasil, slider, pilihan strategi, asumsi, target, dan Atur ulang dalam satu panel. |
@@ -86,16 +86,22 @@ Slider mengubah harga pemasok baru dari Rp16.000 sampai Rp28.000 per liter denga
 
 Bedakan angka studi kasus yang tetap dari proyeksi interaktif. [Demo](../src/app/_landing/demo.ts) menghitung 25 posisi slider dengan mesin simulasi saat halaman dibuat. [Simulator](../src/app/_landing/simulator.tsx) menampilkan hasil itu tanpa memanggil AI atau mengirim pesanan. Jika skenario berubah, cocokkan kembali [narasi](../src/app/_landing/case-study.tsx), asumsi, dan [tes demo](../src/app/_landing/demo.test.ts).
 
-## 6. Arah layar berikutnya
+## 6. Ruang usaha
 
-**Usulan desain, belum diimplementasikan.** Bawa palet, ikon, bahasa, dan pola kontrol yang sama ke aplikasi. Utamakan keterbacaan data dan kecepatan mengambil keputusan. Latar langit, judul besar, dan animasi per kata cukup untuk halaman publik.
+Empat layar utama memakai [navigasi bersama](../src/app/(workspace)/_ui/shell.tsx) dan [gaya ruang usaha](../src/app/(workspace)/workspace.css). Judul halaman memakai Instrument Serif 40–64 px. Isi, kontrol, dan angka memakai Geist Sans dengan angka tabular. Latar langit dan animasi per kata cukup untuk halaman publik.
+
+Di desktop, pasangkan hasil pada bidang putih dengan pengaturan atau usulan pada bidang oranye muda. Grafik memakai garis acuan yang sama untuk setiap strategi. Di lebar ≤980 px, susun satu kolom dan tempatkan navigasi di bawah. Pintasan menuju target dan usulan mengurangi jarak gulir. Pemilih usaha ada di atas pada semua ukuran layar.
 
 | Layar menurut PRD | Prioritas desain |
 | --- | --- |
-| Twin | Pilih studi kasus atau unggah CSV. Tunjukkan periode, laba awal, biaya terbesar, data yang kurang, dan batas yang ditetapkan pemilik. |
-| Decision Room | Bandingkan strategi terhadap kondisi awal pada skala yang sama. Letakkan perubahan asumsi dekat hasil, risiko, dan sumber perhitungan. |
-| Control Center | Pisahkan tindakan yang menunggu persetujuan dari yang sudah dijalankan. Sebutkan penerima, biaya, dampak, dan batas pembatalan sebelum pengguna menyetujui. |
-| Etalase demo | Tampilkan perubahan katalog yang sudah diterapkan dan beri label demo yang jelas. |
+| [Ringkasan](../src/app/(workspace)/twin/twin.tsx) · `/twin` | Grafik dari omzet ke laba, dua periode, biaya bahan, margin, sumber data dan aturan pemilik. **Uji strategi** membuka hasil di Ruang Keputusan. |
+| [Ruang Keputusan](../src/app/(workspace)/keputusan/keputusan.tsx) · `/keputusan` | Bandingkan laba, risiko, asumsi dan penawaran pemasok. Pilihan batang hanya mengubah rincian yang dibaca. Usulan yang bisa disetujui berasal dari server. |
+| [Pusat Kendali](../src/app/(workspace)/kontrol/kontrol.tsx) · `/kontrol` | Pisahkan persetujuan, pelaksanaan, laporan bulanan dan riwayat. Tinjau penerima, biaya dan dampak sebelum menyetujui. Tampilkan pratinjau server sebelum membatalkan. |
+| [Etalase Demo](../src/app/(workspace)/etalase/etalase.tsx) · `/etalase` | Menu dan harga dari versi katalog yang aktif. Semua penawaran mengikuti perubahan yang disetujui atau dikembalikan. |
+| [Data usaha](../src/app/(workspace)/data/data.tsx) · `/data` | Unggah atau ganti CSV, lihat jumlah baris yang diterima, baris bermasalah dan angka yang memakai perkiraan. |
+| [Akun](../src/app/(workspace)/_ui/auth.tsx) · `/masuk` dan `/daftar` | Demo bisa diakses langsung. Tampilkan formulir hanya ketika layanan akun tersedia. Pengguna dengan akses baca tidak mendapat kontrol eksekusi. |
+
+[Pengelola sesi](../src/app/(workspace)/_ui/workspace.tsx) memisahkan usaha dan akun. Daftar analisis dan token persetujuan mengikuti tab melalui `sessionStorage`. Riwayat tindakan dan isi laporan dibaca kembali dari server. Setelah tab ditutup, pemilik perlu membuat usulan baru untuk memperoleh token lain.
 
 Bedakan **data observasi**, **asumsi**, **hasil simulasi**, dan **hasil eksekusi**. Sediakan sumber angka dan waktu pembaruan. Saat data belum tersedia, jelaskan apa yang kurang. Jangan menggantinya dengan nol. Saat permintaan gagal, pertahankan masukan dan beri cara mencoba lagi. Gunakan [klien Chronos](../src/lib/client/chronos.ts) untuk integrasi.
 
