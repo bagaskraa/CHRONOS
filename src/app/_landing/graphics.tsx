@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import styles from "./landing.module.css";
 
 export function Brand() {
@@ -9,16 +10,16 @@ export function Brand() {
   );
 }
 
-export function Action({ children }: { children: React.ReactNode }) {
+export function Action({ children, href = "#simulasi" }: { children: React.ReactNode; href?: string }) {
   return (
-    <a className={styles.action} href="#simulasi">
+    <Link className={styles.action} href={href}>
       {children}
       <span aria-hidden="true">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
           <path d="M5 19 19 5M6 5h13v13" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       </span>
-    </a>
+    </Link>
   );
 }
 
