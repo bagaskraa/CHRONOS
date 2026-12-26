@@ -195,6 +195,8 @@
   .upload-row { padding-block: 17px; }
   .upload-row input[type=file] { font-size: 14px; margin-top: 10px; padding: 8px; }
   input[type=file]::file-selector-button { background: var(--wash); font-weight: 510; color: var(--accent); padding: 6px 12px; border-radius: 7px; margin-right: 10px; cursor: pointer; }
+  .auth { width: min(100%,465px); margin: 6vh auto; }
+  .auth > svg { color: var(--accent); }
   .menu-sheet { position: relative; padding: clamp(34px,6vw,80px) clamp(20px,6vw,90px) 42px; overflow: hidden; }
   .awning { position: absolute; inset: 0 0 auto; height: 15px; background: repeating-linear-gradient(to right, var(--orange) 0 32px, var(--wash) 32px 64px); }
   .menu-sheet header { text-align: center; padding: 12px 0 36px; }
