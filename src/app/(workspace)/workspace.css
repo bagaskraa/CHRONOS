@@ -171,6 +171,17 @@
 
 .desk {
   .comparison select, .advance select, .menu-sheet input[type=search] { width: auto; max-width: 100%; font-size: 14px; min-height: 40px; }
+  .bars { display: grid; gap: 2px; margin-inline: -12px; }
+  .bars button { display: grid; text-align: left; padding: 12px; border-radius: 12px; gap: 11px; }
+  .bars button:hover { background: var(--soft); }
+  .bars button[aria-pressed=true] { background: var(--tint); color: var(--accent); }
+  .bars button[aria-pressed=true] strong { color: var(--accent); }
+  .rail { position: relative; height: 13px; border-radius: 4px; background: var(--faint); }
+  .rail .fill { position: absolute; top: 0; height: 100%; background: color-mix(in srgb, var(--ink) 76%, var(--paper)); border-radius: 4px; transition: width .3s, left .3s; }
+  [aria-pressed=true] .rail .fill { background: var(--orange); }
+  .rail .tick { position: absolute; top: -4px; bottom: -4px; border-left: 1px solid var(--muted); }
+  .rail .goal { border-left: 1px dashed var(--accent); }
+  .keys { margin-top: -8px; }
   .breakdown, .audit, .history > div { border-top: 1px solid var(--line); padding-top: 16px; }
   .breakdown { font-size: 14px; }
   .breakdown .fact { padding-block: 3px; }
