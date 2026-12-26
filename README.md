@@ -14,6 +14,8 @@ npm run dev
 
 Buka http://localhost:3000.
 
+Gunakan Node.js 24 atau lebih baru. Jalankan `npm run typecheck` agar Next.js membuat tipe route sebelum TypeScript memeriksa kode. Lihat [verifikasi backend](docs/plans/verifikasi-backend.md) untuk membedakan hasil tes lokal dan pengujian Supabase.
+
 ## Perintah
 
 | Perintah | Fungsi |

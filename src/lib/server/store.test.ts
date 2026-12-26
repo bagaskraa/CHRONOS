@@ -255,17 +255,39 @@ describe.each<[string, () => AgentStore]>([
 });
 
 describe("the database itself", () => {
-  it.each(["anon", "authenticated"])("refuses %s everywhere", async (role) => {
-    const { rows } = await database.db.query<{ name: string }>("select p.oid::regprocedure::text as name from pg_proc p where p.proname like 'agent\\_%'");
-    expect(rows.length).toBeGreaterThanOrEqual(10);
-    for (const { name } of rows) {
-      const allowed = await database.db.query<{ ok: boolean }>("select has_function_privilege($1, $2, 'execute') as ok", [role, name]);
-      expect([name, allowed.rows[0].ok]).toEqual([name, false]);
-    }
-    for (const table of ["agent_quota", "agent_lease", "agent_metric", "agent_run", "agent_cache", "agent_world"]) {
-      const allowed = await database.db.query<{ ok: boolean }>("select has_table_privilege($1, $2, 'select, insert, update, delete') as ok", [role, table]);
-      expect(allowed.rows[0].ok).toBe(false);
-    }
+  const accessIssues = `
+    select c.relname::text as name
+    from pg_class c
+    where c.relnamespace = 'public'::regnamespace and c.relkind in ('r', 'p')
+      and starts_with(c.relname, 'agent_')
+      and (not c.relrowsecurity
+        or has_table_privilege($1::name, c.oid, 'select, insert, update, delete, truncate, references, trigger')
+        or has_any_column_privilege($1::name, c.oid, 'select, insert, update, references'))
+    union all
+    select p.oid::regprocedure::text
+    from pg_proc p
+    where p.pronamespace = 'public'::regnamespace and starts_with(p.proname, 'agent_')
+      and (has_function_privilege($1::name, p.oid, 'execute')
+        or not has_function_privilege('service_role', p.oid, 'execute'))
+    order by 1`;
+
+  it.each([
+    ["grant select on agent_upload to authenticated", "agent_upload"],
+    ["alter table agent_world disable row level security", "agent_world"],
+    ["grant execute on function agent_read_metrics(date) to public", "agent_read_metrics(date)"],
+    ["revoke execute on function agent_read_metrics(date) from service_role", "agent_read_metrics(date)"],
+  ])("detects access drift in an isolated transaction: %s", async (statement, expected) => {
+    await database.db.transaction(async (tx) => {
+      await tx.exec(statement);
+      const { rows } = await tx.query<{ name: string }>(accessIssues, ["authenticated"]);
+      expect(rows.map((row) => row.name)).toEqual([expected]);
+      await tx.rollback();
+    });
+  });
+
+  it.each(["anon", "authenticated"])("reserves agent tables and RPCs for the server (%s)", async (role) => {
+    const { rows } = await database.db.query(accessIssues, [role]);
+    expect(rows).toEqual([]);
   });
 
   it("is called the way Supabase expects", async () => {

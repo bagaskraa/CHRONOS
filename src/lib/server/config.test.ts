@@ -10,6 +10,10 @@ const FULL = {
 const read = (env: Record<string, string | undefined>) => readConfig({ ...FULL, ...env }, () => "acak");
 
 describe("readConfig", () => {
+  it.each(["DEMO_SECRET", "SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY"])("blocks production AI without %s", (key) => {
+    expect(read({ [key]: undefined }).aiBlocked).toBe("penghitung_belum_siap");
+  });
+
   it("allows AI in production only with a shared counter and a real secret", () => {
     expect(read({}).aiBlocked).toBeNull();
     expect(read({ SUPABASE_URL: "" }).aiBlocked).toBe("penghitung_belum_siap");
