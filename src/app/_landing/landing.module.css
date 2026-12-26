@@ -1,13 +1,4 @@
 .page {
-  --paper: #fff;
-  --ink: #1c1917;
-  --muted: #69615c;
-  --line: #eae5df;
-  --soft: #faf8f6;
-  --accent: #b94510;
-  --wash: #ffede1;
-  --orange: #f26522;
-  --display: var(--font-instrument), Georgia, serif;
   color: var(--ink);
   background: var(--paper);
   letter-spacing: -.015em;
@@ -231,16 +222,6 @@
 .footer p { color: var(--muted); }
 .footer a:last-child { justify-self: end; }
 
-.page:has(.switch[aria-checked=true]) {
-  --paper: #191716;
-  --ink: #fffaf7;
-  --muted: #cbc0b8;
-  --line: #463a33;
-  --soft: #24201e;
-  --accent: #ffab71;
-  --wash: #432c20;
-  color-scheme: dark;
-}
 .page:has(.switch[aria-checked=true]) .intro h1 { color: var(--ink); }
 .page:has(.switch[aria-checked=true]) .action { border-color: #ffffff40; }
 .page:has(.switch[aria-checked=true]) .sky img {

@@ -19,7 +19,27 @@
 }
 
 body {
+  --paper: #fff;
+  --ink: #1c1917;
+  --muted: #69615c;
+  --line: #eae5df;
+  --soft: #faf8f6;
+  --accent: #b94510;
+  --wash: #ffede1;
+  --orange: #f26522;
+  --display: var(--font-instrument), Georgia, serif;
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+[data-theme="night"] {
+  --paper: #191716;
+  --ink: #fffaf7;
+  --muted: #cbc0b8;
+  --line: #463a33;
+  --soft: #24201e;
+  --accent: #ffab71;
+  --wash: #432c20;
+  color-scheme: dark;
 }

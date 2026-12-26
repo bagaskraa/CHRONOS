@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { useNight } from "../_theme";
 import { Action, Brand, CoffeeShop, FeatureIcon, Sky } from "./graphics";
 import { ScrollTitle } from "./scroll-title";
 import styles from "./landing.module.css";
@@ -69,10 +70,10 @@ function Menu() {
 }
 
 function DaySwitch() {
-  const [night, setNight] = useState(false);
+  const [night, toggleNight] = useNight();
   return (
     <button className={styles.switch} role="switch" aria-label="Mode malam" aria-checked={night}
-      title={night ? "Beralih ke mode siang" : "Beralih ke mode malam"} onClick={() => setNight(!night)}>
+      title={night ? "Beralih ke mode siang" : "Beralih ke mode malam"} onClick={toggleNight}>
       <span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
           {night ? <path d="M20.5 14a9 9 0 0 1-11-11A9 9 0 1 0 20.5 14Z" /> :
