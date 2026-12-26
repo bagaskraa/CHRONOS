@@ -1,0 +1,108 @@
+.story {
+  width: min(86%, 1040px);
+  margin: clamp(132px, 14vw, 252px) auto clamp(120px, 12vw, 216px);
+  scroll-margin-top: 12svh;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(40px, 5vw, 88px);
+  margin-top: clamp(80px, 8vw, 136px);
+}
+.row:last-child .sheet { order: 1; background: linear-gradient(#ffb68a, #f36924); }
+.sheet {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1.08;
+  padding: 8%;
+  color: #1c1917;
+  background: linear-gradient(170deg, #332f2d, #151312);
+  border-radius: 24px;
+}
+.receipt, .comparison {
+  width: min(100%, 324px);
+  background: white;
+  padding: clamp(24px, 2.35vw, 40px);
+  font-size: 15px;
+  border-radius: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.receipt {
+  text-align: center;
+  border-radius: 4px;
+  mask: radial-gradient(6px at 50% 100%, transparent 95%, #000) center bottom / 16px 100% repeat-x;
+}
+.receipt svg { margin: 0 auto 14px; color: #c4521a; }
+.sheet b { font-size: clamp(18px, 1.6vw, 23px); letter-spacing: -.035em; font-weight: 550; }
+.receipt p { color: #69615c; margin-top: 2px; }
+.receipt dl { padding-top: 8px; margin-top: 22px; border-top: 1px dashed #b9aea6; }
+.receipt dl div, .comparison div { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+.receipt dl div { padding-top: 10px; }
+.receipt dl div:last-child { border-top: 1px dashed #b9aea6; margin: 16px 0 8px; padding-top: 16px; font-weight: 600; }
+.comparison div { margin-top: 26px; position: relative; padding-bottom: 26px; }
+.comparison div::before, .comparison div::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 12px;
+  border-radius: 4px;
+  background: #f4eee9;
+}
+.comparison div::after { background: #312b28; transform-origin: left; }
+.comparison div:last-child::after { width: 83.3333%; background: var(--orange); }
+.comparison strong { font-weight: 550; }
+
+.copy { display: flex; flex-direction: column; align-items: start; padding-block: 5%; }
+.copy h3, .figure strong {
+  font: 400 clamp(42px, 4.2vw, 68px)/1 var(--display);
+  letter-spacing: -.018em;
+}
+.copy p { margin-top: 22px; line-height: 1.55; max-width: 37ch; font-size: clamp(16px, 1.2vw, 19px); }
+.copy .figure { margin-top: auto; padding-top: 38px; font-size: 15px; color: var(--muted); }
+.figure strong { color: var(--accent); display: block; margin-bottom: 8px; font-size: clamp(50px, 5vw, 76px); }
+
+@keyframes slide {
+  from { opacity: 0; transform: translateY(54px); }
+}
+@keyframes grow {
+  from { transform: scaleX(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .sheet { view-timeline: --sheet; }
+    .receipt, .comparison {
+      animation: slide linear both;
+      animation-timeline: --sheet;
+      animation-range: entry 5% entry 65%;
+    }
+    .comparison div::after {
+      animation: grow ease-out both;
+      animation-timeline: --sheet;
+      animation-range: entry 38% entry 82%;
+    }
+    .copy > * {
+      animation: slide linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 24%;
+    }
+  }
+}
+@media (max-width: 900px) {
+  .story { width: 90%; }
+  .row { gap: 30px; }
+  .sheet { aspect-ratio: auto; padding: 26px 18px; }
+  .copy { padding: 0; }
+}
+@media (max-width: 760px) {
+  .story { width: min(88%, 490px); margin-block: 108px; }
+  .row { grid-template-columns: 1fr; margin-top: 72px; }
+  .row:last-child .sheet { order: 0; }
+  .sheet { padding: 42px 7%; border-radius: 16px; }
+  .copy h3 { text-wrap: balance; }
+  .copy h3 br { display: none; }
+  .copy p { margin-top: 16px; }
+  .copy .figure { padding-top: 22px; }
+  .figure strong { font-size: 40px; }
+  .receipt, .comparison { padding: 24px 18px; font-size: 14px; }
+}

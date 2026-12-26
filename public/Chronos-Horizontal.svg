@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 208" width="850" height="208" role="img" aria-label="Chronos">
+<g transform="translate(22 24) scale(0.5)">
+<g id="dawn">
+<path fill="#C66B42" d="M171.161 0.39A160 160 0 1 0 269.12 277.017A34 34 0 0 0 222.744 227.285A92 92 0 1 1 166.418 68.224A34 34 0 0 0 171.161 0.39Z"/>
+<path fill="#F59B5F" transform="translate(160 160) rotate(-52)" d="M59 -14L157 -23A23 23 0 1 1 157 23L59 14A14 14 0 1 1 59 -14Z"/>
+<path fill="#C66B42" transform="translate(160 160) rotate(-12)" d="M66 -14L134 -22A22 22 0 1 1 134 22L66 14A14 14 0 1 1 66 -14Z"/>
+<path fill="#C66B42" transform="translate(160 160) rotate(25)" d="M54 -13.5L75 -17A17 17 0 1 1 75 17L54 13.5A13.5 13.5 0 1 1 54 -13.5Z"/>
+</g>
+</g><g transform="translate(208 35) scale(1)">
+<g id="chronos" fill="none" stroke="#43251E" stroke-linecap="round" stroke-linejoin="round" stroke-width="28">
+<path d="M67 55A30 30 0 1 0 67 95"/>
+<path d="M104 15V105M104 77C104 58 115 45 132 45C147 45 158 55 158 72V105"/>
+<path d="M196 46V105M196 81C196 60 207 45 226 45"/>
+<circle cx="293" cy="75" r="30"/>
+<path d="M359 46V105M359 77C359 58 370 45 387 45C402 45 413 55 413 72V105"/>
+<circle cx="479" cy="75" r="30"/>
+<path stroke-width="23" d="M594 51C588 47 580 45 572 45C558 45 548 50 548 59C548 79 599 69 599 91C599 101 588 107 573 107C562 107 553 104 546 99"/>
+</g>
+</g>
+</svg>
