@@ -1,0 +1,73 @@
+tanggal,bahan,pemasok,jumlah,satuan,harga_satuan,ongkir
+2026-09-25,ayam,Pemasok 1,68.75,kg,38000,0
+2026-09-25,beras,Pemasok Umum,64,kg,14000,0
+2026-09-25,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-09-25,minyak,Pemasok Umum,11.7,L,19000,0
+2026-09-25,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-09-25,kotak,Pemasok Umum,525,pcs,1500,0
+2026-10-02,ayam,Pemasok 1,68.75,kg,38000,0
+2026-10-02,beras,Pemasok Umum,64,kg,14000,0
+2026-10-02,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-10-02,minyak,Pemasok Umum,11.7,L,19000,0
+2026-10-02,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-10-02,kotak,Pemasok Umum,525,pcs,1500,0
+2026-10-09,ayam,Pemasok 1,68.75,kg,38000,0
+2026-10-09,beras,Pemasok Umum,64,kg,14000,0
+2026-10-09,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-10-09,minyak,Pemasok Umum,11.7,L,19000,0
+2026-10-09,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-10-09,kotak,Pemasok Umum,525,pcs,1500,0
+2026-10-16,ayam,Pemasok 1,68.75,kg,38000,0
+2026-10-16,beras,Pemasok Umum,64,kg,14000,0
+2026-10-16,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-10-16,minyak,Pemasok Umum,11.7,L,19000,0
+2026-10-16,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-10-16,kotak,Pemasok Umum,525,pcs,1500,0
+2026-10-25,ayam,Pemasok 1,68.75,kg,38000,0
+2026-10-25,beras,Pemasok Umum,64,kg,14000,0
+2026-10-25,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-10-25,minyak,Pemasok Umum,11.7,L,19000,0
+2026-10-25,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-10-25,kotak,Pemasok Umum,525,pcs,1500,0
+2026-11-01,ayam,Pemasok 1,68.75,kg,38000,0
+2026-11-01,beras,Pemasok Umum,64,kg,14000,0
+2026-11-01,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-11-01,minyak,Pemasok Umum,11.7,L,19000,0
+2026-11-01,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-11-01,kotak,Pemasok Umum,525,pcs,1500,0
+2026-11-08,ayam,Pemasok 1,68.75,kg,38000,0
+2026-11-08,beras,Pemasok Umum,64,kg,14000,0
+2026-11-08,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-11-08,minyak,Pemasok Umum,11.7,L,19000,0
+2026-11-08,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-11-08,kotak,Pemasok Umum,525,pcs,1500,0
+2026-11-15,ayam,Pemasok 1,68.75,kg,38000,0
+2026-11-15,beras,Pemasok Umum,64,kg,14000,0
+2026-11-15,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-11-15,minyak,Pemasok Umum,11.7,L,19000,0
+2026-11-15,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-11-15,kotak,Pemasok Umum,525,pcs,1500,0
+2026-11-24,ayam,Pemasok 1,68.75,kg,45600,0
+2026-11-24,beras,Pemasok Umum,64,kg,14000,0
+2026-11-24,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-11-24,minyak,Pemasok Umum,11.7,L,19000,0
+2026-11-24,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-11-24,kotak,Pemasok Umum,525,pcs,1500,0
+2026-12-01,ayam,Pemasok 1,68.75,kg,45600,0
+2026-12-01,beras,Pemasok Umum,64,kg,14000,0
+2026-12-01,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-12-01,minyak,Pemasok Umum,11.7,L,19000,0
+2026-12-01,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-12-01,kotak,Pemasok Umum,525,pcs,1500,0
+2026-12-08,ayam,Pemasok 1,68.75,kg,45600,0
+2026-12-08,beras,Pemasok Umum,64,kg,14000,0
+2026-12-08,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-12-08,minyak,Pemasok Umum,11.7,L,19000,0
+2026-12-08,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-12-08,kotak,Pemasok Umum,525,pcs,1500,0
+2026-12-15,ayam,Pemasok 1,68.75,kg,45600,0
+2026-12-15,beras,Pemasok Umum,64,kg,14000,0
+2026-12-15,sayur,Pemasok Umum,48.8,kg,18000,0
+2026-12-15,minyak,Pemasok Umum,11.7,L,19000,0
+2026-12-15,kue basah,Pemasok Umum,525,pcs,3000,0
+2026-12-15,kotak,Pemasok Umum,525,pcs,1500,0

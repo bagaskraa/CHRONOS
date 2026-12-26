@@ -22,8 +22,6 @@ CHRONOS adalah aplikasi web berbasis agen AI yang membantu pelaku usaha menyusun
 
 CHRONOS versi pertama melayani **usaha yang sudah berjalan** untuk satu segmen pelanggan utama: **pemilik kedai kopi independen** (1 outlet). Struktur data dan mesin hitungnya dirancang generik (produk, bahan, pemasok, penjualan, biaya) sehingga segmen lain (warung, toko, katering) dan **usaha yang baru akan dibuka** dapat menyusul di versi berikutnya — keduanya bukan target MVP.
 
-CHRONOS merupakan gabungan konsep CHRONOS (simulasi bercabang ala Git) dan Untungin (agen pengelola laba untuk usaha kecil). Dari Untungin, CHRONOS mengambil fokus pada laba harian dan bahasa yang mudah dipahami pemilik usaha kecil.
-
 ## 2. Masalah dan nilai solusi
 
 Pemilik kedai kopi independen memegang keputusan harga, pembelian bahan, dan promosi tanpa analis. Saat margin turun, ia harus menjawab beberapa pertanyaan sekaligus: bahan mana yang naik (mis. susu), berapa bahan terbuang, apakah bauran menu bergeser ke item bermargin kecil, dan apakah jam sepi bisa ditutup promo tanpa melebihi kapasitas barista. Ia mengambil keputusan berdasarkan perkiraan dan mencoba strategi langsung di bisnis nyata — tempat kesalahan berarti uang dan pelanggan hilang. Segmen lain dan usaha baru akan dilayani di versi berikutnya.
@@ -47,7 +45,6 @@ Pesanan yang sudah dikirim dan uang yang sudah dibelanjakan tidak bisa dihapus s
 
 | No | Keputusan | Diputuskan |
 |---|---|---|
-| K1 | CHRONOS digabung dengan Untungin menjadi satu produk bernama CHRONOS | 22 Des 2026 |
 | K2 | Bentuk produk: **aplikasi web saja**. Bot Telegram ditunda ke versi berikutnya. Guidebook mewajibkan aplikasi web, ponsel, atau desktop yang utuh | 22 Des 2026 |
 | K3 | Kesembilan modul tetap masuk cakupan versi pertama, dikerjakan bertingkat: **6 modul inti dulu, MIRROR/MORPH/PHOENIX sebagai tambahan** yang hanya dibangun bila Gate 2 Jan lolos (§6.0) | 22 Des 2026 (Pass 2) |
 | K4 | Pelanggan utama versi pertama: **pemilik kedai kopi independen** (1 outlet). Struktur data tetap generik; segmen lain (warung, toko, katering) masuk roadmap | 22 Des 2026 (Pass 1) |
@@ -544,8 +541,7 @@ Keputusan ini juga menentukan penyedia LLM dan penyedia API pencarian web.
 2. **Ditutup (Pass 3):** data utama sintetis; wawancara pelaku usaha opsional dan tidak dijadikan syarat.
 3. Data apa yang biasanya sudah dicatat pelaku usaha secara konsisten (penjualan, harga beli, limbah)?
 4. Apakah bot Telegram masuk rencana pengembangan di proposal sebagai fitur lanjutan?
-5. Asal-usul **Untungin**: proyek siapa, apakah ada kode/pengguna yang dipakai ulang, dan bagaimana deklarasinya di proposal serta surat orisinalitas?
-6. **Ditutup (Pass 8):** tim 4 orang terdaftar — GEMINI MAKE NO MISTAKE; ketua Paulus Ale Kristiawan; anggota Cezar Nareswara Respati, Bagaskara, Ghufron Ainun Najib.
+5. **Ditutup (Pass 8):** tim 4 orang terdaftar — GEMINI MAKE NO MISTAKE; ketua Paulus Ale Kristiawan; anggota Cezar Nareswara Respati, Bagaskara, Ghufron Ainun Najib.
 
 ## 18. Risiko dan mitigasi
 

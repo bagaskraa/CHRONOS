@@ -1,0 +1,2495 @@
+tanggal,jam,produk,jumlah,harga_satuan,diskon,status
+2026-09-25,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-25,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-25,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-25,10,Mandi Kucing,1,75000,0,selesai
+2026-09-25,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-25,11,Mainan,1,25000,0,selesai
+2026-09-25,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-25,12,Vitamin,1,55000,0,selesai
+2026-09-25,12,Mainan,1,25000,0,selesai
+2026-09-25,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-25,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-25,13,Mandi Kucing,1,75000,0,selesai
+2026-09-25,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-09-25,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-25,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-25,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-25,16,Mandi Kucing,1,75000,0,selesai
+2026-09-25,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-25,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-25,17,Mandi Kucing,1,75000,0,selesai
+2026-09-25,17,Vitamin,2,55000,0,selesai
+2026-09-25,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-25,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-25,18,Mainan,1,25000,0,selesai
+2026-09-25,19,Mandi Kucing,1,75000,0,selesai
+2026-09-25,19,Mainan,1,25000,0,selesai
+2026-09-26,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-26,9,Mandi Kucing,2,75000,0,selesai
+2026-09-26,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-26,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-26,10,Vitamin,1,55000,0,selesai
+2026-09-26,10,Mainan,3,25000,0,selesai
+2026-09-26,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-26,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-26,11,Vitamin,1,55000,0,selesai
+2026-09-26,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-26,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-26,12,Mandi Kucing,1,75000,0,selesai
+2026-09-26,12,Mainan,1,25000,0,selesai
+2026-09-26,13,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-09-26,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-26,13,Pasir Kucing 5 L,1,38000,0,batal
+2026-09-26,13,Mandi Kucing,1,75000,0,selesai
+2026-09-26,14,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-09-26,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-26,14,Vitamin,1,55000,0,selesai
+2026-09-26,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-26,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-26,15,Mandi Kucing,1,75000,0,selesai
+2026-09-26,16,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-09-26,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-26,16,Mandi Kucing,1,75000,0,selesai
+2026-09-26,16,Mainan,1,25000,0,selesai
+2026-09-26,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-26,17,Pasir Kucing 5 L,4,38000,0,selesai
+2026-09-26,17,Mandi Kucing,1,75000,0,selesai
+2026-09-26,17,Vitamin,1,55000,0,selesai
+2026-09-26,17,Mainan,1,25000,0,selesai
+2026-09-26,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-26,18,Vitamin,1,55000,0,selesai
+2026-09-26,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-26,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-27,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-27,9,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-27,9,Mandi Kucing,1,75000,0,selesai
+2026-09-27,9,Vitamin,1,55000,0,selesai
+2026-09-27,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-27,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-27,10,Mandi Kucing,1,75000,0,selesai
+2026-09-27,11,Mandi Kucing,2,75000,0,selesai
+2026-09-27,11,Vitamin,1,55000,0,selesai
+2026-09-27,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-27,12,Vitamin,2,55000,0,selesai
+2026-09-27,12,Mainan,1,25000,0,selesai
+2026-09-27,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-09-27,13,Pasir Kucing 5 L,3,38000,0,selesai
+2026-09-27,13,Mainan,1,25000,0,selesai
+2026-09-27,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-27,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-27,14,Mandi Kucing,1,75000,0,selesai
+2026-09-27,15,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-09-27,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-27,15,Mandi Kucing,1,75000,0,selesai
+2026-09-27,16,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-09-27,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-27,16,Vitamin,1,55000,0,selesai
+2026-09-27,16,Mainan,2,25000,0,selesai
+2026-09-27,17,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-09-27,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-27,17,Mainan,1,25000,0,selesai
+2026-09-27,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-09-27,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-27,18,Mandi Kucing,1,75000,0,selesai
+2026-09-27,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-27,19,Mandi Kucing,1,75000,0,selesai
+2026-09-27,19,Mainan,1,25000,0,selesai
+2026-09-28,9,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-28,9,Mainan,1,25000,0,selesai
+2026-09-28,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-28,10,Mandi Kucing,1,75000,0,selesai
+2026-09-28,10,Vitamin,1,55000,0,selesai
+2026-09-28,10,Mainan,1,25000,0,selesai
+2026-09-28,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-28,11,Vitamin,1,55000,0,selesai
+2026-09-28,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-28,12,Mandi Kucing,1,75000,0,selesai
+2026-09-28,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-28,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-28,13,Mandi Kucing,1,75000,0,selesai
+2026-09-28,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-28,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-28,14,Mandi Kucing,1,75000,0,selesai
+2026-09-28,14,Mainan,1,25000,0,selesai
+2026-09-28,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-28,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-28,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-28,16,Mandi Kucing,1,75000,0,selesai
+2026-09-28,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-28,17,Mainan,1,25000,0,selesai
+2026-09-28,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-28,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-28,18,Vitamin,1,55000,0,selesai
+2026-09-28,19,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-09-29,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-29,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-29,10,Mainan,1,25000,0,selesai
+2026-09-29,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-29,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-29,11,Mainan,1,25000,0,selesai
+2026-09-29,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-29,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-29,12,Mandi Kucing,1,75000,0,selesai
+2026-09-29,12,Mainan,1,25000,0,selesai
+2026-09-29,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-29,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-29,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-29,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-29,14,Mandi Kucing,1,75000,0,selesai
+2026-09-29,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-29,15,Vitamin,1,55000,0,selesai
+2026-09-29,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-09-29,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-29,17,Vitamin,1,55000,0,selesai
+2026-09-29,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-29,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-29,18,Mandi Kucing,1,75000,0,selesai
+2026-09-29,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-29,19,Mandi Kucing,2,75000,0,selesai
+2026-09-29,19,Vitamin,1,55000,0,selesai
+2026-09-30,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-30,9,Vitamin,1,55000,0,selesai
+2026-09-30,9,Mainan,1,25000,0,selesai
+2026-09-30,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-09-30,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-30,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-30,11,Mandi Kucing,1,75000,0,selesai
+2026-09-30,11,Vitamin,1,55000,0,selesai
+2026-09-30,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-30,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-30,13,Mandi Kucing,2,75000,0,selesai
+2026-09-30,13,Mainan,1,25000,0,selesai
+2026-09-30,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-30,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-30,14,Vitamin,1,55000,0,selesai
+2026-09-30,14,Mainan,1,25000,0,selesai
+2026-09-30,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-30,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-09-30,15,Mandi Kucing,1,75000,0,selesai
+2026-09-30,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-30,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-09-30,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-09-30,17,Mandi Kucing,1,75000,0,selesai
+2026-09-30,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-30,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-09-30,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-01,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-01,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-01,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-01,11,Mandi Kucing,1,75000,0,selesai
+2026-10-01,11,Vitamin,1,55000,0,selesai
+2026-10-01,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-01,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-01,12,Mandi Kucing,1,75000,0,selesai
+2026-10-01,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-01,13,Mandi Kucing,2,75000,0,selesai
+2026-10-01,13,Mainan,1,25000,0,selesai
+2026-10-01,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-01,14,Vitamin,2,55000,0,selesai
+2026-10-01,14,Mainan,1,25000,0,selesai
+2026-10-01,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-01,15,Mandi Kucing,1,75000,0,selesai
+2026-10-01,15,Mainan,1,25000,0,selesai
+2026-10-01,16,Makanan Kucing 1 kg,5,65000,0,selesai
+2026-10-01,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-01,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-01,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-01,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-01,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-01,18,Mainan,1,25000,0,selesai
+2026-10-01,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-02,9,Vitamin,1,55000,0,selesai
+2026-10-02,9,Mainan,1,25000,0,selesai
+2026-10-02,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-02,10,Mandi Kucing,1,75000,0,selesai
+2026-10-02,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-02,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-02,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-02,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-02,12,Mainan,1,25000,0,selesai
+2026-10-02,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-02,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-02,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-02,14,Mainan,1,25000,0,selesai
+2026-10-02,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-02,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-02,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-02,16,Mandi Kucing,3,75000,0,selesai
+2026-10-02,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-02,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-02,17,Vitamin,2,55000,0,selesai
+2026-10-02,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-02,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-02,18,Mandi Kucing,1,75000,0,selesai
+2026-10-02,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-02,19,Mainan,1,25000,0,selesai
+2026-10-03,9,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-03,9,Vitamin,1,55000,0,selesai
+2026-10-03,9,Mainan,1,25000,0,selesai
+2026-10-03,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-03,10,Mandi Kucing,1,75000,0,selesai
+2026-10-03,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-03,11,Mainan,1,25000,0,selesai
+2026-10-03,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-03,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-03,12,Vitamin,1,55000,0,selesai
+2026-10-03,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-03,13,Mandi Kucing,1,75000,0,selesai
+2026-10-03,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-03,14,Pasir Kucing 5 L,4,38000,0,selesai
+2026-10-03,14,Mandi Kucing,2,75000,0,selesai
+2026-10-03,14,Mainan,1,25000,0,selesai
+2026-10-03,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-03,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-03,15,Mandi Kucing,1,75000,0,selesai
+2026-10-03,15,Vitamin,1,55000,0,selesai
+2026-10-03,15,Mainan,2,25000,0,selesai
+2026-10-03,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-03,16,Pasir Kucing 5 L,4,38000,0,selesai
+2026-10-03,16,Vitamin,1,55000,0,selesai
+2026-10-03,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-03,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-03,17,Mandi Kucing,1,75000,0,selesai
+2026-10-03,17,Vitamin,1,55000,0,selesai
+2026-10-03,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-03,18,Mainan,1,25000,0,selesai
+2026-10-03,19,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-03,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-03,19,Mandi Kucing,1,75000,0,selesai
+2026-10-04,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-04,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-04,9,Mandi Kucing,1,75000,0,selesai
+2026-10-04,10,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-04,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-04,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-04,11,Mandi Kucing,1,75000,0,selesai
+2026-10-04,11,Mainan,1,25000,0,selesai
+2026-10-04,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-04,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-04,12,Mandi Kucing,2,75000,0,selesai
+2026-10-04,12,Vitamin,2,55000,0,selesai
+2026-10-04,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-04,13,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-04,13,Mainan,2,25000,0,selesai
+2026-10-04,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-04,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-04,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-04,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-04,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-04,16,Mandi Kucing,1,75000,0,selesai
+2026-10-04,16,Vitamin,1,55000,0,selesai
+2026-10-04,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-04,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-04,17,Mandi Kucing,1,75000,0,selesai
+2026-10-04,17,Vitamin,1,55000,0,selesai
+2026-10-04,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-04,18,Mandi Kucing,1,75000,0,selesai
+2026-10-04,18,Mainan,1,25000,0,selesai
+2026-10-04,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-04,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-04,19,Vitamin,1,55000,0,selesai
+2026-10-04,19,Mainan,1,25000,0,selesai
+2026-10-05,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-05,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-05,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-05,10,Mandi Kucing,1,75000,0,selesai
+2026-10-05,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-05,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-05,11,Vitamin,1,55000,0,selesai
+2026-10-05,11,Mainan,2,25000,0,selesai
+2026-10-05,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-05,12,Mandi Kucing,1,75000,0,selesai
+2026-10-05,12,Vitamin,1,55000,0,selesai
+2026-10-05,13,Makanan Kucing 1 kg,5,65000,0,selesai
+2026-10-05,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-05,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-05,15,Mandi Kucing,1,75000,0,selesai
+2026-10-05,16,Vitamin,1,55000,0,selesai
+2026-10-05,17,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-05,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-05,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-05,18,Mainan,1,25000,0,selesai
+2026-10-05,19,Mandi Kucing,1,75000,0,selesai
+2026-10-06,10,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-06,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-06,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-06,11,Mandi Kucing,1,75000,0,selesai
+2026-10-06,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-06,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-06,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-06,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-06,14,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-06,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-06,14,Mandi Kucing,1,75000,0,selesai
+2026-10-06,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-06,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-06,15,Vitamin,1,55000,0,selesai
+2026-10-06,15,Mainan,1,25000,0,selesai
+2026-10-06,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-06,16,Mainan,1,25000,0,selesai
+2026-10-06,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-06,17,Mandi Kucing,2,75000,0,selesai
+2026-10-06,17,Mainan,1,25000,0,selesai
+2026-10-06,18,Mandi Kucing,1,75000,0,selesai
+2026-10-06,18,Mainan,1,25000,0,selesai
+2026-10-06,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-06,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-06,19,Vitamin,2,55000,0,selesai
+2026-10-07,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-07,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-07,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-07,10,Mainan,1,25000,0,selesai
+2026-10-07,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-07,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-07,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-07,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-07,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-07,13,Mandi Kucing,1,75000,0,selesai
+2026-10-07,13,Vitamin,2,55000,0,selesai
+2026-10-07,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-07,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-07,15,Mainan,1,25000,0,selesai
+2026-10-07,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-07,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-07,16,Mandi Kucing,1,75000,0,selesai
+2026-10-07,16,Mainan,1,25000,0,selesai
+2026-10-07,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-07,17,Mandi Kucing,2,75000,0,selesai
+2026-10-07,17,Vitamin,1,55000,0,selesai
+2026-10-07,17,Mainan,1,25000,0,selesai
+2026-10-07,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-07,18,Mandi Kucing,1,75000,0,selesai
+2026-10-07,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-07,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-08,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-08,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-08,9,Mandi Kucing,1,75000,0,selesai
+2026-10-08,9,Mainan,1,25000,0,selesai
+2026-10-08,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-08,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-08,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-08,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-08,11,Vitamin,1,55000,0,selesai
+2026-10-08,11,Mainan,1,25000,0,selesai
+2026-10-08,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-08,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-08,12,Vitamin,1,55000,0,selesai
+2026-10-08,12,Mainan,1,25000,0,selesai
+2026-10-08,14,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-08,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-08,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-08,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-08,16,Mandi Kucing,1,75000,0,selesai
+2026-10-08,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-08,17,Mandi Kucing,2,75000,0,selesai
+2026-10-08,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-08,18,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-08,18,Vitamin,1,55000,0,selesai
+2026-10-08,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-09,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-09,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-09,10,Mandi Kucing,1,75000,0,selesai
+2026-10-09,11,Makanan Kucing 1 kg,5,65000,0,selesai
+2026-10-09,11,Mandi Kucing,1,75000,0,selesai
+2026-10-09,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-09,12,Vitamin,1,55000,0,selesai
+2026-10-09,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-09,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-09,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-09,14,Mandi Kucing,1,75000,0,selesai
+2026-10-09,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-09,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-09,15,Mainan,1,25000,0,selesai
+2026-10-09,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-09,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-09,16,Mandi Kucing,1,75000,0,selesai
+2026-10-09,16,Vitamin,2,55000,0,selesai
+2026-10-09,16,Mainan,1,25000,0,selesai
+2026-10-09,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-09,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-09,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-09,18,Makanan Kucing 1 kg,1,65000,0,batal
+2026-10-09,18,Mainan,1,25000,0,selesai
+2026-10-09,19,Mandi Kucing,1,75000,0,selesai
+2026-10-10,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-10,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-10,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-10,10,Pasir Kucing 5 L,4,38000,0,selesai
+2026-10-10,10,Mandi Kucing,1,75000,0,selesai
+2026-10-10,10,Mainan,1,25000,0,selesai
+2026-10-10,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-10,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-10,11,Mandi Kucing,1,75000,0,selesai
+2026-10-10,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-10,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-10,12,Mandi Kucing,2,75000,0,selesai
+2026-10-10,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-10,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-10,13,Mandi Kucing,1,75000,0,selesai
+2026-10-10,13,Vitamin,1,55000,0,selesai
+2026-10-10,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-10,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-10,14,Mandi Kucing,1,75000,0,selesai
+2026-10-10,14,Vitamin,1,55000,0,selesai
+2026-10-10,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-10,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-10,15,Vitamin,1,55000,0,selesai
+2026-10-10,15,Mainan,1,25000,0,selesai
+2026-10-10,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-10,16,Vitamin,1,55000,0,selesai
+2026-10-10,16,Mainan,1,25000,0,selesai
+2026-10-10,17,Makanan Kucing 1 kg,6,65000,0,selesai
+2026-10-10,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-10,17,Mainan,1,25000,0,selesai
+2026-10-10,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-10,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-10,18,Mandi Kucing,1,75000,0,selesai
+2026-10-10,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-10,19,Mandi Kucing,1,75000,0,selesai
+2026-10-10,19,Vitamin,1,55000,0,selesai
+2026-10-10,19,Mainan,2,25000,0,selesai
+2026-10-11,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-11,9,Vitamin,1,55000,0,selesai
+2026-10-11,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-11,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-11,10,Vitamin,2,55000,0,selesai
+2026-10-11,10,Mainan,1,25000,0,selesai
+2026-10-11,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-11,11,Mandi Kucing,1,75000,0,selesai
+2026-10-11,11,Mandi Kucing,1,75000,0,batal
+2026-10-11,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-11,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-11,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-11,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-11,13,Mainan,1,25000,0,selesai
+2026-10-11,14,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-11,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-11,14,Pasir Kucing 5 L,1,38000,0,batal
+2026-10-11,14,Mandi Kucing,2,75000,0,selesai
+2026-10-11,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-11,15,Mandi Kucing,2,75000,0,selesai
+2026-10-11,15,Vitamin,2,55000,0,selesai
+2026-10-11,15,Mainan,1,25000,0,selesai
+2026-10-11,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-11,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-11,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-11,17,Mandi Kucing,1,75000,0,selesai
+2026-10-11,17,Mainan,3,25000,0,selesai
+2026-10-11,18,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-11,18,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-11,18,Mandi Kucing,2,75000,0,selesai
+2026-10-11,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-11,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-12,9,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-12,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-12,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-12,10,Mandi Kucing,1,75000,0,selesai
+2026-10-12,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-12,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-12,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-12,12,Mainan,1,25000,0,selesai
+2026-10-12,13,Mandi Kucing,1,75000,0,selesai
+2026-10-12,13,Vitamin,2,55000,0,selesai
+2026-10-12,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-12,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-12,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-12,15,Mandi Kucing,1,75000,0,selesai
+2026-10-12,15,Mainan,1,25000,0,selesai
+2026-10-12,16,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-12,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-12,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-12,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-12,17,Mandi Kucing,1,75000,0,selesai
+2026-10-12,17,Vitamin,1,55000,0,selesai
+2026-10-12,17,Mainan,1,25000,0,selesai
+2026-10-12,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-12,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-12,18,Mandi Kucing,1,75000,0,selesai
+2026-10-12,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-12,19,Mainan,1,25000,0,selesai
+2026-10-13,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-13,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-13,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-13,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-13,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-13,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-13,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-13,13,Vitamin,1,55000,0,selesai
+2026-10-13,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-13,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-13,14,Mandi Kucing,1,75000,0,selesai
+2026-10-13,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-13,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-13,15,Mandi Kucing,1,75000,0,selesai
+2026-10-13,15,Mainan,1,25000,0,selesai
+2026-10-13,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-13,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-13,16,Mandi Kucing,1,75000,0,selesai
+2026-10-13,16,Mainan,1,25000,0,selesai
+2026-10-13,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-13,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-13,17,Mainan,1,25000,0,selesai
+2026-10-13,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-13,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-13,18,Mandi Kucing,1,75000,0,selesai
+2026-10-13,18,Vitamin,1,55000,0,selesai
+2026-10-13,19,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-13,19,Mandi Kucing,1,75000,0,selesai
+2026-10-13,19,Vitamin,1,55000,0,selesai
+2026-10-13,19,Mainan,1,25000,0,selesai
+2026-10-14,9,Mandi Kucing,1,75000,0,selesai
+2026-10-14,9,Mainan,1,25000,0,selesai
+2026-10-14,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-14,10,Mandi Kucing,1,75000,0,selesai
+2026-10-14,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-14,11,Makanan Kucing 1 kg,1,65000,0,batal
+2026-10-14,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-14,11,Vitamin,1,55000,0,selesai
+2026-10-14,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-14,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-14,13,Mainan,1,25000,0,selesai
+2026-10-14,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-14,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-14,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-14,15,Vitamin,1,55000,0,selesai
+2026-10-14,15,Mainan,1,25000,0,selesai
+2026-10-14,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-14,16,Mandi Kucing,1,75000,0,selesai
+2026-10-14,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-14,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-14,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-14,18,Mandi Kucing,1,75000,0,selesai
+2026-10-14,19,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-14,19,Vitamin,1,55000,0,selesai
+2026-10-15,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-15,9,Mandi Kucing,1,75000,0,selesai
+2026-10-15,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-15,10,Mandi Kucing,1,75000,0,selesai
+2026-10-15,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-15,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-15,11,Mandi Kucing,1,75000,0,selesai
+2026-10-15,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-15,12,Makanan Kucing 1 kg,1,65000,0,batal
+2026-10-15,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-15,12,Mainan,1,25000,0,selesai
+2026-10-15,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-15,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-15,13,Mandi Kucing,1,75000,0,selesai
+2026-10-15,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-15,14,Vitamin,1,55000,0,selesai
+2026-10-15,14,Mainan,1,25000,0,selesai
+2026-10-15,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-15,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-15,16,Mandi Kucing,1,75000,0,selesai
+2026-10-15,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-15,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-15,17,Mainan,1,25000,0,selesai
+2026-10-15,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-15,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-15,18,Vitamin,2,55000,0,selesai
+2026-10-15,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-15,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-16,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-16,9,Mainan,1,25000,0,selesai
+2026-10-16,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-16,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-16,10,Vitamin,2,55000,0,selesai
+2026-10-16,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-16,11,Mainan,1,25000,0,selesai
+2026-10-16,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-16,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-16,12,Mandi Kucing,1,75000,0,selesai
+2026-10-16,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-16,13,Mandi Kucing,1,75000,0,selesai
+2026-10-16,13,Mainan,1,25000,0,selesai
+2026-10-16,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-16,14,Mainan,1,25000,0,selesai
+2026-10-16,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-16,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-16,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-16,16,Mandi Kucing,1,75000,0,selesai
+2026-10-16,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-16,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-16,17,Vitamin,1,55000,0,selesai
+2026-10-16,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-16,18,Mandi Kucing,1,75000,0,selesai
+2026-10-16,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-16,19,Mandi Kucing,1,75000,0,selesai
+2026-10-17,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-17,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-17,9,Mandi Kucing,1,75000,0,selesai
+2026-10-17,10,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-17,10,Vitamin,1,55000,0,selesai
+2026-10-17,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-17,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-17,11,Vitamin,1,55000,0,selesai
+2026-10-17,11,Vitamin,1,55000,0,batal
+2026-10-17,12,Makanan Kucing 1 kg,6,65000,0,selesai
+2026-10-17,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-17,12,Mandi Kucing,1,75000,0,selesai
+2026-10-17,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-17,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-17,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-17,14,Pasir Kucing 5 L,4,38000,0,selesai
+2026-10-17,14,Mainan,1,25000,0,selesai
+2026-10-17,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-17,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-17,15,Mandi Kucing,2,75000,0,selesai
+2026-10-17,15,Vitamin,1,55000,0,selesai
+2026-10-17,15,Mainan,1,25000,0,selesai
+2026-10-17,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-17,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-17,16,Mandi Kucing,2,75000,0,selesai
+2026-10-17,16,Vitamin,1,55000,0,selesai
+2026-10-17,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-17,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-17,17,Mandi Kucing,1,75000,0,selesai
+2026-10-17,17,Vitamin,1,55000,0,selesai
+2026-10-17,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-17,18,Mainan,2,25000,0,selesai
+2026-10-17,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-17,19,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-17,19,Mandi Kucing,1,75000,0,selesai
+2026-10-17,19,Mainan,2,25000,0,selesai
+2026-10-18,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-18,9,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-18,9,Mandi Kucing,2,75000,0,selesai
+2026-10-18,10,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-18,10,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-18,11,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-18,11,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-18,11,Mandi Kucing,2,75000,0,selesai
+2026-10-18,11,Mainan,2,25000,0,selesai
+2026-10-18,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-18,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-18,12,Mandi Kucing,2,75000,0,selesai
+2026-10-18,12,Mainan,1,25000,0,selesai
+2026-10-18,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-18,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-18,13,Vitamin,1,55000,0,selesai
+2026-10-18,13,Mainan,1,25000,0,selesai
+2026-10-18,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-18,14,Mandi Kucing,2,75000,0,selesai
+2026-10-18,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-18,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-18,16,Vitamin,1,55000,0,selesai
+2026-10-18,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-18,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-18,17,Vitamin,1,55000,0,selesai
+2026-10-18,17,Mainan,1,25000,0,selesai
+2026-10-18,18,Makanan Kucing 1 kg,5,65000,0,selesai
+2026-10-18,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-18,18,Vitamin,1,55000,0,selesai
+2026-10-18,18,Mainan,1,25000,0,selesai
+2026-10-18,19,Vitamin,2,55000,0,selesai
+2026-10-19,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-19,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-19,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-19,10,Mainan,1,25000,0,selesai
+2026-10-19,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-19,11,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-19,11,Mandi Kucing,1,75000,0,selesai
+2026-10-19,11,Vitamin,1,55000,0,selesai
+2026-10-19,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-19,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-19,12,Mandi Kucing,1,75000,0,selesai
+2026-10-19,12,Mainan,1,25000,0,selesai
+2026-10-19,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-19,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-19,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-19,14,Vitamin,1,55000,0,selesai
+2026-10-19,14,Mainan,1,25000,0,selesai
+2026-10-19,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-19,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-19,15,Vitamin,1,55000,0,selesai
+2026-10-19,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-19,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-19,16,Mandi Kucing,1,75000,0,selesai
+2026-10-19,16,Mainan,1,25000,0,selesai
+2026-10-19,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-19,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-19,17,Mandi Kucing,2,75000,0,selesai
+2026-10-19,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-19,18,Vitamin,1,55000,0,selesai
+2026-10-19,19,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-20,9,Vitamin,1,55000,0,selesai
+2026-10-20,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-20,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-20,11,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-20,11,Mandi Kucing,1,75000,0,selesai
+2026-10-20,11,Mainan,2,25000,0,selesai
+2026-10-20,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-20,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-20,13,Mandi Kucing,1,75000,0,selesai
+2026-10-20,13,Mainan,1,25000,0,selesai
+2026-10-20,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-20,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-20,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-20,15,Vitamin,1,55000,0,selesai
+2026-10-20,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-20,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-20,16,Mandi Kucing,1,75000,0,selesai
+2026-10-20,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-20,17,Makanan Kucing 1 kg,1,65000,0,batal
+2026-10-20,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-20,17,Mandi Kucing,2,75000,0,selesai
+2026-10-20,17,Mainan,1,25000,0,selesai
+2026-10-20,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-20,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-20,18,Vitamin,1,55000,0,selesai
+2026-10-20,19,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-20,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-21,9,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-21,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-21,10,Mandi Kucing,1,75000,0,selesai
+2026-10-21,10,Vitamin,1,55000,0,selesai
+2026-10-21,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-21,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-21,11,Mandi Kucing,2,75000,0,selesai
+2026-10-21,11,Vitamin,1,55000,0,selesai
+2026-10-21,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-21,12,Mainan,1,25000,0,selesai
+2026-10-21,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-21,13,Vitamin,1,55000,0,selesai
+2026-10-21,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-21,14,Mainan,1,25000,0,selesai
+2026-10-21,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-21,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-21,16,Mandi Kucing,1,75000,0,selesai
+2026-10-21,16,Mainan,1,25000,0,selesai
+2026-10-21,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-21,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-21,17,Mainan,1,25000,0,selesai
+2026-10-21,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-21,18,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-21,18,Mandi Kucing,1,75000,0,selesai
+2026-10-22,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-22,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-22,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-22,10,Mandi Kucing,2,75000,0,selesai
+2026-10-22,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-22,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-22,11,Mainan,1,25000,0,selesai
+2026-10-22,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-22,12,Vitamin,1,55000,0,selesai
+2026-10-22,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-22,13,Vitamin,1,55000,0,selesai
+2026-10-22,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-22,14,Vitamin,1,55000,0,selesai
+2026-10-22,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-22,15,Mandi Kucing,1,75000,0,selesai
+2026-10-22,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-22,16,Mainan,1,25000,0,selesai
+2026-10-22,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-22,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-22,17,Mandi Kucing,1,75000,0,selesai
+2026-10-22,18,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-22,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-22,18,Mainan,2,25000,0,selesai
+2026-10-22,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-22,19,Mandi Kucing,1,75000,0,selesai
+2026-10-23,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-23,9,Mainan,1,25000,0,selesai
+2026-10-23,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-23,10,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-23,10,Mandi Kucing,1,75000,0,selesai
+2026-10-23,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-23,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-23,12,Mandi Kucing,1,75000,0,selesai
+2026-10-23,12,Mainan,1,25000,0,selesai
+2026-10-23,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-23,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-23,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-23,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-23,14,Mandi Kucing,1,75000,0,selesai
+2026-10-23,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-23,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-23,15,Mandi Kucing,1,75000,0,selesai
+2026-10-23,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-23,16,Vitamin,2,55000,0,selesai
+2026-10-23,16,Mainan,1,25000,0,selesai
+2026-10-23,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-23,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-23,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-23,18,Mandi Kucing,1,75000,0,selesai
+2026-10-23,18,Vitamin,1,55000,0,selesai
+2026-10-23,18,Mainan,1,25000,0,selesai
+2026-10-23,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-23,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-24,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-24,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-24,10,Vitamin,2,55000,0,selesai
+2026-10-24,10,Mainan,3,25000,0,selesai
+2026-10-24,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-24,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-24,11,Mandi Kucing,1,75000,0,selesai
+2026-10-24,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-24,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-24,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-24,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-24,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-24,14,Vitamin,1,55000,0,selesai
+2026-10-24,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-24,15,Mandi Kucing,1,75000,0,selesai
+2026-10-24,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-24,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-24,16,Vitamin,1,55000,0,selesai
+2026-10-24,16,Mainan,2,25000,0,selesai
+2026-10-24,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-24,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-24,17,Mandi Kucing,1,75000,0,selesai
+2026-10-24,17,Mainan,1,25000,0,selesai
+2026-10-24,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-24,18,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-24,18,Mandi Kucing,2,75000,0,selesai
+2026-10-24,18,Vitamin,1,55000,0,selesai
+2026-10-24,19,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-24,19,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-24,19,Mandi Kucing,2,75000,0,selesai
+2026-10-25,9,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-25,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-25,10,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-25,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-25,10,Pasir Kucing 5 L,1,38000,0,batal
+2026-10-25,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-25,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-25,11,Mandi Kucing,1,75000,0,selesai
+2026-10-25,11,Mainan,1,25000,0,selesai
+2026-10-25,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-25,12,Mandi Kucing,2,75000,0,selesai
+2026-10-25,12,Vitamin,2,55000,0,selesai
+2026-10-25,13,Mandi Kucing,1,75000,0,selesai
+2026-10-25,13,Mainan,1,25000,0,selesai
+2026-10-25,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-25,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-25,14,Mandi Kucing,1,75000,0,selesai
+2026-10-25,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-25,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-25,15,Mandi Kucing,2,75000,0,selesai
+2026-10-25,15,Vitamin,1,55000,0,selesai
+2026-10-25,15,Mainan,1,25000,0,selesai
+2026-10-25,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-25,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-25,16,Mandi Kucing,1,75000,0,selesai
+2026-10-25,16,Mainan,1,25000,0,selesai
+2026-10-25,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-25,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-25,17,Vitamin,1,55000,0,selesai
+2026-10-25,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-25,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-25,18,Vitamin,1,55000,0,selesai
+2026-10-25,18,Mainan,2,25000,0,selesai
+2026-10-25,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-25,19,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-26,9,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-26,9,Mandi Kucing,1,75000,0,selesai
+2026-10-26,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-26,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-26,11,Vitamin,1,55000,0,selesai
+2026-10-26,11,Mainan,1,25000,0,selesai
+2026-10-26,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-26,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-26,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-26,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-26,14,Vitamin,2,55000,0,selesai
+2026-10-26,15,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-26,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-26,15,Mandi Kucing,1,75000,0,selesai
+2026-10-26,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-26,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-26,16,Mainan,1,25000,0,selesai
+2026-10-26,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-26,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-26,17,Mandi Kucing,1,75000,0,selesai
+2026-10-26,17,Mainan,2,25000,0,selesai
+2026-10-26,18,Mandi Kucing,2,75000,0,selesai
+2026-10-26,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-26,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-27,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-27,9,Mandi Kucing,1,75000,0,selesai
+2026-10-27,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-27,10,Mandi Kucing,1,75000,0,selesai
+2026-10-27,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-27,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-27,11,Mainan,1,25000,0,selesai
+2026-10-27,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-27,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-27,12,Mandi Kucing,2,75000,0,selesai
+2026-10-27,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-27,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-27,13,Mainan,1,25000,0,selesai
+2026-10-27,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-27,15,Mandi Kucing,1,75000,0,selesai
+2026-10-27,15,Vitamin,1,55000,0,selesai
+2026-10-27,15,Mainan,1,25000,0,selesai
+2026-10-27,16,Vitamin,1,55000,0,selesai
+2026-10-27,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-27,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-27,18,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-27,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-27,19,Vitamin,1,55000,0,selesai
+2026-10-27,19,Vitamin,1,55000,0,batal
+2026-10-28,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-28,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-28,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-28,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-28,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-28,11,Vitamin,1,55000,0,selesai
+2026-10-28,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-28,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-28,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-28,13,Mainan,1,25000,0,selesai
+2026-10-28,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-28,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-28,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-28,15,Vitamin,1,55000,0,selesai
+2026-10-28,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-28,16,Mandi Kucing,3,75000,0,selesai
+2026-10-28,16,Mainan,1,25000,0,selesai
+2026-10-28,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-28,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-28,17,Mandi Kucing,1,75000,0,selesai
+2026-10-28,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-28,18,Vitamin,1,55000,0,selesai
+2026-10-28,18,Mainan,1,25000,0,selesai
+2026-10-28,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-28,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-29,9,Vitamin,1,55000,0,selesai
+2026-10-29,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-29,10,Mainan,1,25000,0,selesai
+2026-10-29,11,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-10-29,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-29,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-29,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-29,12,Mandi Kucing,2,75000,0,selesai
+2026-10-29,12,Vitamin,1,55000,0,selesai
+2026-10-29,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-29,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-29,13,Mandi Kucing,1,75000,0,selesai
+2026-10-29,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-29,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-29,14,Mandi Kucing,1,75000,0,selesai
+2026-10-29,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-29,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-29,15,Mainan,1,25000,0,selesai
+2026-10-29,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-29,16,Mainan,1,25000,0,selesai
+2026-10-29,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-29,17,Vitamin,1,55000,0,selesai
+2026-10-29,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-29,18,Mandi Kucing,1,75000,0,selesai
+2026-10-29,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-29,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-29,19,Mainan,1,25000,0,selesai
+2026-10-30,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-30,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-30,9,Mandi Kucing,1,75000,0,selesai
+2026-10-30,9,Mainan,2,25000,0,selesai
+2026-10-30,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-30,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-30,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-30,12,Mainan,1,25000,0,selesai
+2026-10-30,13,Vitamin,1,55000,0,selesai
+2026-10-30,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-30,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-30,14,Mandi Kucing,1,75000,0,selesai
+2026-10-30,15,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-30,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-30,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-30,16,Vitamin,1,55000,0,selesai
+2026-10-30,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-30,17,Mandi Kucing,1,75000,0,selesai
+2026-10-30,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-30,18,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-30,18,Mandi Kucing,1,75000,0,selesai
+2026-10-30,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-30,19,Mandi Kucing,1,75000,0,selesai
+2026-10-30,19,Vitamin,1,55000,0,selesai
+2026-10-30,19,Mainan,1,25000,0,selesai
+2026-10-31,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-31,9,Mainan,1,25000,0,selesai
+2026-10-31,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-31,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-31,10,Mandi Kucing,3,75000,0,selesai
+2026-10-31,10,Vitamin,1,55000,0,selesai
+2026-10-31,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-31,11,Mandi Kucing,1,75000,0,selesai
+2026-10-31,11,Vitamin,1,55000,0,selesai
+2026-10-31,11,Mainan,1,25000,0,selesai
+2026-10-31,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-31,12,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-31,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-31,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-31,13,Mainan,1,25000,0,selesai
+2026-10-31,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-10-31,14,Vitamin,1,55000,0,selesai
+2026-10-31,14,Mainan,1,25000,0,selesai
+2026-10-31,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-10-31,15,Makanan Kucing 1 kg,1,65000,0,batal
+2026-10-31,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-31,15,Mandi Kucing,1,75000,0,selesai
+2026-10-31,15,Vitamin,1,55000,0,selesai
+2026-10-31,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-31,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-10-31,16,Vitamin,1,55000,0,selesai
+2026-10-31,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-31,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-10-31,17,Mandi Kucing,1,75000,0,selesai
+2026-10-31,17,Mainan,1,25000,0,selesai
+2026-10-31,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-10-31,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-10-31,18,Mandi Kucing,1,75000,0,selesai
+2026-10-31,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-01,9,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-01,9,Mandi Kucing,1,75000,0,selesai
+2026-11-01,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-01,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-01,11,Pasir Kucing 5 L,4,38000,0,selesai
+2026-11-01,11,Mandi Kucing,1,75000,0,selesai
+2026-11-01,11,Mainan,2,25000,0,selesai
+2026-11-01,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-01,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-01,12,Mandi Kucing,1,75000,0,selesai
+2026-11-01,12,Mandi Kucing,1,75000,0,batal
+2026-11-01,12,Vitamin,1,55000,0,selesai
+2026-11-01,12,Mainan,1,25000,0,selesai
+2026-11-01,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-01,13,Vitamin,1,55000,0,selesai
+2026-11-01,14,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-01,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-01,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-01,15,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-01,15,Mandi Kucing,1,75000,0,selesai
+2026-11-01,15,Vitamin,3,55000,0,selesai
+2026-11-01,15,Mainan,1,25000,0,selesai
+2026-11-01,16,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-01,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-01,16,Mandi Kucing,1,75000,0,selesai
+2026-11-01,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-01,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-01,17,Mandi Kucing,1,75000,0,selesai
+2026-11-01,18,Mainan,1,25000,0,selesai
+2026-11-01,19,Mandi Kucing,1,75000,0,selesai
+2026-11-02,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-02,9,Mandi Kucing,1,75000,0,selesai
+2026-11-02,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-02,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-02,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-02,11,Mandi Kucing,1,75000,0,selesai
+2026-11-02,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-02,12,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-02,12,Vitamin,1,55000,0,selesai
+2026-11-02,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-02,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-02,13,Vitamin,1,55000,0,selesai
+2026-11-02,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-02,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-02,14,Mandi Kucing,2,75000,0,selesai
+2026-11-02,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-02,16,Mainan,1,25000,0,selesai
+2026-11-02,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-02,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-02,17,Vitamin,1,55000,0,selesai
+2026-11-02,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-02,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-02,18,Mainan,2,25000,0,selesai
+2026-11-03,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-03,10,Mandi Kucing,1,75000,0,selesai
+2026-11-03,10,Mainan,1,25000,0,selesai
+2026-11-03,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-03,11,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-03,11,Mandi Kucing,1,75000,0,selesai
+2026-11-03,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-03,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-03,14,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-03,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-03,15,Mainan,1,25000,0,selesai
+2026-11-03,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-03,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-03,16,Mandi Kucing,1,75000,0,selesai
+2026-11-03,16,Vitamin,1,55000,0,selesai
+2026-11-03,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-03,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-03,17,Mandi Kucing,1,75000,0,selesai
+2026-11-03,17,Vitamin,1,55000,0,selesai
+2026-11-03,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-03,18,Mainan,1,25000,0,selesai
+2026-11-03,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-03,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-03,19,Vitamin,1,55000,0,selesai
+2026-11-04,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-04,9,Vitamin,1,55000,0,selesai
+2026-11-04,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-04,10,Mainan,1,25000,0,selesai
+2026-11-04,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-04,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-04,11,Mandi Kucing,1,75000,0,selesai
+2026-11-04,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-04,13,Mandi Kucing,1,75000,0,selesai
+2026-11-04,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-04,14,Mainan,2,25000,0,selesai
+2026-11-04,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-04,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-04,15,Mandi Kucing,1,75000,0,selesai
+2026-11-04,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-04,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-04,16,Mandi Kucing,1,75000,0,selesai
+2026-11-04,16,Mainan,1,25000,0,selesai
+2026-11-04,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-04,17,Mandi Kucing,1,75000,0,selesai
+2026-11-04,17,Vitamin,1,55000,0,selesai
+2026-11-04,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-04,18,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-04,18,Vitamin,1,55000,0,selesai
+2026-11-04,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-05,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-05,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-05,10,Vitamin,2,55000,0,selesai
+2026-11-05,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-05,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-05,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-05,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-05,12,Mandi Kucing,1,75000,0,selesai
+2026-11-05,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-05,13,Mainan,1,25000,0,selesai
+2026-11-05,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-05,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-05,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-05,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-05,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-05,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-05,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-05,17,Mandi Kucing,2,75000,0,selesai
+2026-11-05,17,Vitamin,1,55000,0,selesai
+2026-11-05,17,Mainan,2,25000,0,selesai
+2026-11-05,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-05,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-05,18,Mandi Kucing,1,75000,0,selesai
+2026-11-05,18,Mainan,1,25000,0,selesai
+2026-11-05,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-05,19,Mandi Kucing,1,75000,0,selesai
+2026-11-06,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-06,9,Mandi Kucing,1,75000,0,selesai
+2026-11-06,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-06,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-06,11,Mandi Kucing,1,75000,0,selesai
+2026-11-06,11,Vitamin,2,55000,0,selesai
+2026-11-06,11,Mainan,1,25000,0,selesai
+2026-11-06,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-06,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-06,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-06,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-06,13,Vitamin,1,55000,0,selesai
+2026-11-06,13,Mainan,1,25000,0,selesai
+2026-11-06,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-06,14,Vitamin,1,55000,0,selesai
+2026-11-06,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-06,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-06,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-06,16,Mandi Kucing,1,75000,0,selesai
+2026-11-06,16,Mainan,2,25000,0,selesai
+2026-11-06,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-06,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-06,17,Mandi Kucing,1,75000,0,selesai
+2026-11-06,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-06,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-06,18,Mandi Kucing,1,75000,0,selesai
+2026-11-07,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-07,9,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-07,9,Mandi Kucing,1,75000,0,selesai
+2026-11-07,9,Mainan,2,25000,0,selesai
+2026-11-07,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-07,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-07,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-07,11,Vitamin,1,55000,0,selesai
+2026-11-07,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-07,12,Mandi Kucing,1,75000,0,selesai
+2026-11-07,12,Mainan,1,25000,0,selesai
+2026-11-07,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-07,13,Mandi Kucing,2,75000,0,selesai
+2026-11-07,13,Vitamin,1,55000,0,selesai
+2026-11-07,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-07,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-07,14,Mandi Kucing,1,75000,0,selesai
+2026-11-07,14,Mainan,2,25000,0,selesai
+2026-11-07,15,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-07,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-07,15,Mandi Kucing,1,75000,0,selesai
+2026-11-07,15,Mainan,1,25000,0,selesai
+2026-11-07,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-07,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-07,16,Mandi Kucing,2,75000,0,selesai
+2026-11-07,16,Vitamin,1,55000,0,selesai
+2026-11-07,17,Makanan Kucing 1 kg,7,65000,0,selesai
+2026-11-07,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-07,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-07,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-07,18,Vitamin,2,55000,0,selesai
+2026-11-07,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-07,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-08,9,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-08,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-08,9,Mandi Kucing,1,75000,0,selesai
+2026-11-08,10,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-08,10,Mandi Kucing,1,75000,0,selesai
+2026-11-08,10,Vitamin,1,55000,0,selesai
+2026-11-08,11,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-08,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-08,11,Mandi Kucing,1,75000,0,selesai
+2026-11-08,12,Mainan,1,25000,0,selesai
+2026-11-08,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-08,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-08,13,Mainan,1,25000,0,selesai
+2026-11-08,14,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-08,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-08,14,Mandi Kucing,1,75000,0,selesai
+2026-11-08,14,Mainan,1,25000,0,selesai
+2026-11-08,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-08,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-08,15,Mandi Kucing,1,75000,0,selesai
+2026-11-08,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-08,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-08,16,Vitamin,1,55000,0,selesai
+2026-11-08,16,Mainan,1,25000,0,selesai
+2026-11-08,17,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-08,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-08,17,Mandi Kucing,1,75000,0,selesai
+2026-11-08,17,Vitamin,1,55000,0,selesai
+2026-11-08,17,Mainan,1,25000,0,selesai
+2026-11-08,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-08,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-08,18,Mandi Kucing,1,75000,0,selesai
+2026-11-08,18,Vitamin,2,55000,0,selesai
+2026-11-08,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-08,19,Mandi Kucing,1,75000,0,selesai
+2026-11-08,19,Mainan,1,25000,0,selesai
+2026-11-09,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-09,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-09,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-09,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-09,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-09,11,Mandi Kucing,1,75000,0,selesai
+2026-11-09,11,Vitamin,1,55000,0,selesai
+2026-11-09,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-09,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-09,12,Mandi Kucing,1,75000,0,selesai
+2026-11-09,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-09,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-09,13,Vitamin,1,55000,0,selesai
+2026-11-09,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-09,14,Makanan Kucing 1 kg,1,65000,0,batal
+2026-11-09,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-09,15,Makanan Kucing 1 kg,1,65000,0,batal
+2026-11-09,15,Mandi Kucing,1,75000,0,selesai
+2026-11-09,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-09,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-09,16,Mandi Kucing,1,75000,0,selesai
+2026-11-09,16,Mandi Kucing,1,75000,0,batal
+2026-11-09,16,Mainan,2,25000,0,selesai
+2026-11-09,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-09,17,Mainan,1,25000,0,selesai
+2026-11-09,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-09,18,Mandi Kucing,1,75000,0,selesai
+2026-11-09,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-09,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-09,19,Vitamin,1,55000,0,selesai
+2026-11-09,19,Mainan,1,25000,0,selesai
+2026-11-10,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-10,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-10,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-10,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-10,11,Mandi Kucing,1,75000,0,selesai
+2026-11-10,11,Mainan,1,25000,0,selesai
+2026-11-10,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-10,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-10,12,Vitamin,1,55000,0,selesai
+2026-11-10,12,Mainan,1,25000,0,selesai
+2026-11-10,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-10,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-10,14,Vitamin,1,55000,0,selesai
+2026-11-10,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-10,15,Mandi Kucing,1,75000,0,selesai
+2026-11-10,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-10,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-10,16,Mandi Kucing,1,75000,0,selesai
+2026-11-10,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-10,17,Vitamin,1,55000,0,selesai
+2026-11-10,17,Mainan,1,25000,0,selesai
+2026-11-10,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-10,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-10,18,Mandi Kucing,1,75000,0,selesai
+2026-11-10,18,Mainan,1,25000,0,selesai
+2026-11-10,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-10,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-10,19,Mandi Kucing,1,75000,0,selesai
+2026-11-11,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-11,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-11,10,Mandi Kucing,1,75000,0,selesai
+2026-11-11,10,Mainan,1,25000,0,selesai
+2026-11-11,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-11,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-11,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-11,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-11,12,Mainan,1,25000,0,selesai
+2026-11-11,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-11,13,Mandi Kucing,2,75000,0,selesai
+2026-11-11,14,Mandi Kucing,1,75000,0,selesai
+2026-11-11,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-11,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-11,16,Mandi Kucing,1,75000,0,selesai
+2026-11-11,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-11,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-11,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-11,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-11,18,Vitamin,1,55000,0,selesai
+2026-11-11,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-11,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-11,19,Vitamin,2,55000,0,selesai
+2026-11-11,19,Mainan,1,25000,0,selesai
+2026-11-12,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-12,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-12,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-12,11,Vitamin,1,55000,0,selesai
+2026-11-12,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-12,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-12,13,Mandi Kucing,1,75000,0,selesai
+2026-11-12,13,Mainan,1,25000,0,selesai
+2026-11-12,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-12,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-12,14,Vitamin,1,55000,0,selesai
+2026-11-12,14,Mainan,1,25000,0,selesai
+2026-11-12,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-12,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-12,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-12,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-12,16,Mandi Kucing,2,75000,0,selesai
+2026-11-12,17,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-12,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-12,17,Mandi Kucing,1,75000,0,selesai
+2026-11-12,17,Mainan,1,25000,0,selesai
+2026-11-12,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-12,18,Vitamin,1,55000,0,selesai
+2026-11-12,18,Mainan,1,25000,0,selesai
+2026-11-12,19,Mandi Kucing,1,75000,0,selesai
+2026-11-13,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-13,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-13,10,Vitamin,1,55000,0,selesai
+2026-11-13,10,Mainan,1,25000,0,selesai
+2026-11-13,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-13,11,Mandi Kucing,1,75000,0,selesai
+2026-11-13,12,Mandi Kucing,2,75000,0,selesai
+2026-11-13,12,Mainan,1,25000,0,selesai
+2026-11-13,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-13,13,Mandi Kucing,1,75000,0,selesai
+2026-11-13,13,Vitamin,1,55000,0,selesai
+2026-11-13,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-13,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-13,14,Mandi Kucing,1,75000,0,selesai
+2026-11-13,15,Vitamin,1,55000,0,selesai
+2026-11-13,15,Mainan,2,25000,0,selesai
+2026-11-13,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-13,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-13,17,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-13,17,Pasir Kucing 5 L,4,38000,0,selesai
+2026-11-13,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-13,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-13,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-14,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-14,9,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-14,9,Mandi Kucing,1,75000,0,selesai
+2026-11-14,9,Vitamin,2,55000,0,selesai
+2026-11-14,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-14,10,Pasir Kucing 5 L,4,38000,0,selesai
+2026-11-14,10,Mainan,1,25000,0,selesai
+2026-11-14,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-14,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-14,11,Mainan,1,25000,0,selesai
+2026-11-14,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-14,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-14,12,Mandi Kucing,1,75000,0,selesai
+2026-11-14,12,Vitamin,1,55000,0,selesai
+2026-11-14,12,Mainan,1,25000,0,selesai
+2026-11-14,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-14,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-14,13,Mandi Kucing,1,75000,0,selesai
+2026-11-14,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-14,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-14,14,Mandi Kucing,1,75000,0,selesai
+2026-11-14,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-14,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-14,15,Mandi Kucing,1,75000,0,selesai
+2026-11-14,15,Mainan,2,25000,0,selesai
+2026-11-14,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-14,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-14,16,Mandi Kucing,1,75000,0,selesai
+2026-11-14,16,Vitamin,1,55000,0,selesai
+2026-11-14,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-14,17,Vitamin,1,55000,0,selesai
+2026-11-14,18,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-14,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-14,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-14,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-14,19,Mandi Kucing,2,75000,0,selesai
+2026-11-14,19,Mainan,1,25000,0,selesai
+2026-11-15,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-15,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-15,9,Mandi Kucing,1,75000,0,selesai
+2026-11-15,9,Vitamin,1,55000,0,selesai
+2026-11-15,10,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-15,10,Vitamin,2,55000,0,selesai
+2026-11-15,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-15,11,Pasir Kucing 5 L,4,38000,0,selesai
+2026-11-15,11,Mandi Kucing,1,75000,0,selesai
+2026-11-15,11,Mainan,2,25000,0,selesai
+2026-11-15,12,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-15,12,Mainan,2,25000,0,selesai
+2026-11-15,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-15,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-15,13,Mainan,1,25000,0,selesai
+2026-11-15,14,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-15,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-15,14,Mandi Kucing,1,75000,0,selesai
+2026-11-15,14,Mainan,1,25000,0,selesai
+2026-11-15,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-15,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-15,15,Vitamin,1,55000,0,selesai
+2026-11-15,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-15,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-15,16,Vitamin,1,55000,0,selesai
+2026-11-15,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-15,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-15,17,Mandi Kucing,1,75000,0,selesai
+2026-11-15,18,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-15,18,Mandi Kucing,2,75000,0,selesai
+2026-11-15,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-15,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-15,19,Mandi Kucing,2,75000,0,selesai
+2026-11-16,10,Mandi Kucing,1,75000,0,selesai
+2026-11-16,10,Vitamin,1,55000,0,selesai
+2026-11-16,10,Mainan,1,25000,0,selesai
+2026-11-16,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-16,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-16,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-16,12,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-16,12,Mandi Kucing,2,75000,0,selesai
+2026-11-16,13,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-16,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-16,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-16,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-16,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-16,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-16,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-16,16,Vitamin,1,55000,0,selesai
+2026-11-16,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-16,17,Mainan,1,25000,0,selesai
+2026-11-16,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-16,18,Mainan,2,25000,0,selesai
+2026-11-16,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-16,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-16,19,Mandi Kucing,2,75000,0,selesai
+2026-11-16,19,Vitamin,1,55000,0,selesai
+2026-11-17,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-17,9,Vitamin,1,55000,0,selesai
+2026-11-17,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-17,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-17,10,Vitamin,1,55000,0,selesai
+2026-11-17,10,Mainan,1,25000,0,selesai
+2026-11-17,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-17,11,Mandi Kucing,1,75000,0,selesai
+2026-11-17,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-17,12,Mainan,1,25000,0,selesai
+2026-11-17,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-17,13,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-17,14,Vitamin,1,55000,0,selesai
+2026-11-17,14,Mainan,1,25000,0,selesai
+2026-11-17,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-17,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-17,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-17,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-17,17,Mandi Kucing,1,75000,0,selesai
+2026-11-17,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-17,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-17,18,Mandi Kucing,2,75000,0,selesai
+2026-11-17,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-17,19,Mandi Kucing,1,75000,0,selesai
+2026-11-17,19,Mainan,1,25000,0,selesai
+2026-11-18,9,Mainan,1,25000,0,selesai
+2026-11-18,10,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-18,10,Makanan Kucing 1 kg,1,65000,0,batal
+2026-11-18,10,Mandi Kucing,1,75000,0,selesai
+2026-11-18,10,Vitamin,1,55000,0,selesai
+2026-11-18,10,Mainan,1,25000,0,selesai
+2026-11-18,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-18,11,Vitamin,1,55000,0,selesai
+2026-11-18,12,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-18,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-18,12,Vitamin,1,55000,0,selesai
+2026-11-18,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-18,13,Mandi Kucing,2,75000,0,selesai
+2026-11-18,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-18,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-18,15,Vitamin,1,55000,0,selesai
+2026-11-18,15,Mainan,1,25000,0,selesai
+2026-11-18,16,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-18,16,Pasir Kucing 5 L,4,38000,0,selesai
+2026-11-18,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-18,17,Mandi Kucing,1,75000,0,selesai
+2026-11-18,17,Mainan,1,25000,0,selesai
+2026-11-18,18,Mandi Kucing,1,75000,0,selesai
+2026-11-18,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-18,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-19,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-19,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-19,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-19,10,Mandi Kucing,1,75000,0,selesai
+2026-11-19,11,Mandi Kucing,1,75000,0,selesai
+2026-11-19,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-19,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-19,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-19,13,Vitamin,1,55000,0,selesai
+2026-11-19,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-19,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-19,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-19,15,Mandi Kucing,1,75000,0,selesai
+2026-11-19,15,Mainan,1,25000,0,selesai
+2026-11-19,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-19,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-19,16,Vitamin,1,55000,0,selesai
+2026-11-19,16,Mainan,1,25000,0,selesai
+2026-11-19,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-19,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-19,17,Mandi Kucing,1,75000,0,selesai
+2026-11-19,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-19,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-19,18,Vitamin,1,55000,0,selesai
+2026-11-19,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-19,19,Mainan,1,25000,0,selesai
+2026-11-20,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-20,9,Mainan,1,25000,0,selesai
+2026-11-20,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-20,10,Mandi Kucing,2,75000,0,selesai
+2026-11-20,10,Mainan,1,25000,0,selesai
+2026-11-20,11,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-20,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-20,11,Mandi Kucing,1,75000,0,selesai
+2026-11-20,11,Vitamin,1,55000,0,selesai
+2026-11-20,11,Mainan,1,25000,0,selesai
+2026-11-20,12,Vitamin,1,55000,0,selesai
+2026-11-20,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-20,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-20,13,Vitamin,1,55000,0,selesai
+2026-11-20,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-20,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-20,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-20,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-20,16,Mainan,1,25000,0,selesai
+2026-11-20,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-20,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-20,18,Mandi Kucing,2,75000,0,selesai
+2026-11-20,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-21,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-21,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-21,9,Mainan,1,25000,0,selesai
+2026-11-21,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-21,10,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-21,10,Mandi Kucing,1,75000,0,selesai
+2026-11-21,10,Mainan,1,25000,0,selesai
+2026-11-21,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-21,11,Vitamin,1,55000,0,selesai
+2026-11-21,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-21,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-21,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-21,13,Mandi Kucing,1,75000,0,selesai
+2026-11-21,13,Mainan,1,25000,0,selesai
+2026-11-21,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-21,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-21,14,Vitamin,2,55000,0,selesai
+2026-11-21,15,Makanan Kucing 1 kg,5,65000,0,selesai
+2026-11-21,15,Mandi Kucing,1,75000,0,selesai
+2026-11-21,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-21,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-21,16,Mandi Kucing,2,75000,0,selesai
+2026-11-21,16,Vitamin,1,55000,0,selesai
+2026-11-21,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-21,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-21,17,Mandi Kucing,1,75000,0,selesai
+2026-11-21,17,Vitamin,1,55000,0,selesai
+2026-11-21,17,Mainan,2,25000,0,selesai
+2026-11-21,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-21,18,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-21,18,Mainan,1,25000,0,selesai
+2026-11-21,19,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-21,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-21,19,Mandi Kucing,1,75000,0,selesai
+2026-11-22,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-22,9,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-22,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-22,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-22,10,Mainan,1,25000,0,selesai
+2026-11-22,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-22,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-22,11,Mandi Kucing,1,75000,0,selesai
+2026-11-22,11,Mainan,1,25000,0,selesai
+2026-11-22,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-22,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-22,12,Vitamin,1,55000,0,selesai
+2026-11-22,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-22,13,Mandi Kucing,1,75000,0,selesai
+2026-11-22,14,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-22,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-22,14,Mandi Kucing,2,75000,0,selesai
+2026-11-22,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-22,15,Mandi Kucing,1,75000,0,selesai
+2026-11-22,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-22,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-22,16,Vitamin,1,55000,0,selesai
+2026-11-22,16,Mainan,1,25000,0,selesai
+2026-11-22,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-22,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-22,17,Mandi Kucing,3,75000,0,selesai
+2026-11-22,17,Vitamin,1,55000,0,selesai
+2026-11-22,17,Mainan,2,25000,0,selesai
+2026-11-22,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-22,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-22,19,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-22,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-22,19,Vitamin,2,55000,0,selesai
+2026-11-22,19,Mainan,1,25000,0,selesai
+2026-11-23,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-23,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-23,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-23,10,Mandi Kucing,2,75000,0,selesai
+2026-11-23,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-23,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-23,11,Mandi Kucing,1,75000,0,selesai
+2026-11-23,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-23,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-23,12,Mainan,1,25000,0,selesai
+2026-11-23,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-23,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-23,14,Mandi Kucing,1,75000,0,selesai
+2026-11-23,14,Mainan,1,25000,0,selesai
+2026-11-23,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-23,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-23,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-23,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-23,16,Mandi Kucing,1,75000,0,selesai
+2026-11-23,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-23,17,Vitamin,2,55000,0,selesai
+2026-11-23,17,Mainan,1,25000,0,selesai
+2026-11-23,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-23,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-23,18,Vitamin,1,55000,0,selesai
+2026-11-23,19,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-23,19,Mainan,1,25000,0,selesai
+2026-11-24,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-24,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-24,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-24,10,Mainan,1,25000,0,selesai
+2026-11-24,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-24,11,Makanan Kucing 1 kg,1,65000,0,batal
+2026-11-24,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-24,11,Mandi Kucing,1,75000,0,selesai
+2026-11-24,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-24,12,Vitamin,1,55000,0,selesai
+2026-11-24,12,Mainan,2,25000,0,selesai
+2026-11-24,13,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-24,13,Mandi Kucing,1,75000,0,selesai
+2026-11-24,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-24,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-24,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-24,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-24,15,Mandi Kucing,2,75000,0,selesai
+2026-11-24,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-24,16,Vitamin,1,55000,0,selesai
+2026-11-24,16,Mainan,1,25000,0,selesai
+2026-11-24,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-24,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-24,17,Vitamin,1,55000,0,selesai
+2026-11-24,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-24,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-24,18,Mandi Kucing,1,75000,0,selesai
+2026-11-24,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-24,19,Vitamin,1,55000,0,selesai
+2026-11-25,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-25,9,Mandi Kucing,1,75000,0,selesai
+2026-11-25,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-25,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-25,11,Mainan,2,25000,0,selesai
+2026-11-25,12,Vitamin,1,55000,0,selesai
+2026-11-25,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-25,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-25,13,Mandi Kucing,1,75000,0,selesai
+2026-11-25,13,Mainan,1,25000,0,selesai
+2026-11-25,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-25,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-25,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-25,15,Mandi Kucing,2,75000,0,selesai
+2026-11-25,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-25,16,Mandi Kucing,1,75000,0,selesai
+2026-11-25,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-25,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-25,17,Mainan,1,25000,0,selesai
+2026-11-25,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-25,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-25,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-25,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-25,19,Vitamin,2,55000,0,selesai
+2026-11-26,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-26,9,Vitamin,1,55000,0,selesai
+2026-11-26,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-26,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-26,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-26,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-26,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-26,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-26,13,Mandi Kucing,1,75000,0,selesai
+2026-11-26,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-26,14,Mandi Kucing,1,75000,0,selesai
+2026-11-26,14,Vitamin,1,55000,0,selesai
+2026-11-26,14,Mainan,1,25000,0,selesai
+2026-11-26,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-26,15,Mandi Kucing,1,75000,0,selesai
+2026-11-26,15,Vitamin,1,55000,0,selesai
+2026-11-26,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-26,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-26,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-26,17,Mandi Kucing,2,75000,0,selesai
+2026-11-26,17,Mainan,1,25000,0,selesai
+2026-11-26,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-26,18,Mainan,1,25000,0,selesai
+2026-11-26,19,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-26,19,Mainan,1,25000,0,selesai
+2026-11-27,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-27,9,Makanan Kucing 1 kg,1,65000,0,batal
+2026-11-27,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-27,9,Vitamin,1,55000,0,selesai
+2026-11-27,10,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-27,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-27,11,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-27,11,Mainan,1,25000,0,selesai
+2026-11-27,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-27,12,Mainan,1,25000,0,selesai
+2026-11-27,13,Mandi Kucing,1,75000,0,selesai
+2026-11-27,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-27,15,Mainan,1,25000,0,selesai
+2026-11-27,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-27,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-27,16,Vitamin,1,55000,0,selesai
+2026-11-27,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-27,17,Mandi Kucing,2,75000,0,selesai
+2026-11-27,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-27,18,Mandi Kucing,1,75000,0,selesai
+2026-11-27,18,Vitamin,1,55000,0,selesai
+2026-11-27,18,Mainan,1,25000,0,selesai
+2026-11-27,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-27,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-27,19,Mandi Kucing,1,75000,0,selesai
+2026-11-28,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-28,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-28,10,Vitamin,1,55000,0,selesai
+2026-11-28,10,Mainan,2,25000,0,selesai
+2026-11-28,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-28,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-28,11,Mainan,1,25000,0,selesai
+2026-11-28,12,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-28,12,Mandi Kucing,3,75000,0,selesai
+2026-11-28,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-28,13,Mandi Kucing,1,75000,0,selesai
+2026-11-28,13,Vitamin,2,55000,0,selesai
+2026-11-28,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-28,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-28,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-28,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-28,15,Vitamin,1,55000,0,selesai
+2026-11-28,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-28,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-28,16,Mainan,1,25000,0,selesai
+2026-11-28,17,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-28,17,Pasir Kucing 5 L,4,38000,0,selesai
+2026-11-28,17,Mandi Kucing,2,75000,0,selesai
+2026-11-28,17,Mainan,1,25000,0,selesai
+2026-11-28,18,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-28,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-28,18,Mandi Kucing,1,75000,0,selesai
+2026-11-28,18,Vitamin,1,55000,0,selesai
+2026-11-28,18,Mainan,1,25000,0,selesai
+2026-11-28,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-29,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-29,9,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-29,9,Mandi Kucing,1,75000,0,selesai
+2026-11-29,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-29,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-29,10,Mandi Kucing,1,75000,0,selesai
+2026-11-29,10,Vitamin,1,55000,0,selesai
+2026-11-29,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-29,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-29,11,Mainan,1,25000,0,selesai
+2026-11-29,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-29,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-29,12,Mandi Kucing,2,75000,0,selesai
+2026-11-29,12,Vitamin,1,55000,0,selesai
+2026-11-29,12,Mainan,1,25000,0,selesai
+2026-11-29,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-29,13,Mainan,1,25000,0,selesai
+2026-11-29,14,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-29,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-29,14,Mandi Kucing,1,75000,0,selesai
+2026-11-29,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-11-29,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-29,15,Mainan,2,25000,0,selesai
+2026-11-29,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-29,16,Mandi Kucing,2,75000,0,selesai
+2026-11-29,16,Vitamin,1,55000,0,selesai
+2026-11-29,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-29,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-29,17,Vitamin,1,55000,0,selesai
+2026-11-29,18,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-29,18,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-29,18,Vitamin,1,55000,0,selesai
+2026-11-29,18,Mainan,1,25000,0,selesai
+2026-11-29,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-29,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-29,19,Mandi Kucing,1,75000,0,selesai
+2026-11-30,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-30,9,Mainan,1,25000,0,selesai
+2026-11-30,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-30,10,Mandi Kucing,1,75000,0,selesai
+2026-11-30,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-30,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-30,11,Mainan,1,25000,0,selesai
+2026-11-30,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-30,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-30,12,Vitamin,1,55000,0,selesai
+2026-11-30,13,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-11-30,13,Mainan,1,25000,0,selesai
+2026-11-30,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-11-30,14,Mandi Kucing,1,75000,0,selesai
+2026-11-30,15,Vitamin,1,55000,0,selesai
+2026-11-30,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-11-30,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-11-30,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-11-30,17,Mandi Kucing,2,75000,0,selesai
+2026-11-30,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-11-30,18,Mandi Kucing,1,75000,0,selesai
+2026-11-30,18,Vitamin,1,55000,0,selesai
+2026-11-30,18,Mainan,1,25000,0,selesai
+2026-11-30,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-01,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-01,9,Vitamin,1,55000,0,selesai
+2026-12-01,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-01,10,Makanan Kucing 1 kg,1,65000,0,batal
+2026-12-01,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-01,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-01,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-01,11,Mandi Kucing,1,75000,0,selesai
+2026-12-01,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-01,12,Mandi Kucing,1,75000,0,selesai
+2026-12-01,12,Vitamin,1,55000,0,selesai
+2026-12-01,13,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-01,13,Mandi Kucing,1,75000,0,selesai
+2026-12-01,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-01,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-01,15,Mandi Kucing,1,75000,0,selesai
+2026-12-01,15,Vitamin,1,55000,0,selesai
+2026-12-01,15,Mainan,1,25000,0,selesai
+2026-12-01,16,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-01,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-01,16,Pasir Kucing 5 L,1,38000,0,batal
+2026-12-01,16,Mandi Kucing,1,75000,0,selesai
+2026-12-01,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-01,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-01,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-01,19,Mainan,2,25000,0,selesai
+2026-12-02,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-02,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-02,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-02,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-02,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-02,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-02,12,Mandi Kucing,1,75000,0,selesai
+2026-12-02,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-02,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-02,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-02,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-02,14,Mainan,1,25000,0,selesai
+2026-12-02,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-02,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-02,16,Mainan,1,25000,0,selesai
+2026-12-02,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-02,17,Mandi Kucing,2,75000,0,selesai
+2026-12-02,17,Vitamin,2,55000,0,selesai
+2026-12-02,17,Mainan,1,25000,0,selesai
+2026-12-02,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-02,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-02,18,Mandi Kucing,1,75000,0,selesai
+2026-12-02,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-02,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-02,19,Mandi Kucing,1,75000,0,selesai
+2026-12-02,19,Vitamin,1,55000,0,selesai
+2026-12-02,19,Mainan,1,25000,0,selesai
+2026-12-03,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-03,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-03,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-03,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-03,10,Mainan,2,25000,0,selesai
+2026-12-03,11,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-03,11,Mandi Kucing,1,75000,0,selesai
+2026-12-03,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-03,12,Mandi Kucing,3,75000,0,selesai
+2026-12-03,12,Vitamin,1,55000,0,selesai
+2026-12-03,12,Mainan,1,25000,0,selesai
+2026-12-03,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-03,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-03,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-03,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-03,14,Vitamin,1,55000,0,selesai
+2026-12-03,15,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-03,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-03,16,Vitamin,1,55000,0,selesai
+2026-12-03,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-03,17,Mainan,1,25000,0,selesai
+2026-12-03,18,Mandi Kucing,1,75000,0,selesai
+2026-12-03,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-04,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-04,9,Mainan,1,25000,0,selesai
+2026-12-04,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-04,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-04,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-04,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-04,11,Mandi Kucing,2,75000,0,selesai
+2026-12-04,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-04,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-04,12,Mandi Kucing,1,75000,0,selesai
+2026-12-04,12,Vitamin,1,55000,0,selesai
+2026-12-04,13,Mandi Kucing,1,75000,0,selesai
+2026-12-04,13,Vitamin,1,55000,0,selesai
+2026-12-04,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-04,15,Vitamin,1,55000,0,selesai
+2026-12-04,15,Mainan,1,25000,0,selesai
+2026-12-04,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-04,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-04,16,Mainan,1,25000,0,selesai
+2026-12-04,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-04,17,Mandi Kucing,1,75000,0,selesai
+2026-12-04,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-05,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-05,9,Mainan,1,25000,0,selesai
+2026-12-05,10,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-05,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-05,10,Mainan,1,25000,0,selesai
+2026-12-05,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-05,11,Pasir Kucing 5 L,4,38000,0,selesai
+2026-12-05,11,Mandi Kucing,1,75000,0,selesai
+2026-12-05,11,Vitamin,1,55000,0,selesai
+2026-12-05,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-05,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-05,13,Vitamin,2,55000,0,selesai
+2026-12-05,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-05,14,Mandi Kucing,1,75000,0,selesai
+2026-12-05,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-05,15,Mainan,1,25000,0,selesai
+2026-12-05,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-05,16,Mandi Kucing,3,75000,0,selesai
+2026-12-05,16,Mainan,2,25000,0,selesai
+2026-12-05,17,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-05,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-05,17,Mandi Kucing,2,75000,0,selesai
+2026-12-05,18,Makanan Kucing 1 kg,5,65000,0,selesai
+2026-12-05,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-05,18,Vitamin,2,55000,0,selesai
+2026-12-05,18,Mainan,1,25000,0,selesai
+2026-12-05,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-05,19,Pasir Kucing 5 L,4,38000,0,selesai
+2026-12-06,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-06,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-06,10,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-06,10,Mandi Kucing,1,75000,0,selesai
+2026-12-06,10,Vitamin,1,55000,0,selesai
+2026-12-06,10,Mainan,1,25000,0,selesai
+2026-12-06,11,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-06,11,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-06,11,Mandi Kucing,1,75000,0,selesai
+2026-12-06,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-06,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-06,12,Vitamin,1,55000,0,selesai
+2026-12-06,12,Mainan,2,25000,0,selesai
+2026-12-06,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-06,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-06,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-06,14,Mandi Kucing,1,75000,0,selesai
+2026-12-06,14,Vitamin,1,55000,0,selesai
+2026-12-06,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-06,15,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-06,15,Mandi Kucing,1,75000,0,selesai
+2026-12-06,15,Mainan,1,25000,0,selesai
+2026-12-06,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-06,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-06,16,Mandi Kucing,2,75000,0,selesai
+2026-12-06,17,Makanan Kucing 1 kg,5,65000,0,selesai
+2026-12-06,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-06,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-06,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-06,18,Mandi Kucing,2,75000,0,selesai
+2026-12-06,18,Vitamin,1,55000,0,selesai
+2026-12-06,18,Mainan,1,25000,0,selesai
+2026-12-06,19,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-06,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-06,19,Vitamin,1,55000,0,selesai
+2026-12-06,19,Mainan,1,25000,0,selesai
+2026-12-07,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-07,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-07,9,Mandi Kucing,1,75000,0,selesai
+2026-12-07,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-07,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-07,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-07,11,Vitamin,1,55000,0,selesai
+2026-12-07,11,Mainan,1,25000,0,selesai
+2026-12-07,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-07,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-07,12,Mainan,2,25000,0,selesai
+2026-12-07,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-07,13,Mandi Kucing,1,75000,0,selesai
+2026-12-07,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-07,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-07,14,Vitamin,1,55000,0,selesai
+2026-12-07,15,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-07,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-07,15,Mainan,1,25000,0,selesai
+2026-12-07,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-07,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-07,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-07,17,Mandi Kucing,1,75000,0,selesai
+2026-12-07,17,Vitamin,1,55000,0,selesai
+2026-12-07,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-07,18,Mandi Kucing,1,75000,0,selesai
+2026-12-07,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-07,19,Mandi Kucing,1,75000,0,selesai
+2026-12-07,19,Vitamin,1,55000,0,selesai
+2026-12-08,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-08,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-08,10,Mandi Kucing,1,75000,0,selesai
+2026-12-08,10,Vitamin,1,55000,0,selesai
+2026-12-08,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-08,11,Mandi Kucing,1,75000,0,selesai
+2026-12-08,12,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-08,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-08,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-08,14,Mainan,2,25000,0,selesai
+2026-12-08,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-08,15,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-08,15,Vitamin,1,55000,0,selesai
+2026-12-08,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-08,16,Mandi Kucing,1,75000,0,selesai
+2026-12-08,16,Vitamin,1,55000,0,selesai
+2026-12-08,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-08,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-08,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-08,18,Mainan,1,25000,0,selesai
+2026-12-08,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-08,19,Mandi Kucing,1,75000,0,selesai
+2026-12-09,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-09,9,Mandi Kucing,1,75000,0,selesai
+2026-12-09,10,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-09,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-09,10,Mainan,1,25000,0,selesai
+2026-12-09,11,Mandi Kucing,2,75000,0,selesai
+2026-12-09,11,Mainan,1,25000,0,selesai
+2026-12-09,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-09,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-09,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-09,13,Vitamin,1,55000,0,selesai
+2026-12-09,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-09,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-09,16,Mandi Kucing,1,75000,0,selesai
+2026-12-09,16,Vitamin,2,55000,0,selesai
+2026-12-09,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-09,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-09,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-09,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-09,18,Mainan,1,25000,0,selesai
+2026-12-09,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-09,19,Pasir Kucing 5 L,1,38000,0,batal
+2026-12-10,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-10,9,Mandi Kucing,1,75000,0,selesai
+2026-12-10,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-10,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-10,10,Mandi Kucing,2,75000,0,selesai
+2026-12-10,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-10,11,Mandi Kucing,1,75000,0,selesai
+2026-12-10,11,Vitamin,1,55000,0,selesai
+2026-12-10,14,Vitamin,1,55000,0,selesai
+2026-12-10,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-10,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-10,15,Mandi Kucing,1,75000,0,selesai
+2026-12-10,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-10,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-10,16,Mainan,1,25000,0,selesai
+2026-12-10,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-10,17,Mainan,1,25000,0,selesai
+2026-12-10,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-10,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-10,18,Vitamin,1,55000,0,selesai
+2026-12-10,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-10,19,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-10,19,Mainan,1,25000,0,selesai
+2026-12-11,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-11,9,Mandi Kucing,1,75000,0,selesai
+2026-12-11,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-11,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-11,10,Vitamin,1,55000,0,selesai
+2026-12-11,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-11,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-11,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-11,12,Mandi Kucing,1,75000,0,selesai
+2026-12-11,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-11,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-11,13,Mainan,1,25000,0,selesai
+2026-12-11,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-11,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-11,15,Mandi Kucing,1,75000,0,selesai
+2026-12-11,15,Mainan,1,25000,0,selesai
+2026-12-11,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-11,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-11,16,Vitamin,1,55000,0,selesai
+2026-12-11,16,Mainan,2,25000,0,selesai
+2026-12-11,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-11,17,Mandi Kucing,1,75000,0,selesai
+2026-12-11,17,Vitamin,1,55000,0,selesai
+2026-12-11,18,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-11,19,Mandi Kucing,1,75000,0,selesai
+2026-12-12,9,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-12,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-12,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-12,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-12,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-12,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-12,11,Mandi Kucing,1,75000,0,selesai
+2026-12-12,11,Mainan,1,25000,0,selesai
+2026-12-12,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-12,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-12,12,Mandi Kucing,1,75000,0,selesai
+2026-12-12,12,Mainan,1,25000,0,selesai
+2026-12-12,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-12,13,Mandi Kucing,1,75000,0,selesai
+2026-12-12,13,Vitamin,2,55000,0,selesai
+2026-12-12,13,Mainan,1,25000,0,selesai
+2026-12-12,14,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-12,14,Vitamin,1,55000,0,selesai
+2026-12-12,15,Makanan Kucing 1 kg,6,65000,0,selesai
+2026-12-12,15,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-12,15,Vitamin,1,55000,0,selesai
+2026-12-12,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-12,16,Mandi Kucing,2,75000,0,selesai
+2026-12-12,16,Vitamin,1,55000,0,selesai
+2026-12-12,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-12,17,Pasir Kucing 5 L,5,38000,0,selesai
+2026-12-12,17,Mainan,1,25000,0,selesai
+2026-12-12,18,Mandi Kucing,1,75000,0,selesai
+2026-12-12,18,Mainan,2,25000,0,selesai
+2026-12-12,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-12,19,Mandi Kucing,1,75000,0,selesai
+2026-12-13,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-13,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-13,9,Mainan,1,25000,0,selesai
+2026-12-13,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-13,10,Mandi Kucing,1,75000,0,selesai
+2026-12-13,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-13,11,Mandi Kucing,1,75000,0,selesai
+2026-12-13,11,Vitamin,2,55000,0,selesai
+2026-12-13,12,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-13,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-13,13,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-13,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-13,13,Mainan,2,25000,0,selesai
+2026-12-13,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-13,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-13,14,Mandi Kucing,3,75000,0,selesai
+2026-12-13,14,Vitamin,1,55000,0,selesai
+2026-12-13,15,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-13,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-13,16,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-13,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-13,16,Mandi Kucing,1,75000,0,selesai
+2026-12-13,16,Vitamin,1,55000,0,selesai
+2026-12-13,16,Mainan,1,25000,0,selesai
+2026-12-13,17,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-13,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-13,17,Vitamin,1,55000,0,selesai
+2026-12-13,17,Mainan,1,25000,0,selesai
+2026-12-13,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-13,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-13,18,Mandi Kucing,1,75000,0,selesai
+2026-12-13,18,Mainan,1,25000,0,selesai
+2026-12-13,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-13,19,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-13,19,Mandi Kucing,1,75000,0,selesai
+2026-12-14,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-14,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-14,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-14,11,Vitamin,1,55000,0,selesai
+2026-12-14,11,Mainan,1,25000,0,selesai
+2026-12-14,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-14,12,Makanan Kucing 1 kg,1,65000,0,batal
+2026-12-14,12,Vitamin,1,55000,0,selesai
+2026-12-14,13,Mandi Kucing,1,75000,0,selesai
+2026-12-14,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-14,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-14,14,Vitamin,1,55000,0,selesai
+2026-12-14,14,Mainan,1,25000,0,selesai
+2026-12-14,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-14,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-14,15,Mainan,1,25000,0,selesai
+2026-12-14,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-14,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-14,16,Mandi Kucing,1,75000,0,selesai
+2026-12-14,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-14,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-14,17,Mandi Kucing,1,75000,0,selesai
+2026-12-14,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-14,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-14,18,Mandi Kucing,2,75000,0,selesai
+2026-12-14,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-14,19,Mainan,1,25000,0,selesai
+2026-12-15,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-15,9,Vitamin,1,55000,0,selesai
+2026-12-15,10,Mandi Kucing,3,75000,0,selesai
+2026-12-15,10,Vitamin,1,55000,0,selesai
+2026-12-15,10,Mainan,1,25000,0,selesai
+2026-12-15,11,Makanan Kucing 1 kg,5,65000,0,selesai
+2026-12-15,11,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-15,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-15,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-15,13,Mainan,1,25000,0,selesai
+2026-12-15,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-15,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-15,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-15,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-15,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-15,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-15,17,Vitamin,1,55000,0,selesai
+2026-12-15,17,Mainan,1,25000,0,selesai
+2026-12-15,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-15,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-15,19,Mandi Kucing,2,75000,0,selesai
+2026-12-16,9,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-16,9,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-16,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-16,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-16,10,Mainan,1,25000,0,selesai
+2026-12-16,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-16,11,Mandi Kucing,1,75000,0,selesai
+2026-12-16,11,Vitamin,1,55000,0,selesai
+2026-12-16,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-16,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-16,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-16,13,Mandi Kucing,1,75000,0,selesai
+2026-12-16,13,Mainan,1,25000,0,selesai
+2026-12-16,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-16,14,Mandi Kucing,2,75000,0,selesai
+2026-12-16,14,Mainan,1,25000,0,selesai
+2026-12-16,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-16,16,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-16,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-16,16,Mainan,1,25000,0,selesai
+2026-12-16,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-16,17,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-16,17,Vitamin,1,55000,0,selesai
+2026-12-16,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-16,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-16,18,Mandi Kucing,1,75000,0,selesai
+2026-12-16,18,Vitamin,1,55000,0,selesai
+2026-12-17,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-17,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-17,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-17,11,Vitamin,1,55000,0,selesai
+2026-12-17,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-17,12,Mandi Kucing,1,75000,0,selesai
+2026-12-17,12,Mainan,1,25000,0,selesai
+2026-12-17,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-17,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-17,13,Mandi Kucing,1,75000,0,selesai
+2026-12-17,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-17,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-17,15,Vitamin,1,55000,0,selesai
+2026-12-17,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-17,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-17,16,Vitamin,1,55000,0,selesai
+2026-12-17,16,Mainan,1,25000,0,selesai
+2026-12-17,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-17,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-17,17,Mainan,1,25000,0,selesai
+2026-12-17,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-17,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-17,18,Mandi Kucing,3,75000,0,selesai
+2026-12-17,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-18,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-18,9,Vitamin,1,55000,0,selesai
+2026-12-18,9,Mainan,1,25000,0,selesai
+2026-12-18,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-18,10,Pasir Kucing 5 L,1,38000,0,batal
+2026-12-18,10,Mainan,1,25000,0,selesai
+2026-12-18,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-18,11,Mandi Kucing,1,75000,0,selesai
+2026-12-18,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-18,13,Mandi Kucing,1,75000,0,selesai
+2026-12-18,13,Mainan,1,25000,0,selesai
+2026-12-18,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-18,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-18,14,Mandi Kucing,1,75000,0,selesai
+2026-12-18,14,Vitamin,1,55000,0,selesai
+2026-12-18,14,Vitamin,1,55000,0,batal
+2026-12-18,14,Mainan,1,25000,0,selesai
+2026-12-18,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-18,15,Vitamin,1,55000,0,selesai
+2026-12-18,16,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-18,16,Mandi Kucing,1,75000,0,selesai
+2026-12-18,17,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-18,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-18,17,Mandi Kucing,1,75000,0,selesai
+2026-12-18,18,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-18,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-18,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-18,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-19,9,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-19,9,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-19,9,Mandi Kucing,2,75000,0,selesai
+2026-12-19,9,Mainan,1,25000,0,selesai
+2026-12-19,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-19,10,Mandi Kucing,2,75000,0,selesai
+2026-12-19,10,Vitamin,2,55000,0,selesai
+2026-12-19,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-19,11,Vitamin,1,55000,0,selesai
+2026-12-19,12,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-19,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-19,12,Vitamin,1,55000,0,selesai
+2026-12-19,13,Makanan Kucing 1 kg,6,65000,0,selesai
+2026-12-19,13,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-19,14,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-19,14,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-19,15,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-19,15,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-19,15,Mandi Kucing,1,75000,0,selesai
+2026-12-19,15,Mainan,1,25000,0,selesai
+2026-12-19,16,Makanan Kucing 1 kg,5,65000,0,selesai
+2026-12-19,16,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-19,16,Mandi Kucing,3,75000,0,selesai
+2026-12-19,16,Mainan,1,25000,0,selesai
+2026-12-19,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-19,17,Mandi Kucing,1,75000,0,selesai
+2026-12-19,17,Vitamin,1,55000,0,selesai
+2026-12-19,17,Mainan,1,25000,0,selesai
+2026-12-19,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-19,18,Vitamin,1,55000,0,selesai
+2026-12-19,18,Mainan,1,25000,0,selesai
+2026-12-19,19,Mainan,2,25000,0,selesai
+2026-12-20,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-20,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-20,9,Mandi Kucing,1,75000,0,selesai
+2026-12-20,10,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-20,10,Mandi Kucing,2,75000,0,selesai
+2026-12-20,10,Vitamin,1,55000,0,selesai
+2026-12-20,11,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-20,11,Pasir Kucing 5 L,4,38000,0,selesai
+2026-12-20,11,Mandi Kucing,1,75000,0,selesai
+2026-12-20,11,Vitamin,1,55000,0,selesai
+2026-12-20,11,Mainan,1,25000,0,selesai
+2026-12-20,12,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-20,12,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-20,12,Mandi Kucing,1,75000,0,selesai
+2026-12-20,12,Mainan,1,25000,0,selesai
+2026-12-20,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-20,13,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-20,13,Mandi Kucing,1,75000,0,selesai
+2026-12-20,14,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-20,14,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-20,14,Mandi Kucing,1,75000,0,selesai
+2026-12-20,14,Mainan,2,25000,0,selesai
+2026-12-20,15,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-20,15,Vitamin,1,55000,0,selesai
+2026-12-20,15,Mainan,1,25000,0,selesai
+2026-12-20,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-20,16,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-20,17,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-20,17,Mandi Kucing,1,75000,0,selesai
+2026-12-20,17,Vitamin,1,55000,0,selesai
+2026-12-20,17,Mainan,1,25000,0,selesai
+2026-12-20,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-20,18,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-20,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-20,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-20,19,Vitamin,1,55000,0,selesai
+2026-12-21,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-21,9,Mandi Kucing,1,75000,0,selesai
+2026-12-21,10,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-21,10,Mainan,1,25000,0,selesai
+2026-12-21,11,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-21,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-21,11,Mainan,2,25000,0,selesai
+2026-12-21,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-21,13,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-21,13,Vitamin,1,55000,0,selesai
+2026-12-21,14,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-21,14,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-21,14,Mandi Kucing,1,75000,0,selesai
+2026-12-21,15,Mandi Kucing,2,75000,0,selesai
+2026-12-21,16,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-21,16,Mainan,1,25000,0,selesai
+2026-12-21,17,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-21,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-21,17,Mandi Kucing,1,75000,0,selesai
+2026-12-21,17,Vitamin,1,55000,0,selesai
+2026-12-21,18,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-21,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-21,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-21,19,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-21,19,Vitamin,1,55000,0,selesai
+2026-12-22,9,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-22,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-22,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-22,10,Mandi Kucing,1,75000,0,selesai
+2026-12-22,10,Vitamin,1,55000,0,selesai
+2026-12-22,11,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-22,11,Mandi Kucing,1,75000,0,selesai
+2026-12-22,11,Vitamin,1,55000,0,selesai
+2026-12-22,12,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-22,13,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-22,14,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-22,15,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-22,15,Pasir Kucing 5 L,4,38000,0,selesai
+2026-12-22,15,Mandi Kucing,1,75000,0,selesai
+2026-12-22,16,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-22,17,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-22,17,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-22,17,Mainan,3,25000,0,selesai
+2026-12-22,19,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-22,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-22,19,Mandi Kucing,2,75000,0,selesai
+2026-12-22,19,Vitamin,1,55000,0,selesai
+2026-12-22,19,Mainan,1,25000,0,selesai
+2026-12-23,9,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-23,9,Vitamin,1,55000,0,selesai
+2026-12-23,9,Mainan,2,25000,0,selesai
+2026-12-23,10,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-23,10,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-23,11,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-23,12,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-23,12,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-23,13,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-23,14,Mandi Kucing,1,75000,0,selesai
+2026-12-23,14,Mainan,1,25000,0,selesai
+2026-12-23,15,Makanan Kucing 1 kg,3,65000,0,selesai
+2026-12-23,15,Mandi Kucing,2,75000,0,selesai
+2026-12-23,16,Makanan Kucing 1 kg,1,65000,0,selesai
+2026-12-23,16,Vitamin,1,55000,0,selesai
+2026-12-23,17,Makanan Kucing 1 kg,4,65000,0,selesai
+2026-12-23,17,Pasir Kucing 5 L,3,38000,0,selesai
+2026-12-23,17,Vitamin,1,55000,0,selesai
+2026-12-23,17,Mainan,1,25000,0,selesai
+2026-12-23,18,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-23,18,Pasir Kucing 5 L,2,38000,0,selesai
+2026-12-23,18,Vitamin,1,55000,0,selesai
+2026-12-23,19,Makanan Kucing 1 kg,2,65000,0,selesai
+2026-12-23,19,Pasir Kucing 5 L,1,38000,0,selesai
+2026-12-23,19,Mandi Kucing,2,75000,0,selesai

@@ -1,0 +1,41 @@
+{
+  "skenario": "S2 Kedai Kopi Tertekan",
+  "jenis_usaha": "kedai kopi",
+  "pemilik_fiktif": "Pak Dedi",
+  "lokasi": "Permukiman",
+  "cerita": "Pembeli berkurang sekitar 9 persen dan jam siang sepi. Harga bahan tidak berubah.",
+  "target_laba": 10000000,
+  "kejadian": [],
+  "label": "sintetis — bukan data bisnis nyata",
+  "seed": 2026,
+  "versi_generator": "1.2.0",
+  "rentang_tanggal": {
+    "mulai": "2026-09-25",
+    "selesai": "2026-12-23"
+  },
+  "periode_dibandingkan": {
+    "sebelumnya": {
+      "start": "2026-10-25",
+      "end": "2026-11-23"
+    },
+    "sekarang": {
+      "start": "2026-11-24",
+      "end": "2026-12-23"
+    }
+  },
+  "satuan": {
+    "uang": "rupiah",
+    "volume": "L atau ml",
+    "berat": "kg atau g",
+    "lainnya": "pcs"
+  },
+  "asal_parameter": {
+    "menu_harga_jual_dan_resep": "asumsi",
+    "harga_bahan_dan_pemasok": "asumsi",
+    "jumlah_terjual_dan_jam_ramai": "asumsi",
+    "limbah": "asumsi",
+    "biaya_tetap_dan_kapasitas": "asumsi",
+    "dampak_strategi": "asumsi"
+  },
+  "batas_keberlakuan": "Usaha fiktif untuk demo dan pengujian. Tidak mewakili kondisi pasar atau penghematan yang benar-benar terjadi."
+}

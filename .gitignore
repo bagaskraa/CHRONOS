@@ -42,3 +42,6 @@ next-env.d.ts
 
 # template env, tanpa nilai rahasia
 !.env.example
+
+# semua data sintetis, dibuat dengan npm run data -- --all
+/data/all/
