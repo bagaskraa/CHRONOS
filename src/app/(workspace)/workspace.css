@@ -186,6 +186,12 @@
   .breakdown { font-size: 14px; }
   .breakdown .fact { padding-block: 3px; }
   .breakdown .textlink { align-self: flex-start; }
+  .audit, .history > div { padding-block: 12px; }
+  .audit pre { font-size: 13px; max-height: 320px; overflow: auto; background: var(--soft); margin-top: 10px; padding: 16px; border-radius: 10px; white-space: pre-wrap; }
+  .history { max-height: 550px; overflow-y: auto; }
+  .history > div > div { flex: 1; }
+  .history > div small { display: block; margin-top: 3px; }
+  .history p { font-size: 14px; }
   .upload-row { padding-block: 17px; }
   .upload-row input[type=file] { font-size: 14px; margin-top: 10px; padding: 8px; }
   input[type=file]::file-selector-button { background: var(--wash); font-weight: 510; color: var(--accent); padding: 6px 12px; border-radius: 7px; margin-right: 10px; cursor: pointer; }
@@ -208,6 +214,7 @@
   .desk {
     .items { grid-template-columns: 1fr; gap: 17px; }
     .items > div { font-size: 15px; }
+    .advance select, .advance button { width: 100%; }
   }
 }
 
@@ -231,6 +238,7 @@
     nav a { flex: 1; flex-direction: column; gap: 4px; padding: 8px 2px; font-size: 12px; }
     .split,.pair { grid-template-columns: minmax(0,1fr); }
     .shortcut { display: inline-flex; color: var(--accent); }
+    .pending > aside { grid-row: 1; }
     .plot { min-height: 180px; }
     .stack { gap: 16px; }
     .inspector { scroll-margin-top: 18px; }
