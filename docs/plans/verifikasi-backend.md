@@ -2,6 +2,8 @@
 
 ## T2–T6 lokal · 27 Desember 2026
 
+Uji ulang sebelum PR dengan Node 24.24.0 pukul 21.12 WIB (awal Vitest) meluluskan 2.063 tes dalam 33 berkas selama 150,50 detik. ESLint, TypeScript dan build produksi lulus. PostgreSQL 16 menerapkan lima migrasi dan lulus kedua urutan persetujuan versus revisi serta perebutan satu pekerjaan oleh dua worker. S1 menunggu persetujuan dan evaluasi model tiruan lulus 10/10. Pengujian ini tidak mengirim email.
+
 Versi aplikasi `874bca4`. Hanya lingkungan lokal. Perubahan T2–T5 belum terpasang di Supabase. Bukti T1 di bawah berlaku untuk versi sebelumnya.
 
 | Tahap | Hasil |
@@ -24,7 +26,20 @@ Pengujian akhir pukul 21.01 WIB lulus 2.063/2.063 tes dari 33 berkas (124,13 det
 
 Respons keputusan tanpa sesi dan lintas sesi kini diuji lokal sebagai 401 dan 403. Pembacaan lintas pemilik tetap 404. Pengujian dua koneksi lokal belum memverifikasi konfigurasi staging. Durasi LLM asli, pengiriman dan webhook Resend asli, penjadwal hosting, interaksi empat layar, video dan akses publik belum diuji. Halaman utama masih berupa judul dan slogan. Gate 1 dan Gate 2 belum dapat dinyatakan lulus.
 
-Sebelum rilis, rekonsiliasi riwayat migrasi T1, terapkan hanya tiga migrasi baru berurutan pada target yang disetujui, verifikasi hak akses, lalu aktifkan worker sesuai README. Hindari menjalankan backend baru dengan skema T1.
+## Sinkronisasi Supabase Cloud CHRONOS · main (PRODUCTION)
+
+Pelaksana Codex, acuan `00d7b5b`. Setelah uji lokal PostgreSQL 16, SQL Editor memeriksa isi 21 fungsi T1 dan riwayat kosong. Dalam satu transaksi, dua versi awal dicatat tanpa menjalankan ulang SQL dan tiga migrasi berikut diterapkan berurutan.
+
+| Versi | Hasil |
+|---|---|
+| `20261225000000_agent`, `20261226000000_unggahan` | Versi dan nama tercatat, kolom statements kosong |
+| `20261227000000_audit_replace` | Revisi dan persetujuan usulan lulus |
+| `20261229000000_order_outbox` | Order pertama menghasilkan `created`, pengulangan menghasilkan `existing` |
+| `20261231000000_reset_rewind` | Undo membatalkan antrean. Reset menyimpan bukti audit dan menyembunyikan riwayat generasi lama |
+
+Uji transaksi memakai role `service_role` dan pemilik sintetis acak. Subtransaksi dibatalkan dan keberadaan sisa data diperiksa sebelum commit. Setelah commit, lima versi tercatat, tabel outbox dan audit kosong, RLS aktif pada 9/9 tabel. Role anon dan authenticated tidak memiliki akses CRUD ke tabel maupun EXECUTE ke 33 fungsi aplikasi termasuk fungsi trigger.
+
+Melalui REST, Secret Key memperoleh HTTP 200 untuk pembacaan audit dan outbox. Publishable Key memperoleh HTTP 200 untuk pengaturan Auth dan HTTP 401 (42501) untuk RPC audit serta tabel audit dan outbox. Worker tidak dijalankan dan tidak ada email yang dikirim. Verifikasi ini belum mencakup deployment aplikasi.
 
 ## T1 · 26 Desember 2026
 
@@ -52,7 +67,7 @@ Pelaksana Codex, HEAD `c8d42da` dengan perubahan lokal untuk kunci Supabase baru
 | Persetujuan | Pemilik tanpa persetujuan ditolak 403. Dalam uji terpisah, keputusan tanpa cookie dan dari sesi demo lain ditolak 404, usulan tetap pending dan nol pesanan. Tujuan kendali tercapai, kode respons berbeda dari PRD §15 yang meminta 401/403. API-AGEN mendokumentasikan 404 untuk menyembunyikan keberadaan run. Selaraskan kontrak sebelum menyatakan kepatuhan penuh. |
 | Persistensi | Proses Node baru membaca usulan S1 pending (200). Reset S1 (200) membuat run S1 tidak tersedia (404), S2 tetap terbaca (200), sisa kuota 3 → 3. |
 
-Catatan operasional: SQL Editor tidak mencatat versi CLI secara otomatis. Sebelum db push berikutnya, cocokkan objek dan rekonsiliasi kedua versi sebagai applied melalui CLI. Jangan jalankan ulang CREATE. Dua putaran membuat enam akun sintetis berawalan chronos-t1- dengan kata sandi acak yang tidak disimpan. Putaran awal mengharapkan cookie dari Twin, putaran kedua menggunakan start untuk membuat sesi demo. Akun serta sebagian data dan penghitung tes masih ada.
+Riwayat kedua versi T1 sudah direkonsiliasi dalam sinkronisasi di atas. Jangan jalankan ulang CREATE. Dua putaran T1 membuat enam akun sintetis berawalan chronos-t1- dengan kata sandi acak yang tidak disimpan. Putaran awal mengharapkan cookie dari Twin, putaran kedua menggunakan start untuk membuat sesi demo. Pembersihan akun, data dan penghitung T1 belum diverifikasi.
 
 ## Checklist untuk pengujian ulang di staging terpisah
 
