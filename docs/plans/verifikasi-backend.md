@@ -1,5 +1,11 @@
 # Verifikasi backend CHRONOS
 
+## Verifikasi setelah review PR #7
+
+Acuan `c5016a3` termasuk briefing PR #6. Node 24 meluluskan 2.218 tes di 35 berkas, ESLint, TypeScript dan build produksi. Agen S1 menunggu persetujuan dan evaluasi tiruan lulus 10/10. PostgreSQL 16 menerapkan enam migrasi dan lulus empat pemeriksaan konkurensi serta eskalasi. Tes memori dan SQL memverifikasi satu kuota untuk empat percobaan, REWIND setelah eskalasi dan penerimaan webhook terlambat. Stok memakai ml, g atau pcs sesuai satuan usulan.
+
+Di Supabase Cloud CHRONOS, SQL Editor memeriksa lima versi dan definisi fungsi lama sebelum menerapkan `20270101000000_escalate_outbox`. Hak EXECUTE tetap terbatas untuk server di antara role API. Pengujian menggunakan satu UUID acak dalam subtransaksi yang dibatalkan. Klaim pada menit 14 kosong, menit 15 hanya untuk eskalasi dengan attempts tetap 1, dan klaim kedua kosong. Enam versi dan indeks `agent_unresolved` terkonfirmasi. REST mengembalikan antrean kosong dengan Secret Key dan menolak Publishable Key (401). Tidak ada worker live atau pengiriman email. Pengujian penjadwal hosting dan penyedia eksternal tetap tertunda.
+
 ## T2–T6 lokal · 27 Desember 2026
 
 Uji ulang sebelum PR dengan Node 24.24.0 pukul 21.12 WIB (awal Vitest) meluluskan 2.063 tes dalam 33 berkas selama 150,50 detik. ESLint, TypeScript dan build produksi lulus. PostgreSQL 16 menerapkan lima migrasi dan lulus kedua urutan persetujuan versus revisi serta perebutan satu pekerjaan oleh dua worker. S1 menunggu persetujuan dan evaluasi model tiruan lulus 10/10. Pengujian ini tidak mengirim email.
