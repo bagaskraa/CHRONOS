@@ -89,6 +89,62 @@ describe.each<[string, () => AgentStore]>([
   };
   const decide = (run: RunRecord, overrides = {}) => store.decide({ id: run.id, owner: run.owner, tokenHash: TOKEN, now, approve: true, ...overrides });
 
+  const replacementApproval = { tokenHash: "replacement-token", expiresAt: later(40) };
+
+  it("replacement rollback preserves the original approval, price and audit", async () => {
+    const old = await save(record(100));
+    const duplicate = await save(record(200));
+    const world = { ...emptyWorld(), quotes: { [old.id]: 130 } };
+    await store.writeWorld({ owner: old.owner, scenarioId: "S1", version: 0, world, now });
+    await expect(store.replaceRun(old.id, { ...duplicate, worldVersion: 1 }, replacementApproval)).rejects.toThrow();
+    expect((await store.getRun(old.id, old.owner))?.status).toBe("pending_approval");
+    expect(await store.readWorld(old.owner, "S1")).toEqual({ version: 1, world });
+    expect(await store.readAudit(old.owner, "S1")).toHaveLength(2);
+  });
+
+  it("decision races replacement and only the winner commits", async () => {
+    const old = await save(record(100));
+    const next = record(200);
+    const [decision, replaced] = await Promise.all([decide(old), store.replaceRun(old.id, next, replacementApproval)]);
+    const replacement = await store.getRun(next.id, old.owner);
+    if (decision === "approved") {
+      expect(replaced).toBe(false);
+      expect(replacement).toBeNull();
+    } else {
+      expect(decision).toBe("already_decided");
+      expect(replaced).toBe(true);
+      expect(replacement?.status).toBe("pending_approval");
+    }
+  });
+
+  it("rejects replacement on stale versions, snapshots, generations, expiry and refusal", async () => {
+    const old = await save(record(100));
+    for (const patch of [{ generation: 1 }, { worldVersion: 1 }, { snapshotId: "stale" }, { createdAt: later(31).toISOString() }]) {
+      expect(await store.replaceRun(old.id, record(200, patch), replacementApproval)).toBe(false);
+    }
+    expect(await decide(old, { approve: false })).toBe("rejected");
+    expect(await store.replaceRun(old.id, record(200), replacementApproval)).toBe(false);
+    expect(await decide(old)).toBe("already_decided");
+    expect((await store.readAudit(old.owner, "S1")).map(a => a.kind)).toEqual(["rejected", "pending_approval"]);
+  });
+
+  it("audit survives reset and remains scoped to the active generation", async () => {
+    const old = await save(record(100, { goal: "private prompt" }));
+    await decide(old);
+    expect(await store.readAudit("other", "S1")).toEqual([]);
+    const audit = await store.readAudit(old.owner, "S1");
+    expect(audit).toHaveLength(2);
+    expect(audit[1].parameters).toMatchObject({ schemaVersion: 1, supplierId: "B", quotedCost: 100, quantity: 2 });
+    expect(JSON.stringify(audit)).not.toMatch(/private prompt|hash-of-token/);
+    expect(await store.resetScenario(old.owner, "S1", 0, now)).toBe("ok");
+    expect(await store.readAudit(old.owner, "S1")).toEqual([]);
+    await expect(save(record(200))).rejects.toThrow();
+    if (name === "PostgreSQL") {
+      const rows = await database.db.query("select kind from agent_audit_log where run_id = $1", [old.id]);
+      expect(rows.rows).toHaveLength(2);
+    }
+  });
+
   it("gives a run back to its owner only", async () => {
     const run = await save(record(40_000));
     expect(await store.getRun(run.id, "rina")).toMatchObject({ record: run, status: "pending_approval" });
@@ -255,33 +311,71 @@ describe.each<[string, () => AgentStore]>([
 });
 
 describe("the database itself", () => {
-  it.each(["anon", "authenticated"])("refuses %s everywhere", async (role) => {
-    const { rows } = await database.db.query<{ name: string }>("select p.oid::regprocedure::text as name from pg_proc p where p.proname like 'agent\\_%'");
-    expect(rows.length).toBeGreaterThanOrEqual(10);
-    for (const { name } of rows) {
-      const allowed = await database.db.query<{ ok: boolean }>("select has_function_privilege($1, $2, 'execute') as ok", [role, name]);
-      expect([name, allowed.rows[0].ok]).toEqual([name, false]);
+  it("rolls back a decision when audit insertion fails", async () => {
+    await database.clear();
+    const store = sqlStore(database.rpc);
+    const run = record(150);
+    await store.saveRun(run, { tokenHash: TOKEN, expiresAt: later(30) });
+    await database.db.exec("revoke insert on agent_audit_log from service_role");
+    try {
+      await expect(store.decide({ id: run.id, owner: run.owner, tokenHash: TOKEN, now, approve: true })).rejects.toThrow();
+      expect((await store.getRun(run.id, run.owner))?.status).toBe("pending_approval");
+      expect(await store.readAudit(run.owner, "S1")).toHaveLength(1);
+    } finally {
+      await database.db.exec("grant insert on agent_audit_log to service_role");
     }
-    for (const table of ["agent_quota", "agent_lease", "agent_metric", "agent_run", "agent_cache", "agent_world"]) {
-      const allowed = await database.db.query<{ ok: boolean }>("select has_table_privilege($1, $2, 'select, insert, update, delete') as ok", [role, table]);
-      expect(allowed.rows[0].ok).toBe(false);
-    }
+  });
+
+  const accessIssues = `
+    select c.relname::text as name
+    from pg_class c
+    where c.relnamespace = 'public'::regnamespace and c.relkind in ('r', 'p')
+      and starts_with(c.relname, 'agent_')
+      and (not c.relrowsecurity
+        or has_table_privilege($1::name, c.oid, 'select, insert, update, delete, truncate, references, trigger')
+        or has_any_column_privilege($1::name, c.oid, 'select, insert, update, references'))
+    union all
+    select p.oid::regprocedure::text
+    from pg_proc p
+    where p.pronamespace = 'public'::regnamespace and starts_with(p.proname, 'agent_')
+      and (has_function_privilege($1::name, p.oid, 'execute')
+        or not has_function_privilege('service_role', p.oid, 'execute'))
+    order by 1`;
+
+  it.each([
+    ["grant select on agent_upload to authenticated", "agent_upload"],
+    ["alter table agent_world disable row level security", "agent_world"],
+    ["grant execute on function agent_read_metrics(date) to public", "agent_read_metrics(date)"],
+    ["revoke execute on function agent_read_metrics(date) from service_role", "agent_read_metrics(date)"],
+  ])("detects access drift in an isolated transaction: %s", async (statement, expected) => {
+    await database.db.transaction(async (tx) => {
+      await tx.exec(statement);
+      const { rows } = await tx.query<{ name: string }>(accessIssues, ["authenticated"]);
+      expect(rows.map((row) => row.name)).toEqual([expected]);
+      await tx.rollback();
+    });
+  });
+
+  it.each(["anon", "authenticated"])("reserves agent tables and RPCs for the server (%s)", async (role) => {
+    const { rows } = await database.db.query(accessIssues, [role]);
+    expect(rows).toEqual([]);
   });
 
   it("is called the way Supabase expects", async () => {
     const calls: [string, RequestInit][] = [];
-    const answering = supabaseRpc("https://db.test/", "service-secret", (async (url: string, init: RequestInit) => (calls.push([url, init]), Response.json([1, 2]))) as typeof fetch);
+    const answering = supabaseRpc("https://db.test/", "sb_secret_test", (async (url: string, init: RequestInit) => (calls.push([url, init]), Response.json([1, 2]))) as typeof fetch);
     expect(await sqlStore(answering).readQuota("2027-01-02", ["a", "b"])).toEqual([1, 2]);
     const [url, init] = calls[0];
     expect(url).toBe("https://db.test/rest/v1/rpc/agent_read_quota");
-    expect(init).toMatchObject({ method: "POST", headers: { apikey: "service-secret", authorization: "Bearer service-secret" } });
+    expect(init).toMatchObject({ method: "POST", headers: { apikey: "sb_secret_test" } });
+    expect(new Headers(init.headers).has("authorization")).toBe(false);
     expect(JSON.parse(String(init.body))).toEqual({ p_day: "2027-01-02", p_keys: ["a", "b"] });
   });
 
   it("does not repeat the server's answer in an error", async () => {
-    const failing = supabaseRpc("https://db.test/", "service-secret", async () => new Response("rahasia", { status: 500 }));
+    const failing = supabaseRpc("https://db.test/", "sb_secret_test", async () => new Response("rahasia", { status: 500 }));
     const error = await failing("agent_read_metrics", {}).catch((e: Error) => e.message);
     expect(error).toContain("500");
-    expect(error).not.toMatch(/rahasia|service-secret/);
+    expect(error).not.toMatch(/rahasia|sb_secret_test/);
   });
 });

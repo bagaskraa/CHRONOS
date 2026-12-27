@@ -11,6 +11,7 @@ type Service = ReturnType<typeof agentService>;
 /** The same table as the folders in src/app/api, so the client is tested against the real service. */
 const ROUTES: [method: string, path: RegExp, handler: (s: Service, r: Request, id: string) => Response | Promise<Response>][] = [
   ["GET", /^\/api\/agent\/scenarios$/, (s) => s.scenarios()],
+  ["GET", /^\/api\/agent\/audit$/, (s, r) => s.audit(r)],
   ["GET", /^\/api\/agent\/twin$/, (s, r) => s.twin(r)],
   ["GET", /^\/api\/agent\/shop$/, (s, r) => s.shop(r)],
   ["GET", /^\/api\/agent\/quota$/, (s, r) => s.quota(r)],
@@ -58,6 +59,12 @@ beforeEach(() => {
 afterEach(() => void vi.unstubAllGlobals());
 
 describe("the client", () => {
+  it("surfaces a streamed proposal conflict as a 409", async () => {
+    vi.stubGlobal("fetch", async () => new Response('{"type":"error","code":"sudah_diputuskan"}\n'));
+    await expect(chronos.start({ goal: "Laba Rp25 juta", scenarioId: "S1" }, () => {}))
+      .rejects.toMatchObject({ status: 409, code: "sudah_diputuskan" });
+  });
+
   it("goes through a whole month with an example", async () => {
     expect((await chronos.scenarios()).scenarios).toHaveLength(116);
     expect((await chronos.twin("S1")).current.profit).toBe(15_000_000);
@@ -68,9 +75,11 @@ describe("the client", () => {
     let done = await chronos.start({ goal: "Naikkan laba jadi Rp25 juta", scenarioId: "S1" }, (e) => events.push(e));
     expect(events[0].type).toBe("run");
     expect(events.at(-1)).toBe(done);
+    expect((await chronos.audit("S1")).events[0]).toMatchObject({ runId: done.runId, kind: "pending_approval" });
 
     done = await chronos.changeAssumptions(done.runId, [{ field: "wasteSaving", value: 1_000_000 }], () => {});
     await chronos.moveSupplierPrice(done.runId, 1);
+    expect(await chronos.moveSupplierStock(done.runId, true, 2000)).toEqual({ source: "simulasi", active: true, availableMl: 2000 });
     const budget = await chronos.changeBudget(done.runId, 200_000);
     expect(await chronos.decide(budget.runId, budget.approval, true)).toMatchObject({ status: "approved", execution: { status: "executed" } });
     expect(await chronos.execute(budget.runId)).toMatchObject({ status: "approved" });

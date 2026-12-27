@@ -16,7 +16,7 @@ function create() {
   const { supabase } = config;
   return agentService({
     config,
-    store: supabase ? sqlStore(supabaseRpc(supabase.url, supabase.serviceKey)) : (shared.chronosStore ??= memoryStore()),
+    store: supabase ? sqlStore(supabaseRpc(supabase.url, supabase.secretKey)) : (shared.chronosStore ??= memoryStore()),
     log: serverLogger(config),
     background: (work) => after(() => work),
   });

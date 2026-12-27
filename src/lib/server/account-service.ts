@@ -57,7 +57,7 @@ export function accountService({ config, store, log, now, addressKeyOf, isSecure
     if (!taken.ok) throw new RequestError("terlalu_sering");
     const response = await fetch(`${config.auth.url.replace(/\/$/, "")}/auth/v1/${path}`, {
       method: "POST",
-      headers: { "content-type": "application/json", apikey: config.auth.anonKey },
+      headers: { "content-type": "application/json", apikey: config.auth.publishableKey },
       body: JSON.stringify({ email, password }),
       signal: AbortSignal.timeout(TIMEOUT_MS),
       cache: "no-store",

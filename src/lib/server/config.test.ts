@@ -5,11 +5,20 @@ import { addressGroup, identify } from "@/lib/server/visitor";
 
 const FULL = {
   NODE_ENV: "production", LLM_API_KEY: "sk-rahasia", LLM_BASE_URL: "http://10.0.0.5:9999/v1", LLM_MODEL: "a", LLM_FALLBACK_MODEL: "b", TAVILY_API_KEY: "tvly-rahasia", EXA_API_KEY: "exa-rahasia", RESEND_API_KEY: "re-rahasia", TEAM_INBOX: "tim@chronos.test",
-  SUPABASE_URL: "https://proyek.supabase.co", SUPABASE_SERVICE_ROLE_KEY: "service-rahasia", DEMO_SECRET: "s".repeat(32), DEMO_JUDGE_CODE: "j".repeat(16), DEMO_ADMIN_CODE: "a".repeat(16),
+  SUPABASE_URL: "https://proyek.supabase.co", SUPABASE_SECRET_KEY: "sb_secret_rahasia", DEMO_SECRET: "s".repeat(32), DEMO_JUDGE_CODE: "j".repeat(16), DEMO_ADMIN_CODE: "a".repeat(16),
 };
 const read = (env: Record<string, string | undefined>) => readConfig({ ...FULL, ...env }, () => "acak");
 
 describe("readConfig", () => {
+  it.each(["DEMO_SECRET", "SUPABASE_URL", "SUPABASE_SECRET_KEY"])("blocks production AI without %s", (key) => {
+    expect(read({ [key]: undefined }).aiBlocked).toBe("penghitung_belum_siap");
+  });
+
+  it("rejects swapped keys before either client can send them", () => {
+    expect(read({ SUPABASE_SECRET_KEY: "sb_publishable_test", SUPABASE_PUBLISHABLE_KEY: "sb_secret_test" }))
+      .toMatchObject({ supabase: null, auth: null, aiBlocked: "penghitung_belum_siap" });
+  });
+
   it("allows AI in production only with a shared counter and a real secret", () => {
     expect(read({}).aiBlocked).toBeNull();
     expect(read({ SUPABASE_URL: "" }).aiBlocked).toBe("penghitung_belum_siap");
@@ -35,7 +44,7 @@ describe("readConfig", () => {
 
 describe("the log", () => {
   it("never holds a key or a server address", () => {
-    const text = redactor(read({}))(new Error("sk-rahasia tvly-rahasia exa-rahasia re-rahasia tim@chronos.test service-rahasia ECONNREFUSED 10.0.0.5:9999 at http://10.0.0.5:9999/v1/chat, 10.0.0.5, proyek.supabase.co"));
+    const text = redactor(read({}))(new Error("sk-rahasia tvly-rahasia exa-rahasia re-rahasia tim@chronos.test sb_secret_rahasia ECONNREFUSED 10.0.0.5:9999 at http://10.0.0.5:9999/v1/chat, 10.0.0.5, proyek.supabase.co"));
     expect(text).not.toMatch(/rahasia|tim@|10\.0\.0\.5|proyek/);
     const lines: string[] = [];
     serverLogger(read({}), (line) => lines.push(line))("Model failed", new Error("line one\nline two"));

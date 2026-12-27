@@ -17,6 +17,8 @@ const ERRORS = {
   masih_berjalan: [409, "Masih ada proses yang berjalan di perangkat ini. Tunggu sampai selesai."],
   terlalu_sering: [429, "Terlalu banyak percobaan hari ini. Coba lagi besok."],
   tidak_ditemukan: [404, "Data ini tidak ditemukan."],
+  sesi_diperlukan: [401, "Buka kembali sesi yang membuat usulan ini."],
+  akses_persetujuan_ditolak: [403, "Sesi ini tidak dapat memutuskan usulan tersebut."],
   sudah_disetujui: [409, "Usulan ini sudah disetujui, jadi tidak bisa diubah lagi."],
   belum_ada_hasil: [409, "Belum ada hasil yang bisa dihitung ulang."],
   belum_ditolak: [409, "Usulan ini belum ditolak."],

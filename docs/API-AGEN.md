@@ -38,6 +38,14 @@ Sisa dokumen ini menjelaskan isi jawabannya. Tipenya ada di `src/lib/agent/event
 4. Kalau pemilik mengubah asumsi atau menolak usulan, layar memanggil `/revise`. Aliran kejadiannya sama seperti run baru.
 5. Kalau pemilik menulis pesan setelah melihat hasil, layar memanggil `/ask`. Lihat [Pesan lanjutan](#pesan-lanjutan).
 
+## Kontrak tambahan T2–T5
+
+- `GET /api/agent/audit?scenarioId=S1` melalui `chronos.audit("S1")` mengembalikan maksimum 100 kejadian terbaru untuk pemilik pada generasi demo aktif. Viewer ditolak.
+- Khusus keputusan, tanpa sesi mendapat 401. Sesi lain dan ID valid yang sudah hilang sama-sama mendapat 403. Token salah atau usang mendapat 409. Konflik penggantian usulan menghentikan stream tanpa memberikan token baru.
+- `chronos.moveSupplierStock(runId, true, 1500)` mengirim `{ "active": true, "availableMl": 1500 }` ke endpoint supplier-price. Stok simulasi memakai mililiter. Nilai null berarti belum diketahui. Jika hasilnya `dibatalkan_aturan`, tampilkan alasan, `alternatives` dan `contact` bila tersedia. Persetujuan lama tidak berlaku untuk pemasok lain.
+- Pengiriman aktif atau hasil pengiriman yang belum pasti menahan reset dan REWIND terkait. Setelah reset, antrean yang belum dikirim dibatalkan dan catatan audit generasi sebelumnya tetap tersimpan, terpisah dari tampilan baru.
+- Status pesanan terpisah dari email. `executed` menyatakan aksi bisnis selesai. Untuk sampel, email kosong berarti hasil pengiriman belum tersedia. Untuk `tidak_pasti`, tunggu webhook dan minta pemilik memeriksa inbox. Jangan mengirim ulang secara manual. Gangguan sementara yang pasti mengikuti jadwal 1, 5 dan 15 menit dalam batas 23 jam.
+
 ## Endpoint
 
 | Endpoint | Isi permintaan | Jawaban |
@@ -335,7 +343,7 @@ Isi `execution` (tipe `ExecutionView`):
 |---|---|---|
 | `executed` | Selesai | `order`, `task`, atau `catalogVersion` |
 | `executing` | Sedang dijalankan. Kalau masih begini setelah 1 menit, servernya berhenti di tengah jalan | Tunggu, lalu tombol "coba lagi" yang memanggil `/execute` |
-| `failed`, `unknown` | Pesanan sudah tercatat, tetapi emailnya gagal atau belum pasti terkirim | Tombol "coba lagi" yang memanggil `/execute` |
+| `failed`, `unknown` | Eksekusi gagal atau belum terverifikasi | Baca ulang status sebelum memanggil `/execute` dengan run yang sama |
 | `failed` dengan `problem: "sudah_aktif"` | Promo atau tugas ini sudah berjalan sebelumnya, jadi tidak ada yang berubah | Alasan, tanpa tombol |
 | `reverted` | Sudah dikembalikan | |
 | `execution: null` | Persetujuan tercatat, tetapi penyimpanan sedang terganggu | Tombol "coba lagi" |
@@ -371,8 +379,8 @@ Bentuknya `{ "error": { "code", "message" } }`. `message` sudah berbahasa Indone
 ## Tugas Pengembang 2
 
 1. **Jalankan migrasi** di `supabase/migrations` sesuai urutan namanya. Semua tabelnya tertutup untuk `anon` dan `authenticated`. Hanya server dengan service role key yang bisa memakainya.
-2. **Isi env** di Vercel: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `DEMO_SECRET`, dan kunci lain di `.env.example`. Tanpa Supabase dan `DEMO_SECRET`, versi produksi hanya berjalan di mode terbatas.
+2. **Isi env** di Vercel: `SUPABASE_URL`, `SUPABASE_SECRET_KEY`, `DEMO_SECRET`, dan kunci lain di `.env.example`. Tanpa Supabase dan `DEMO_SECRET`, versi produksi hanya berjalan di mode terbatas.
 3. **Email.** Isi `RESEND_API_KEY` dan `TEAM_INBOX`. Tanpa domain terverifikasi, Resend hanya mengirim ke alamat pemilik akunnya.
 4. **Status email.** Di dasbor Resend, buat webhook ke `https://<alamat aplikasi>/api/webhooks/resend` untuk `email.delivered`, `email.delivery_delayed`, `email.bounced`, `email.failed`, dan `email.suppressed`. Isi rahasianya di `RESEND_WEBHOOK_SECRET`.
-5. **Login.** Isi `SUPABASE_ANON_KEY`. Kalau konfirmasi email aktif, atur juga *Site URL* di Supabase Auth ke alamat aplikasi.
+5. **Login.** Isi `SUPABASE_PUBLISHABLE_KEY`. Kalau konfirmasi email aktif, atur juga *Site URL* di Supabase Auth ke alamat aplikasi.
 6. **Akun viewer.** Buat penggunanya, lalu isi `app_metadata` dengan `{ "role": "viewer", "owner_id": "<id pemilik>" }` lewat Admin API atau SQL. Jangan memakai `user_metadata`, karena bagian itu bisa diubah penggunanya sendiri.
