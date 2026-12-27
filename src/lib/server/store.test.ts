@@ -89,6 +89,62 @@ describe.each<[string, () => AgentStore]>([
   };
   const decide = (run: RunRecord, overrides = {}) => store.decide({ id: run.id, owner: run.owner, tokenHash: TOKEN, now, approve: true, ...overrides });
 
+  const replacementApproval = { tokenHash: "replacement-token", expiresAt: later(40) };
+
+  it("replacement rollback preserves the original approval, price and audit", async () => {
+    const old = await save(record(100));
+    const duplicate = await save(record(200));
+    const world = { ...emptyWorld(), quotes: { [old.id]: 130 } };
+    await store.writeWorld({ owner: old.owner, scenarioId: "S1", version: 0, world, now });
+    await expect(store.replaceRun(old.id, { ...duplicate, worldVersion: 1 }, replacementApproval)).rejects.toThrow();
+    expect((await store.getRun(old.id, old.owner))?.status).toBe("pending_approval");
+    expect(await store.readWorld(old.owner, "S1")).toEqual({ version: 1, world });
+    expect(await store.readAudit(old.owner, "S1")).toHaveLength(2);
+  });
+
+  it("decision races replacement and only the winner commits", async () => {
+    const old = await save(record(100));
+    const next = record(200);
+    const [decision, replaced] = await Promise.all([decide(old), store.replaceRun(old.id, next, replacementApproval)]);
+    const replacement = await store.getRun(next.id, old.owner);
+    if (decision === "approved") {
+      expect(replaced).toBe(false);
+      expect(replacement).toBeNull();
+    } else {
+      expect(decision).toBe("already_decided");
+      expect(replaced).toBe(true);
+      expect(replacement?.status).toBe("pending_approval");
+    }
+  });
+
+  it("rejects replacement on stale versions, snapshots, generations, expiry and refusal", async () => {
+    const old = await save(record(100));
+    for (const patch of [{ generation: 1 }, { worldVersion: 1 }, { snapshotId: "stale" }, { createdAt: later(31).toISOString() }]) {
+      expect(await store.replaceRun(old.id, record(200, patch), replacementApproval)).toBe(false);
+    }
+    expect(await decide(old, { approve: false })).toBe("rejected");
+    expect(await store.replaceRun(old.id, record(200), replacementApproval)).toBe(false);
+    expect(await decide(old)).toBe("already_decided");
+    expect((await store.readAudit(old.owner, "S1")).map(a => a.kind)).toEqual(["rejected", "pending_approval"]);
+  });
+
+  it("audit survives reset and remains scoped to the active generation", async () => {
+    const old = await save(record(100, { goal: "private prompt" }));
+    await decide(old);
+    expect(await store.readAudit("other", "S1")).toEqual([]);
+    const audit = await store.readAudit(old.owner, "S1");
+    expect(audit).toHaveLength(2);
+    expect(audit[1].parameters).toMatchObject({ schemaVersion: 1, supplierId: "B", quotedCost: 100, quantity: 2 });
+    expect(JSON.stringify(audit)).not.toMatch(/private prompt|hash-of-token/);
+    expect(await store.resetScenario(old.owner, "S1", 0, now)).toBe("ok");
+    expect(await store.readAudit(old.owner, "S1")).toEqual([]);
+    await expect(save(record(200))).rejects.toThrow();
+    if (name === "PostgreSQL") {
+      const rows = await database.db.query("select kind from agent_audit_log where run_id = $1", [old.id]);
+      expect(rows.rows).toHaveLength(2);
+    }
+  });
+
   it("gives a run back to its owner only", async () => {
     const run = await save(record(40_000));
     expect(await store.getRun(run.id, "rina")).toMatchObject({ record: run, status: "pending_approval" });
@@ -255,6 +311,21 @@ describe.each<[string, () => AgentStore]>([
 });
 
 describe("the database itself", () => {
+  it("rolls back a decision when audit insertion fails", async () => {
+    await database.clear();
+    const store = sqlStore(database.rpc);
+    const run = record(150);
+    await store.saveRun(run, { tokenHash: TOKEN, expiresAt: later(30) });
+    await database.db.exec("revoke insert on agent_audit_log from service_role");
+    try {
+      await expect(store.decide({ id: run.id, owner: run.owner, tokenHash: TOKEN, now, approve: true })).rejects.toThrow();
+      expect((await store.getRun(run.id, run.owner))?.status).toBe("pending_approval");
+      expect(await store.readAudit(run.owner, "S1")).toHaveLength(1);
+    } finally {
+      await database.db.exec("grant insert on agent_audit_log to service_role");
+    }
+  });
+
   const accessIssues = `
     select c.relname::text as name
     from pg_class c

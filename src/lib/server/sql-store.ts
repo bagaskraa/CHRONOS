@@ -1,8 +1,9 @@
 import { gunzipSync, gzipSync } from "node:zlib";
+import type { OutboxJob } from "./store";
 import type { Dataset } from "@/lib/domain/types";
-import type { AgentStore, ApprovalStatus, Decision, Metrics, QuotaResult, RunRecord, UploadInfo } from "@/lib/server/store";
+import type { AgentStore, AuditEvent, ApprovalStatus, Decision, Metrics, QuotaResult, RunRecord, UploadInfo } from "@/lib/server/store";
 import { approvalCost, MAX_UPLOADS } from "@/lib/server/store";
-import type { World } from "@/lib/server/world";
+import { emptyWorld, type World } from "@/lib/server/world";
 import type { CachedOffers } from "@/lib/suppliers/web-search";
 
 /** Calls one database function and returns its JSON. */
@@ -44,6 +45,19 @@ export function sqlStore(rpc: Rpc): AgentStore {
     async readQuota(day, keys) {
       return (await rpc("agent_read_quota", { p_day: day, p_keys: keys })) as number[];
     },
+    async readAudit(owner, scenarioId) {
+      return await rpc("agent_read_audit", { p_owner: owner, p_scenario: scenarioId }) as AuditEvent[];
+    },
+    async revisionFailed(owner, id) {
+      await rpc("agent_revision_failed", { p_owner: owner, p_id: id });
+    },
+    async replaceRun(oldId, next, approval) {
+      return await rpc("agent_replace_run", {
+        p_old_id: oldId, p_owner: next.owner, p_data: next,
+        p_cost: approvalCost(next), p_month_limit: next.rules.maxSpendPerMonth,
+        p_token_hash: approval.tokenHash, p_expires_at: approval.expiresAt.toISOString(),
+      }) as boolean;
+    },
     async saveRun(record, approval) {
       await rpc("agent_save_run", {
         p_id: record.id, p_owner: record.owner, p_now: record.createdAt, p_data: record,
@@ -74,6 +88,17 @@ export function sqlStore(rpc: Rpc): AgentStore {
     async markReverted(id, owner) {
       await rpc("agent_mark_reverted", { p_id: id, p_owner: owner });
     },
+    async resetScenario(owner, scenarioId, version, now) {
+      return await rpc("agent_reset_scenario", {
+        p_owner: owner, p_scenario: scenarioId, p_version: version, p_now: now.toISOString(), p_data: emptyWorld(),
+      }) as "ok" | "busy" | "conflict";
+    },
+    async commitUndo(record, version, world, tokenHash, now) {
+      return await rpc("agent_commit_undo", {
+        p_owner: record.owner, p_scenario: record.scenarioId, p_id: record.id, p_version: version,
+        p_data: world, p_token_hash: tokenHash, p_now: now.toISOString(),
+      }) as "ok" | "busy" | "conflict";
+    },
     async readWorld(owner, scenarioId) {
       return (await rpc("agent_world_get", { p_owner: owner, p_scenario: scenarioId })) as { version: number; world: World } | null;
     },
@@ -87,6 +112,18 @@ export function sqlStore(rpc: Rpc): AgentStore {
     },
     async clearRuns(owner, scenarioId) {
       await rpc("agent_clear_runs", { p_owner: owner, p_scenario: scenarioId });
+    },
+    async commitOrder({ record, version, world, key, email }) {
+      return await rpc("agent_commit_order", { p_record: record, p_version: version, p_world: world, p_key: key, p_email: email }) as "created" | "existing" | "conflict";
+    },
+    async readJob(owner, runId) {
+      return await rpc("agent_read_job", { p_owner: owner, p_run: runId }) as OutboxJob | null;
+    },
+    async claimJobs(now, limit, holder, runId) {
+      return await rpc("agent_claim_jobs", { p_now: now.toISOString(), p_limit: limit, p_holder: holder, p_run: runId ?? null }) as OutboxJob[];
+    },
+    async finishJob({ job, version, world, holder }) {
+      return await rpc("agent_finish_job", { p_job: job, p_version: version, p_world: world, p_holder: holder }) as boolean;
     },
     async addMetrics(day, values) {
       await rpc("agent_add_metrics", { p_day: day, p_values: values });

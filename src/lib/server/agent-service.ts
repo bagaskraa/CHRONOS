@@ -11,6 +11,7 @@ import type { AgentEvent, FollowUp, Model, ProposedAction, Revision, RunResult }
 import { assumptionChangesSchema, changeAssumptions } from "@/lib/domain/assumptions";
 import type { Assumptions, Dataset } from "@/lib/domain/types";
 import { DEFAULT_RULES, evaluatePolicy, ownerRulesSchema, type OwnerRules } from "@/lib/policy/echo";
+import { replaceProposal } from "@/lib/server/proposal-service";
 import { approvalHash, newToken, proposalHashOf } from "@/lib/server/approval";
 import { accountService } from "@/lib/server/account-service";
 import { loadBusiness } from "@/lib/server/business";
@@ -59,7 +60,10 @@ const budgetSchema = z.strictObject({ maxCost: z.int().min(1).max(100_000_000_00
 const decisionSchema = z.strictObject({ token: z.string().max(100), proposalHash: z.string().max(100), approve: z.boolean() });
 const nothing = z.strictObject({});
 const undoSchema = z.union([nothing, z.strictObject({ token: z.string().max(100), approve: z.boolean() })]);
-const priceSchema = z.strictObject({ percent: z.int().min(-50).max(100) });
+const priceSchema = z.union([
+  z.strictObject({ percent: z.int().min(-50).max(100) }),
+  z.strictObject({ active: z.boolean(), availableMl: z.int().nonnegative().nullable() }),
+]);
 const resetSchema = z.strictObject({ scenarioId: z.string().max(60) });
 const contactSchema = z.strictObject({ channel: z.enum(["whatsapp", "email"]) });
 
@@ -253,8 +257,13 @@ export function agentService(deps: ServiceDeps) {
     const started = performance.now();
     const metrics: Metrics = {};
     const runId = randomUUID();
+    let revisionSaved = false;
     let mode = admission.mode;
     try {
+      const state = await store.readWorld(visitor.owner, job.scenarioId).catch((error) => {
+        log("World version unavailable", error);
+        return undefined;
+      });
       const { dataset: known, report } = await business(visitor.owner, job.scenarioId);
       const dataset = { ...known, assumptions: job.assumptions ?? known.assumptions };
       const snapshotId = snapshotIdOf(dataset);
@@ -322,6 +331,8 @@ export function agentService(deps: ServiceDeps) {
       const { token, expiresAt } = newToken(now());
       const record: RunRecord = {
         id: runId,
+        generation: state?.world.generation ?? 0,
+        worldVersion: state?.version ?? 0,
         owner: visitor.owner,
         createdAt: now().toISOString(),
         scenarioId: job.scenarioId,
@@ -339,15 +350,31 @@ export function agentService(deps: ServiceDeps) {
       };
       // An answer leaves the waiting proposal alone, and a new proposal takes its place.
       const replaced = proposalHash ? job.followedUp?.proposalId : null;
-      const saved = await (replaced ? store.supersede(replaced, visitor.owner) : Promise.resolve())
-        .then(() => store.saveRun(record, proposalHash ? { tokenHash: approvalHash(token, proposalHash), expiresAt } : null))
-        .then(() => true, (error) => (log("Run was not saved", error), false));
+      const credentials = proposalHash ? { tokenHash: approvalHash(token, proposalHash), expiresAt } : null;
+      let saved = false;
+      if (state !== undefined) {
+        try {
+          if (replaced && credentials) await replaceProposal(store, replaced, record, credentials);
+          else await store.saveRun(record, credentials);
+          saved = true;
+          revisionSaved = result.status !== "model_gagal" && result.status !== "batas_habis";
+        } catch (error) {
+          if (error instanceof RequestError && error.code === "sudah_diputuskan") {
+            send({ type: "error", code: error.code });
+            return;
+          }
+          log("Run was not saved", error);
+        }
+      }
       const approval: Approval | null = saved && proposalHash ? { token, proposalHash, expiresAt: expiresAt.toISOString() } : null;
       // A new run may start as soon as the visitor sees the result.
       await release(admission);
       send({ type: "done", runId, mode, result, approval, saved });
     } finally {
       await release(admission);
+      if (job.revisedFrom?.cause === "asumsi_berubah" && !revisionSaved) {
+        await store.revisionFailed(visitor.owner, job.revisedFrom.id).catch((error) => log("Revision failure not saved", error));
+      }
       metrics[`run_${mode}`] = 1;
       metrics.run_ms = Math.round(performance.now() - started);
       if (signal.aborted) metrics.run_ditinggal = 1;
@@ -518,13 +545,12 @@ export function agentService(deps: ServiceDeps) {
         if (evaluatePolicy(proposal.action, await spentThisMonth(owner, scenarioId), record.rules).length > 0) throw new RequestError("batas_melebihi_aturan");
 
         const proposalHash = proposalHashOf(record.snapshotId, record.rules, proposal);
+        const current = await store.readWorld(owner, scenarioId);
         const next: RunRecord = {
-          ...record, id: randomUUID(), createdAt: now().toISOString(), revisedFrom: { id, cause: "batas_biaya_diubah" }, result: { ...result, proposal }, proposalHash,
+          ...record, worldVersion: current?.version ?? 0, id: randomUUID(), createdAt: now().toISOString(), revisedFrom: { id, cause: "batas_biaya_diubah" }, result: { ...result, proposal }, proposalHash,
         };
-        await actions.copyPrice(record, next.id);
-        if (!(await store.supersede(id, owner))) throw new RequestError("sudah_diputuskan");
         const approval = newToken(now());
-        await store.saveRun(next, { tokenHash: approvalHash(approval.token, proposalHash), expiresAt: approval.expiresAt });
+        await replaceProposal(store, id, next, { tokenHash: approvalHash(approval.token, proposalHash), expiresAt: approval.expiresAt });
         return jsonResponse({ runId: next.id, proposal, approval: { token: approval.token, proposalHash, expiresAt: approval.expiresAt.toISOString() } });
       }),
 
@@ -533,7 +559,12 @@ export function agentService(deps: ServiceDeps) {
       guarded(async () => {
         const { token, proposalHash, approve } = parse(decisionSchema, await readJson(request));
         const visitor = writerOf(request);
-        const { record } = await ownRun(id, visitor);
+        if (visitor.setCookie) throw new RequestError("sesi_diperlukan");
+        if (!z.uuid().safeParse(id).success) throw new RequestError("tidak_ditemukan");
+        // Missing and foreign IDs have the same response, including after a reset.
+        const stored = await store.getRun(id, visitor.owner);
+        if (!stored) throw new RequestError("akses_persetujuan_ditolak");
+        const { record } = stored;
         if (approve) await mustBeCurrent(record);
         const decision = await store.decide({ id, owner: visitor.owner, tokenHash: approvalHash(token, proposalHash), now: now(), approve });
         if (decision !== "approved" && decision !== "rejected") throw new RequestError(DECISION_ERRORS[decision]);
@@ -581,10 +612,11 @@ export function agentService(deps: ServiceDeps) {
 
     movePrice: (request: Request, id: string) =>
       guarded(async () => {
-        const { percent } = parse(priceSchema, await readJson(request));
+        const adjustment = parse(priceSchema, await readJson(request));
         const { record, status } = await ownRunForAction(request, id);
         if (status !== "pending_approval") throw new RequestError("sudah_diputuskan");
-        return jsonResponse({ price: await actions.movePrice(record, percent) });
+        if ("percent" in adjustment) return jsonResponse({ price: await actions.movePrice(record, adjustment.percent) });
+        return jsonResponse(await actions.moveSupply(record, adjustment));
       }),
 
     /** The owner opened their own app. Whether they sent anything is unknown, so nothing else is claimed. */
@@ -608,6 +640,19 @@ export function agentService(deps: ServiceDeps) {
       }),
 
     scenarios: () => jsonResponse({ scenarios: scenarioList() }),
+
+    audit: (request: Request) =>
+      guarded(async () => {
+        const { owner } = writerOf(request);
+        const { scenarioId } = parse(resetSchema, { scenarioId: new URL(request.url).searchParams.get("scenarioId") });
+        await business(owner, scenarioId);
+        const rows = await store.readAudit(owner, scenarioId);
+        return jsonResponse({
+          events: rows.map(({ id, kind, actor, outcome, run_id, occurred_at, snapshot_id, version }) => ({
+            id, kind, actor, outcome, runId: run_id, occurredAt: occurred_at, snapshotId: snapshot_id, version,
+          })),
+        });
+      }),
 
     twin: (request: Request) =>
       guarded(async () => {

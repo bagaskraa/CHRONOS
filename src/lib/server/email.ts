@@ -9,7 +9,7 @@ const DEFAULT_FROM = "CHRONOS <onboarding@resend.dev>";
 export type EmailConfig = { apiKey: string; from: string; inbox: string[] };
 /** The tags come back with every message about this email. Letters, digits, dashes, and underscores only. */
 export type Email = { subject: string; text: string; tags: Record<string, string> };
-export type SendResult = { status: "terkirim"; id: string } | { status: "gagal" | "tidak_pasti"; id: null };
+export type SendResult = { status: "terkirim"; id: string } | { status: "gagal" | "tidak_pasti" | "jatah_habis"; id: null; retry?: boolean };
 
 /** Null unless there is a key and an inbox of the team. One bad address switches it off, so a typo gets noticed. */
 export function emailFromEnv(env: Record<string, string | undefined>): EmailConfig | null {
@@ -34,7 +34,11 @@ export async function sendToTeam(config: EmailConfig, email: Email, key: string,
     if (response.ok) return { status: "terkirim", id: z.object({ id: z.string().max(100) }).parse(await response.json()).id };
     onError(new Error(`Email service answered with status ${response.status}`));
     // 409: the same key is still being handled. From 500 on, it is unclear how far it got.
-    const isUnclear = response.status === 409 || response.status >= 500;
+    if (response.status === 429) {
+      const body = await response.json().catch(() => null);
+      return body?.name === "rate_limit_exceeded" ? { status: "gagal", id: null, retry: true } : { status: "jatah_habis", id: null };
+    }
+    const isUnclear = response.status === 408 || response.status === 409 || response.status >= 500;
     return { status: isUnclear ? "tidak_pasti" : "gagal", id: null };
   } catch (error) {
     onError(error);

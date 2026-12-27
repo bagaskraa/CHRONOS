@@ -34,7 +34,7 @@ export type StreamEvent =
   | { type: "recalculated"; tested: TestedBranch[] }
   /** `saved: false` means the run cannot be approved or revised. */
   | { type: "done"; runId: string; mode: Mode; result: RunResult; approval: Approval | null; saved: boolean }
-  | { type: "error"; code: "kesalahan_server" };
+  | { type: "error"; code: "kesalahan_server" | "sudah_diputuskan" };
 
 /** What became of an approved action. */
 export type ExecutionView = {
@@ -117,3 +117,11 @@ export type MonitorView = {
 
 /** Who is using the page. Everybody can start without an account. */
 export type AccountView = { loggedIn: boolean; email: string | null; role: "owner" | "viewer"; canLogIn: boolean };
+
+/** Owner-facing history. Internal identifiers and decision inputs stay on the server. */
+export type AuditView = {
+  events: {
+    id: string; kind: string; actor: string; outcome: string; runId: string | null;
+    occurredAt: string; snapshotId: string | null; version: number;
+  }[];
+};

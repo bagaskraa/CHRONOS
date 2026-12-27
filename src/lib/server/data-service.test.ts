@@ -366,7 +366,7 @@ describe.each<[string, () => AgentStore]>([
 
     it("settles an email of which nobody knew whether it went out", async () => {
       const { service, event, email } = await sent(() => new Response("", { status: 500 }));
-      expect(await email()).toMatchObject({ status: "unknown", email: { status: "tidak_pasti" } });
+      expect(await email()).toMatchObject({ status: "executed", email: { status: "tidak_pasti" } });
       await hook(service, event("email.delivered", "email-9"));
       expect(await email()).toMatchObject({ status: "executed", email: { status: "terkirim", id: "email-9", delivery: { status: "sampai" } } });
     });
