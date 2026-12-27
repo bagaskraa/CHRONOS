@@ -2,7 +2,7 @@ import { z } from "zod";
 import { formatRupiah, type FactStore } from "@/lib/agent/facts";
 import { checkClaims, checkOwnerText, claimsTarget } from "@/lib/agent/guard";
 import { asksForStep, isQuestion, wantsAnswer } from "@/lib/agent/goal";
-import type { AgentEvent, InEffect, Proposal, ProposedAction, RecoveryPlan, TaskName, ToolDefinition, ToolEnding } from "@/lib/agent/types";
+import type { AgentEvent, AgentModule, InEffect, Proposal, ProposedAction, RecoveryPlan, TaskName, ToolDefinition, ToolEnding } from "@/lib/agent/types";
 import { evaluatePolicy, type OwnerRules } from "@/lib/policy/echo";
 import { supplierOfferSchema, toBase, type Dataset, type SupplierOffer } from "@/lib/domain/types";
 import { investigateMargin } from "@/lib/engine/investigate-margin";
@@ -16,6 +16,8 @@ import type { SupplierSearch } from "@/lib/suppliers/catalog";
 /** Everything the run has learned so far. The code, not the model, keeps this. */
 export type RunState = {
   dataset: Dataset;
+  module: AgentModule;
+  ingredient?: string;
   now: PeriodResult;
   targetProfit: number | null;
   facts: FactStore;
@@ -356,10 +358,11 @@ export function addOffers(state: RunState, ingredient: string, offers: SupplierO
     .slice(0, MAX_CANDIDATES);
   state.offers.push(...candidates.map((c) => c.offer));
   state.facts.addNames(candidates.map((c) => c.offer.name));
+  const priceMissing = state.now.dataGaps.some((gap) => gap === `harga_bahan:${ingredient}` || gap === `satuan:${ingredient}`);
 
   return {
     bahan: ingredient,
-    biaya_sekarang_per_bulan: state.facts.add(`current_${state.searched.size}.monthly_cost`, used.cost),
+    biaya_sekarang_per_bulan: priceMissing ? null : state.facts.add(`current_${state.searched.size}.monthly_cost`, used.cost),
     kandidat: candidates.map(({ offer, cost }) => {
       const id = `supplier_${offer.id.toLowerCase().replace(/\W/g, "_")}`;
       return {
@@ -404,17 +407,22 @@ const TOOLS: Record<string, Tool> = {
 
   search_suppliers: defineTool({
     description: "Cari pemasok lain untuk satu bahan dan hitung biaya sampai tempat usaha. Satu kali per bahan, paling banyak dua bahan, jadi pilih yang paling berpengaruh.",
-    // Without a target there is nothing to test yet, so the owner is asked first.
-    isOpen: (state) =>
-      state.targetProfit !== null && state.searched.size < MAX_SEARCHES && state.now.ingredients.some((i) => !state.searched.has(i.ingredient)),
+    isOpen: (state) => state.module === "doppelganger"
+      ? state.searched.size === 0 && state.now.ingredients.some((i) => i.ingredient === state.ingredient)
+      : state.targetProfit !== null && state.searched.size < MAX_SEARCHES && state.now.ingredients.some((i) => !state.searched.has(i.ingredient)),
     parameters: z.strictObject({ ingredient: z.string().min(1) }),
     async run(state, { ingredient }, signal) {
+      if (state.module === "doppelganger" && ingredient !== state.ingredient) throw new ToolError("Cari hanya bahan_pilihan dari pemilik.");
       const used = state.now.ingredients.find((i) => i.ingredient === ingredient);
       if (!used) throw new ToolError(`Bahan tidak dipakai usaha ini: ${ingredient}`);
       if (state.searched.has(ingredient)) throw new ToolError(`Pemasok ${ingredient} sudah dicari.`);
 
       const { source, offers: found } = await state.searchSuppliers(ingredient, signal).catch(() => {
         signal.throwIfAborted();
+        if (state.module === "doppelganger") {
+          state.searched.add(ingredient);
+          throw new ToolError("Pencarian pemasok gagal. Jelaskan bahwa perbandingan belum tersedia.");
+        }
         throw new ToolError("Pencarian pemasok sedang gagal. Lanjutkan tanpa ganti pemasok.");
       });
       const offers = found.filter((offer) => supplierOfferSchema.safeParse(offer).success);
@@ -581,14 +589,16 @@ const TOOLS: Record<string, Tool> = {
       "Jawab pertanyaan pemilik tentang usaha ini atau tentang hasil sebelumnya, memakai data dan hasil alat yang ada. Hanya kalau pemilik bertanya atau mengobrol. " +
       "Kalau pemilik minta langkah, cara lain, atau target lain, uji dan ajukan tindakan. Menutup run.",
     closes: true,
-    isOpen: (state) => state.investigated && (state.isFollowUp || (state.targetProfit === null && isQuestion(state.message))),
+    isOpen: (state) => state.module !== "chronos" || (state.investigated && (state.isFollowUp || (state.targetProfit === null && isQuestion(state.message)))),
     parameters: z.strictObject({ answer: text }),
     run(state, { answer }) {
-      if (state.isFollowUp && asksForStep(state.message) && state.targetProfit !== null && state.callsLeft >= 2 && !state.textRetried.has("answer_step")) {
+      if (state.module === "chronos" && state.isFollowUp && asksForStep(state.message) && state.targetProfit !== null && state.callsLeft >= 2 && !state.textRetried.has("answer_step")) {
         state.textRetried.add("answer_step");
         throw new ToolError("Pemilik sepertinya minta langkah, bukan penjelasan. Uji cabang yang cocok kalau belum ada, lalu ajukan tindakannya. Kalau pemilik memang hanya bertanya, kirim jawaban ini lagi.");
       }
-      const fallback = `Laba sekarang ${formatRupiah(state.now.profit)}. Rincian penyebab dan strateginya ada di hasil hitungan di layar.`;
+      const fallback = state.module === "chronos"
+        ? `Laba sekarang ${formatRupiah(state.now.profit)}. Rincian penyebab dan strateginya ada di hasil hitungan di layar.`
+        : "Ringkasan belum tersedia. Periksa bukti dan data yang masih kurang di hasil analisis.";
       return { result: { ok: true }, ending: { status: "jawaban", answer: ownerText(state, "answer_owner", answer, fallback, { topic: ABOUT_BUSINESS, isTargetMissed: isTargetMissed(state) }) } };
     },
   }),
@@ -615,7 +625,7 @@ const TOOLS: Record<string, Tool> = {
     closes: true,
     isOpen: (state) => !state.investigated || state.isFollowUp,
     parameters: z.strictObject({}),
-    run: () => ({ result: { ok: true }, ending: { status: "di_luar_topik", message: OUT_OF_TOPIC } }),
+    run: (state) => ({ result: { ok: true }, ending: { status: "di_luar_topik", message: state.module === "chronos" ? OUT_OF_TOPIC : "CHRONOS hanya membantu urusan usaha ini. Coba tanyakan tentang data kedaimu." } }),
   }),
 
   finish: defineTool({
@@ -624,6 +634,9 @@ const TOOLS: Record<string, Tool> = {
     isOpen: () => true,
     parameters: z.strictObject({ reason: text }),
     run(state, { reason }) {
+      if (state.module !== "chronos") {
+        return { result: { ok: true }, ending: { status: "tanpa_usulan", reason: ownerText(state, "finish", reason, "Periksa rincian data di hasil analisis.", { topic: ABOUT_BUSINESS, isTargetMissed: isTargetMissed(state) }) } };
+      }
       const hasProblem = !hasReachedTarget(state) || investigateMargin(state.dataset).topCauses.length > 0;
       const isTooEarly = state.targetProfit !== null && state.branches.size === 0 && hasProblem;
       // Only once, and only while there is still room to test and propose.
@@ -659,21 +672,31 @@ export function describeInput(name: string, args: string): unknown {
 /** The tools the model may use right now. The last call is kept for closing the run. */
 export function openTools(state: RunState, isLastCall: boolean): string[] {
   const isBrokenTool = (name: string) => (state.failures.get(name) ?? 0) >= FAILURES_BEFORE_CLOSING;
+  // Read-only rooms must collect their own evidence before answering. DOMINO
+  // already has it from the server's revision. This gate also runs at dispatch.
+  const evidenceTool = state.module === "blackbox" ? "investigate_margin" : state.module === "doppelganger" ? "search_suppliers" : null;
+  const needsEvidence = evidenceTool && TOOLS[evidenceTool].isOpen(state) && !isBrokenTool(evidenceTool);
   return Object.entries(TOOLS)
     .filter(([name, tool]) => {
       const isBroken = isBrokenTool(name);
-      // Without a target the only useful ending is the question, not a list of what could not be done.
-      if (name === "finish" && state.targetProfit === null) return isBrokenTool("ask_owner");
+      if (state.module !== "chronos") {
+        if (name !== evidenceTool && !["update_plan", "answer_owner", "decline", "finish"].includes(name)) return false;
+        if (needsEvidence && !isLastCall && (name === "answer_owner" || name === "finish")) return false;
+      } else if (name === "finish" && state.targetProfit === null) return isBrokenTool("ask_owner");
       // Otherwise finish never closes, or a run could get stuck without a way out.
       return tool.isOpen(state) && (!isBroken || name === "finish") && (!isLastCall || tool.closes);
     })
     .map(([name]) => name);
 }
 
-export function describeTools(names: string[]): ToolDefinition[] {
+export function describeTools(names: string[], module: AgentModule = "chronos"): ToolDefinition[] {
+  const descriptions: Record<string, string> = module === "chronos" ? {} : {
+    answer_owner: "Rangkum hasil dan keterbatasan sesuai ruang kerja. Menutup run tanpa usulan.",
+    search_suppliers: "Bandingkan biaya bulanan pemasok hanya untuk bahan_pilihan.",
+  };
   return names.map((name) => ({
     name,
-    description: TOOLS[name].description,
+    description: descriptions[name] ?? TOOLS[name].description,
     parameters: z.toJSONSchema(TOOLS[name].parameters),
   }));
 }

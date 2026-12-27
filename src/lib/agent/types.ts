@@ -4,6 +4,8 @@ import type { OfferIdea } from "@/lib/engine/offer-ideas";
 import type { Persona } from "@/lib/engine/personas";
 import type { BranchResult, Lever, StressResult } from "@/lib/engine/simulate-branches";
 
+export type AgentModule = "blackbox" | "doppelganger" | "chronos" | "domino";
+
 /** `arguments` is the JSON text exactly as the model wrote it. */
 export type ToolCall = { id: string; name: string; arguments: string };
 
