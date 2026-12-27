@@ -9,7 +9,7 @@ export function redactor({ llm, searchKeys, email, supabase, secret, judgeCode, 
   const host = hostOf(llm?.baseURL);
   const databaseHost = hostOf(supabase?.url);
   const secrets = [
-    llm?.apiKey, searchKeys?.tavily, searchKeys?.exa, email?.apiKey, ...(email?.inbox ?? []), supabase?.serviceKey, secret, judgeCode, adminCode,
+    llm?.apiKey, searchKeys?.tavily, searchKeys?.exa, email?.apiKey, ...(email?.inbox ?? []), supabase?.secretKey, secret, judgeCode, adminCode,
     host, host?.replace(/:\d+$/, ""), databaseHost,
   ].filter((s): s is string => !!s && s.length > 3);
   return (error: unknown): string => {

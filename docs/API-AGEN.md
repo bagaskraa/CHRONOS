@@ -316,8 +316,8 @@ Bentuknya `{ "error": { "code", "message" } }`. `message` sudah berbahasa Indone
 ## Tugas Pengembang 2
 
 1. **Jalankan migrasi** di `supabase/migrations` sesuai urutan namanya. Semua tabelnya tertutup untuk `anon` dan `authenticated`. Hanya server dengan service role key yang bisa memakainya.
-2. **Isi env** di Vercel: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `DEMO_SECRET`, dan kunci lain di `.env.example`. Tanpa Supabase dan `DEMO_SECRET`, versi produksi hanya berjalan di mode terbatas.
+2. **Isi env** di Vercel: `SUPABASE_URL`, `SUPABASE_SECRET_KEY`, `DEMO_SECRET`, dan kunci lain di `.env.example`. Tanpa Supabase dan `DEMO_SECRET`, versi produksi hanya berjalan di mode terbatas.
 3. **Email.** Isi `RESEND_API_KEY` dan `TEAM_INBOX`. Tanpa domain terverifikasi, Resend hanya mengirim ke alamat pemilik akunnya.
 4. **Status email.** Di dasbor Resend, buat webhook ke `https://<alamat aplikasi>/api/webhooks/resend` untuk `email.delivered`, `email.delivery_delayed`, `email.bounced`, `email.failed`, dan `email.suppressed`. Isi rahasianya di `RESEND_WEBHOOK_SECRET`.
-5. **Login.** Isi `SUPABASE_ANON_KEY`. Kalau konfirmasi email aktif, atur juga *Site URL* di Supabase Auth ke alamat aplikasi.
+5. **Login.** Isi `SUPABASE_PUBLISHABLE_KEY`. Kalau konfirmasi email aktif, atur juga *Site URL* di Supabase Auth ke alamat aplikasi.
 6. **Akun viewer.** Buat penggunanya, lalu isi `app_metadata` dengan `{ "role": "viewer", "owner_id": "<id pemilik>" }` lewat Admin API atau SQL. Jangan memakai `user_metadata`, karena bagian itu bisa diubah penggunanya sendiri.

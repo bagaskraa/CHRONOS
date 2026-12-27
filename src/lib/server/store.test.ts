@@ -292,18 +292,19 @@ describe("the database itself", () => {
 
   it("is called the way Supabase expects", async () => {
     const calls: [string, RequestInit][] = [];
-    const answering = supabaseRpc("https://db.test/", "service-secret", (async (url: string, init: RequestInit) => (calls.push([url, init]), Response.json([1, 2]))) as typeof fetch);
+    const answering = supabaseRpc("https://db.test/", "sb_secret_test", (async (url: string, init: RequestInit) => (calls.push([url, init]), Response.json([1, 2]))) as typeof fetch);
     expect(await sqlStore(answering).readQuota("2027-01-02", ["a", "b"])).toEqual([1, 2]);
     const [url, init] = calls[0];
     expect(url).toBe("https://db.test/rest/v1/rpc/agent_read_quota");
-    expect(init).toMatchObject({ method: "POST", headers: { apikey: "service-secret", authorization: "Bearer service-secret" } });
+    expect(init).toMatchObject({ method: "POST", headers: { apikey: "sb_secret_test" } });
+    expect(new Headers(init.headers).has("authorization")).toBe(false);
     expect(JSON.parse(String(init.body))).toEqual({ p_day: "2027-01-02", p_keys: ["a", "b"] });
   });
 
   it("does not repeat the server's answer in an error", async () => {
-    const failing = supabaseRpc("https://db.test/", "service-secret", async () => new Response("rahasia", { status: 500 }));
+    const failing = supabaseRpc("https://db.test/", "sb_secret_test", async () => new Response("rahasia", { status: 500 }));
     const error = await failing("agent_read_metrics", {}).catch((e: Error) => e.message);
     expect(error).toContain("500");
-    expect(error).not.toMatch(/rahasia|service-secret/);
+    expect(error).not.toMatch(/rahasia|sb_secret_test/);
   });
 });

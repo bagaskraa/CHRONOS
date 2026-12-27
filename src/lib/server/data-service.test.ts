@@ -11,7 +11,7 @@ import { testDatabase } from "@/lib/server/test-database";
 
 const SITE = "https://chronos.test";
 const HOOK_SECRET = `whsec_${Buffer.from("rahasia-webhook-untuk-tes").toString("base64")}`;
-const AUTH = { SUPABASE_URL: "https://proyek.supabase.test", SUPABASE_ANON_KEY: "kunci-publik" };
+const AUTH = { SUPABASE_URL: "https://proyek.supabase.test", SUPABASE_PUBLISHABLE_KEY: "sb_publishable_test" };
 const ENV = {
   NODE_ENV: "test", VERCEL: "1", AI_DISABLED: "1", DEMO_SECRET: "x".repeat(32), RESEND_API_KEY: "re_rahasia", TEAM_INBOX: "tim@chronos.test",
   RESEND_WEBHOOK_SECRET: HOOK_SECRET, ...AUTH, DEMO_LIMIT_LIMITED: "1000",
@@ -428,6 +428,9 @@ describe.each<[string, () => AgentStore]>([
       expect(response.headers.get("set-cookie")).toMatch(/^chronos_session=.*HttpOnly; SameSite=Lax; Secure$/);
       expect(`${await response.text()}${response.headers.get("set-cookie")}`).not.toContain("token-supabase");
       expect(fetch.mock.calls[0][0]).toBe("https://proyek.supabase.test/auth/v1/token?grant_type=password");
+      const headers = new Headers(fetch.mock.calls[0][1].headers);
+      expect(headers.get("apikey")).toBe("sb_publishable_test");
+      expect(headers.has("authorization")).toBe(false);
       const { answer } = await upload(service, {}, cookie);
       const elsewhere = (await logIn(service, "rina@chronos.test")).cookie;
       expect((await twin(service, answer.scenarioId!, elsewhere)).scenario.name).toBe("Kedai Saya");
@@ -516,7 +519,7 @@ describe.each<[string, () => AgentStore]>([
     });
 
     it("works without accounts when Supabase is not set up, and stays vague when it is down", async () => {
-      const without = setup({ env: { SUPABASE_ANON_KEY: undefined } });
+      const without = setup({ env: { SUPABASE_PUBLISHABLE_KEY: undefined } });
       expect(await who(without.service, "")).toEqual({ loggedIn: false, email: null, role: "owner", canLogIn: false });
       expect(await errorOf((await logIn(without.service, "rina@chronos.test")).response)).toEqual([404, "login_belum_diatur"]);
       const down = setup({ fetch: async () => new Response("<html>proyek.supabase.test", { status: 502 }) });

@@ -11,11 +11,11 @@ export type Rpc = (name: string, args: Record<string, unknown>) => Promise<unkno
 const TIMEOUT_MS = 5_000;
 
 /** Supabase over its REST API, so no extra package is needed. The key is for servers only. */
-export function supabaseRpc(url: string, serviceKey: string, fetch = globalThis.fetch): Rpc {
+export function supabaseRpc(url: string, secretKey: string, fetch = globalThis.fetch): Rpc {
   return async (name, args) => {
     const response = await fetch(`${url.replace(/\/$/, "")}/rest/v1/rpc/${name}`, {
       method: "POST",
-      headers: { "content-type": "application/json", apikey: serviceKey, authorization: `Bearer ${serviceKey}` },
+      headers: { "content-type": "application/json", apikey: secretKey },
       body: JSON.stringify(args),
       signal: AbortSignal.timeout(TIMEOUT_MS),
       cache: "no-store",

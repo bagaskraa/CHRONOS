@@ -14,6 +14,8 @@ npm run dev
 
 Buka http://localhost:3000.
 
+Untuk Supabase, buka Settings → API Keys. Isi `SUPABASE_URL` dengan URL proyek, `SUPABASE_SECRET_KEY` dengan kunci `sb_secret_…` untuk database dan `SUPABASE_PUBLISHABLE_KEY` dengan `sb_publishable_…` untuk login. Perbarui juga variabel deployment saat migrasi. Kunci JWT lama tidak digunakan lagi. Simpan secret hanya di server. Jika sudah memakai `.env`, hindari menimpa nilainya dengan entri kosong di `.env.local`.
+
 Gunakan Node.js 24 atau lebih baru. Jalankan `npm run typecheck` agar Next.js membuat tipe route sebelum TypeScript memeriksa kode. Lihat [verifikasi backend](docs/plans/verifikasi-backend.md) untuk membedakan hasil tes lokal dan pengujian Supabase.
 
 ## Perintah

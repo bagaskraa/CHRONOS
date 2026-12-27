@@ -14,9 +14,9 @@ export type ServerConfig = {
   email: EmailConfig | null;
   /** Checks the messages about sent emails. Null = the screen only knows that an email went out. */
   emailWebhookSecret: string | null;
-  supabase: { url: string; serviceKey: string } | null;
+  supabase: { url: string; secretKey: string } | null;
   /** Null = nobody can log in, and every device has a business of its own. */
-  auth: { url: string; anonKey: string } | null;
+  auth: { url: string; publishableKey: string } | null;
   /** The extra modules can be switched off one by one. */
   features: Features;
   /** Signs the device cookie and hides addresses. */
@@ -39,8 +39,8 @@ const code = (value: string | undefined) => (value && value.length >= MIN_CODE ?
 
 export function readConfig(env: Env, randomSecret: () => string): ServerConfig {
   const llm = env.LLM_API_KEY ? llmOptionsFromEnv(env) : null;
-  const supabase = env.SUPABASE_URL && env.SUPABASE_SERVICE_ROLE_KEY
-    ? { url: env.SUPABASE_URL, serviceKey: env.SUPABASE_SERVICE_ROLE_KEY }
+  const supabase = env.SUPABASE_URL && env.SUPABASE_SECRET_KEY?.startsWith("sb_secret_")
+    ? { url: env.SUPABASE_URL, secretKey: env.SUPABASE_SECRET_KEY }
     : null;
   const secret = (env.DEMO_SECRET?.length ?? 0) >= MIN_SECRET ? env.DEMO_SECRET! : null;
   // Without a shared counter every server counts for itself, and the limits would mean nothing.
@@ -55,7 +55,7 @@ export function readConfig(env: Env, randomSecret: () => string): ServerConfig {
     email: emailFromEnv(env),
     emailWebhookSecret: code(env.RESEND_WEBHOOK_SECRET),
     supabase,
-    auth: env.SUPABASE_URL && env.SUPABASE_ANON_KEY ? { url: env.SUPABASE_URL, anonKey: env.SUPABASE_ANON_KEY } : null,
+    auth: env.SUPABASE_URL && env.SUPABASE_PUBLISHABLE_KEY?.startsWith("sb_publishable_") ? { url: env.SUPABASE_URL, publishableKey: env.SUPABASE_PUBLISHABLE_KEY } : null,
     features: { mirror: !off.includes("mirror"), morph: !off.includes("morph"), phoenix: !off.includes("phoenix") },
     secret: secret ?? randomSecret(),
     limits: {
