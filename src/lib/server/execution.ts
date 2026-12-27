@@ -19,7 +19,7 @@ import {
 import { contactLinks, sampleText } from "@/lib/suppliers/contact";
 import { isExample, loadBusiness } from "./business";
 import { catalogSearch } from "@/lib/suppliers/catalog";
-import { checkSupply, volumeMl, type Supply } from "./supplier-check";
+import { checkSupply, stockAmount, type Supply } from "./supplier-check";
 
 type SampleAction = Extract<ProposedAction, { type: "pesan_sampel" }>;
 const quoteKey = (action: SampleAction) => JSON.stringify([action.supplierId, action.ingredient, action.quantity, action.unit]);
@@ -121,9 +121,12 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
   function inspectSupply(world: World, record: RunRecord, action: SampleAction) {
     const offer = record.result.offers.find((o) => o.id === action.supplierId);
     const synthetic = isExample(record.scenarioId) && offer && !offer.source;
-    const supply = world.supplies?.[action.supplierId] ?? { active: true, availableMl: synthetic ? 100_000 : null };
+    const stock = stockAmount(action);
+    const supply: Supply = world.supplies?.[action.supplierId] ?? (stock && synthetic
+      ? { active: true, [stock.field]: 100_000 } : { active: false });
+    const available = stock ? supply[stock.field] ?? null : null;
     const price = world.quotes[quoteKey(action)] ?? world.quotes[record.id] ?? action.cost;
-    const decision = checkSupply({ ...supply, approved: action.cost, current: price, cap: action.maxCost, requestedMl: volumeMl(action) });
+    const decision = checkSupply({ active: supply.active, available, approved: action.cost, current: price, cap: action.maxCost, requested: stock?.amount ?? 0 });
     return { decision, price, supply };
   }
 
@@ -143,8 +146,9 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
       const found = await catalogSearch(dataset)(action.ingredient, AbortSignal.timeout(5000));
       for (const candidate of found.offers) {
         const stock = supplies?.[candidate.id];
+        const requested = stockAmount(action);
         if (candidate.id !== action.supplierId && candidate.meetsSpec && candidate.unit === action.unit &&
-            (!stock || (stock.active && (stock.availableMl ?? 0) >= volumeMl(action)))) alternatives.push(candidate.name);
+            requested && (!stock || (stock.active && (stock[requested.field] ?? 0) >= requested.amount))) alternatives.push(candidate.name);
       }
     } catch (error) {
       log("Supplier search after cancellation", error);
@@ -323,7 +327,8 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
     async moveSupply(record: RunRecord, supply: Supply) {
       const action = actionOf(record);
       if (action.type !== "pesan_sampel") throw new RequestError("bukan_sampel");
-      if (!isExample(record.scenarioId)) throw new RequestError("tidak_valid");
+      const stock = stockAmount(action);
+      if (!stock || !(stock.field in supply) || !isExample(record.scenarioId)) throw new RequestError("tidak_valid");
       return change(record.owner, record.scenarioId, (world) => ({
         world: { ...world, supplies: { ...world.supplies, [action.supplierId]: supply } },
         result: { ...supply, source: "simulasi" as const },
@@ -406,6 +411,6 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
     const order = orderOf(world, record.id);
     if (!order) throw new RequestError("belum_dijalankan");
     if (orderStatus(order, now()) !== "diproses") throw new RequestError("tidak_bisa_dibatalkan");
-    return { type: "pesanan", number: order.number, cost: order.cost, emailStays: execution.email?.status === "terkirim" };
+    return { type: "pesanan", number: order.number, cost: order.cost, emailStays: execution.email?.status === "terkirim" || execution.email?.status === "tidak_pasti" };
   }
 }

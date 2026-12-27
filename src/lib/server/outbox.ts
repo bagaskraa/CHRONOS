@@ -30,7 +30,8 @@ export function outbox({ config, store, log, now, fetch }: ExecutorDeps) {
 
   async function delivered({ owner, scenarioId, runId, messageId, delivery }: EmailEvent) {
     const job = await store.readJob(owner, runId);
-    if (!job || job.scenario !== scenarioId || !["sent", "sending", "unknown"].includes(job.status) ||
+    const escalated = job?.status === "held" && job.last_error === "tidak_pasti";
+    if (!job || job.scenario !== scenarioId || (!escalated && !["sent", "sending", "unknown"].includes(job.status)) ||
         (job.message_id && job.message_id !== messageId)) return;
     const at = now().toISOString();
     await save({ ...job, message_id: messageId, updated_at: at, status: "sent", last_error: null }, null,
@@ -43,11 +44,13 @@ export function outbox({ config, store, log, now, fetch }: ExecutorDeps) {
     let id: string | null = null;
     let retry = false;
     // A dead worker may already have called the provider. Wait for a signed event.
+    // A second claim after the webhook grace period only escalates. Never submit it again.
+    const needsOwnerReview = job.expired && job.last_error === "tidak_pasti";
     if (job.expired) status = "tidak_pasti";
     else if (+now() >= deadline) status = "gagal";
     else if (config.email) {
       const quotas = [{ key: "email:" + job.owner, limit: 5 }, { key: "email", limit: 90 }];
-      const quota = await store.takeQuota({ day: jakartaDay(now()), now: now(), quotas, lease: null });
+      const quota = job.attempts > 1 ? { ok: true } : await store.takeQuota({ day: jakartaDay(now()), now: now(), quotas, lease: null });
       if (!quota.ok) status = "jatah_habis";
       else {
         const sent = await sendToTeam(config.email, job.payload, job.idempotency_key, error => log("Email", error), fetch);
@@ -59,12 +62,16 @@ export function outbox({ config, store, log, now, fetch }: ExecutorDeps) {
     const at = now().toISOString();
     const delayMinutes = BACKOFF[job.attempts - 1];
     const next = delayMinutes === undefined ? deadline : Date.parse(at) + delayMinutes * 60_000;
-    job.status = id ? "sent" : status === "tidak_pasti" ? "unknown" : retry && next < deadline ? "queued" : "held";
+    job.status = id ? "sent" : status === "tidak_pasti" && !needsOwnerReview ? "unknown" : retry && next < deadline ? "queued" : "held";
     if (job.status === "queued") job.next_attempt_at = new Date(next).toISOString();
     job.updated_at = at;
     job.message_id = id;
     job.last_error = id ? null : status;
-    await save(job, job.holder, { status, id, at });
+    const review = needsOwnerReview ? {
+      needsOwnerReview: true,
+      ownerMessage: "Pengiriman belum terkonfirmasi. Minta tim memeriksa inbox. Jangan kirim ulang email ini.",
+    } : {};
+    await save(job, job.holder, { status, id, at, ...review });
   }
 
   async function drainOutbox(at: Date, limit: number, runId?: string): Promise<number> {

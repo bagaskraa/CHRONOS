@@ -98,6 +98,8 @@ export const chronos = {
   finishTask: (runId: string) => call<{ execution: ExecutionView }>("POST", run(runId, "/task-done"), {}),
   contactOpened: (runId: string, channel: "whatsapp" | "email") => call<{ ok: true }>("POST", run(runId, "/contact"), { channel }),
   moveSupplierPrice: (runId: string, percent: number) => call<{ price: number }>("POST", run(runId, "/supplier-price"), { percent }),
+  moveSupplierInventory: (runId: string, active: boolean, stock: { availableG: number | null } | { availablePcs: number | null }) =>
+    call<{ source: "simulasi"; active: boolean } & typeof stock>("POST", run(runId, "/supplier-price"), { active, ...stock }),
   moveSupplierStock: (runId: string, active: boolean, availableMl: number | null) =>
     call<{ source: "simulasi"; active: boolean; availableMl: number | null }>("POST", run(runId, "/supplier-price"), { active, availableMl }),
   /** Shows what would change. Nothing changes yet. */

@@ -65,6 +65,13 @@ try {
   assert.equal((await worker.done).code, 0);
   assert.equal(sql("select holder, attempts from agent_outbox"), "first|1");
   console.log("PASS simultaneous workers claim a single job once");
+  sql("update agent_outbox set status='unknown',last_error='tidak_pasti',holder=null,lease_until=null,updated_at=now()");
+  assert.equal(sql(claim("early")), "0");
+  sql("update agent_outbox set updated_at=now()-interval '15 minutes'");
+  assert.equal(sql("set role service_role; select agent_claim_jobs(now(),1,'review',null)->0->>'expired'"), "true");
+  assert.equal(sql(claim("duplicate")), "0");
+  assert.equal(sql("select holder, attempts from agent_outbox"), "review|1");
+  console.log("PASS unresolved delivery claimed only for review, without a new attempt");
 } finally {
   docker("rm", "-f", id);
 }

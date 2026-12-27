@@ -4,6 +4,7 @@ import { ASSUMPTIONS } from "@/lib/data/scenario";
 import { DEFAULT_RULES } from "@/lib/policy/echo";
 import { approvalHash, proposalHashOf } from "@/lib/server/approval";
 import { emailFromEnv, type EmailConfig } from "@/lib/server/email";
+import { outbox } from "./outbox";
 import { executor } from "@/lib/server/execution";
 import { memoryStore } from "@/lib/server/memory-store";
 import { sqlStore } from "@/lib/server/sql-store";
@@ -235,6 +236,44 @@ describe.each<[string, () => AgentStore]>([
     await actions.delivered({ owner: "rina", scenarioId: "S1", runId: run.record.id, messageId: "late", delivery: "sampai" });
     expect((await world()).history).toEqual([]);
     expect(fetch).not.toHaveBeenCalled();
+  });
+
+  it("escalates unresolved mail without resending and releases undo and reset", async () => {
+    const { actions, fetch, log } = setup(() => new Response(null, { status: 503 }));
+    const worker = outbox({ store, now: () => time, config: { email: MAIL }, log, fetch });
+    const run = await approved(SAMPLE);
+    await actions.carryOut(run);
+    expect(await worker.drainOutbox(wait(14), 1)).toBe(0);
+    expect(await worker.drainOutbox(wait(1), 1)).toBe(1);
+    expect(await store.readJob("rina", run.record.id)).toMatchObject({ status: "held", attempts: 1 });
+    expect(await actions.view(run.record)).toMatchObject({ email: { status: "tidak_pasti", needsOwnerReview: true } });
+    const { approval } = await actions.askUndo(run.record);
+    await actions.decideUndo(run.record, approval.token, true);
+    await actions.reset("rina", "S1");
+    expect(fetch).toHaveBeenCalledOnce();
+  });
+
+  it("accepts a signed delivery after escalation without another send", async () => {
+    const { actions, fetch, log } = setup(() => new Response(null, { status: 503 }));
+    const worker = outbox({ store, now: () => time, config: { email: MAIL }, log, fetch });
+    const run = await approved(SAMPLE);
+    await actions.carryOut(run);
+    await worker.drainOutbox(wait(15), 1);
+    await actions.delivered({ owner: "rina", scenarioId: "S1", runId: run.record.id, messageId: "late", delivery: "sampai" });
+    expect(await actions.view(run.record)).toMatchObject({ email: { status: "terkirim", id: "late" } });
+    expect(await worker.drainOutbox(wait(15), 1)).toBe(0);
+    expect(fetch).toHaveBeenCalledOnce();
+  });
+
+  it("charges quota once for four attempts of the same message", async () => {
+    const { actions, fetch, log } = setup(() => Response.json({ name: "rate_limit_exceeded" }, { status: 429 }));
+    const worker = outbox({ store, now: () => time, config: { email: MAIL }, log, fetch });
+    const quota = vi.spyOn(store, "takeQuota");
+    const run = await approved(SAMPLE);
+    await actions.carryOut(run);
+    for (const minutes of [1, 5, 15]) await worker.drainOutbox(wait(minutes), 1);
+    expect(fetch).toHaveBeenCalledTimes(4);
+    expect(quota).toHaveBeenCalledOnce();
   });
 
   it("holds reset and undo during unknown delivery, then accepts a matching webhook", async () => {

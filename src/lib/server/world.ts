@@ -1,5 +1,5 @@
 import type { ProposedAction, TaskName } from "@/lib/agent/types";
-import { volumeMl, type Supply } from "./supplier-check";
+import { stockAmount, type Supply } from "./supplier-check";
 import type { MonthEffects } from "@/lib/data/next-month";
 import type { OfferIdea } from "@/lib/engine/offer-ideas";
 import type { RealityReport, RunningLever } from "@/lib/engine/reality";
@@ -64,6 +64,8 @@ export type EmailResult = {
   status: "terkirim" | "gagal" | "tidak_pasti" | "tidak_diatur" | "jatah_habis";
   id: string | null;
   at: string;
+  needsOwnerReview?: boolean;
+  ownerMessage?: string;
   /** What the mail service told us later. `terpental` = the inbox refused it. */
   delivery?: { status: Delivery; at: string };
 };
@@ -165,9 +167,10 @@ export function placeOrder(world: World, runId: string, action: Extract<Proposed
     createdAt: now.toISOString(),
     cancelledAt: null,
   };
-  const amount = volumeMl(action);
-  if (!supply?.active || supply.availableMl === null || !amount || supply.availableMl < amount) throw new Error("Insufficient stock");
-  const supplies = { ...world.supplies, [action.supplierId]: { ...supply, availableMl: supply.availableMl - amount } };
+  const stock = stockAmount(action);
+  const available = stock && supply[stock.field];
+  if (!supply.active || !stock || available == null || available < stock.amount) throw new Error("Insufficient stock");
+  const supplies = { ...world.supplies, [action.supplierId]: { ...supply, [stock.field]: available - stock.amount } };
   return log({ ...world, supplies, orders: [...world.orders, order] }, runId, "pesanan_dibuat", now, order.number);
 }
 
@@ -206,8 +209,10 @@ export function undo(world: World, runId: string, action: ProposedAction, now: D
   if (action.type === "pesan_sampel") {
     const supply = world.supplies?.[action.supplierId];
     const order = orderOf(world, runId);
-    if (order && !order.cancelledAt && supply && supply.availableMl !== null) {
-      const restored = { ...supply, availableMl: supply.availableMl + volumeMl(action) };
+    const stock = stockAmount(action);
+    const available = stock && supply?.[stock.field];
+    if (order && !order.cancelledAt && supply && stock && available != null) {
+      const restored = { ...supply, [stock.field]: available + stock.amount };
       world = { ...world, supplies: { ...world.supplies, [action.supplierId]: restored } };
     }
   }

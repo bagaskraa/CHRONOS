@@ -62,6 +62,8 @@ const nothing = z.strictObject({});
 const undoSchema = z.union([nothing, z.strictObject({ token: z.string().max(100), approve: z.boolean() })]);
 const priceSchema = z.union([
   z.strictObject({ percent: z.int().min(-50).max(100) }),
+  z.strictObject({ active: z.boolean(), availableG: z.int().nonnegative().nullable() }),
+  z.strictObject({ active: z.boolean(), availablePcs: z.int().nonnegative().nullable() }),
   z.strictObject({ active: z.boolean(), availableMl: z.int().nonnegative().nullable() }),
 ]);
 const resetSchema = z.strictObject({ scenarioId: z.string().max(60) });

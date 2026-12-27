@@ -241,7 +241,8 @@ export function memoryStore(): AgentStore {
       for (const job of jobs.values()) {
         if (claimed.length >= limit) break;
         if (runId && job.run_id !== runId) continue;
-        const expired = job.status === "sending" && Date.parse(job.lease_until!) <= now.getTime();
+        const expired = (job.status === "sending" && Date.parse(job.lease_until!) <= now.getTime()) ||
+          (job.status === "unknown" && Date.parse(job.updated_at) + 15 * 60_000 <= now.getTime());
         if (!expired && (job.status !== "queued" || Date.parse(job.next_attempt_at) > now.getTime())) continue;
         if (!expired) job.attempts++;
         Object.assign(job, { status: "sending", holder, lease_until: new Date(+now + 60_000).toISOString() });
