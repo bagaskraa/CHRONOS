@@ -1,6 +1,6 @@
 import { createHmac } from "node:crypto";
 import { beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
-import type { MonitorView, ShopView, StreamEvent, TwinView, UploadAnswer } from "@/lib/agent/events";
+import type { Briefing, MonitorView, ShopView, StreamEvent, TwinView, UploadAnswer } from "@/lib/agent/events";
 import type { RealityReport } from "@/lib/engine/reality";
 import { agentService } from "@/lib/server/agent-service";
 import { readConfig } from "@/lib/server/config";
@@ -82,6 +82,9 @@ async function twin(service: Service, id: string, cookie: string) {
 }
 async function monitor(service: Service, id: string, cookie: string) {
   return (await (await service.monitor(get(id, cookie))).json()) as MonitorView;
+}
+async function briefing(service: Service, id: string, cookie = "") {
+  return (await (await service.briefing(get(id, cookie))).json()) as Briefing;
 }
 /** Runs and approves until this kind of action is on. */
 async function activate(service: Service, scenarioId: string, cookie: string, wanted: string) {
@@ -302,6 +305,38 @@ describe.each<[string, () => AgentStore]>([
       const passed = answers.filter((a) => a.status === 200).length;
       expect(passed).toBeGreaterThan(0);
       expect((await monitor(service, "S1", cookie)).reports).toHaveLength(passed);
+    });
+  });
+
+  describe("what the agent says first", () => {
+    it("names the drop, its cause, and a goal that starts a run", async () => {
+      const { service } = setup();
+      const first = await briefing(service, "S4");
+      expect(first).toMatchObject({ status: "laba_turun", previousProfit: 17_487_400, profit: 12_718_000, causes: [{ kind: "harga_bahan", ingredient: "kopi" }, { kind: "limbah" }] });
+      expect(first.headline).toContain("Rp4.769.400");
+      expect(first.causes[0].message).toMatch(/^Harga kopi naik dari Rp[\d.]+ ke Rp[\d.]+ per kg\.$/);
+      const { done } = await start(service, "S4", "", first.goal!.text);
+      expect(done.result.status).toBe("usulan_siap");
+    });
+    it("does not nag while an approved action is still waiting for its month", async () => {
+      const { service } = setup();
+      const { cookie } = await activate(service, "S1", "", "bundle");
+      expect(await briefing(service, "S1", cookie)).toMatchObject({ status: "menunggu_hasil", goal: null });
+      await service.nextMonth(post({ scenarioId: "S1", outcome: "di_bawah" }, cookie));
+      const after = await briefing(service, "S1", cookie);
+      expect(after.status).toBe("hasil_di_bawah");
+      expect(after.goal!.targetProfit).toBeGreaterThan(after.profit);
+    });
+    it("refuses an unknown hunch", async () => {
+      expect(await errorOf(await setup().service.briefing(new Request(`${SITE}/api?scenarioId=S1&worry=ngawur`)))).toEqual([400, "tidak_valid"]);
+    });
+    it("uses the month before as the goal for uploaded data", async () => {
+      const { service } = setup();
+      const { answer, cookie } = await upload(service);
+      const first = await briefing(service, answer.scenarioId!, cookie);
+      expect(first.status).toBe("laba_turun");
+      expect(first.goal!.targetProfit).toBe(first.previousProfit);
+      expect(await errorOf(await service.briefing(get(answer.scenarioId!)))).toEqual([404, "skenario_tidak_ada"]);
     });
   });
 

@@ -1,5 +1,6 @@
-import type { AccountView, Approval, AuditView, ExecutionView, LimitedReason, Mode, MonitorView, ScenarioItem, ShopView, StreamEvent, TwinView, UndoImpact, UploadAnswer, UploadItem } from "@/lib/agent/events";
+import type { AccountView, Approval, AuditView, Briefing, ExecutionView, LimitedReason, Mode, MonitorView, ScenarioItem, ShopView, StreamEvent, TwinView, UndoImpact, UploadAnswer, UploadItem } from "@/lib/agent/events";
 import type { Proposal, ProposedAction } from "@/lib/agent/types";
+import type { Worry } from "@/lib/agent/welcome";
 import type { CsvName } from "@/lib/data/csv";
 import type { Outcome as MonthOutcome } from "@/lib/data/next-month";
 import type { UploadFiles, UploadInfo } from "@/lib/data/upload";
@@ -80,6 +81,8 @@ export const chronos = {
   scenarios: () => call<{ scenarios: ScenarioItem[] }>("GET", "/api/agent/scenarios"),
   audit: (scenarioId: string) => call<AuditView>("GET", about("audit", scenarioId)),
   twin: (scenarioId: string) => call<TwinView>("GET", about("twin", scenarioId)),
+  /** `worry` is what the owner picked in the welcome. The answer comes back in `hunch`. */
+  briefing: (scenarioId: string, worry?: Worry) => call<Briefing>("GET", about("briefing", scenarioId) + (worry ? `&worry=${worry}` : "")),
   shop: (scenarioId: string) => call<ShopView>("GET", about("shop", scenarioId)),
   quota: () => call<{ mode: Mode; reason: LimitedReason | null; remaining: number }>("GET", "/api/agent/quota"),
   reset: (scenarioId: string) => call<{ ok: true }>("POST", "/api/agent/reset", { scenarioId }),

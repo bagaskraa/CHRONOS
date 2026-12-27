@@ -21,7 +21,8 @@ try {
 
 | Layar (PRD §13) | Fungsi |
 |---|---|
-| **Twin** | `scenarios`, `twin`, `reset`, dan unggahan: `uploads`, `templateUrl`, `upload`, `deleteUpload` |
+| **Halaman awal** | `WELCOME` dan `guideUpload` dari `@/lib/agent/welcome` |
+| **Twin** | `briefing` (laporan awal agen), `scenarios`, `twin`, `reset`, dan unggahan: `uploads`, `templateUrl`, `upload`, `deleteUpload` |
 | **Decision Room** | `decide`, `changeBudget`, `changeAssumptions`, `askForAnother`, `ask`, `ideas` (kartu MIRROR dan MORPH), `moveSupplierPrice` (khusus demo) |
 | **Control Center** | `quota`, `start`, `read`, `execute`, `finishTask`, `contactOpened`, `monitor`, `nextMonth`, `askUndo`, `decideUndo` |
 | **Etalase demo** | `shop` |
@@ -51,6 +52,7 @@ Sisa dokumen ini menjelaskan isi jawabannya. Tipenya ada di `src/lib/agent/event
 |---|---|---|
 | `GET /api/agent/scenarios` | | `scenarios`: 116 usaha contoh dengan `id`, `name`, `businessType`, `owner`, `location`, dan `targetProfit` |
 | `GET /api/agent/twin?scenarioId=S1` | | Data untuk layar [Twin](#twin) |
+| `GET /api/agent/briefing?scenarioId=S1` | Opsional `&worry=pembeli_sepi` | [Laporan awal](#laporan-awal) agen, tanpa menjalankan run |
 | `POST /api/agent/reset` | `{ "scenarioId": "S1" }` | `{ "ok": true }`. Lihat [Reset](#reset) |
 | `POST /api/agent` | `goal`, `scenarioId`, opsional `targetProfit`, `rules`, `judgeCode` | Aliran kejadian |
 | `POST /api/agent/runs/{runId}/revise` | `{ "cause": "asumsi_berubah", "changes": [{ "field": "wasteSaving", "value": 1000000 }] }` atau `{ "cause": "usulan_ditolak" }`, opsional `judgeCode` | Aliran kejadian |
@@ -83,6 +85,59 @@ Sisa dokumen ini menjelaskan isi jawabannya. Tipenya ada di `src/lib/agent/event
 - Cookie perangkat dipasang otomatis. Run hanya bisa dibuka dari perangkat yang membuatnya. Perangkat lain mendapat 404, supaya tidak ketahuan bahwa run itu ada.
 - `field` yang bisa diubah: `bundle.revenue`, `bundle.cost`, `promo.revenue`, `promo.cost`, `bundlePromoOverlap`, `wasteSaving`, dan `discountSaving`. Nilainya rupiah per bulan.
 - Aturan pemilik (`rules`) dikirim lengkap: `keepPrices`, `keepStaff`, `sampleBeforeSwitch`, `maxSpendPerAction`, dan `maxSpendPerMonth`.
+
+## Sapaan dan tuntunan unggah
+
+Untuk pemilik yang datanya belum ada. Teksnya tetap, tanpa server dan tanpa AI, jadi bisa langsung dipakai di komponen.
+
+```ts
+import { guideUpload, WELCOME, type Worry } from "@/lib/agent/welcome";
+
+// 1. Tampilkan WELCOME.message, WELCOME.question, dan satu tombol untuk tiap WELCOME.worries.
+// 2. Setelah pemilik memilih, dan setiap kali ia memilih file:
+const guide = guideUpload("bahan_mahal", ["penjualan"]);
+// guide.message: "Sudah dipilih: penjualan. Tinggal belanja bahan, resep, dan biaya tetap."
+// guide.next: "pembelian", jadi sorot file itu. Templatenya di chronos.templateUrl(guide.next).
+// 3. Kalau guide.ready, nyalakan tombol unggah dan panggil chronos.upload.
+// 4. Setelah tersimpan, cocokkan dugaan pemilik dengan datanya:
+const briefing = await chronos.briefing(answer.scenarioId, worry);
+// briefing.hunch: "Dugaanmu tidak terlihat sebagai penyebab utama di data. ..."
+```
+
+- Tampilkan sapaan ini kalau `chronos.uploads()` kosong dan belum ada usaha yang dipilih.
+- Sediakan tombol "Lihat contoh dulu" yang membuka `guide.exampleId`, yaitu usaha contoh dengan masalah yang sama.
+- `guideUpload` hanya melihat file mana yang sudah dipilih. Isinya baru dicek oleh `chronos.upload`.
+- Simpan pilihan `worry` di layar, karena server tidak menyimpannya.
+
+## Laporan awal
+
+Agen bicara lebih dulu, sebelum pemilik mengetik apa pun. Panggil saat halaman dibuka, setelah unggahan, dan setelah `nextMonth`. Isinya dari mesin hitung, tanpa AI, dan tidak memakai jatah percobaan.
+
+```ts
+const briefing = await chronos.briefing("S4");
+// headline: "Laba turun Rp4.769.400 dibanding bulan sebelumnya, jadi Rp12.718.000."
+// causes[0].message: "Harga kopi naik dari Rp250.000 ke Rp310.000 per kg."
+
+if (briefing.goal) {
+  const { text, targetProfit } = briefing.goal;
+  onClick = () => chronos.start({ goal: text, scenarioId: "S4", targetProfit: targetProfit ?? undefined }, showStep);
+}
+```
+
+| `status` | Arti | Layar |
+|---|---|---|
+| `laba_turun` | Laba turun lebih dari 5% dari bulan sebelumnya | Kartu masalah, `causes`, dan tombol "Carikan jalan keluar" |
+| `rugi` | Rugi, tetapi bukan karena turun dari bulan sebelumnya | Kartu masalah dan tombol yang sama |
+| `hasil_di_bawah` | Tindakan yang disetujui hasilnya di bawah perkiraan | Tombol "Cari cara lain", dan "Kembalikan" dari `undoable` di `monitor` |
+| `menunggu_hasil` | Tindakan sudah jalan, hasilnya belum ada | Keterangan saja |
+| `data_kurang` | Data penting belum ada, jadi labanya belum pasti | `dataGaps` |
+| `aman` | Tidak ada penurunan yang berarti | Keterangan, dan tombol kalau `goal` ada |
+
+- `headline` dan semua `message` siap ditampilkan. Beri label "dugaan penyebab" untuk `causes`.
+- `hunch` berisi jawaban atas dugaan pemilik kalau `worry` dikirim. Tampilkan di atas `causes`.
+- `goal: null` berarti tidak ada tujuan yang disarankan. Kalau `targetProfit` bernilai `null`, agen akan menanyakan angkanya.
+- Tampilkan `goal.text` di dekat tombol. Agen baru bekerja setelah pemilik menekannya, dan pemilik tetap bisa menulis tujuan sendiri.
+- Laporan ini dihitung saat dipanggil. Belum ada pemantauan di belakang layar atau pemberitahuan.
 
 ## Twin
 

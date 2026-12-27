@@ -3,6 +3,7 @@ import type { dataCard, uploadCard } from "@/lib/data/data-card";
 import type { UploadReport } from "@/lib/data/upload";
 import type { Assumptions, Period } from "@/lib/domain/types";
 import type { RealityReport, RunningLever } from "@/lib/engine/reality";
+import type { Cause } from "@/lib/engine/investigate-margin";
 import type { PeriodResult } from "@/lib/engine/period-result";
 import type { OwnerRules } from "@/lib/policy/echo";
 import type { CatalogChange, CatalogOffers, CatalogVersion, Execution, ExecutionStatus, EmailResult, HistoryEvent, Order, OrderStatus, Task, TaskStatus } from "@/lib/server/world";
@@ -91,6 +92,25 @@ export type TwinView = {
   /** What the simulation believes each strategy does in a month. The owner may change these after a run. */
   assumptions: Assumptions;
   dataCard: ReturnType<typeof dataCard> | ReturnType<typeof uploadCard>;
+};
+
+/** What the agent reports by itself when the page opens. `headline` and every `message` are ready to show. */
+export type Briefing = {
+  scenarioId: string;
+  snapshotId: string;
+  period: Period;
+  status: "laba_turun" | "rugi" | "hasil_di_bawah" | "menunggu_hasil" | "data_kurang" | "aman";
+  headline: string;
+  profit: number;
+  /** null = the business was not open yet. */
+  previousProfit: number | null;
+  /** Up to three likely causes of a drop, the biggest first. */
+  causes: (Cause & { message: string })[];
+  /** How the owner's own hunch holds up against the data. null = no hunch was sent. */
+  hunch: string | null;
+  /** Start a run with this when the owner clicks. null = nothing to suggest. Without `targetProfit` the agent asks for it. */
+  goal: { text: string; targetProfit: number | null } | null;
+  dataGaps: { code: string; message: string }[];
 };
 
 /** `saved: false` comes with status 422, and `report.problems` says what to fix. */

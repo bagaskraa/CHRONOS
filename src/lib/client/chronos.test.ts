@@ -23,6 +23,7 @@ const ROUTES: [method: string, path: RegExp, handler: (s: Service, r: Request, i
   ["DELETE", /^\/api\/agent\/uploads\/([^/]+)$/, (s, r, id) => s.deleteUpload(r, id)],
   ["GET", /^\/api\/agent\/monitor$/, (s, r) => s.monitor(r)],
   ["POST", /^\/api\/agent\/monitor\/next-month$/, (s, r) => s.nextMonth(r)],
+  ["GET", /^\/api\/agent\/briefing$/, (s, r) => s.briefing(r)],
   ["GET", /^\/api\/agent\/ideas$/, (s, r) => s.ideas(r)],
   ["GET", /^\/api\/auth\/me$/, (s, r) => s.me(r)],
   ["POST", /^\/api\/auth\/login$/, (s, r) => s.logIn(r)],
@@ -67,6 +68,8 @@ describe("the client", () => {
   it("goes through a whole month with an example", async () => {
     expect((await chronos.scenarios()).scenarios).toHaveLength(116);
     expect((await chronos.twin("S1")).current.profit).toBe(15_000_000);
+    expect(await chronos.briefing("S1")).toMatchObject({ status: "laba_turun", hunch: null, goal: { targetProfit: 25_000_000 } });
+    expect((await chronos.briefing("S1", "pembeli_sepi")).hunch).toContain("Harga susu naik");
     expect(await chronos.quota()).toMatchObject({ mode: "terbatas" });
     const events: StreamEvent[] = [];
     let done = await chronos.start({ goal: "Naikkan laba jadi Rp25 juta", scenarioId: "S1" }, (e) => events.push(e));
