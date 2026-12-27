@@ -6,6 +6,8 @@ import { useState } from "react";
 import type { UploadAnswer } from "@/lib/agent/events";
 import type { UploadFiles } from "@/lib/data/upload";
 import { chronos } from "@/lib/client/chronos";
+import { guideUpload, WELCOME, type Worry } from "@/lib/agent/welcome";
+import type { CsvName } from "@/lib/data/csv";
 import { business, period, time } from "../_ui/format";
 import { Fact, Heading, Icon, Notice, Primary } from "../_ui/parts";
 import { clearRuns, useDesk } from "../_ui/workspace";
@@ -40,9 +42,12 @@ export function Data() {
   const previous = uploads.find(item => item.id === replaces);
   const [answer, setAnswer] = useState<UploadAnswer>();
   const router = useRouter();
+  const [worry, setWorry] = useState<Worry>("tidak_tahu");
+  const [chosen, setChosen] = useState<CsvName[]>([]);
+  const guide = guideUpload(worry, chosen);
 
   function show(id: string) {
-    open(id);
+    open(id, worry);
     router.push("/twin");
   }
 
@@ -76,6 +81,14 @@ export function Data() {
           });
         }}>
           <h2>Unggah CSV</h2>
+          <p>{WELCOME.message}</p>
+          <label>{WELCOME.question}
+            <select value={worry} onChange={e => setWorry(e.target.value as Worry)}>
+              {WELCOME.worries.map(item => <option key={item.id} value={item.id}>{item.label}</option>)}
+            </select>
+          </label>
+          <Notice>{guide.message}</Notice>
+          {!chosen.length && <button type="button" className="textlink" disabled={busy} onClick={() => show(guide.exampleId)}>Lihat contoh {guide.exampleId} <Icon name="next" /></button>}
           <label>Tujuan unggahan<select value={replaces} onChange={e => { setReplaces(e.target.value); setAnswer(undefined); }}>
             <option value="">Tambah usaha baru</option>
             {uploads.map(item => <option value={item.id} key={item.id}>Perbarui {item.name}</option>)}
@@ -86,14 +99,18 @@ export function Data() {
           </div>
           <label>Kapasitas per jam (opsional)<input name="capacity" type="number" inputMode="numeric" min={1} max={10000} placeholder="Porsi yang bisa disajikan" /></label>
           <div className="facts">
-            {files.map(([key, title]) => <div key={key} className="upload-row">
-              <div className="between"><label htmlFor={key}>{title}</label><a className="textlink" href={chronos.templateUrl(key)} download>Unduh contoh</a></div>
-              <input id={key} type="file" name={key} required={key !== "limbah"} accept=".csv,text/csv" />
+            {guide.files.map(({name: key, label, required, use, done}) => <div key={key} className="upload-row">
+              <div className="between"><label htmlFor={key}>{label}{!required && " (opsional)"}</label><a className="textlink" href={chronos.templateUrl(key)} download>Unduh contoh</a></div>
+              <small>{done ? "Dipilih · " : guide.next === key ? "Selanjutnya · " : ""}{use}</small>
+              <input id={key} type="file" name={key} required={required} accept=".csv,text/csv" onChange={e => {
+                const picked = !!e.target.files?.length;
+                setChosen(old => [...old.filter(n => n !== key), ...(picked ? [key] : [])]);
+              }} />
             </div>)}
           </div>
           <label className="check"><input type="checkbox" name="dedupe" />Abaikan baris kembar</label>
           <Notice>Nama produk, nama bahan, dan ringkasan angka dikirim ke penyedia AI. Nama bahan dipakai untuk mencari pemasok di web. Hindari data pribadi pelanggan.</Notice>
-          <Primary disabled={busy}>{busy ? "Memeriksa…" : "Periksa dan simpan"}</Primary>
+          <Primary disabled={busy || !guide.ready}>{busy ? "Memeriksa…" : "Periksa dan simpan"}</Primary>
         </form>}
       </div>
       <aside className="stack spaced">

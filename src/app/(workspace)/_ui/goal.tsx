@@ -6,19 +6,21 @@ import { money } from "./format";
 import { Currency, Icon, Primary } from "./parts";
 import { useDesk } from "./workspace";
 
-export function GoalForm() {
+export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
   const { twin, id, stream, busy, canWrite, quota, latest } = useDesk();
   const rules = latest?.run.rules ?? twin.defaultRules;
   const [target, setTarget] = useState(String(latest?.run.targetProfit ?? twin.scenario.targetProfit ?? ""));
   const gap = Number(target) - twin.current.profit;
   if (!canWrite) return <section className="panel inspector stack"><h2>Aturan pemilik</h2>
     <p>Kamu memiliki akses baca. Hanya pemilik usaha yang bisa memulai simulasi.</p></section>;
-  return <form id="target" className="panel inspector stack" onSubmit={event => {
+  return <form id={formId} className="panel inspector stack" onSubmit={event => {
     event.preventDefault();
     const values = new FormData(event.currentTarget);
+    const suggestion = (event.nativeEvent as SubmitEvent).submitter?.dataset;
+    const amount = suggestion?.goal ? suggestion.target : target;
     const judgeCode = String(values.get("code") || "").trim();
     void stream((emit, signal) => chronos.start({
-      scenarioId: id, goal: String(values.get("goal")).trim(), targetProfit: Number(target),
+      scenarioId: id, goal: suggestion?.goal ?? String(values.get("goal")).trim(), targetProfit: amount ? Number(amount) : undefined,
       ...(judgeCode && { judgeCode }),
       rules: {
         keepStaff: values.has("keepStaff"), keepPrices: values.has("keepPrices"),

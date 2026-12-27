@@ -7,6 +7,7 @@ import { business, delta, fixed, human, ingredientPriceMissing, money, num, peri
 import { GoalForm } from "../_ui/goal";
 import { Fact, Heading, Icon, Notice } from "../_ui/parts";
 import { useDesk } from "../_ui/workspace";
+import { BriefingPanel } from "./briefing";
 
 function Waterfall({ data }: { data: PeriodView }) {
   const { revenue, ingredientCost, fixedCost, wasteCost, profit } = data;
@@ -110,9 +111,10 @@ export function Twin() {
       <span className="row"><Icon name="calendar" size={16} />{period(data.period)}</span>
       <span>{"seed" in twin.dataCard ? "Data contoh · " + scenario.id + (scenario.owner ? " · " + scenario.owner : "") : "Data unggahan"}</span>
     </Heading>
+    <BriefingPanel />
     <div className="split">
       <Profit data={data} current={current} select={select} />
-      <GoalForm />
+      <GoalForm id="target" />
     </div>
     <div className="pair">
       <section className="panel stack">

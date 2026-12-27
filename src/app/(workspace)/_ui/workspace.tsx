@@ -3,6 +3,7 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import type { Approval, StreamEvent } from "@/lib/agent/events";
+import type { Worry } from "@/lib/agent/welcome";
 import { chronos, ChronosError, type DecisionAnswer, type Done } from "@/lib/client/chronos";
 import { actionName } from "./format";
 import { Notice } from "./parts";
@@ -17,7 +18,7 @@ async function directory() {
 }
 
 type Directory = Awaited<ReturnType<typeof directory>>;
-type Scope = Directory & { id: string; open: (id: string) => void };
+type Scope = Directory & { id: string; worry?: Worry; open: (id: string, worry?: Worry) => void };
 type Contact = Extract<DecisionAnswer, { status: "approved" }>["contact"];
 type Entry = {
   id: string; title: string; at: string; source?: string; snapshot?: string;
@@ -287,8 +288,8 @@ function Loading({ error, retry }: { error?: string; retry: () => void }) {
 export function Workspace({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState<{ scope: Directory; initial: Startup } | null>(null);
   const [error, setError] = useState("");
-  const [request, setRequest] = useState<{ id?: string }>({});
-  const open = (id?: string) => { setReady(null); setError(""); setRequest({ id }); };
+  const [request, setRequest] = useState<{ id?: string; worry?: Worry }>({});
+  const open = (id?: string, worry?: Worry) => { setReady(null); setError(""); setRequest({ id, worry }); };
 
   useEffect(() => {
     let active = true;
@@ -309,5 +310,5 @@ export function Workspace({ children }: { children: ReactNode }) {
   // Keep every page in the prerendered route tree while its data is loading.
   if (!ready) return <><Loading error={error} retry={() => open()} />{children}</>;
   const id = ready.initial.data.twin.scenario.id;
-  return <Ready key={id} scope={{ ...ready.scope, id, open }} initial={ready.initial}>{children}</Ready>;
+  return <Ready key={id} scope={{ ...ready.scope, id, open, worry: request.worry }} initial={ready.initial}>{children}</Ready>;
 }
