@@ -20,6 +20,14 @@ Gunakan Node.js 24 atau lebih baru. Jalankan `npm run typecheck` agar Next.js me
 
 ## Perintah
 
+### Database dan antrean email
+
+Untuk database baru, terapkan seluruh migrasi di `supabase/migrations` sesuai urutan nama. Proyek T1 sudah memiliki dua migrasi pertama lewat SQL Editor. Cocokkan riwayat CLI sebelum menerapkan migrasi baru. Jangan jalankan ulang perintah CREATE pada objek yang sudah ada. Kode T2–T5 memerlukan ketiga migrasi tambahan sebelum dipakai dengan database bersama.
+
+Saat layanan email diaktifkan, gunakan satu proses persisten `npm run outbox` atau jadwalkan POST ke `/api/internal/outbox` setiap menit dengan header `Authorization: Bearer <CRON_SECRET>`. Isi `OUTBOX_ORIGIN` dengan origin HTTPS tepercaya dan pasang rahasia acak minimal 32 karakter yang sama pada worker serta server. `npm run outbox -- --once` memproses satu batch hingga lima pekerjaan. Jalankan hanya di lingkungan yang memang diizinkan mengirim email. Tanpa penjadwal, pekerjaan tertunda tidak diproses otomatis setelah proses berhenti. Gunakan inbox tim untuk Resend dan konfigurasi webhook di [panduan API](docs/API-AGEN.md#tugas-pengembang-2).
+
+### Skrip pengembangan
+
 | Perintah | Fungsi |
 |---|---|
 | `npm run dev` | Server pengembangan |

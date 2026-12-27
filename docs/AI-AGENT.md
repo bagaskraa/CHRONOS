@@ -1,5 +1,7 @@
 # CHRONOS: Desain Sistem Agen AI
 
+**Perubahan lokal 27 Desember 2026.** Pembaruan usulan dan audit memakai transaksi yang sama. Pemeriksaan persediaan menahan pesanan saat stok tidak diketahui. Pesanan, pengurangan stok dan antrean email tersimpan bersamaan. REWIND mencatat pembatalan, mengembalikan reservasi stok dan membebaskan anggaran secara atomik. Reset menaikkan generasi demo tanpa memulihkan kuota. Lihat [kontrak tambahan](API-AGEN.md#kontrak-tambahan-t2t5) dan [bukti pengujian](plans/verifikasi-backend.md). Status pengujian cloud di bawah merupakan catatan historis.
+
 | Item | Keterangan |
 |---|---|
 | Status | **Disetujui pemegang peran AI**, 24 Desember 2026. Belum dibahas dengan tim |

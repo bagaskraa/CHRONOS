@@ -1,5 +1,31 @@
 # Verifikasi backend CHRONOS
 
+## T2–T6 lokal · 27 Desember 2026
+
+Versi aplikasi `874bca4`. Hanya lingkungan lokal. Perubahan T2–T5 belum terpasang di Supabase. Bukti T1 di bawah berlaku untuk versi sebelumnya.
+
+| Tahap | Hasil |
+|---|---|
+| T2 | PostgreSQL 16 menerapkan lima migrasi pada database kosong. Dua koneksi independen berlomba mengambil keputusan atas usulan yang sama. Saat persetujuan menang, penggantian ditolak. Saat penggantian menang, persetujuan lama ditolak. Tersisa tepat satu usulan aktif pada kedua urutan. |
+| T3 | Tes mencakup ambang harga 5%, batas biaya, stok terakhir, pemasok mundur dan stok web tanpa konfirmasi. Kontrol tersedia melalui API dan klien TypeScript. |
+| T4 | Dua koneksi PostgreSQL mengklaim pekerjaan yang sama. Hasilnya satu klaim dan satu percobaan. Worker lokal dengan server tiruan mengirim satu POST terautentikasi. Tes mencakup respons commit hilang, retry 1/5/15 menit, webhook dan penghentian pengiriman ulang saat hasil ambigu. |
+| T5 | Uji PostgreSQL lokal memaksa penulisan audit gagal untuk pembatalan dan reset. Pesanan, anggaran serta antrean tetap utuh. Webhook lama tidak memunculkan kembali data setelah reset. |
+| T6 | Simulasi S1 menghasilkan usulan 2 L seharga Rp40.000 dan menunggu izin. Evaluasi dasar dengan model tiruan lulus 10/10. Dalam 20 pengukuran mesin hitung S1 tanpa pembuatan dataset, median 1,55 ms, p95 7,18 ms, maksimum 18,23 ms. Laba cabang A/B/C/D sebesar Rp17/19/18/26 juta per bulan. |
+
+Pengujian akhir pukul 21.01 WIB lulus 2.063/2.063 tes dari 33 berkas (124,13 detik). ESLint, pemeriksaan TypeScript serta build produksi lulus. Dengan layanan eksternal dinonaktifkan di localhost, Twin, Shop, Monitor, Audit dan stream agen merespons 200. Stream mencapai event done. Worker tanpa token menerima 401 dan worker dengan token tetapi tanpa layanan terkonfigurasi menerima 503 sesuai harapan.
+
+### Cara mengulang
+
+1. Gunakan Node 24. Jalankan `npm run lint`, `npm run typecheck`, `npm test` dan `npm run build`.
+2. Untuk uji dua koneksi, gunakan Docker Desktop dengan context lokal `desktop-linux` dan image `postgres:16-alpine` yang sudah tersedia. Jalankan `node scripts/test-postgres.mjs`. Skrip membuat kontainer sementara dengan jaringan dinonaktifkan dan menghapusnya setelah tes.
+3. Jalankan `npm run agent -- S1` dan `npm run eval -- --tiruan`. Jangan menggunakan opsi model asli untuk pemeriksaan lokal ini.
+
+### Batas verifikasi
+
+Respons keputusan tanpa sesi dan lintas sesi kini diuji lokal sebagai 401 dan 403. Pembacaan lintas pemilik tetap 404. Pengujian dua koneksi lokal belum memverifikasi konfigurasi staging. Durasi LLM asli, pengiriman dan webhook Resend asli, penjadwal hosting, interaksi empat layar, video dan akses publik belum diuji. Halaman utama masih berupa judul dan slogan. Gate 1 dan Gate 2 belum dapat dinyatakan lulus.
+
+Sebelum rilis, rekonsiliasi riwayat migrasi T1, terapkan hanya tiga migrasi baru berurutan pada target yang disetujui, verifikasi hak akses, lalu aktifkan worker sesuai README. Hindari menjalankan backend baru dengan skema T1.
+
 ## T1 · 26 Desember 2026
 
 Acuan awal `37677e6`, PRD §10, §14 dan §15. Pengujian dibatasi ke lingkungan lokal sesuai arahan tim. Tidak ada koneksi ke proyek cloud.
