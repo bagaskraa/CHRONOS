@@ -485,6 +485,7 @@ describe.each<[string, () => AgentStore]>([
       expect((await service.read(get("", viewer), done.runId)).status).toBe(200);
       const { token, proposalHash } = done.approval!;
       const writes: [string, Promise<Response>][] = [
+        ["profile", service.saveProfile(post({ scenarioId: id, profile: { started: true } }, viewer))],
         ["start", service.start(post({ goal: S1, scenarioId: id }, viewer))],
         ["decide", service.decide(post({ token, proposalHash, approve: true }, viewer), done.runId)],
         ["revise", service.revise(post({ cause: "asumsi_berubah", changes: [{ field: "wasteSaving", value: 1_000_000 }] }, viewer), done.runId)],

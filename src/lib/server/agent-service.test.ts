@@ -95,6 +95,127 @@ describe.each<[string, () => AgentStore]>([
     await database.clear();
   });
 
+  describe("workspaces", () => {
+    const get = (cookie: string, scenarioId = "S1") =>
+      new Request(`${SITE}/sessions?scenarioId=${scenarioId}`, { headers: { cookie } });
+    const changes = [{ field: "wasteSaving", value: 1_000_000 }];
+
+    it("remembers the owner's last business and merges only that profile, clearing it on reset", async () => {
+      const { service } = setup();
+      const first = await service.saveProfile(request("/sessions", { scenarioId: "S1", profile: { worry: "bahan_mahal" } }));
+      const cookie = cookieOf(first);
+      expect(cookie).toBeTruthy();
+      const save = (scenarioId: string, profile: object) => service.saveProfile(request("/sessions", { scenarioId, profile }, { cookie }));
+      await save("S2", { started: true });
+      expect(await (await service.lastScenario(get(cookie))).json()).toEqual({ scenarioId: "S2" });
+      expect(await (await save("S1", { started: true })).json()).toEqual({ profile: { started: true, worry: "bahan_mahal" } });
+      expect(await (await service.lastScenario(get(cookie))).json()).toEqual({ scenarioId: "S1" });
+      expect(await (await service.lastScenario(get(""))).json()).toEqual({ scenarioId: null });
+      expect(await (await service.sessions(get(""))).json()).toEqual({ profile: {}, sessions: [] });
+      expect(await errorOf(await save("S1", { owner: "another" }))).toEqual([400, "tidak_valid"]);
+      await service.reset(request("/reset", { scenarioId: "S1" }, { cookie }));
+      expect(await (await service.sessions(get(cookie))).json()).toEqual({ profile: {}, sessions: [] });
+      expect(await (await service.lastScenario(get(cookie))).json()).toEqual({ scenarioId: "S2" });
+    });
+
+    it("separates fresh sessions, updating only the resumed one and omitting unlabelled legacy runs", async () => {
+      const s = setup();
+      const first = await run(s, "", { module: "chronos" });
+      expect(first.response.status).toBe(200);
+      const { cookie } = first;
+      const second = await run(s, cookie, { module: "chronos", goal: "Laba 20 juta" });
+      const later = await s.service.ask(request("/ask", { message: "Kenapa?" }, { cookie }), first.done.runId);
+      const answer = pick(await eventsOf(later), "done")[0];
+      await run(s, cookie);
+      const view = async (id: string) => (await (await s.service.read(get(cookie), id)).json()).run;
+      expect(await view(second.done.runId)).toMatchObject({ followUp: null, sessionId: second.done.runId });
+      expect(await view(answer.runId)).toMatchObject({ module: "chronos", sessionId: first.done.runId, followUp: { id: first.done.runId } });
+      const list = async (who: string, id?: string) => (await (await s.service.sessions(get(who, id))).json()).sessions;
+      expect(await list(cookie)).toMatchObject([
+        { id: answer.runId, sessionId: first.done.runId, title: GOAL, status: "pending_approval", module: "chronos", snapshot: first.start.snapshotId },
+        { id: second.done.runId, sessionId: second.done.runId },
+      ]);
+      const [current] = await list(cookie);
+      expect(current.proposalId).toBe(first.done.runId);
+      expect(Date.parse(current.expiresAt)).toBe(Date.parse(first.done.approval!.expiresAt));
+      expect(current).not.toHaveProperty("token");
+      expect(await list("")).toEqual([]);
+      expect(await list(cookie, "S2")).toEqual([]);
+      await s.service.reset(request("/reset", { scenarioId: "S1" }, { cookie }));
+      expect(await list(cookie)).toEqual([]);
+    });
+
+    it("recomputes risk without replacing the source until an explicit revision", async () => {
+      const s = setup({ env: { LLM_API_KEY: undefined } });
+      const source = await run(s, "", { module: "chronos" });
+      expect(source.response.status).toBe(200);
+      const { cookie } = source;
+      const sourceId = source.done.runId;
+      const explanation = await s.service.ask(request("/ask", { message: "Kenapa strategi ini?" }, { cookie }), sourceId);
+      const reply = pick(await eventsOf(explanation), "done")[0];
+      expect(reply.result.status).toBe("jawaban");
+      const body = { module: "domino", goal: "Bagaimana risikonya?", sourceId: reply.runId, changes };
+      const risk = await run(s, cookie, body);
+      expect(risk.done).toMatchObject({ saved: true, approval: null });
+      expect(risk.done.result.tested.length).toBeGreaterThan(0);
+      const view = async (id: string) => (await s.service.read(get(cookie), id)).json();
+      expect((await view(risk.done.runId)).run).toMatchObject({
+        sourceId, changes, module: "domino", sessionId: risk.done.runId, revisedFrom: null, followUp: null,
+        dataSnapshotId: source.start.snapshotId, targetProfit: 25_000_000, assumptions: { wasteSaving: { base: 1_000_000 } },
+      });
+      expect((await view(sourceId)).status).toBe("pending_approval");
+      const revision = { cause: "asumsi_berubah", changes };
+      expect(await errorOf(await revise(s, risk, revision))).toEqual([409, "belum_ada_hasil"]);
+      const revised = pick(await eventsOf(await revise(s, source, revision)), "done")[0];
+      expect((await view(revised.runId)).run).toMatchObject({ module: "chronos", sessionId: sourceId, changes });
+      const unchanged = await run(s, cookie, { module: "domino", goal: "Uji risiko", sourceId: revised.runId });
+      expect(unchanged.response.status).toBe(200);
+      expect(unchanged.done.approval).toBeNull();
+      expect((await view(unchanged.done.runId)).run.assumptions).toEqual((await view(revised.runId)).run.assumptions);
+      expect((await view(sourceId)).status).toBe("superseded");
+      expect(await errorOf(await revise(s, source, revision))).toEqual([409, "sudah_diganti"]);
+      expect(await errorOf(await s.service.start(request("/agent", { ...body, scenarioId: "S1" }, { cookie })))).toEqual([409, "sudah_diganti"]);
+      expect(await errorOf(await decide(s, source, true))).toEqual([409, "sudah_diputuskan"]);
+    });
+
+    it("refuses a missing branch, changed data, wrong business or foreign handoff before running", async () => {
+      const s = setup();
+      const source = await run(s, "", { module: "chronos" });
+      expect(source.response.status).toBe(200);
+      const { cookie } = source;
+      const risk = { module: "domino", sourceId: source.done.runId, changes };
+      const check = async (extra: object, who = cookie) =>
+        errorOf(await s.service.start(request("/agent", { goal: GOAL, scenarioId: "S1", ...risk, ...extra }, { cookie: who })));
+      expect(await check({ sourceId: undefined })).toEqual([400, "tidak_valid"]);
+      expect(await check({ changes: [] })).toEqual([400, "tidak_valid"]);
+      expect(await check({}, "")).toEqual([404, "tidak_ditemukan"]);
+      expect(await check({ scenarioId: "S2" })).toEqual([404, "tidak_ditemukan"]);
+      const noBranch = await run(s, cookie, { module: "chronos", goal: "Bantu saya" });
+      expect(await check({ sourceId: noBranch.done.runId })).toEqual([409, "belum_ada_hasil"]);
+      await s.service.nextMonth(request("/month", { scenarioId: "S1", outcome: "sesuai" }, { cookie }));
+      expect(await check({})).toEqual([409, "data_berubah"]);
+    });
+
+    it("only carries validated ingredient offers to a clean strategy session", async () => {
+      const s = setup({ env: { LLM_API_KEY: undefined } });
+      const body = { module: "doppelganger", goal: "Cari pemasok" };
+      const source = await run(s, "", { ...body, ingredient: "susu" });
+      expect(source.response.status).toBe(200);
+      expect(source.done.approval).toBeNull();
+      expect(source.done.result.offers.length).toBeGreaterThan(0);
+      const { cookie } = source;
+      const send = (extra: object) => s.service.start(request("/agent", { scenarioId: "S1", ...body, ...extra }, { cookie }));
+      expect(await errorOf(await send({}))).toEqual([400, "tidak_valid"]);
+      expect(await errorOf(await send({ ingredient: "tidak ada" }))).toEqual([400, "tidak_valid"]);
+      const handoff = { module: "chronos", sourceId: source.done.runId, goal: GOAL };
+      expect(await errorOf(await send({ ...handoff, ingredient: "kopi" }))).toEqual([400, "tidak_valid"]);
+      const next = await run(s, cookie, handoff);
+      expect(next.done.result.offers).toEqual(expect.arrayContaining(source.done.result.offers));
+      const { run: saved } = await (await s.service.read(get(cookie), next.done.runId)).json();
+      expect(saved).toMatchObject({ ingredient: "susu", sourceId: source.done.runId, sessionId: next.done.runId, followUp: null });
+    });
+  });
+
   describe("starting a run", () => {
     it("streams the steps and ends with a proposal that waits for approval", async () => {
       const s = setup();

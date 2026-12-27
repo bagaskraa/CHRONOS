@@ -8,8 +8,10 @@ import { rulePlanner } from "@/lib/agent/rule-planner";
 import { runAgent, TIMEOUT_MS } from "@/lib/agent/run";
 import { TOOL_NAMES } from "@/lib/agent/tools";
 import type { AgentEvent, FollowUp, Model, ProposedAction, Revision, RunResult } from "@/lib/agent/types";
+import { WORRIES } from "@/lib/agent/welcome";
 import { assumptionChangesSchema, changeAssumptions } from "@/lib/domain/assumptions";
 import type { Assumptions, Dataset } from "@/lib/domain/types";
+import { computePeriodResult } from "@/lib/engine/period-result";
 import { DEFAULT_RULES, evaluatePolicy, ownerRulesSchema, type OwnerRules } from "@/lib/policy/echo";
 import { replaceProposal } from "@/lib/server/proposal-service";
 import { approvalHash, newToken, proposalHashOf } from "@/lib/server/approval";
@@ -45,10 +47,28 @@ const MAX_WEBHOOK_BYTES = 64 * 1024;
 const newRunSchema = z.strictObject({
   goal: z.string(),
   scenarioId: z.string().max(60),
+  module: z.enum(["blackbox", "doppelganger", "chronos", "domino"]).optional(),
+  ingredient: z.string().min(1).max(60).optional(),
+  sourceId: z.uuid().optional(),
+  changes: assumptionChangesSchema.optional(),
   /** The answer to the agent's question about the target. */
   targetProfit: z.int().min(1).max(100_000_000_000).optional(),
   rules: ownerRulesSchema.optional(),
   judgeCode: z.string().max(200).optional(),
+}).refine(({ module, ingredient, sourceId, changes }) => {
+  if (module === "domino") return !!sourceId && !ingredient;
+  if (changes) return false;
+  if (module === "doppelganger") return !!ingredient;
+  if (module === "chronos") return true;
+  return !ingredient && !sourceId;
+});
+const profileSchema = z.strictObject({
+  scenarioId: z.string().max(60),
+  profile: z.strictObject({
+    started: z.boolean().optional(),
+    worry: z.enum(WORRIES).optional(),
+    rules: ownerRulesSchema.optional(),
+  }),
 });
 const judgeCode = z.string().max(200).optional();
 const revisionSchema = z.discriminatedUnion("cause", [
@@ -81,7 +101,12 @@ export type ServiceDeps = {
 };
 
 type Admission = { mode: Mode; reason: LimitedReason | null; remaining: number | null; lease: Lease | null };
-type Job = {
+type SessionFields = Pick<RunRecord, "module" | "sessionId" | "sourceId" | "ingredient" | "changes">;
+const sessionOfRun = ({ module, sessionId, sourceId, ingredient, changes }: SessionFields): SessionFields =>
+  ({ module, sessionId, sourceId, ingredient, changes });
+
+type Job = SessionFields & {
+  sourceOffers?: RunResult["offers"];
   visitor: Visitor;
   admission: Admission;
   goal: string;
@@ -170,9 +195,10 @@ export function agentService(deps: ServiceDeps) {
   };
   const business = (owner: string, scenarioId: string) => loadBusiness({ store, log }, owner, scenarioId);
   /** An approval counts for the numbers it was given for. After a new month or a new file there is nothing left to approve. */
-  async function mustBeCurrent({ owner, scenarioId, assumptions, snapshotId }: RunRecord): Promise<void> {
+  async function mustBeCurrent({ owner, scenarioId, assumptions, snapshotId, dataSnapshotId }: RunRecord): Promise<void> {
     const { dataset } = await business(owner, scenarioId);
-    if (snapshotIdOf({ ...dataset, assumptions }) !== snapshotId) throw new RequestError("data_berubah");
+    const current = dataSnapshotId ? snapshotIdOf(dataset) === dataSnapshotId : snapshotIdOf({ ...dataset, assumptions }) === snapshotId;
+    if (!current) throw new RequestError("data_berubah");
   }
   const cookieHeaders = (visitor: Visitor): Record<string, string> => (visitor.setCookie ? { "set-cookie": visitor.setCookie } : {});
 
@@ -281,6 +307,9 @@ export function agentService(deps: ServiceDeps) {
         steps = [];
         return runAgent({
           dataset,
+          module: job.module,
+          ingredient: job.ingredient,
+          sourceOffers: job.sourceOffers,
           goal: job.goal,
           targetProfit: job.targetProfit ?? undefined,
           rules: job.rules,
@@ -333,6 +362,9 @@ export function agentService(deps: ServiceDeps) {
       const { token, expiresAt } = newToken(now());
       const record: RunRecord = {
         id: runId,
+        ...sessionOfRun(job),
+        sessionId: job.sessionId ?? runId,
+        dataSnapshotId: job.assumptions ? snapshotIdOf(known) : snapshotId,
         generation: state?.world.generation ?? 0,
         worldVersion: state?.version ?? 0,
         owner: visitor.owner,
@@ -408,6 +440,25 @@ export function agentService(deps: ServiceDeps) {
     return ownRun(followUp.proposalId, visitor);
   }
 
+  /** Only a stored result can supply offers or branches. A handoff never inherits its chat or approval. */
+  async function handoff(visitor: Visitor, id: string, scenarioId: string, destination: RunRecord["module"]) {
+    const selected = await ownRun(id, visitor);
+    // An explanation may be the newest message. Test the same proposal that revise() will replace.
+    const stored = destination === "domino" ? await proposalRun(selected, visitor) : selected;
+    const { record } = stored;
+    if (record.scenarioId !== scenarioId || record.sessionId !== selected.record.sessionId) throw new RequestError("tidak_ditemukan");
+    const { module, result } = record;
+    const valid = (module === "blackbox" && (destination === "doppelganger" || destination === "chronos")) ||
+      (module === "doppelganger" && destination === "chronos" && record.ingredient && result.offers.length > 0) ||
+      (module === "chronos" && destination === "domino" && record.targetProfit && result.tested.length > 0);
+    if (!valid || ["model_gagal", "batas_habis", "butuh_jawaban", "di_luar_topik"].includes(result.status)) {
+      throw new RequestError("belum_ada_hasil");
+    }
+    if (stored.status === "superseded") throw new RequestError("sudah_diganti");
+    await mustBeCurrent(record);
+    return record;
+  }
+
   async function countAction(visitor: Visitor, lease: Lease | null = null): Promise<void> {
     const quotas = [{ key: `action:${visitor.owner}`, limit: ACTIONS_PER_DEVICE }];
     const taken = await store.takeQuota({ day: jakartaDay(now()), now: now(), quotas, lease });
@@ -428,22 +479,66 @@ export function agentService(deps: ServiceDeps) {
     ...accounts,
     ...data,
 
+    lastScenario: (request: Request) =>
+      guarded(async () => {
+        const visitor = visitorOf(request);
+        const scenarioId = visitor.setCookie ? null : await store.lastScenario(visitor.owner);
+        return jsonResponse({ scenarioId }, 200, cookieHeaders(visitor));
+      }),
+
+    sessions: (request: Request) =>
+      guarded(async () => {
+        const visitor = visitorOf(request);
+        const { owner } = visitor;
+        const { scenarioId } = parse(resetSchema, { scenarioId: new URL(request.url).searchParams.get("scenarioId") });
+        await business(owner, scenarioId);
+        const [sessions, profile] = await Promise.all([store.sessions(owner, scenarioId), store.profile(owner, scenarioId)]);
+        return jsonResponse({ sessions, profile }, 200, cookieHeaders(visitor));
+      }),
+
+    saveProfile: (request: Request) =>
+      guarded(async () => {
+        const visitor = writerOf(request);
+        const { scenarioId, profile } = parse(profileSchema, await readJson(request));
+        await business(visitor.owner, scenarioId);
+        await countAction(visitor);
+        const saved = await store.saveProfile(visitor.owner, scenarioId, profile);
+        return jsonResponse({ profile: saved }, 200, cookieHeaders(visitor));
+      }),
+
     start: (request: Request) =>
       guarded(async () => {
         const body = parse(newRunSchema, await readJson(request));
         const checked = cleanGoal(body.goal);
         if (!checked.ok) throw new RequestError(checked.reason === "kosong" ? "tujuan_kosong" : "tujuan_terlalu_panjang");
         const visitor = writerOf(request);
-        await business(visitor.owner, body.scenarioId);
+        const { dataset } = await business(visitor.owner, body.scenarioId);
+        const { module, scenarioId, sourceId, changes } = body;
+        const source = sourceId ? await handoff(visitor, sourceId, scenarioId, module) : null;
+        const risk = module === "domino" ? source : null;
+        const ingredient = source?.ingredient ?? body.ingredient;
+        if (ingredient && ((body.ingredient && body.ingredient !== ingredient) ||
+            !computePeriodResult(dataset, dataset.current).ingredients.some((item) => item.ingredient === ingredient))) {
+          throw new RequestError("tidak_valid");
+        }
+        const rules = risk?.rules ?? body.rules ?? (module && (await store.profile(visitor.owner, scenarioId)).rules) ?? DEFAULT_RULES;
+        const strategy = !module || module === "chronos";
         const admission = await admit(visitor, body.judgeCode);
         return stream(request, {
           visitor,
           admission,
           goal: checked.goal,
-          scenarioId: body.scenarioId,
-          targetProfit: body.targetProfit ?? parseTargetProfit(checked.goal),
-          assumptions: null,
-          rules: body.rules ?? DEFAULT_RULES,
+          scenarioId, module, ingredient, sourceId: source?.id, changes,
+          targetProfit: strategy ? body.targetProfit ?? parseTargetProfit(checked.goal) : risk?.targetProfit ?? null,
+          assumptions: risk && changes ? changeAssumptions(risk.assumptions, changes) : risk?.assumptions ?? null,
+          rules,
+          sourceOffers: source?.module === "doppelganger" ? source.result.offers : undefined,
+          revision: risk ? {
+            cause: "asumsi_berubah",
+            branches: risk.result.tested.map(({ name, levers }) => ({ name, levers })),
+            offers: risk.result.offers,
+            previousAction: null,
+          } : undefined,
           revisedFrom: null,
           followedUp: null,
         });
@@ -457,6 +552,8 @@ export function agentService(deps: ServiceDeps) {
         const { record, status } = await proposalRun(await ownRun(givenId, visitor), visitor);
         const { id } = record;
         const { result } = record;
+        if (record.module && record.module !== "chronos") throw new RequestError("belum_ada_hasil");
+        if (status === "superseded") throw new RequestError("sudah_diganti");
         if (status === "approved" || status === "reverted") throw new RequestError("sudah_disetujui");
         if (result.tested.length === 0 || record.targetProfit === null) throw new RequestError("belum_ada_hasil");
         if (body.cause === "usulan_ditolak") {
@@ -476,6 +573,8 @@ export function agentService(deps: ServiceDeps) {
         return stream(request, {
           visitor,
           admission,
+          ...sessionOfRun(record),
+          changes: body.cause === "asumsi_berubah" ? body.changes : record.changes,
           goal: record.goal,
           scenarioId: record.scenarioId,
           targetProfit: record.targetProfit,
@@ -514,9 +613,12 @@ export function agentService(deps: ServiceDeps) {
         return stream(request, {
           visitor,
           admission,
+          ...sessionOfRun(record),
           goal: record.goal,
           scenarioId: record.scenarioId,
-          targetProfit: parseLaterTarget(question, record.result.status === "butuh_jawaban") ?? record.targetProfit,
+          targetProfit: !record.module || record.module === "chronos"
+            ? parseLaterTarget(question, record.result.status === "butuh_jawaban") ?? record.targetProfit
+            : record.targetProfit,
           assumptions: record.assumptions,
           rules: record.rules,
           revisedFrom: null,

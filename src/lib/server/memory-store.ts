@@ -1,5 +1,5 @@
 import { jakartaDay } from "@/lib/server/clock";
-import type { OutboxJob } from "./store";
+import type { OutboxJob, Profile, Session } from "./store";
 import { approvalCost, MAX_UPLOADS, type AgentStore, type AuditEvent, type ApprovalStatus, type Lease, type Metrics, type RunRecord, type Upload } from "@/lib/server/store";
 import { emptyWorld, executionOf, type World } from "@/lib/server/world";
 import type { CachedOffers } from "@/lib/suppliers/web-search";
@@ -15,6 +15,7 @@ export function memoryStore(): AgentStore {
   const used = new Map<string, number>();
   const leases = new Map<string, Lease & { expiresAt: number }>();
   const runs = new Map<string, Row>();
+  const profiles = new Map<string, { owner: string; scenarioId: string; profile: Profile }>();
   const jobs = new Map<string, OutboxJob>();
   function cancelOutbox(owner: string, scenarioId: string, apply: boolean, runId?: string) {
     const matching = [...jobs.values()].filter(j => j.owner === owner && j.scenario === scenarioId && (!runId || j.run_id === runId));
@@ -81,6 +82,37 @@ export function memoryStore(): AgentStore {
     async readAudit(owner, scenario) {
       const generation = worlds.get(`${owner} ${scenario}`)?.world.generation ?? 0;
       return structuredClone(audit.filter((a) => a.owner === owner && a.scenario === scenario && a.generation === generation).slice(-100).reverse());
+    },
+    async sessions(owner, scenarioId) {
+      const latest = new Map<string, Session>();
+      for (const { record, status, expiresAt } of runs.values()) {
+        const { sessionId, module, id, sourceId, goal, createdAt, followUp } = record;
+        if (!module || !sessionId || record.owner !== owner || record.scenarioId !== scenarioId) continue;
+        if ((latest.get(sessionId)?.at ?? "") > createdAt) continue;
+        const prior = followUp?.proposalId ? find(followUp.proposalId, owner) : undefined;
+        latest.delete(sessionId);
+        latest.set(sessionId, {
+          id, sessionId, module, title: goal, at: createdAt, snapshot: record.dataSnapshotId ?? record.snapshotId,
+          proposalId: status ? id : prior?.record.id ?? null,
+          expiresAt: (expiresAt ?? prior?.expiresAt)?.toISOString() ?? null,
+          ...(sourceId && { sourceId }), status: status ?? prior?.status ?? null, tested: record.result.tested.length > 0,
+        });
+      }
+      return [...latest.values()].reverse().sort((a, b) => b.at.localeCompare(a.at));
+    },
+    async profile(owner, scenarioId) {
+      return structuredClone(profiles.get(`${owner} ${scenarioId}`)?.profile ?? {});
+    },
+    async saveProfile(owner, scenarioId, patch) {
+      const key = `${owner} ${scenarioId}`;
+      const profile = { ...profiles.get(key)?.profile, ...structuredClone(patch) };
+      profiles.delete(key);
+      profiles.set(key, { owner, scenarioId, profile });
+      if (profiles.size > MAX_RUNS) profiles.delete(profiles.keys().next().value!);
+      return structuredClone(profile);
+    },
+    async lastScenario(owner) {
+      return [...profiles.values()].findLast((p) => p.owner === owner)?.scenarioId ?? null;
     },
     async revisionFailed(owner, id) {
       const row = find(id, owner);
@@ -169,6 +201,7 @@ export function memoryStore(): AgentStore {
           !cancelOutbox(owner, scenarioId, false)) return "busy";
       const generation = previous?.world.generation ?? 0;
       appendAudit(owner, scenarioId, generation, "reset", "ok");
+      profiles.delete(key);
       cancelOutbox(owner, scenarioId, true);
       for (const [id, { record }] of runs) if (record.owner === owner && record.scenarioId === scenarioId) runs.delete(id);
       worlds.set(key, { version: version + 1, world: { ...emptyWorld(), generation: generation + 1 } });
@@ -273,7 +306,11 @@ export function memoryStore(): AgentStore {
       if ([...uploads.values()].filter((u) => u.owner === owner && u.id !== id).length >= MAX_UPLOADS) return false;
       uploads.delete(key);
       uploads.set(key, { owner, id, upload: structuredClone(upload) });
-      if (uploads.size > MAX_STORED_UPLOADS) uploads.delete(uploads.keys().next().value!);
+      if (uploads.size > MAX_STORED_UPLOADS) {
+        const oldest = uploads.keys().next().value!;
+        uploads.delete(oldest);
+        profiles.delete(oldest);
+      }
       return true;
     },
     async getUpload(owner, id) {
@@ -284,6 +321,7 @@ export function memoryStore(): AgentStore {
     },
     async deleteUpload(owner, id) {
       uploads.delete(`${owner} ${id}`);
+      profiles.delete(`${owner} ${id}`);
     },
     offerCache: {
       get: async (key) => offers.get(key) ?? null,

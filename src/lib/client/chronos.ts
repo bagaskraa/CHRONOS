@@ -1,5 +1,5 @@
 import type { AccountView, Approval, AuditView, Briefing, ExecutionView, LimitedReason, Mode, MonitorView, ScenarioItem, ShopView, StreamEvent, TwinView, UndoImpact, UploadAnswer, UploadItem } from "@/lib/agent/events";
-import type { Proposal, ProposedAction } from "@/lib/agent/types";
+import type { AgentModule, Proposal, ProposedAction } from "@/lib/agent/types";
 import type { Worry } from "@/lib/agent/welcome";
 import type { CsvName } from "@/lib/data/csv";
 import type { Outcome as MonthOutcome } from "@/lib/data/next-month";
@@ -10,7 +10,8 @@ import type { Persona } from "@/lib/engine/personas";
 import type { RealityReport } from "@/lib/engine/reality";
 import type { OwnerRules } from "@/lib/policy/echo";
 import type { ErrorCode } from "@/lib/server/http";
-import type { RunRecord, StoredRun } from "@/lib/server/store";
+import type { Profile, RunRecord, Session, StoredRun } from "@/lib/server/store";
+export type { Profile, Session };
 
 // Everything a page needs to talk to the server. Only types come from server files, so no server code ends up in the browser.
 
@@ -67,7 +68,10 @@ const run = (runId: string, action = "") => `/api/agent/runs/${encodeURIComponen
 const about = (path: string, scenarioId: string) => `/api/agent/${path}?scenarioId=${encodeURIComponent(scenarioId)}`;
 
 export type Done = Extract<StreamEvent, { type: "done" }>;
-export type Goal = { goal: string; scenarioId: string; targetProfit?: number; rules?: OwnerRules; judgeCode?: string };
+export type Goal = {
+  goal: string; scenarioId: string; targetProfit?: number; rules?: OwnerRules; judgeCode?: string;
+  module?: AgentModule; ingredient?: string; sourceId?: string; changes?: AssumptionChange[];
+};
 export type DecisionAnswer =
   | { status: "rejected" }
   /** `execution: null` = approved, but the storage did not answer. Offer a button that calls `execute`. */
@@ -78,6 +82,9 @@ export type RunView = { run: Omit<RunRecord, "owner">; status: StoredRun["status
 type OnEvent = (event: StreamEvent) => void;
 
 export const chronos = {
+  sessions: (scenarioId: string) => call<{ sessions: Session[]; profile: Profile }>("GET", about("sessions", scenarioId)),
+  saveProfile: (scenarioId: string, profile: Profile) => call<{ profile: Profile }>("POST", "/api/agent/sessions", { scenarioId, profile }),
+  lastScenario: () => call<{ scenarioId: string | null }>("GET", "/api/agent/last-scenario"),
   scenarios: () => call<{ scenarios: ScenarioItem[] }>("GET", "/api/agent/scenarios"),
   audit: (scenarioId: string) => call<AuditView>("GET", about("audit", scenarioId)),
   twin: (scenarioId: string) => call<TwinView>("GET", about("twin", scenarioId)),
