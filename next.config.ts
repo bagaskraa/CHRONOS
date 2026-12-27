@@ -16,6 +16,8 @@ const contentSecurityPolicy = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
+  // The idle badge covers the first item of the mobile navigation.
+  devIndicators: false,
   poweredByHeader: false,
   async headers() {
     return [

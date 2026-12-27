@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 352" width="352" height="352" role="img" aria-label="Chronos">
+<g transform="translate(20 16) scale(1)">
+<g id="dawn">
+<path fill="#C66B42" d="M171.161 0.39A160 160 0 1 0 269.12 277.017A34 34 0 0 0 222.744 227.285A92 92 0 1 1 166.418 68.224A34 34 0 0 0 171.161 0.39Z"/>
+<path fill="#F59B5F" transform="translate(160 160) rotate(-52)" d="M59 -14L157 -23A23 23 0 1 1 157 23L59 14A14 14 0 1 1 59 -14Z"/>
+<path fill="#C66B42" transform="translate(160 160) rotate(-12)" d="M66 -14L134 -22A22 22 0 1 1 134 22L66 14A14 14 0 1 1 66 -14Z"/>
+<path fill="#C66B42" transform="translate(160 160) rotate(25)" d="M54 -13.5L75 -17A17 17 0 1 1 75 17L54 13.5A13.5 13.5 0 1 1 54 -13.5Z"/>
+</g>
+</g>
+</svg>
