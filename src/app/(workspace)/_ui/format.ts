@@ -22,6 +22,8 @@ export const initialProfit = (branch: { profit: Pick<Range, "base">; costDelta: 
   branch.profit.base - branch.revenueDelta + branch.costDelta;
 
 export const names: Record<string, string> = {
+  owner: "Pemilik", system: "Sistem", reset: "Atur ulang", order: "Pesanan", created: "Dibuat", ok: "Berhasil",
+  revision_failed: "Revisi gagal", supplier: "Pemasok", worker: "Layanan pengiriman", email: "Email",
   update_plan: "Susun rencana", investigate_margin: "Periksa perubahan laba", search_suppliers: "Cari pemasok",
   simulate_branches: "Uji strategi", propose_action: "Susun usulan", ask_owner: "Tanya pemilik", answer_owner: "Jawab pemilik",
   bundle: "Paket hemat", promo: "Promo jam sepi", kurangi_diskon: "Kurangi diskon", reduce_discount: "Kurangi diskon",

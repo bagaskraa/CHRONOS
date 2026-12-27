@@ -1,9 +1,12 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useState } from "react";
+import { chronos } from "@/lib/client/chronos";
+import type { AuditView } from "@/lib/agent/events";
 import { business, label, money, time } from "../_ui/format";
 import { Fact, Heading, Icon } from "../_ui/parts";
-import { useDesk } from "../_ui/workspace";
+import { errorText, useDesk } from "../_ui/workspace";
 import { ProposalCard } from "../_ui/proposal";
 import { Actions } from "./actions";
 import { Monitor } from "./monitor";
@@ -42,6 +45,35 @@ function Audit() {
   </section>;
 }
 
+function OwnerAudit() {
+  const { id, shop, latest, review, busy } = useDesk();
+  const [events, setEvents] = useState<AuditView["events"]>();
+  const [error, setError] = useState("");
+  const [attempt, retry] = useState(0);
+  useEffect(() => {
+    let active = true;
+    chronos.audit(id).then(data => {
+      if (active) { setEvents(data.events); setError(""); }
+    }).catch(e => { if (active) setError(errorText(e)); });
+    return () => { active = false; };
+  }, [id, shop, latest, attempt]);
+  return <section className="panel stack">
+    <div className="between"><h2>Audit keputusan</h2><small>100 kejadian terakhir</small></div>
+    {error ? <p role="alert">{error} <button className="textlink" onClick={() => retry(attempt + 1)}>Coba lagi</button></p> :
+      !events ? <p>Memuat audit…</p> : !events.length ? <p>Belum ada keputusan tercatat.</p> :
+      <div className="facts history">{events.map(event => {
+        const runId = event.runId;
+        return <div key={event.id} className="between">
+          <div><b>{label(event.kind)}{event.outcome !== event.kind && " · " + label(event.outcome)}</b>
+            <small>{label(event.actor)} · {time(event.occurredAt)} · Versi {event.version}</small>
+            {event.snapshotId && <small>Data {event.snapshotId}</small>}
+          </div>
+          {runId && <button disabled={busy} className="textlink" onClick={() => void review(runId, "/keputusan")}>Tinjau<Icon name="next" size={15} /></button>}
+        </div>;
+      })}</div>}
+  </section>;
+}
+
 function History() {
   const { shop, review, busy } = useDesk();
   return <section className="panel stack">
@@ -73,6 +105,7 @@ export function Control() {
         <Actions />
         <Monitor />
         <Audit />
+        {canWrite && <OwnerAudit />}
         <History />
         {canWrite && <details className="panel source">
           <summary>Atur ulang usaha</summary>
