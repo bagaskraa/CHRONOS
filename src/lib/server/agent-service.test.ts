@@ -381,6 +381,15 @@ describe.each<[string, () => AgentStore]>([
     };
     const actionOf = (r: Run) => (r.done.result.status === "usulan_siap" ? r.done.result.proposal.action : null);
 
+    it("withholds the token when a decision wins during a follow-up", async () => {
+      const s = setup();
+      const first = await run(s);
+      vi.spyOn(s.store, "replaceRun").mockResolvedValueOnce(false);
+      const events = await eventsOf(await ask(s, first, "Coba cara lain dong"));
+      expect(events.at(-1)).toEqual({ type: "error", code: "sudah_diputuskan" });
+      expect(pick(events, "done")).toHaveLength(0);
+    });
+
     it("answers and leaves the proposal open for approval", async () => {
       const s = setup();
       const first = await run(s);
@@ -588,7 +597,7 @@ describe.each<[string, () => AgentStore]>([
         expect(await (await post(s, first, "undo", { token: approval.token, approve: true })).json()).toMatchObject({ execution: { status: "reverted", order: { status: "dibatalkan" } } });
         expect(await errorOf(await revise(s, first, { cause: "usulan_ditolak" }))).toEqual([409, "sudah_disetujui"]);
         expect((await shop(s, first.cookie)).history.map((h: { type: string }) => h.type)).toEqual(
-          ["disetujui", "pesanan_dibuat", "email", "selesai", "kontak_dibuka", "minta_dikembalikan", "pesanan_dibatalkan"]);
+          ["disetujui", "pesanan_dibuat", "selesai", "email", "kontak_dibuka", "minta_dikembalikan", "pesanan_dibatalkan"]);
       });
 
       it("stops a visitor who keeps pressing buttons", async () => {
@@ -615,7 +624,8 @@ describe.each<[string, () => AgentStore]>([
       const other = await run(s, first.cookie, { scenarioId: "S2" });
       expect(await errorOf(await decide(s, first, true, { token: "salah" }))).toEqual([409, "persetujuan_tidak_cocok"]);
       expect(await errorOf(await decide(s, first, true, { proposalHash: other.done.approval?.proposalHash ?? "x" }))).toEqual([409, "persetujuan_tidak_cocok"]);
-      expect(await errorOf(await decide(s, { ...first, cookie: (await run(s)).cookie }, true))).toEqual([404, "tidak_ditemukan"]);
+      expect(await errorOf(await decide(s, { ...first, cookie: "" }, true))).toEqual([401, "sesi_diperlukan"]);
+      expect(await errorOf(await decide(s, { ...first, cookie: (await run(s)).cookie }, true))).toEqual([403, "akses_persetujuan_ditolak"]);
       const { token, proposalHash } = first.done.approval!;
       expect(await errorOf(await s.service.decide(request("/d", { token, proposalHash, approve: true }, { cookie: first.cookie }), "' or 1=1"))).toEqual([404, "tidak_ditemukan"]);
       expect((await decide(s, first, true)).status).toBe(200);
@@ -640,6 +650,18 @@ describe.each<[string, () => AgentStore]>([
       const decision = await decide(s, second, true);
       expect(decision.status).toBe(cost(first) + cost(second) > rules.maxSpendPerMonth ? 409 : 200);
     });
+  });
+
+  it("returns audit events for this owner and scenario without private inputs", async () => {
+    const s = setup();
+    const first = await run(s);
+    const read = async (cookie: string, scenarioId: string) =>
+      (await s.service.audit(new Request(`${SITE}/api/agent/audit?scenarioId=${scenarioId}&owner=another`, { headers: { cookie } }))).json();
+    const { events } = await read(first.cookie, "S1");
+    expect(events).toMatchObject([{ runId: first.done.runId, kind: "pending_approval" }]);
+    expect(Object.keys(events[0]).sort()).toEqual(["actor", "id", "kind", "occurredAt", "outcome", "runId", "snapshotId", "version"]);
+    expect(await read(first.cookie, "S2")).toEqual({ events: [] });
+    expect(await read("", "S1")).toEqual({ events: [] });
   });
 
   describe("the first screen", () => {
@@ -675,7 +697,7 @@ describe.each<[string, () => AgentStore]>([
       expect((await shop(s, first.cookie)).orders).toHaveLength(1);
       expect(await (await reset(s, first.cookie)).json()).toEqual({ ok: true });
       expect(await shop(s, first.cookie)).toMatchObject({ version: 1, active: [], orders: [], history: [] });
-      expect(await errorOf(await decide(s, first, true))).toEqual([404, "tidak_ditemukan"]);
+      expect(await errorOf(await decide(s, first, true))).toEqual([403, "akses_persetujuan_ditolak"]);
       const again = await run(s, first.cookie);
       expect(again.start.remaining).toBe(first.start.remaining! - 1);
       expect(again.done.result).toMatchObject({ proposal: { action: { type: "pesan_sampel" } } });
@@ -715,8 +737,9 @@ describe.each<[string, () => AgentStore]>([
       const s = setup({ store });
       const first = await run(s);
       await decide(s, first, true);
-      const write = vi.spyOn(store, "writeWorld").mockRejectedValue(new Error("db down"));
+      const write = vi.spyOn(store, "resetScenario").mockRejectedValue(new Error("db down"));
       expect(await errorOf(await reset(s, first.cookie))).toEqual([503, "layanan_terganggu"]);
+      expect((await shop(s, first.cookie)).orders).toHaveLength(1);
       write.mockRestore();
       expect((await reset(s, first.cookie)).status).toBe(200);
       expect((await shop(s, first.cookie)).orders).toEqual([]);

@@ -48,6 +48,6 @@ export function readEmailEvent(headers: Headers, body: string, secret: string, n
   const event = eventSchema.safeParse(json);
   if (!event.success) return null;
   const { type, data } = event.data;
-  if (!Object.hasOwn(DELIVERY, type) || !data.tags) return null;
+  if (!Object.hasOwn(DELIVERY, type) || !data.tags || !z.uuid().safeParse(data.tags.run).success) return null;
   return { owner: data.tags.owner, scenarioId: data.tags.scenario, runId: data.tags.run, messageId: data.email_id, delivery: DELIVERY[type] };
 }

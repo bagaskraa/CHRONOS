@@ -9,7 +9,15 @@ import type { OfferCache } from "@/lib/suppliers/web-search";
 /** One tool call as the owner may see it. Text the model wrote is left out unless it passed the guard. */
 export type StepLog = { tool: string; input: unknown; output: unknown; ok: boolean; ms: number; at: string; snapshotId: string };
 
+export type AuditEvent = {
+  id: string; owner: string; scenario: string; generation: number; actor: string;
+  run_id: string | null; occurred_at: string; kind: string; snapshot_id: string | null;
+  version: number; parameters: Record<string, unknown>; outcome: string;
+};
+
 export type RunRecord = {
+  generation?: number;
+  worldVersion?: number;
   id: string;
   /** Whose run it is. Nobody else can read it or decide on it. */
   owner: string;
@@ -41,6 +49,14 @@ export type QuotaResult = { ok: true; used: number[] } | { ok: false; reason: "b
 
 export type Metrics = Record<string, number>;
 
+export type OutboxJob = {
+  expired?: boolean;
+  owner: string; scenario: string; run_id: string; idempotency_key: string; generation: number;
+  payload: import("./email").Email; status: "queued" | "sending" | "sent" | "held" | "unknown" | "cancelled";
+  attempts: number; created_at: string; next_attempt_at: string; holder: string | null; lease_until: string | null;
+  message_id: string | null; last_error: string | null; updated_at: string;
+};
+
 /** A business the owner uploaded. `measured` = strategies whose effect is already in these numbers. */
 export type UploadInfo = { name: string; businessType: string; current: Period; measured: RunningLever[]; savedAt: string };
 export type Upload = { info: UploadInfo; dataset: Dataset };
@@ -52,6 +68,9 @@ export interface AgentStore {
   takeQuota(input: { day: string; now: Date; quotas: Quota[]; lease: Lease | null }): Promise<QuotaResult>;
   releaseLease(lease: Lease): Promise<void>;
   readQuota(day: string, keys: string[]): Promise<number[]>;
+  readAudit(owner: string, scenarioId: string): Promise<AuditEvent[]>;
+  revisionFailed(owner: string, id: string): Promise<void>;
+  replaceRun(oldId: string, next: RunRecord, approval: { tokenHash: string; expiresAt: Date }): Promise<boolean>;
   saveRun(record: RunRecord, approval: { tokenHash: string; expiresAt: Date } | null): Promise<void>;
   getRun(id: string, owner: string): Promise<StoredRun | null>;
   decide(input: { id: string; owner: string; tokenHash: string; now: Date; approve: boolean }): Promise<Decision>;
@@ -62,12 +81,18 @@ export interface AgentStore {
   /** An undone action no longer counts towards the monthly budget. */
   markReverted(id: string, owner: string): Promise<void>;
   /** Version 0 means that nothing is stored yet. */
+  resetScenario(owner: string, scenarioId: string, version: number, now: Date): Promise<"ok" | "busy" | "conflict">;
+  commitUndo(record: RunRecord, version: number, world: World, tokenHash: string, now: Date): Promise<"ok" | "busy" | "conflict">;
   readWorld(owner: string, scenarioId: string): Promise<{ version: number; world: World } | null>;
   /** Saves only when nobody else saved since `version`. */
   writeWorld(input: { owner: string; scenarioId: string; version: number; world: World; now: Date }): Promise<boolean>;
   monthSpend(owner: string, scenarioId: string, now: Date): Promise<number>;
   /** Forgets every run and approval in one example business. Used quotas stay used. */
   clearRuns(owner: string, scenarioId: string): Promise<void>;
+  commitOrder(input: { record: RunRecord; version: number; world: World; key: string; email: OutboxJob["payload"] }): Promise<"created" | "existing" | "conflict">;
+  readJob(owner: string, runId: string): Promise<OutboxJob | null>;
+  claimJobs(now: Date, limit: number, holder: string, runId?: string): Promise<OutboxJob[]>;
+  finishJob(input: { job: OutboxJob; version: number; world: World; holder: string | null }): Promise<boolean>;
   addMetrics(day: string, values: Metrics): Promise<void>;
   readMetrics(day: string): Promise<Metrics>;
   /** false = the owner already has `MAX_UPLOADS` others. A known id gets new data. */

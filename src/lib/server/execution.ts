@@ -5,37 +5,37 @@ import type { InEffect, Proposal, ProposedAction } from "@/lib/agent/types";
 import type { Dataset } from "@/lib/domain/types";
 import { evaluatePolicy } from "@/lib/policy/echo";
 import { approvalHash, newToken, proposalHashOf } from "@/lib/server/approval";
-import { jakartaDay } from "@/lib/server/clock";
+import { outbox } from "./outbox";
 import type { ServerConfig } from "@/lib/server/config";
-import { sendToTeam, type Email } from "@/lib/server/email";
-import type { EmailEvent } from "@/lib/server/email-status";
+import type { Email } from "./email";
 import { RequestError } from "@/lib/server/http";
 import type { Logger } from "@/lib/server/log";
 import type { AgentStore, RunRecord, StoredRun } from "@/lib/server/store";
 import { isSameSecret, sha256 } from "@/lib/server/visitor";
 import {
   activeChanges, activeOffers, addTask, applyChange, catalogVersion, changeOf, claim, emptyWorld, endTask, executionOf, log as addEvent, orderOf, orderStatus,
-  placeOrder, setExecution, taskOf, taskStatus, undo, type EmailResult, type HistoryType, type World,
+  placeOrder, setExecution, taskOf, taskStatus, undo, type HistoryType, type World,
 } from "@/lib/server/world";
-import { sampleText } from "@/lib/suppliers/contact";
+import { contactLinks, sampleText } from "@/lib/suppliers/contact";
+import { isExample, loadBusiness } from "./business";
+import { catalogSearch } from "@/lib/suppliers/catalog";
+import { checkSupply, stockAmount, type Supply } from "./supplier-check";
 
 type SampleAction = Extract<ProposedAction, { type: "pesan_sampel" }>;
+const quoteKey = (action: SampleAction) => JSON.stringify([action.supplierId, action.ingredient, action.quantity, action.unit]);
 
 /** Longer than one execution can take, so only a server that stopped halfway loses its claim. */
 const CLAIM_SECONDS = 60;
 /** The mail service remembers a key for 24 hours. After that, trying again could send a second email. */
 const RETRY_MS = 23 * 3_600_000;
-const MATERIAL_CHANGE = 0.05;
 const MAX_SAVE_ATTEMPTS = 10;
-const EMAILS_PER_DEVICE = 5;
-/** Stays below the 100 a day that a free account allows. */
-const EMAILS_PER_DAY = 90;
+
 
 export type Outcome =
   | { status: "approved"; execution: ExecutionView }
   /** The price moved. Nothing was ordered, and the old approval is worth nothing any more. */
   | { status: "perlu_persetujuan_baru"; proposal: Proposal; approval: Approval }
-  | { status: "dibatalkan_aturan"; violations: string[] };
+  | { status: "dibatalkan_aturan"; violations: string[]; alternatives?: string[]; contact?: ReturnType<typeof contactLinks> | null };
 
 export type Executor = ReturnType<typeof executor>;
 
@@ -84,6 +84,7 @@ function sampleEmail(record: RunRecord, action: SampleAction, orderNumber: strin
       "",
       `Pesanan: ${orderNumber} (pemasok tiruan)`,
       `Barang: ${action.quantity} ${action.unit} ${item}`,
+      "Stok simulasi, belum dikonfirmasi oleh pemasok.",
       `Biaya: ${formatRupiah(cost)}${action.shippingKnown ? " termasuk ongkir" : ", ongkir belum diketahui"}`,
       `Batas yang disetujui pemilik: ${formatRupiah(action.maxCost)}`,
       `Pemasok: ${action.supplierName}`,
@@ -117,6 +118,45 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
 
   const drop = (world: World, runId: string): World => ({ ...world, executions: world.executions.filter((e) => e.runId !== runId) });
 
+  function inspectSupply(world: World, record: RunRecord, action: SampleAction) {
+    const offer = record.result.offers.find((o) => o.id === action.supplierId);
+    const synthetic = isExample(record.scenarioId) && offer && !offer.source;
+    const stock = stockAmount(action);
+    const supply: Supply = world.supplies?.[action.supplierId] ?? (stock && synthetic
+      ? { active: true, [stock.field]: 100_000 } : { active: false });
+    const available = stock ? supply[stock.field] ?? null : null;
+    const price = world.quotes[quoteKey(action)] ?? world.quotes[record.id] ?? action.cost;
+    const decision = checkSupply({ active: supply.active, available, approved: action.cost, current: price, cap: action.maxCost, requested: stock?.amount ?? 0 });
+    return { decision, price, supply };
+  }
+
+  async function unavailable(record: RunRecord, action: SampleAction): Promise<Outcome> {
+    const { owner, scenarioId, id } = record;
+    const offer = record.result.offers.find((o) => o.id === action.supplierId);
+    const detail = offer?.source
+      ? "Stok web belum terkonfirmasi. Hubungi pemasok secara manual."
+      : "Pemasok tidak aktif atau stok simulasi tidak mencukupi. Pilih pemasok lain.";
+    if (!(await store.reopen(record, null))) throw new RequestError("sudah_diputuskan");
+    const supplies = await change(owner, scenarioId, (world) => ({
+      world: addEvent(drop(world, id), id, "dibatalkan_aturan", now(), detail), result: world.supplies,
+    }));
+    const alternatives: string[] = [];
+    try {
+      const { dataset } = await loadBusiness({ store, log }, owner, scenarioId);
+      const found = await catalogSearch(dataset)(action.ingredient, AbortSignal.timeout(5000));
+      for (const candidate of found.offers) {
+        const stock = supplies?.[candidate.id];
+        const requested = stockAmount(action);
+        if (candidate.id !== action.supplierId && candidate.meetsSpec && candidate.unit === action.unit &&
+            requested && (!stock || (stock.active && (stock[requested.field] ?? 0) >= requested.amount))) alternatives.push(candidate.name);
+      }
+    } catch (error) {
+      log("Supplier search after cancellation", error);
+    }
+    const contact = offer?.source ? contactLinks({ offer, quantity: action.quantity }) : null;
+    return { status: "dibatalkan_aturan", violations: [detail], alternatives, contact };
+  }
+
   async function askAgain(record: RunRecord, action: SampleAction, price: number): Promise<Outcome> {
     if (record.result.status !== "usulan_siap") throw new RequestError("belum_disetujui");
     const { owner, scenarioId, id } = record;
@@ -146,17 +186,7 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
       : { status: "dibatalkan_aturan", violations };
   }
 
-  async function email(record: RunRecord, action: SampleAction): Promise<EmailResult> {
-    const result = (status: EmailResult["status"], id: string | null = null): EmailResult => ({ status, id, at: now().toISOString() });
-    if (!config.email) return result("tidak_diatur");
-    const quotas = [{ key: `email:${record.owner}`, limit: EMAILS_PER_DEVICE }, { key: "email", limit: EMAILS_PER_DAY }];
-    const taken = await store.takeQuota({ day: jakartaDay(now()), now: now(), quotas, lease: null });
-    if (!taken.ok) return result("jatah_habis");
-    const order = orderOf(await read(record.owner, record.scenarioId), record.id);
-    if (!order) throw new Error("There is no order to write about");
-    const sent = await sendToTeam(config.email, sampleEmail(record, action, order.number, order.cost), `chronos-sample-${record.id}`, (error) => log("Email", error), fetch);
-    return result(sent.status, sent.id);
-  }
+  const queue = outbox({ config, store, log, now, fetch });
 
   /** `holder` proves that this request still has the claim, so a slow one cannot act after another took over. */
   async function run(record: RunRecord, holder: string): Promise<Outcome | null> {
@@ -179,24 +209,33 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
       return null;
     }
 
-    // Checking the price and placing the order is one step, so the price cannot move in between.
-    const newPrice = await held((world): { world: World; result: number | null } => {
-      if (orderOf(world, id)) return { world, result: null };
-      const price = world.quotes[id] ?? action.cost;
-      const isMaterial = Math.abs(price - action.cost) > action.cost * MATERIAL_CHANGE || price > action.maxCost;
-      return isMaterial ? { world, result: price } : { world: placeOrder(world, id, action, price, now()), result: null };
-    });
-    if (newPrice !== null) return askAgain(record, action, newPrice);
-
-    const before = executionOf(await read(owner, scenarioId), id)?.email;
-    const sent = before?.status === "terkirim" ? before : await email(record, action);
-    const status = sent.status === "gagal" ? "failed" : sent.status === "tidak_pasti" ? "unknown" : "executed";
-    await held((world) => {
-      const told = addEvent(setExecution(world, id, { status, heldUntil: null, email: sent }), id, "email", now(), sent.status);
-      const ending: HistoryType = status === "executed" ? "selesai" : status === "failed" ? "gagal" : "belum_pasti";
-      return { world: addEvent(told, id, ending, now()), result: undefined };
-    });
-    return null;
+    const key = "chronos-sample-" + id + "-" + record.proposalHash;
+    for (let n = 0; n < MAX_SAVE_ATTEMPTS; n++) {
+      const saved = await store.readWorld(owner, scenarioId);
+      if (!saved || executionOf(saved.world, id)?.holder !== holder) throw new RequestError("sedang_dijalankan");
+      const { decision, price, supply } = inspectSupply(saved.world, record, action);
+      if (decision === "unavailable") return unavailable(record, action);
+      if (decision === "reapprove") return askAgain(record, action, price);
+      const placed = placeOrder(saved.world, id, action, price, now(), supply);
+      const order = orderOf(placed, id)!;
+      const world = addEvent(setExecution(placed, id, { status: "executed", holder: null, heldUntil: null }), id, "selesai", now());
+      const email = sampleEmail(record, action, order.number, order.cost);
+      try {
+        if (await store.commitOrder({ record, version: saved.version, world, key, email }) === "conflict") continue;
+      } catch (error) {
+        // The RPC may have committed before its response was lost.
+        log("Order commit response lost", error);
+        try {
+          const job = await store.readJob(owner, id);
+          if (job?.idempotency_key === key && orderOf(await read(owner, scenarioId), id)) return null;
+        } catch (readError) {
+          log("Order status unavailable", readError);
+        }
+        return { status: "approved", execution: { status: "unknown", problem: null, order: null, task: null, email: null, catalogVersion: null } };
+      }
+      return null;
+    }
+    throw new RequestError("sedang_dijalankan");
   }
 
   return {
@@ -204,27 +243,7 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
     change,
     world: read,
 
-    /** The mail service tells what became of an email. It may say so twice, and in any order. */
-    async delivered({ owner, scenarioId, runId, messageId, delivery }: EmailEvent): Promise<void> {
-      await change(owner, scenarioId, (world) => {
-        const execution = executionOf(world, runId);
-        // The demo was reset, so there is nothing left to tell.
-        if (!execution) return { world, result: undefined };
-        const { email } = execution;
-        // Too early: this server is still writing down that it sent the email. The mail service tries again later.
-        if (!email) throw new RequestError("sedang_dijalankan");
-        if (email.id ? email.id !== messageId : email.status !== "tidak_pasti") return { world, result: undefined };
-        const known = email.delivery?.status;
-        if (known === delivery || known === "terpental" || (known === "sampai" && delivery === "tertunda")) return { world, result: undefined };
-        const told = addEvent(
-          setExecution(world, runId, { email: { ...email, status: "terkirim", id: messageId, delivery: { status: delivery, at: now().toISOString() } } }),
-          runId, "email", now(), delivery,
-        );
-        // Nobody knew whether this one went out. Now it is certain.
-        const isSettled = execution.status === "unknown";
-        return { world: isSettled ? addEvent(setExecution(told, runId, { status: "executed" }), runId, "selesai", now()) : told, result: undefined };
-      });
-    },
+    delivered: queue.delivered,
 
     async view(record: RunRecord): Promise<ExecutionView | null> {
       return viewOf(await read(record.owner, record.scenarioId), record.id, now());
@@ -237,6 +256,7 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
       const holder = randomUUID();
       const isTooLate = now().getTime() > Date.parse(expiresAt ?? "") + RETRY_MS;
       const claimed = await change(owner, scenarioId, (world) => {
+        if ((record.generation ?? 0) !== (world.generation ?? 0)) throw new RequestError("persetujuan_tidak_cocok");
         const isNew = executionOf(world, id) === null;
         const next = claim(world, id, holder, now(), CLAIM_SECONDS);
         if (next.claim === "claimed" && (isTooLate || status === "reverted")) throw new RequestError("kedaluwarsa");
@@ -263,6 +283,9 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
           throw error;
         }
       }
+      if (status === "approved" && actionOf(record).type === "pesan_sampel") {
+        await queue.drainOutbox(now(), 1, id).catch(error => log("Email queue", error));
+      }
       return { status: "approved", execution: viewOf(await read(owner, scenarioId), id, now())! };
     },
 
@@ -280,18 +303,36 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
     /** REWIND, second half. The checks run again, because the order may have been shipped meanwhile. */
     async decideUndo(record: RunRecord, token: string, approve: boolean): Promise<ExecutionView> {
       const { owner, scenarioId, id } = record;
-      await change(owner, scenarioId, (world) => {
+      for (let attempt = 0; attempt < MAX_SAVE_ATTEMPTS; attempt++) {
+        const saved = await store.readWorld(owner, scenarioId);
+        if (!saved) throw new RequestError("belum_dijalankan");
+        const { world, version } = saved;
         const waiting = executionOf(world, id)?.undo;
         if (executionOf(world, id)?.status === "reverted") throw new RequestError("sudah_dikembalikan");
         if (!waiting || !isSameSecret(sha256(token), waiting.tokenHash)) throw new RequestError("persetujuan_tidak_cocok");
         if (Date.parse(waiting.expiresAt) <= now().getTime()) throw new RequestError("kedaluwarsa");
-        if (!approve) return { world: addEvent(setExecution(world, id, { undo: null }), id, "batal_dikembalikan", now()), result: undefined };
-        impactOf(world, record);
-        return { world: undo(world, id, actionOf(record), now()), result: undefined };
-      });
-      // If this fails, the money stays counted as spent, which only makes the budget stricter.
-      if (approve) await store.markReverted(id, owner).catch((error) => log("Budget was not freed", error));
-      return viewOf(await read(owner, scenarioId), id, now())!;
+        if (approve) impactOf(world, record);
+        const next = approve ? undo(world, id, actionOf(record), now())
+          : addEvent(setExecution(world, id, { undo: null }), id, "batal_dikembalikan", now());
+        if (approve) {
+          const result = await store.commitUndo(record, version, next, waiting.tokenHash, now());
+          if (result === "busy") throw new RequestError("sedang_dijalankan");
+          if (result === "conflict") continue;
+        } else if (!(await store.writeWorld({ owner, scenarioId, version, world: next, now: now() }))) continue;
+        return viewOf(next, id, now())!;
+      }
+      throw new RequestError("data_berubah");
+    },
+
+    async moveSupply(record: RunRecord, supply: Supply) {
+      const action = actionOf(record);
+      if (action.type !== "pesan_sampel") throw new RequestError("bukan_sampel");
+      const stock = stockAmount(action);
+      if (!stock || !(stock.field in supply) || !isExample(record.scenarioId)) throw new RequestError("tidak_valid");
+      return change(record.owner, record.scenarioId, (world) => ({
+        world: { ...world, supplies: { ...world.supplies, [action.supplierId]: supply } },
+        result: { ...supply, source: "simulasi" as const },
+      }));
     },
 
     /** Lets the stand-in supplier change its price, to show that an old approval does not cover a new price. */
@@ -300,15 +341,10 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
       if (action.type !== "pesan_sampel") throw new RequestError("bukan_sampel");
       const shipping = record.result.offers.find((o) => o.id === action.supplierId)?.shipping ?? 0;
       const price = Math.round((action.cost - shipping) * (1 + percent / 100)) + shipping;
-      return change(record.owner, record.scenarioId, (world) => ({ world: { ...world, quotes: { ...world.quotes, [record.id]: price } }, result: price }));
+      return change(record.owner, record.scenarioId, (world) => ({ world: { ...world, quotes: { ...world.quotes, [quoteKey(action)]: price } }, result: price }));
     },
 
-    /** The supplier's price belongs to the order, also when the proposal gets a new id. */
-    copyPrice: ({ owner, scenarioId, id }: RunRecord, newId: string): Promise<void> =>
-      change(owner, scenarioId, (world) => ({
-        world: id in world.quotes ? { ...world, quotes: { ...world.quotes, [newId]: world.quotes[id] } } : world,
-        result: undefined,
-      })),
+
 
     /** The owner ticks off a task. */
     async finishTask(record: RunRecord): Promise<ExecutionView> {
@@ -339,10 +375,10 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
      * The shop is emptied, not deleted, so a slower request cannot save on top of the version it once read.
      */
     async reset(owner: string, scenarioId: string): Promise<void> {
-      const world = await read(owner, scenarioId);
-      if (world.executions.some((e) => e.heldUntil && Date.parse(e.heldUntil) > now().getTime())) throw new RequestError("sedang_dijalankan");
-      await store.clearRuns(owner, scenarioId);
-      await change(owner, scenarioId, () => ({ world: emptyWorld(), result: undefined }));
+      const saved = await store.readWorld(owner, scenarioId);
+      const result = await store.resetScenario(owner, scenarioId, saved?.version ?? 0, now());
+      if (result === "busy") throw new RequestError("sedang_dijalankan");
+      if (result === "conflict") throw new RequestError("data_berubah");
     },
 
     async shop(owner: string, scenarioId: string, dataset: Dataset): Promise<ShopView> {
@@ -375,6 +411,6 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
     const order = orderOf(world, record.id);
     if (!order) throw new RequestError("belum_dijalankan");
     if (orderStatus(order, now()) !== "diproses") throw new RequestError("tidak_bisa_dibatalkan");
-    return { type: "pesanan", number: order.number, cost: order.cost, emailStays: execution.email?.status === "terkirim" };
+    return { type: "pesanan", number: order.number, cost: order.cost, emailStays: execution.email?.status === "terkirim" || execution.email?.status === "tidak_pasti" };
   }
 }

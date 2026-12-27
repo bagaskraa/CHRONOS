@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "outbox": "node --env-file-if-exists=.env.local scripts/outbox-worker.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

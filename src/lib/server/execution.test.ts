@@ -4,6 +4,7 @@ import { ASSUMPTIONS } from "@/lib/data/scenario";
 import { DEFAULT_RULES } from "@/lib/policy/echo";
 import { approvalHash, proposalHashOf } from "@/lib/server/approval";
 import { emailFromEnv, type EmailConfig } from "@/lib/server/email";
+import { outbox } from "./outbox";
 import { executor } from "@/lib/server/execution";
 import { memoryStore } from "@/lib/server/memory-store";
 import { sqlStore } from "@/lib/server/sql-store";
@@ -60,7 +61,8 @@ describe.each<[string, () => AgentStore]>([
     return { actions, fetch, log, mails };
   }
   async function approved(action: ProposedAction, overrides: Partial<RunRecord> = {}) {
-    const run = record(action, overrides);
+    const run = record(action, { generation: (await store.readWorld("rina", overrides.scenarioId ?? "S1"))?.world.generation ?? 0, ...overrides });
+    if (action.type === "pesan_sampel") await setup().actions.moveSupply(run, { active: true, availableMl: 500_000 });
     const tokenHash = approvalHash("token", run.proposalHash!);
     await store.saveRun(run, { tokenHash, expiresAt: new Date(time.getTime() + 30 * 60_000) });
     expect(await store.decide({ id: run.id, owner: run.owner, tokenHash, now: time, approve: true })).toBe("approved");
@@ -68,6 +70,33 @@ describe.each<[string, () => AgentStore]>([
   }
   const world = async () => (await store.readWorld("rina", "S1"))!.world;
   const types = async () => (await world()).history.map((h) => h.type);
+
+  it("reset isolates generation and rejects an old version without deleting newer work", async () => {
+    const { actions } = setup();
+    const first = await approved(TASK);
+    await actions.carryOut(first);
+    const old = (await store.readWorld("rina", "S1"))!;
+    await actions.reset("rina", "S1");
+    expect((await world()).generation).toBe(1);
+    expect(await store.getRun(first.record.id, "rina")).toBeNull();
+    expect(await store.resetScenario("rina", "S1", old.version, time)).toBe("conflict");
+    expect(await store.writeWorld({ owner: "rina", scenarioId: "S1", version: old.version + 1, world: old.world, now: time })).toBe(false);
+  });
+
+  it("undo rollback preserves the world and approval when storage fails", async () => {
+    const { actions } = setup();
+    const run = await approved(TASK);
+    await actions.carryOut(run);
+    const { approval } = await actions.askUndo(run.record);
+    const before = await world();
+    const spend = await store.monthSpend("rina", "S1", time);
+    vi.spyOn(store, "commitUndo").mockRejectedValueOnce(new Error("storage unavailable"));
+    await expect(actions.decideUndo(run.record, approval.token, true)).rejects.toThrow("storage unavailable");
+    expect(await world()).toEqual(before);
+    expect((await store.getRun(run.record.id, "rina"))?.status).toBe("approved");
+    expect(await store.monthSpend("rina", "S1", time)).toBe(spend);
+    await expect(actions.decideUndo(run.record, approval.token, true)).resolves.toMatchObject({status:"reverted"});
+  });
 
   it("puts a task on the list for seven days, once, and at no cost", async () => {
     const { actions, fetch } = setup();
@@ -116,7 +145,7 @@ describe.each<[string, () => AgentStore]>([
     // The real address is shown in the text, and never used as a recipient.
     expect(mails()[0].text).toContain("sales@pemasok-asli.test");
     expect(mails()[0].text).toContain("https://www.tokopedia.com/find/susu");
-    expect(await types()).toEqual(["disetujui", "pesanan_dibuat", "email", "selesai"]);
+    expect(await types()).toEqual(["disetujui", "pesanan_dibuat", "selesai", "email"]);
   });
 
   it("orders once and writes once when ten requests come at the same time", async () => {
@@ -137,33 +166,147 @@ describe.each<[string, () => AgentStore]>([
     expect((await world()).orders.map((o) => o.number).sort()).toEqual(["PO-0001", "PO-0002", "PO-0003"]);
   });
 
-  it.each<[string, () => Response | Promise<Response>, string, string]>([
-    ["refuses", () => new Response("{}", { status: 422 }), "failed", "gagal"],
-    ["breaks", () => new Response("{}", { status: 500 }), "unknown", "tidak_pasti"],
-    ["does not answer", () => Promise.reject(new Error("timeout")), "unknown", "tidak_pasti"],
-  ])("keeps the order when the mail service %s, and repeats only the email", async (_name, broken, status, email) => {
-    let answer = broken;
-    const { actions, mails } = setup(() => answer());
+  it.each([
+    [422, "gagal"],
+    [500, "tidak_pasti"],
+    [408, "tidak_pasti"],
+  ] as const)("keeps the order without blind resends after HTTP %i", async (code, email) => {
+    const { actions, mails } = setup(() => new Response("{}", { status: code }));
     const run = await approved(SAMPLE);
-    expect(await actions.carryOut(run)).toMatchObject({ execution: { status, order: { number: "PO-0001" }, email: { status: email } } });
-    answer = () => Response.json({ id: "email-2" });
+    const first = await actions.carryOut(run);
+    expect(first).toMatchObject({ execution: { status: "executed", order: { number: "PO-0001" }, email: { status: email } } });
     wait(5);
-    expect(await actions.carryOut(run)).toMatchObject({ execution: { status: "executed", order: { number: "PO-0001" }, email: { status: "terkirim", id: "email-2" } } });
-    // The same key with the same content is what makes the mail service send it only once.
-    expect(mails()[1]).toEqual(mails()[0]);
+    expect(await actions.carryOut(run)).toEqual(first);
+    expect(mails()).toHaveLength(1);
   });
 
-  it("finishes the work of a server that stopped halfway, but not while it may still be busy", async () => {
-    let stuck = true;
-    const { actions } = setup(() => (stuck ? new Promise<Response>(() => {}) : Response.json({ id: "email-1" })));
+  it("reconciles a lost commit response and duplicate execute", async () => {
+    const { actions, mails } = setup();
     const run = await approved(SAMPLE);
-    void actions.carryOut(run);
-    await vi.waitFor(async () => expect((await world()).orders).toHaveLength(1));
-    await expect(actions.carryOut(run)).rejects.toMatchObject({ code: "sedang_dijalankan" });
-    wait(2);
-    stuck = false;
-    expect(await actions.carryOut(run)).toMatchObject({ execution: { status: "executed", order: { number: "PO-0001" } } });
+    const commit = store.commitOrder.bind(store);
+    vi.spyOn(store, "commitOrder").mockImplementationOnce(async input => {
+      await commit(input);
+      throw new Error("lost response");
+    });
+    const first = await actions.carryOut(run);
+    expect(await actions.carryOut(run)).toEqual(first);
     expect((await world()).orders).toHaveLength(1);
+    expect(await store.readJob("rina", run.record.id)).toMatchObject({ status: "sent", message_id: "email-1" });
+    expect(mails()).toHaveLength(1);
+  });
+
+  it("reports uncertainty when the commit and lookup responses are both lost", async () => {
+    const { actions, mails } = setup();
+    const run = await approved(SAMPLE);
+    const commit = store.commitOrder.bind(store);
+    vi.spyOn(store, "commitOrder").mockImplementationOnce(async input => {
+      await commit(input);
+      throw new Error("lost response");
+    });
+    vi.spyOn(store, "readJob").mockRejectedValueOnce(new Error("unreachable"));
+    expect(await actions.carryOut(run)).toMatchObject({ execution: { status: "unknown" } });
+    expect(mails()).toHaveLength(0);
+    expect(await actions.carryOut(run)).toMatchObject({ execution: { order: { number: "PO-0001" } } });
+    expect((await world()).orders).toHaveLength(1);
+    expect(mails()).toHaveLength(1);
+  });
+
+  it("recovers after a crash after commit, even with two workers", async () => {
+    const { actions, fetch } = setup();
+    const run = await approved(SAMPLE);
+    vi.spyOn(store, "claimJobs").mockRejectedValueOnce(new Error("offline"));
+    await actions.carryOut(run);
+    expect(await store.readJob("rina", run.record.id)).toMatchObject({ status: "queued" });
+    const { outbox } = await import("./outbox");
+    const worker = outbox({ store, config: { email: MAIL }, log: vi.fn(), now: () => time, fetch: fetch as typeof globalThis.fetch });
+    await Promise.all([worker.drainOutbox(time, 10), worker.drainOutbox(time, 10)]);
+    expect(fetch).toHaveBeenCalledOnce();
+    expect((await world()).orders).toHaveLength(1);
+    expect(await actions.view(run.record)).toMatchObject({ email: { id: "email-1" } });
+  });
+
+  it("cancels queued mail on reset and ignores a late event in the new generation", async () => {
+    const { actions, fetch } = setup();
+    const run = await approved(SAMPLE);
+    vi.spyOn(store, "claimJobs").mockRejectedValueOnce(new Error("offline"));
+    await actions.carryOut(run);
+    await actions.reset("rina", "S1");
+    expect(await store.readJob("rina", run.record.id)).toMatchObject({ status: "cancelled" });
+    expect(await store.claimJobs(time, 5, "worker")).toEqual([]);
+    await actions.delivered({ owner: "rina", scenarioId: "S1", runId: run.record.id, messageId: "late", delivery: "sampai" });
+    expect((await world()).history).toEqual([]);
+    expect(fetch).not.toHaveBeenCalled();
+  });
+
+  it("escalates unresolved mail without resending and releases undo and reset", async () => {
+    const { actions, fetch, log } = setup(() => new Response(null, { status: 503 }));
+    const worker = outbox({ store, now: () => time, config: { email: MAIL }, log, fetch });
+    const run = await approved(SAMPLE);
+    await actions.carryOut(run);
+    expect(await worker.drainOutbox(wait(14), 1)).toBe(0);
+    expect(await worker.drainOutbox(wait(1), 1)).toBe(1);
+    expect(await store.readJob("rina", run.record.id)).toMatchObject({ status: "held", attempts: 1 });
+    expect(await actions.view(run.record)).toMatchObject({ email: { status: "tidak_pasti", needsOwnerReview: true } });
+    const { approval } = await actions.askUndo(run.record);
+    await actions.decideUndo(run.record, approval.token, true);
+    await actions.reset("rina", "S1");
+    expect(fetch).toHaveBeenCalledOnce();
+  });
+
+  it("accepts a signed delivery after escalation without another send", async () => {
+    const { actions, fetch, log } = setup(() => new Response(null, { status: 503 }));
+    const worker = outbox({ store, now: () => time, config: { email: MAIL }, log, fetch });
+    const run = await approved(SAMPLE);
+    await actions.carryOut(run);
+    await worker.drainOutbox(wait(15), 1);
+    await actions.delivered({ owner: "rina", scenarioId: "S1", runId: run.record.id, messageId: "late", delivery: "sampai" });
+    expect(await actions.view(run.record)).toMatchObject({ email: { status: "terkirim", id: "late" } });
+    expect(await worker.drainOutbox(wait(15), 1)).toBe(0);
+    expect(fetch).toHaveBeenCalledOnce();
+  });
+
+  it("charges quota once for four attempts of the same message", async () => {
+    const { actions, fetch, log } = setup(() => Response.json({ name: "rate_limit_exceeded" }, { status: 429 }));
+    const worker = outbox({ store, now: () => time, config: { email: MAIL }, log, fetch });
+    const quota = vi.spyOn(store, "takeQuota");
+    const run = await approved(SAMPLE);
+    await actions.carryOut(run);
+    for (const minutes of [1, 5, 15]) await worker.drainOutbox(wait(minutes), 1);
+    expect(fetch).toHaveBeenCalledTimes(4);
+    expect(quota).toHaveBeenCalledOnce();
+  });
+
+  it("holds reset and undo during unknown delivery, then accepts a matching webhook", async () => {
+    const { actions, fetch } = setup(() => new Response(null, { status: 503 }));
+    const run = await approved(SAMPLE);
+    await actions.carryOut(run);
+    const { approval } = await actions.askUndo(run.record);
+    await expect(actions.reset("rina", "S1")).rejects.toThrow("sedang_dijalankan");
+    await expect(actions.decideUndo(run.record, approval.token, true)).rejects.toThrow("sedang_dijalankan");
+    expect(await store.monthSpend("rina", "S1", time)).toBe(199_000);
+    await actions.delivered({ owner: "rina", scenarioId: "S1", runId: run.record.id, messageId: "resolved", delivery: "sampai" });
+    await actions.decideUndo(run.record, approval.token, true);
+    expect(await store.monthSpend("rina", "S1", time)).toBe(0);
+    expect(fetch).toHaveBeenCalledOnce();
+  });
+
+  if (name === "PostgreSQL") it("rolls back the order cancellation, budget and queue if audit insertion fails", async () => {
+    const { actions } = setup();
+    const run = await approved(SAMPLE);
+    vi.spyOn(store, "claimJobs").mockRejectedValueOnce(new Error("offline"));
+    await actions.carryOut(run);
+    const { approval } = await actions.askUndo(run.record);
+    const before = await world();
+    await database.db.exec("alter table agent_audit_log add constraint test_abort check (kind not in ('reverted','reset')) not valid");
+    try {
+      await expect(actions.decideUndo(run.record, approval.token, true)).rejects.toThrow("test_abort");
+      await expect(actions.reset("rina", "S1")).rejects.toThrow("test_abort");
+      expect(await store.readJob("rina", run.record.id)).toMatchObject({ status: "queued" });
+      expect(await store.monthSpend("rina", "S1", time)).toBe(199_000);
+      expect(await world()).toEqual(before);
+    } finally {
+      await database.db.exec("alter table agent_audit_log drop constraint test_abort");
+    }
   });
 
   it("says so when no mail service is set up or the device sent enough", async () => {
@@ -244,7 +387,7 @@ describe.each<[string, () => AgentStore]>([
       const [run, promo, elsewhere] = [await approved(SAMPLE), await approved(PROMO), await approved(PROMO, { scenarioId: "S2" })];
       for (const r of [run, promo, elsewhere]) await actions.carryOut(r);
       await actions.reset("rina", "S1");
-      expect(await world()).toEqual({ orders: [], tasks: [], catalog: [], executions: [], history: [], quotes: {}, months: [], reports: [] });
+      expect(await world()).toEqual({ generation: 1, orders: [], tasks: [], catalog: [], executions: [], history: [], quotes: {}, months: [], reports: [] });
       // This request had read its approval just before the reset.
       await expect(actions.carryOut(run)).rejects.toMatchObject({ code: "persetujuan_tidak_cocok" });
       expect((await world()).orders).toEqual([]);
@@ -253,7 +396,7 @@ describe.each<[string, () => AgentStore]>([
       expect(await actions.carryOut(await approved(SAMPLE))).toMatchObject({ execution: { status: "executed", order: { number: "PO-0001" } } });
     });
 
-    it("waits for an action that is still going on, but not for a server that is gone", async () => {
+    it("waits for reconciliation after losing a worker and ignores late webhook after reset", async () => {
       const { actions } = setup(() => new Promise<Response>(() => {}));
       const run = await approved(SAMPLE);
       void actions.carryOut(run);
@@ -261,7 +404,13 @@ describe.each<[string, () => AgentStore]>([
       await expect(actions.reset("rina", "S1")).rejects.toMatchObject({ code: "sedang_dijalankan" });
       expect(await store.getRun(run.record.id, "rina")).not.toBeNull();
       wait(2);
+      await actions.carryOut(run);
+      await expect(actions.reset("rina", "S1")).rejects.toMatchObject({ code: "sedang_dijalankan" });
+      const event = { owner: "rina", scenarioId: "S1", runId: run.record.id, messageId: "mail", delivery: "sampai" } as const;
+      await actions.delivered(event);
       await actions.reset("rina", "S1");
+      await actions.delivered(event);
+      expect((await world()).history).toEqual([]);
       expect((await world()).orders).toEqual([]);
     });
 
@@ -314,6 +463,7 @@ describe.each<[string, () => AgentStore]>([
       expect(await actions.carryOut(after)).toMatchObject({ execution: { status: "reverted", order: { status: "dibatalkan" } } });
       expect(fetch).toHaveBeenCalledOnce();
       expect((await types()).filter((t) => t === "pesanan_dibatalkan")).toHaveLength(1);
+      expect((await world()).supplies?.["web-susu-1"]?.availableMl).toBe(500_000);
     });
 
     it("needs its own fresh token, and stops when the owner says no", async () => {

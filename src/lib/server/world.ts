@@ -1,4 +1,5 @@
 import type { ProposedAction, TaskName } from "@/lib/agent/types";
+import { stockAmount, type Supply } from "./supplier-check";
 import type { MonthEffects } from "@/lib/data/next-month";
 import type { OfferIdea } from "@/lib/engine/offer-ideas";
 import type { RealityReport, RunningLever } from "@/lib/engine/reality";
@@ -8,6 +9,8 @@ import type { RealityReport, RunningLever } from "@/lib/engine/reality";
  * One per device and example business. The functions here are pure. `execution.ts` stores the outcome.
  */
 export type World = {
+  /** Advances on reset. Existing worlds start at generation zero. */
+  generation?: number;
   orders: Order[];
   /** Work the owner agreed to do. */
   tasks: Task[];
@@ -16,8 +19,10 @@ export type World = {
   executions: Execution[];
   /** Only ever added to. */
   history: HistoryEvent[];
-  /** The stand-in supplier's price for a run, when it moved after the proposal. */
+  /** Prices per supplier and quantity. Older snapshots used the run id. */
   quotes: Record<string, number>;
+  /** Demo stock is shared across runs in this scenario. Older worlds have no overrides. */
+  supplies?: Record<string, Supply>;
   /** Example businesses only: the months that the demo has skipped ahead. */
   months: MonthEffects[];
   /** Reality Monitor, one per month, the newest last. */
@@ -59,6 +64,8 @@ export type EmailResult = {
   status: "terkirim" | "gagal" | "tidak_pasti" | "tidak_diatur" | "jatah_habis";
   id: string | null;
   at: string;
+  needsOwnerReview?: boolean;
+  ownerMessage?: string;
   /** What the mail service told us later. `terpental` = the inbox refused it. */
   delivery?: { status: Delivery; at: string };
 };
@@ -146,7 +153,7 @@ export function claim(world: World, runId: string, holder: string, now: Date, se
 }
 
 /** Asking twice gives the same order, so a repeated request never buys twice. */
-export function placeOrder(world: World, runId: string, action: Extract<ProposedAction, { type: "pesan_sampel" }>, cost: number, now: Date): World {
+export function placeOrder(world: World, runId: string, action: Extract<ProposedAction, { type: "pesan_sampel" }>, cost: number, now: Date, supply: Supply): World {
   if (orderOf(world, runId)) return world;
   const order: Order = {
     number: `PO-${String(world.orders.length + 1).padStart(4, "0")}`,
@@ -160,7 +167,11 @@ export function placeOrder(world: World, runId: string, action: Extract<Proposed
     createdAt: now.toISOString(),
     cancelledAt: null,
   };
-  return log({ ...world, orders: [...world.orders, order] }, runId, "pesanan_dibuat", now, order.number);
+  const stock = stockAmount(action);
+  const available = stock && supply[stock.field];
+  if (!supply.active || !stock || available == null || available < stock.amount) throw new Error("Insufficient stock");
+  const supplies = { ...world.supplies, [action.supplierId]: { ...supply, [stock.field]: available - stock.amount } };
+  return log({ ...world, supplies, orders: [...world.orders, order] }, runId, "pesanan_dibuat", now, order.number);
 }
 
 type TaskAction = Extract<ProposedAction, { type: "jadwalkan_tugas" }>;
@@ -195,6 +206,16 @@ function addVersion(world: World, runId: string, active: CatalogChange[], offers
 
 /** Takes back only what this run changed, so another promo that started later stays on. */
 export function undo(world: World, runId: string, action: ProposedAction, now: Date): World {
+  if (action.type === "pesan_sampel") {
+    const supply = world.supplies?.[action.supplierId];
+    const order = orderOf(world, runId);
+    const stock = stockAmount(action);
+    const available = stock && supply?.[stock.field];
+    if (order && !order.cancelledAt && supply && stock && available != null) {
+      const restored = { ...supply, [stock.field]: available + stock.amount };
+      world = { ...world, supplies: { ...world.supplies, [action.supplierId]: restored } };
+    }
+  }
   const change = changeOf(action);
   const undone = action.type === "jadwalkan_tugas" ? endTask(world, runId, "cancelledAt", now) : change
     ? addVersion(world, runId, activeChanges(world).filter((c) => c !== change), { ...activeOffers(world), [change]: undefined }, "dikembalikan", now)

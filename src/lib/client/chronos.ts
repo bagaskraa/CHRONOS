@@ -1,4 +1,4 @@
-import type { AccountView, Approval, Briefing, ExecutionView, LimitedReason, Mode, MonitorView, ScenarioItem, ShopView, StreamEvent, TwinView, UndoImpact, UploadAnswer, UploadItem } from "@/lib/agent/events";
+import type { AccountView, Approval, AuditView, Briefing, ExecutionView, LimitedReason, Mode, MonitorView, ScenarioItem, ShopView, StreamEvent, TwinView, UndoImpact, UploadAnswer, UploadItem } from "@/lib/agent/events";
 import type { Proposal, ProposedAction } from "@/lib/agent/types";
 import type { Worry } from "@/lib/agent/welcome";
 import type { CsvName } from "@/lib/data/csv";
@@ -54,6 +54,9 @@ async function stream(path: string, body: unknown, onEvent: (event: StreamEvent)
       const event = JSON.parse(line) as StreamEvent;
       if (event.type === "done") result = event;
       onEvent(event);
+      if (event.type === "error" && event.code === "sudah_diputuskan") {
+        throw new ChronosError(409, event.code, "Usulan ini sudah diputuskan atau sudah diganti.");
+      }
     }
   }
   if (!result) throw new ChronosError(500, "tidak_dikenal", "Agen berhenti di tengah jalan. Coba lagi.");
@@ -70,12 +73,13 @@ export type DecisionAnswer =
   /** `execution: null` = approved, but the storage did not answer. Offer a button that calls `execute`. */
   | { status: "approved"; action: ProposedAction; contact: { whatsapp: string | null; email: string | null } | null; execution: ExecutionView | null }
   | { status: "perlu_persetujuan_baru"; proposal: Proposal; approval: Approval }
-  | { status: "dibatalkan_aturan"; violations: string[] };
+  | { status: "dibatalkan_aturan"; violations: string[]; alternatives?: string[]; contact?: { whatsapp: string | null; email: string | null } | null };
 export type RunView = { run: Omit<RunRecord, "owner">; status: StoredRun["status"]; expiresAt: string | null; execution: ExecutionView | null };
 type OnEvent = (event: StreamEvent) => void;
 
 export const chronos = {
   scenarios: () => call<{ scenarios: ScenarioItem[] }>("GET", "/api/agent/scenarios"),
+  audit: (scenarioId: string) => call<AuditView>("GET", about("audit", scenarioId)),
   twin: (scenarioId: string) => call<TwinView>("GET", about("twin", scenarioId)),
   /** `worry` is what the owner picked in the welcome. The answer comes back in `hunch`. */
   briefing: (scenarioId: string, worry?: Worry) => call<Briefing>("GET", about("briefing", scenarioId) + (worry ? `&worry=${worry}` : "")),
@@ -97,6 +101,10 @@ export const chronos = {
   finishTask: (runId: string) => call<{ execution: ExecutionView }>("POST", run(runId, "/task-done"), {}),
   contactOpened: (runId: string, channel: "whatsapp" | "email") => call<{ ok: true }>("POST", run(runId, "/contact"), { channel }),
   moveSupplierPrice: (runId: string, percent: number) => call<{ price: number }>("POST", run(runId, "/supplier-price"), { percent }),
+  moveSupplierInventory: (runId: string, active: boolean, stock: { availableG: number | null } | { availablePcs: number | null }) =>
+    call<{ source: "simulasi"; active: boolean } & typeof stock>("POST", run(runId, "/supplier-price"), { active, ...stock }),
+  moveSupplierStock: (runId: string, active: boolean, availableMl: number | null) =>
+    call<{ source: "simulasi"; active: boolean; availableMl: number | null }>("POST", run(runId, "/supplier-price"), { active, availableMl }),
   /** Shows what would change. Nothing changes yet. */
   askUndo: (runId: string) => call<{ impact: UndoImpact; approval: { token: string; expiresAt: string } }>("POST", run(runId, "/undo"), {}),
   decideUndo: (runId: string, token: string, approve: boolean) => call<{ execution: ExecutionView }>("POST", run(runId, "/undo"), { token, approve }),
