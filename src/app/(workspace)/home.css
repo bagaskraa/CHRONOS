@@ -1,0 +1,78 @@
+/* Entry, home, and guided uploads share the workspace palette. */
+.desk {
+  .mast nav a { flex-shrink: 0; }
+  .mast .textlink { flex-shrink: 0; }
+  .welcome {
+    align-items: center;
+    text-align: center;
+    padding: clamp(8px, 2vh, 22px) 0 clamp(20px, 3.8vw, 52px);
+  }
+  .welcome-name { color: var(--accent); font-size: 15px; font-weight: 540; }
+  .welcome h1 { max-width: 23ch; text-wrap: balance; }
+  .welcome p { max-width: 58ch; text-wrap: pretty; }
+  .welcome .worries { justify-content: center; margin-top: 9px; }
+  .worries [aria-pressed=true] { background: var(--wash); border-color: var(--accent); color: var(--accent); }
+  .home-actions { justify-content: center; gap: 12px; }
+  .home-actions .secondary { min-height: 48px; }
+  .home-jobs { gap: 13px; }
+  .job-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap: clamp(12px,1.35vw,20px);
+  }
+  .job {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: left;
+    padding: clamp(18px,1.8vw,26px);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    color: var(--muted);
+    background: var(--paper);
+    gap: 6px;
+    font-size: 14px;
+  }
+  .job .between { margin-bottom: 20px; }
+  .job .between svg:first-child, .job:hover .between, .recent-run:hover h3 { color: var(--accent); }
+  .job strong { color: var(--ink); font-size: 19px; letter-spacing: -.03em; }
+  .job:hover { background: var(--tint); border-color: var(--accent); }
+  .reminders > .between + .between { padding-top: 12px; border-top: 1px solid var(--edge); }
+  .reminders > .between > div { flex: 1 1 440px; }
+  .reminders h3 { margin-block: 4px; }
+  .recent-run { padding-block: 14px; flex-wrap: nowrap; }
+  .recent-run h3 { margin-top: 4px; }
+  .recent-run:last-child { padding-bottom: 0; }
+  .upload-details[hidden], .upload-guide [hidden] { display: none; }
+  .upload-guide .upload-row:first-of-type { padding-top: 0; }
+  .upload-guide .upload-row:last-of-type { padding-bottom: 0; }
+  .upload-guide .upload-row button { margin-top: 12px; }
+}
+@media (min-width: 981px) and (max-width: 1270px) {
+  .desk .mast nav a { padding-inline: 8px; gap: 6px; }
+  .desk .mast .bar { gap: 10px; }
+}
+@media (min-width: 981px) and (max-width: 1100px) {
+  .desk .mast nav svg { display: none; }
+}
+@media (max-width: 980px) {
+  .desk .job-list { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .desk .job .between { margin-bottom: 8px; }
+}
+@media (max-width: 600px) {
+  .desk {
+    .mast nav { gap: 0; padding-inline: 1%; }
+    .mast nav a { min-width: 0; padding-inline: 0; font-size: clamp(10px, 2.95vw, 12px); }
+    .welcome h1 { font-size: clamp(33px,9vw,40px); }
+    .welcome img { width: 48px; }
+    .welcome .worries { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+    .worries button { padding: 8px; height: 100%; font-size: 13px; }
+    .home-actions { width: 100%; gap: 9px; }
+    .home-actions > * { width: 100%; }
+    .job-list { grid-template-columns: 1fr; gap: 9px; }
+    .job { display: grid; grid-template-columns: 32px 1fr; column-gap: 12px; padding: 16px; }
+    .job strong { font-size: 17px; }
+    .job .between { grid-row: span 2; align-self: start; margin: 0; }
+    .job .between svg:last-child { display: none; }
+  }
+}

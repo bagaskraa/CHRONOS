@@ -1,10 +1,12 @@
 "use client";
 
-import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import type { Approval, StreamEvent } from "@/lib/agent/events";
 import type { Worry } from "@/lib/agent/welcome";
-import { chronos, ChronosError, type DecisionAnswer, type Done } from "@/lib/client/chronos";
+import { chronos, ChronosError, type DecisionAnswer, type Done, type Profile } from "@/lib/client/chronos";
+import { sameAccount } from "../beranda/entry";
+import { replacedProposal, rooms } from "../ruang/session";
 import { actionName } from "./format";
 import { Notice } from "./parts";
 
@@ -18,7 +20,7 @@ async function directory() {
 }
 
 type Directory = Awaited<ReturnType<typeof directory>>;
-type Scope = Directory & { id: string; worry?: Worry; open: (id: string, worry?: Worry) => void };
+type Scope = Directory & { id: string; worry?: Worry; open: (id?: string, worry?: Worry) => void };
 type Contact = Extract<DecisionAnswer, { status: "approved" }>["contact"];
 type Entry = {
   id: string; title: string; at: string; source?: string; snapshot?: string;
@@ -43,8 +45,8 @@ function getEntries(id: string, account: Directory["account"]): Entry[] {
 }
 
 // Replies can refer back to a proposal. Only the original proposal ID may be used to decide.
-async function analysis(id: string, scenarioId: string, entries: Entry[]) {
-  const latest = await chronos.read(id);
+async function analysis(id: string, scenarioId: string, entries: Entry[], saved?: Awaited<ReturnType<typeof chronos.read>>) {
+  const latest = saved ?? await chronos.read(id);
   const proposalId = latest.run.followUp?.proposalId;
   const view = proposalId && latest.run.result.status !== "usulan_siap" ? await chronos.read(proposalId) : latest;
   if ([view, latest].some(v => v.run.scenarioId !== scenarioId)) throw new Error("Skenario berbeda");
@@ -61,10 +63,10 @@ async function analysis(id: string, scenarioId: string, entries: Entry[]) {
 }
 
 async function businessData(id: string) {
-  const [twin, shop, monitor, quota] = await Promise.all([
-    chronos.twin(id), chronos.shop(id), chronos.monitor(id), chronos.quota(),
+  const [twin, shop, monitor, quota, history] = await Promise.all([
+    chronos.twin(id), chronos.shop(id), chronos.monitor(id), chronos.quota(), chronos.sessions(id),
   ]);
-  return { twin, shop, monitor, quota };
+  return { twin, shop, monitor, quota, ...history };
 }
 
 type Data = Awaited<ReturnType<typeof businessData>>;
@@ -92,6 +94,14 @@ function useControls(scope: Scope, initial: Startup) {
   const [noticePath, setNoticePath] = useState(path);
   const [uploads, setUploads] = useState(scope.uploads);
   const [data, setData] = useState(initial.data);
+  const reloadSessions = useCallback(async () => {
+    const history = await chronos.sessions(id);
+    setData(old => ({...old, ...history}));
+  }, [id]);
+  async function saveProfile(changes: Profile) {
+    const { profile } = await chronos.saveProfile(id, changes);
+    setData(old => ({...old, profile}));
+  }
   const [selection, setSelection] = useState(initial.selection);
   const [entries, setEntries] = useState(initial.entries);
   const [events, setEvents] = useState<StreamEvent[]>([]);
@@ -101,12 +111,14 @@ function useControls(scope: Scope, initial: Startup) {
   const [busy, setBusy] = useState(false);
   const lock = useRef(false);
   const abort = useRef<AbortController | null>(null);
+  useEffect(() => () => abort.current?.abort(), [path]);
   const [running, setRunning] = useState(false);
   const canWrite = account.role === "owner";
   const view = selection?.view;
   const latest = selection?.latest;
   const entry = entries.find(item => item.id === view?.run.id);
-  const outdated = !!entry?.snapshot && entry.snapshot !== data.twin.snapshotId;
+  const original = view?.run.dataSnapshotId ?? entry?.snapshot ?? view?.run.snapshotId;
+  const outdated = !!original && original !== data.twin.snapshotId;
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => {
     const timer = setInterval(() => setNow(Date.now()), 15_000);
@@ -114,6 +126,10 @@ function useControls(scope: Scope, initial: Startup) {
   }, []);
   const expired = !!view?.expiresAt && Date.parse(view.expiresAt) <= now;
   const waiting = entries.filter(e => e.approval && Date.parse(e.approval.expiresAt) > now && e.snapshot === data.twin.snapshotId);
+  // The server can remind another tab, but the token stays in the original tab.
+  const reminders = data.sessions.flatMap(s => s.status === "pending_approval" && s.proposalId &&
+    s.snapshot === data.twin.snapshotId && s.expiresAt && Date.parse(s.expiresAt) > now
+    ? [{ id: s.proposalId, title: s.title }] : []);
   const approval = !outdated && !expired && view?.status === "pending_approval" && entry?.approval?.proposalHash === view.run.proposalHash
     ? entry?.approval : null;
 
@@ -166,6 +182,29 @@ function useControls(scope: Scope, initial: Startup) {
     setData(next);
   }
 
+  const verifyAccount = useEffectEvent(async (signal: AbortSignal) => {
+    try {
+      const current = await chronos.me();
+      if (signal.aborted) return;
+      if (!sameAccount(account, current)) {
+        abort.current?.abort();
+        clearRuns(id, account);
+        scope.open();
+        router.replace("/beranda");
+        return;
+      }
+      if (path === "/beranda" && !lock.current) void task(() => refresh(""));
+    } catch (error) {
+      if (!signal.aborted) { setNoticePath(path); setError(errorText(error)); }
+    }
+  });
+  useEffect(() => {
+    const controller = new AbortController();
+    const check = () => void verifyAccount(controller.signal);
+    window.addEventListener("focus", check);
+    return () => { controller.abort(); window.removeEventListener("focus", check); };
+  }, []);
+
   async function savedUpload(uploadId: string) {
     clearRuns(uploadId, account);
     if (uploadId === id) {
@@ -177,17 +216,26 @@ function useControls(scope: Scope, initial: Startup) {
     setUploads((await chronos.uploads()).uploads);
   }
 
-  async function remember(runId: string, token: Approval | null, title: string, replaces?: string) {
-    const source = entries.find(e => e.id === replaces)?.source ?? replaces;
-    const next = [{ id: runId, title, at: new Date().toISOString(), approval: token, source, snapshot: data.twin.snapshotId },
-      ...entries.filter(e => e.id !== runId).map(e => e.id === replaces ? { ...e, approval: null } : e)];
+  async function remember(runId: string, token: Approval | null, title: string) {
+    const pending = { id: runId, title, at: new Date().toISOString(), approval: token, snapshot: data.twin.snapshotId };
+    const previous = entries.filter(e => e.id !== runId);
     // Persist the single-use credential before fetching the server's audit log.
+    save([pending, ...previous]);
+    const latest = await chronos.read(runId);
+    const replaced = replacedProposal(latest.run);
+    const source = entries.find(e => e.id === replaced)?.source ?? replaced;
+    const heading = latest.run.module && !token ? rooms[latest.run.module].title : title;
+    const next = [{ ...pending, title:heading, source, at:latest.run.createdAt },
+      ...previous.map(e => e.id === replaced ? {...e,approval:null} : e)];
     save(next);
-    const { latest } = await read(runId, next);
-    save([{ ...next[0], at: latest.run.createdAt }, ...next.slice(1)]);
+    const result = await analysis(runId, id, next, latest);
+    setSelection(result);
+    setUnsaved(null);
+    await reloadSessions();
   }
 
-  function stream(flow: Flow, kind: "start" | "revise" | "ask") {
+  function stream(flow: Flow, kind: "start" | "revise" | "ask", destination?: (runId: string) => string) {
+    const origin = location.href;
     return task(async () => {
       const controller = new AbortController();
       abort.current = controller;
@@ -204,10 +252,12 @@ function useControls(scope: Scope, initial: Startup) {
         } else {
           const result = done.result;
           const title = result.status === "usulan_siap" ? actionName(result.proposal.action) : kind === "ask" ? "Pesan lanjutan" : "Analisis laba";
-          await remember(done.runId, done.approval, title,
-            kind === "revise" || (kind === "ask" && result.status === "usulan_siap") ? view?.run.id : undefined);
+          await remember(done.runId, done.approval, title);
         }
-        router.push("/keputusan");
+        if (location.href === origin) {
+          if (destination && done.saved) router.replace(destination(done.runId));
+          else router.push("/keputusan");
+        }
         if (path === "/keputusan") window.scrollTo({ top: 0 });
         const quota = await chronos.quota();
         setData(old => ({ ...old, quota }));
@@ -265,8 +315,8 @@ function useControls(scope: Scope, initial: Startup) {
 
   return {
     ...scope, ...data, uploads, savedUpload, entry, entries, view, latest, approval, outdated, evidence: selection?.evidence,
-    expired, waiting, events, busy, running, unsaved, canWrite, error: noticePath === path ? error : "", message: noticePath === path ? message : "",
-    task, stream, decision, remember, review, refresh, reset, stop: () => abort.current?.abort(),
+    expired, waiting, reminders, events, busy, running, unsaved, canWrite, error: noticePath === path ? error : "", message: noticePath === path ? message : "",
+    task, stream, decision, remember, review, refresh, reset, saveProfile, reloadSessions, stop: () => abort.current?.abort(),
     notify: (text: string) => { setNoticePath(path); setMessage(text); }, dismiss: () => { setError(""); setMessage(""); },
   };
 }
@@ -306,11 +356,13 @@ export function Workspace({ children }: { children: ReactNode }) {
     let active = true;
     async function load() {
       const scope = await directory();
-      const preferred = request.id || sessionStorage.getItem("chronos:shop");
+      const preferred = request.id || (await chronos.lastScenario()).scenarioId;
       const id = [...scope.uploads, ...scope.scenarios].find(s => s.id === preferred)?.id || "S1";
+      if (request.id === id && scope.account.role === "owner" && active) {
+        await chronos.saveProfile(id, { started: true, ...(request.worry && { worry: request.worry }) });
+      }
       const initial = await loadBusiness(id, scope.account);
       if (active) {
-        sessionStorage.setItem("chronos:shop", id);
         setReady({ scope, initial });
       }
     }
@@ -321,5 +373,5 @@ export function Workspace({ children }: { children: ReactNode }) {
   // Keep every page in the prerendered route tree while its data is loading.
   if (!ready) return <><Loading error={error} retry={() => open()} />{children}</>;
   const id = ready.initial.data.twin.scenario.id;
-  return <Ready key={id} scope={{ ...ready.scope, id, open, worry: request.worry }} initial={ready.initial}>{children}</Ready>;
+  return <Ready key={id} scope={{ ...ready.scope, id, open, worry: request.worry ?? ready.initial.data.profile.worry }} initial={ready.initial}>{children}</Ready>;
 }

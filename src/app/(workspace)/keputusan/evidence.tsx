@@ -46,11 +46,12 @@ export function Evidence({ steps, result }: { steps: RunView["run"]["steps"]; re
             <a className="textlink" href={offer.source.url} target="_blank" rel="noopener noreferrer">Sumber · {time(offer.source.checkedAt)}<Icon name="launch" size={14} /></a> : <small>Data contoh</small>}
           {!offer.meetsSpec && <Notice>Spesifikasi tidak sesuai kebutuhan.</Notice>}
           {cost && <div className="facts">
-            <Fact title="Biaya bulanan saat ini">{search?.biaya_sekarang_per_bulan?.value}</Fact>
+            <Fact title="Biaya bulanan saat ini">{search?.biaya_sekarang_per_bulan?.value ?? "Belum diketahui"}</Fact>
             <Fact title="Perkiraan biaya bulanan">{offer.shipping === null && "Mulai "}{cost.biaya_per_bulan.value}</Fact>
             <Fact title="Biaya sekali beli">{cost.pembelian_minimum.value}</Fact>
           </div>}
           <small>Minimum {offer.minOrder === null ? "belum diketahui" : num(offer.minOrder) + " " + offer.unit} · Ongkir {money(offer.shipping)} · Masa simpan {offer.shelfLifeDays === null ? "belum diketahui" : offer.shelfLifeDays + " hari"}</small>
+          {cost?.belum_terverifikasi?.length ? <small>Belum terverifikasi · {cost.belum_terverifikasi.map(label).join(", ")}</small> : null}
           {cost?.harus_beli_lebih_dari_kebutuhan && <Notice>Jumlah minimum melebihi kebutuhan. {cost.sisa_keburu_rusak && "Sisa berisiko rusak."}</Notice>}
         </div>;
       })}

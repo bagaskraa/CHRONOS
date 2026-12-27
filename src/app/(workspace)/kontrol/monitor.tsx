@@ -7,7 +7,7 @@ import { useDesk } from "../_ui/workspace";
 export function Monitor() {
   const { monitor, twin, id, canWrite, task, busy, refresh, notify } = useDesk();
   const sample = "seed" in twin.dataCard;
-  return <section className="panel stack">
+  return <section id="evaluasi" className="panel stack">
     <div className="between"><h2>Hasil bulanan</h2><small>{period(monitor.current)}</small></div>
     {monitor.waiting.length > 0 && <Notice>Menunggu data sebulan penuh untuk {monitor.waiting.map(label).join(", ")}.</Notice>}
     {!monitor.reports.length && <p>Bandingkan proyeksi dengan laba periode berikutnya. Permintaan sampel saja belum mengubah laba usaha.</p>}

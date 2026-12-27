@@ -2,21 +2,25 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { entryMode } from "../beranda/entry";
 import { chronos } from "@/lib/client/chronos";
 import { Icon, Notice, Primary } from "./parts";
 import { useDesk } from "./workspace";
 
 export function Auth({ signup = false }: { signup?: boolean }) {
-  const { account, busy, task, open } = useDesk();
+  const { account, busy, task, open, twin } = useDesk();
   const [checkEmail, setCheckEmail] = useState(false);
   const router = useRouter();
+  const mode = entryMode(account);
+  useEffect(() => {
+    if (mode !== "login") router.replace("/beranda");
+  }, [mode, router]);
+  if (mode !== "login") return <p role="status">{mode === "demo" ? "Membuka demo…" : "Membuka beranda…"}</p>;
   return <section className="panel stack auth">
     <Icon name="shop" size={52} />
     <h1>{signup ? "Buat akun" : "Masuk"}</h1>
-    {account.loggedIn ? <p>Sudah masuk sebagai {account.email}.</p> :
-      !account.canLogIn ? <Notice>Layanan akun belum diaktifkan. Kamu tetap bisa menggunakan demo di perangkat ini.</Notice> :
-      checkEmail ? <Notice>Periksa email dan buka tautan konfirmasi untuk mengaktifkan akunmu.</Notice> :
+    {checkEmail ? <Notice>Periksa email dan buka tautan konfirmasi untuk mengaktifkan akunmu.</Notice> :
         <form className="stack" onSubmit={event => {
           event.preventDefault();
           const form = new FormData(event.currentTarget);
@@ -27,8 +31,8 @@ export function Auth({ signup = false }: { signup?: boolean }) {
               const result = await chronos.signUp(email, password);
               if (result.status === "cek_email") { setCheckEmail(true); return; }
             } else await chronos.logIn(email, password);
-            open("S1");
-            router.replace("/twin");
+            open();
+            router.replace("/beranda");
           });
         }}>
           <p>Data yang dibuat sebelum masuk tetap terpisah dari akunmu.</p>
@@ -37,7 +41,10 @@ export function Auth({ signup = false }: { signup?: boolean }) {
           <small>Gunakan 8 sampai 72 karakter.</small>
           <Primary disabled={busy}>{signup ? "Daftar" : "Masuk"}</Primary>
         </form>}
-    {account.canLogIn && !account.loggedIn && <Link className="textlink" href={signup ? "/masuk" : "/daftar"}>{signup ? "Sudah punya akun? Masuk" : "Belum punya akun? Daftar"}</Link>}
-    <Link className="secondary" href="/twin">{account.loggedIn ? "Kembali ke ringkasan" : "Lanjut tanpa akun"}</Link>
+    <Link className="textlink" href={signup ? "/masuk" : "/daftar"}>{signup ? "Sudah punya akun? Masuk" : "Belum punya akun? Daftar"}</Link>
+    <button className="secondary" disabled={busy} onClick={() => {
+      if (!("seed" in twin.dataCard)) open("S1");
+      router.push("/beranda");
+    }}>Coba data contoh</button>
   </section>;
 }

@@ -64,7 +64,7 @@ function Menu() {
         <a href="#cara-kerja">Cara Kerja</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <Action href="/twin">Buka Aplikasi</Action>
+      <Action href="/masuk">Buka Aplikasi</Action>
     </header>
   );
 }

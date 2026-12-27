@@ -23,7 +23,7 @@ function Audit() {
       </select>
     </label>}
     {!run ? <p>Setelah kamu menguji strategi, rencana dan langkah perhitungannya muncul di sini.</p> : <>
-      <div className="between"><h3>{run.goal}</h3><Link href="/keputusan" className="textlink">Lihat analisis <Icon name="next" size={15} /></Link></div>
+      <div className="between"><h3>{run.goal}</h3><Link href={run.module ? "/ruang/"+run.module+"?run="+encodeURIComponent(run.id) : "/keputusan"} className="textlink">Lihat analisis <Icon name="next" size={15} /></Link></div>
       <small>{time(run.createdAt)} · {run.mode === "terbatas" ? "Mode terbatas" : "Mode AI"} · Data {run.snapshotId}</small>
       {run.result.plan.length > 0 && <ol>{run.result.plan.map((step, i) => <li key={i}>{step}</li>)}</ol>}
       <details><summary>Target dan batas saat analisis</summary>
@@ -120,7 +120,7 @@ export function Control() {
       <aside className="stack spaced">
         <section className="panel stack">
           <h2>Menunggu persetujuan</h2>
-          {!pending.length && !approval && <>
+          {!pending.length && !approval && view?.status !== "pending_approval" && <>
             <p>Tidak ada usulan yang menunggu di tab ini.</p>
             {canWrite && <Link className="textlink" href="/twin#target">Uji strategi baru <Icon name="next" size={15} /></Link>}
           </>}

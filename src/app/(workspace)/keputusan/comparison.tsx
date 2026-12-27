@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { AssumptionChange } from "@/lib/domain/assumptions";
+import { assumptionFields, changesFrom } from "../ruang/session";
 import type { TestedBranch } from "@/lib/agent/types";
 import { chronos } from "@/lib/client/chronos";
 import { initialProfit, label, money, num, range, scale, signed } from "../_ui/format";
@@ -11,17 +11,8 @@ export function Assumptions() {
   const [changed, setChanged] = useState(false);
   const run = view?.run;
   if (!run || !run.result.tested.length || !latest) return null;
-  const a = run.assumptions;
-  const fields: [AssumptionChange["field"], string, number][] = [
-    ["wasteSaving", "Hemat limbah", a.wasteSaving.base],
-    ["discountSaving", "Hemat diskon", a.discountSaving.base],
-    ["bundle.revenue", "Omzet tambahan paket", a.bundle.revenue.base],
-    ["bundle.cost", "Biaya tambahan paket", a.bundle.cost.base],
-    ["promo.revenue", "Omzet tambahan promo", a.promo.revenue.base],
-    ["promo.cost", "Biaya tambahan promo", a.promo.cost.base],
-    ["bundlePromoOverlap", "Dampak paket dan promo yang tumpang tindih", a.bundlePromoOverlap],
-  ];
-  const editable = !outdated && canWrite && (!view.status || view.status === "pending_approval" || view.status === "rejected");
+  const fields = assumptionFields(run.assumptions);
+  const editable = (!run.module || run.module === "chronos") && !outdated && canWrite && (!view.status || view.status === "pending_approval" || view.status === "rejected");
   return <details className="panel source" id="asumsi">
     <summary><span className="row"><Icon name="control" />{editable ? "Ubah asumsi per bulan" : "Asumsi per bulan"}</span></summary>
     {editable ? <form className="stack" onChange={event => {
@@ -30,7 +21,7 @@ export function Assumptions() {
     }} onSubmit={event => {
       event.preventDefault();
       const form = new FormData(event.currentTarget);
-      const changes = fields.flatMap(([field,, old]) => Number(form.get(field)) === old ? [] : [{ field, value: Number(form.get(field)) }]);
+      const changes = changesFrom(fields, form);
       if (changes.length) void stream((emit, signal) => chronos.changeAssumptions(latest.run.id, changes, emit, signal), "revise");
     }}>
       <p>Ubah satu atau beberapa angka. Hitung ulang akan mengganti usulan lama dan persetujuannya.</p>
@@ -49,9 +40,9 @@ function estimate(branch: TestedBranch, risk: Condition) {
   return branch.stress.find(s => s.kind === risk)?.profit ?? null;
 }
 
-export function Comparison({ branches, target, suggested }: { branches: TestedBranch[]; target: number | null; suggested?: string | null }) {
+export function Comparison({ branches, target, suggested, riskFirst = false }: { branches: TestedBranch[]; target: number | null; suggested?: string | null; riskFirst?: boolean }) {
   const [choice, setChoice] = useState(suggested || branches[0].id);
-  const [risk, setRisk] = useState<Condition>("dasar");
+  const [risk, setRisk] = useState<Condition>(riskFirst ? "terburuk" : "dasar");
   const selected = branches.find(b => b.id === choice) ?? branches[0];
   // Reconstruct the baseline of this run, even after the owner advances the demo by a month.
   const baseline = initialProfit(selected);

@@ -88,12 +88,14 @@ Bedakan angka studi kasus yang tetap dari proyeksi interaktif. [Demo](../src/app
 
 ## 6. Ruang usaha
 
-Empat layar utama memakai [navigasi bersama](../src/app/(workspace)/_ui/shell.tsx) dan [gaya ruang usaha](../src/app/(workspace)/workspace.css). Judul halaman memakai Instrument Serif 40–64 px. Isi, kontrol, dan angka memakai Geist Sans dengan angka tabular. Latar langit dan animasi per kata cukup untuk halaman publik.
+Beranda, ruang percakapan dan layar bisnis memakai [navigasi bersama](../src/app/(workspace)/_ui/shell.tsx) dan [gaya ruang usaha](../src/app/(workspace)/workspace.css). Judul halaman memakai Instrument Serif 40–64 px. Isi, kontrol, dan angka memakai Geist Sans dengan angka tabular. Latar langit dan animasi per kata cukup untuk halaman publik.
 
 Di desktop, pasangkan hasil pada bidang putih dengan pengaturan atau usulan pada bidang oranye muda. Grafik memakai garis acuan yang sama untuk setiap strategi. Di lebar ≤980 px, susun satu kolom dan tempatkan navigasi di bawah. Pintasan menuju target dan usulan mengurangi jarak gulir. Pemilih usaha ada di atas pada semua ukuran layar.
 
 | Layar menurut PRD | Prioritas desain |
 | --- | --- |
+| [Beranda](../src/app/(workspace)/beranda/home.tsx) · `/beranda` | Mulai dari keluhan. Pengguna baru dapat memilih panduan CSV atau data contoh. Saat kembali, lihat tindakan yang perlu ditinjau, pekerjaan jatuh tempo dan percakapan terakhir. |
+| [Ruang kerja](../src/app/(workspace)/ruang/room.tsx) · `/ruang/[modul]` | Pilih Investigasi bisnis, Cari pemasok, Simulasi strategi atau Uji risiko. Percakapan tampil di sebelah bukti dan laporan. Setiap ruang punya riwayat sendiri. Memilih ruang berikutnya membuka pratinjau sebelum pengguna mengirim permintaan. |
 | [Ringkasan](../src/app/(workspace)/twin/twin.tsx) · `/twin` | Grafik dari omzet ke laba, dua periode, biaya bahan, margin, sumber data dan aturan pemilik. **Uji strategi** membuka hasil di Ruang Keputusan. |
 | [Ruang Keputusan](../src/app/(workspace)/keputusan/keputusan.tsx) · `/keputusan` | Bandingkan laba, risiko, asumsi dan penawaran pemasok. Pilihan batang hanya mengubah rincian yang dibaca. Usulan yang bisa disetujui berasal dari server. |
 | [Pusat Kendali](../src/app/(workspace)/kontrol/kontrol.tsx) · `/kontrol` | Pisahkan persetujuan, pelaksanaan, laporan bulanan dan riwayat. Tinjau penerima, biaya dan dampak sebelum menyetujui. Tampilkan pratinjau server sebelum membatalkan. |
@@ -101,7 +103,9 @@ Di desktop, pasangkan hasil pada bidang putih dengan pengaturan atau usulan pada
 | [Data usaha](../src/app/(workspace)/data/data.tsx) · `/data` | Unggah atau ganti CSV, lihat jumlah baris yang diterima, baris bermasalah dan angka yang memakai perkiraan. |
 | [Akun](../src/app/(workspace)/_ui/auth.tsx) · `/masuk` dan `/daftar` | Demo bisa diakses langsung. Tampilkan formulir hanya ketika layanan akun tersedia. Pengguna dengan akses baca tidak mendapat kontrol eksekusi. |
 
-[Pengelola sesi](../src/app/(workspace)/_ui/workspace.tsx) memisahkan usaha dan akun. Daftar analisis dan token persetujuan mengikuti tab melalui `sessionStorage`. Riwayat tindakan dan isi laporan dibaca kembali dari server. Setelah tab ditutup, pemilik perlu membuat usulan baru untuk memperoleh token lain.
+[Pengelola sesi](../src/app/(workspace)/_ui/workspace.tsx) memisahkan usaha dan akun. Pilihan usaha, aturan, percakapan, laporan dan riwayat tindakan dapat dibuka kembali dari server. Token persetujuan dan daftar analisis lokal tetap mengikuti tab melalui `sessionStorage`. Membuka pengingat di tab lain tidak memberi izin untuk menyetujui. Setelah tab ditutup, pemilik perlu membuat usulan baru untuk memperoleh token lain.
+
+Alur ini menghindari permintaan target laba sebelum pemilik memahami masalah. Form target tetap tersedia di Ringkasan. Tampilkan pengingat dari data saat pengguna kembali, tanpa menjalankan model. Laporan di [ruang kerja](../src/app/(workspace)/ruang/report.tsx) harus menyebut versi data dan membedakan simulasi dari tindakan. Uji risiko bersifat eksploratif. Terapkan asumsi ke usulan asal hanya setelah konfirmasi.
 
 Bedakan **data observasi**, **asumsi**, **hasil simulasi**, dan **hasil eksekusi**. Sediakan sumber angka dan waktu pembaruan. Saat data belum tersedia, jelaskan apa yang kurang. Jangan menggantinya dengan nol. Saat permintaan gagal, pertahankan masukan dan beri cara mencoba lagi. Gunakan [klien Chronos](../src/lib/client/chronos.ts) untuk integrasi.
 

@@ -1,5 +1,7 @@
 "use client";
 
+import { Preferences } from "../_ui/preferences";
+import { rooms } from "../ruang/session";
 import Link from "next/link";
 import { useState } from "react";
 import type { PeriodView } from "@/lib/agent/events";
@@ -99,13 +101,13 @@ function Profit({ data, current, select }: { data: PeriodView; current: boolean;
 }
 
 export function Twin() {
-  const { twin, canWrite } = useDesk();
+  const { twin, canWrite, sessions, profile } = useDesk();
   const [current, select] = useState(true);
   const data = current || !twin.previous ? twin.current : twin.previous;
   const { scenario } = twin;
   return <>
     <Heading title={business(scenario)} aside={canWrite && <div className="row">
-      <Link href="/data" className="secondary"><Icon name="upload" />Kelola data</Link>
+      <Preferences/><Link href="/data" className="secondary"><Icon name="upload" />Kelola data</Link>
       <a className="secondary shortcut" href="#target"><Icon name="target" />Atur target</a>
     </div>}>
       <span className="row"><Icon name="calendar" size={16} />{period(data.period)}</span>
@@ -114,7 +116,7 @@ export function Twin() {
     <BriefingPanel />
     <div className="split">
       <Profit data={data} current={current} select={select} />
-      <GoalForm id="target" />
+      <GoalForm key={JSON.stringify(profile.rules)} id="target" />
     </div>
     <div className="pair">
       <section className="panel stack">
@@ -139,6 +141,12 @@ export function Twin() {
         <small>Hanya produk dengan biaya bahan lengkap yang ditampilkan. Margin belum memperhitungkan biaya tetap dan limbah.</small>
       </section>
     </div>
+    {!!sessions.length && <section id="laporan" className="panel stack">
+      <h2>Laporan pekerjaan</h2>
+      {sessions.map(s => <Link className="between fact" key={s.id} href={"/ruang/"+s.module+"?run="+encodeURIComponent(s.id)}>
+        <span>{rooms[s.module].title} · {s.title}</span><Icon name="next"/>
+      </Link>)}
+    </section>}
     <Source />
   </>;
 }

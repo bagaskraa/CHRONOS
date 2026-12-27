@@ -7,8 +7,8 @@ import { Currency, Icon, Primary } from "./parts";
 import { useDesk } from "./workspace";
 
 export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
-  const { twin, id, stream, busy, canWrite, quota, latest } = useDesk();
-  const rules = latest?.run.rules ?? twin.defaultRules;
+  const { twin, id, stream, busy, canWrite, quota, latest, profile } = useDesk();
+  const rules = profile.rules ?? latest?.run.rules ?? twin.defaultRules;
   const [target, setTarget] = useState(String(latest?.run.targetProfit ?? twin.scenario.targetProfit ?? ""));
   const gap = Number(target) - twin.current.profit;
   if (!canWrite) return <section className="panel inspector stack"><h2>Aturan pemilik</h2>
@@ -30,7 +30,7 @@ export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
     }, emit, signal), "start");
   }}>
     <h2 className="row"><Icon name="target" size={22} />Target usaha</h2>
-    <label>Tujuan<input required name="goal" maxLength={300} defaultValue={latest?.run.goal ?? "Naikkan laba bulanan"} /></label>
+    <label>Tujuan<input required name="goal" maxLength={300} defaultValue={(latest?.run.module ? undefined : latest?.run.goal) ?? "Naikkan laba bulanan"} /></label>
     <div>
       <Currency title="Target laba per bulan" name="target" min={1} value={target} onChange={setTarget} />
       {Number(target) > 0 && <small className="gap-note">{twin.current.dataGaps.length ? "Laba saat ini masih berupa batas atas." :

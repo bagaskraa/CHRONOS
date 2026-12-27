@@ -9,8 +9,10 @@ import { useNight } from "../../_theme";
 import { business, label, money } from "./format";
 import { Icon, Modal } from "./parts";
 import { useDesk, useReady } from "./workspace";
+import "../home.css";
 
 const navigation = [
+  ["/beranda", "Beranda", "cup"],
   ["/twin", "Ringkasan", "summary"],
   ["/keputusan", "Keputusan", "choices"],
   ["/kontrol", "Kendali", "control"],
@@ -19,6 +21,8 @@ const navigation = [
 
 function Picker({ close }: { close: () => void }) {
   const { id, open, scenarios, uploads, canWrite } = useDesk();
+  const path = usePathname();
+  const router = useRouter();
   const [query, setQuery] = useState("");
   const filtered = [...uploads, ...scenarios].filter(s =>
     [s.id, s.name, s.businessType, "owner" in s ? s.owner : ""].join(" ").toLowerCase().includes(query.trim().toLowerCase()));
@@ -27,14 +31,17 @@ function Picker({ close }: { close: () => void }) {
     <div className="options">
       {filtered.map(s => <button key={s.id} aria-pressed={s.id === id} onClick={() => {
         close();
-        if (s.id !== id) open(s.id);
+        if (s.id !== id) {
+          open(s.id);
+          if (path.startsWith("/ruang/")) router.replace(path);
+        }
       }}>
         <span>{business(s)}<small>{"savedAt" in s ? "Unggahan" : s.id + " · Contoh"} · {s.businessType}</small></span>
         {s.id === id && <Icon name="check" />}
       </button>)}
       {!filtered.length && <p>Tidak ada usaha yang cocok. Coba kata lain.</p>}
     </div>
-    {canWrite && <Link className="secondary" href="/data" onClick={close}><Icon name="upload" />Kelola data CSV</Link>}
+    {canWrite && <Link className="secondary" href={path.startsWith("/ruang/") ? "/data?module=" + encodeURIComponent(path.split("/")[2]) : "/data"} onClick={close}><Icon name="upload" />Kelola data CSV</Link>}
   </Modal>;
 }
 
@@ -67,24 +74,26 @@ function Frame({ children }: { children: ReactNode }) {
   const [picker, setPicker] = useState(false);
   const [profile, setProfile] = useState(false);
   const [night, toggleNight] = useNight();
+  const auth = path === "/masuk" || path === "/daftar";
+  const shopName = ("seed" in twin.dataCard ? "Contoh · " : "") + business(twin.scenario);
   return <>
     <div className="mast">
       <div className="bar">
         <Link className="brand" href="/" aria-label="Kembali ke beranda Chronos"><Image alt="Chronos" src="/Chronos-Horizontal.svg" width={139} height={34} unoptimized /></Link>
-        <nav aria-label="Ruang usaha">
+        {!auth && <nav aria-label="Ruang usaha">
           {navigation.map(([href, title, icon]) => <Link key={href} href={href} aria-current={path === href ? "page" : undefined}>
             <Icon name={icon} size={19} />{title}
           </Link>)}
-        </nav>
+        </nav>}
         <div className="tools">
-          <button className="selector" disabled={busy} onClick={() => setPicker(true)} aria-label={"Pilih usaha, " + business(twin.scenario)}>
-            <Icon name="shop" size={21} /><span>{business(twin.scenario)}</span><Icon name="down" size={15} />
-          </button>
+          {!auth && <button className="selector" disabled={busy} onClick={() => setPicker(true)} aria-label={"Pilih usaha, " + shopName}>
+            <Icon name="shop" size={21} /><span>{shopName}</span><Icon name="down" size={15} />
+          </button>}
           <button className="icon" role="switch" aria-label="Mode malam" aria-checked={night} onClick={toggleNight}>
             <Icon name={night ? "sun" : "moon"} size={19} />
           </button>
-          {account.loggedIn ? <button className="icon" aria-label="Akun" onClick={() => setProfile(true)}><Icon name="user" /></button>
-            : account.canLogIn && <Link href="/masuk" className="textlink">Masuk</Link>}
+          {!auth && (account.loggedIn ? <button className="icon" aria-label="Akun" onClick={() => setProfile(true)}><Icon name="user" /></button>
+            : account.canLogIn && <Link href="/masuk" className="textlink">Masuk</Link>)}
         </div>
       </div>
     </div>
@@ -102,10 +111,10 @@ function Frame({ children }: { children: ReactNode }) {
       </div>}
       {running && <Progress />}
       {children}
-      <footer className="between">
+      {!auth && <footer className="between">
         <span>{canWrite ? ("seed" in twin.dataCard ? "Data contoh sintetis · " + twin.scenario.id : "Data unggahan pemilik") : "Akses hanya lihat"}</span>
         <span>{quota.mode === "terbatas" ? "Mode terbatas · Perhitungan tanpa AI" : "Mode AI · Sisa " + quota.remaining + " percobaan hari ini"}</span>
-      </footer>
+      </footer>}
     </main>
   </>;
 }

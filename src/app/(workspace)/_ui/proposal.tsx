@@ -94,7 +94,7 @@ function SampleControls({ action }: { action: Extract<ProposedAction, { type: "p
         const max = Number(new FormData(event.currentTarget).get("budget"));
         void task(async () => {
           const next = await chronos.changeBudget(id, max);
-          await remember(next.runId, next.approval, actionName(next.proposal.action), id);
+          await remember(next.runId, next.approval, actionName(next.proposal.action));
           notify("Batas diperbarui. Tinjau kembali usulan sebelum menyetujui.");
         });
       }}>
@@ -135,7 +135,7 @@ function SampleControls({ action }: { action: Extract<ProposedAction, { type: "p
 }
 
 export function ProposalCard({ control = false }: { control?: boolean }) {
-  const { view, latest, task, decision, approval, busy, canWrite, stream, refresh, expired, outdated } = useDesk();
+  const { view, latest, task, decision, approval, busy, canWrite, stream, refresh, expired, outdated, sessions } = useDesk();
   const [confirm, setConfirm] = useState(false);
   if (!view || view.run.result.status !== "usulan_siap") return null;
   const { id, result: { proposal: p } } = view.run;
@@ -145,12 +145,14 @@ export function ProposalCard({ control = false }: { control?: boolean }) {
     setConfirm(false);
     void task(async () => decision(id, await chronos.decide(id, approval, yes)));
   }
-  return <section className="panel inspector stack">
+  return <section id={control ? "usulan" : undefined} className="panel inspector stack">
     <div className="between"><span className="tag">{pending && (outdated || expired) ? "Tidak berlaku" : view.status && label(view.status)}</span>
       <button disabled={busy} className="icon" aria-label="Perbarui status" onClick={() => void task(() => refresh())}><Icon name="undo" /></button>
     </div>
     <h2>{actionName(p.action)}</h2>
     <Impact action={p.action} />
+    {sessions.filter(s => s.module === "domino" && s.sourceId === id).map(s =>
+      <Link className="textlink" key={s.id} href={"/ruang/domino?run="+encodeURIComponent(s.id)}>Uji risiko terkait · {time(s.at)}</Link>)}
     {p.branchName && <p><b>Strategi {p.branchName}</b> · {p.reason}</p>}
     {!p.branchName && <p>{p.reason}</p>}
     {p.profit && <small>Proyeksi {money(p.profit.base)} berlaku untuk seluruh strategi. Persetujuan ini hanya menjalankan satu tindakan.</small>}

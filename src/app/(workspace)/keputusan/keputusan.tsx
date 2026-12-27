@@ -109,7 +109,8 @@ export function Decisions() {
         <aside id="usulan" className="stack spaced">
           {hasProposal && run && <ProposalCard key={run.id} />}
           {result.status === "butuh_jawaban" && <GoalForm />}
-          {!outdated && view?.status !== "superseded" && <Conversation key={"conversation-" + latest?.run.id} />}
+          {latest?.run.module ? <Link className="secondary" href={"/ruang/"+latest.run.module+"?run="+encodeURIComponent(latest.run.id)}><Icon name="back"/>Buka percakapan</Link> :
+            !outdated && view?.status !== "superseded" && <Conversation key={"conversation-" + latest?.run.id} />}
         </aside>
       </div>
       <Ideas {...result} />
