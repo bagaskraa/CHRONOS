@@ -18,7 +18,7 @@ export function scenarioItem(id: string): ScenarioItem {
 
 export const scenarioList = (): ScenarioItem[] => Object.keys(ALL_SCENARIOS).map(scenarioItem);
 
-function gapMessage(code: string): string {
+export function gapMessage(code: string): string {
   const [kind, subject = ""] = code.split(":");
   const name = subject.replaceAll("_", " ");
   switch (kind) {

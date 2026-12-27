@@ -1,12 +1,14 @@
 import { randomUUID } from "node:crypto";
 import { z } from "zod";
 import type { MonitorView, UploadAnswer } from "@/lib/agent/events";
+import { WORRIES } from "@/lib/agent/welcome";
 import type { CsvName } from "@/lib/data/csv";
 import { drawEffects, monthsLater, type MonthEffects } from "@/lib/data/next-month";
 import { CSV_NAMES, MAX_UPLOAD_BYTES, readUpload, templateOf, uploadInfoSchema } from "@/lib/data/upload";
 import { offerIdeas } from "@/lib/engine/offer-ideas";
 import { personas } from "@/lib/engine/personas";
 import { compareWithPlan, RUNNING_LEVERS, withoutRunning, type RunningLever } from "@/lib/engine/reality";
+import { briefingOf } from "@/lib/server/briefing";
 import { exampleDataset, isExample, loadBusiness, measuredIn } from "@/lib/server/business";
 import { jakartaDay } from "@/lib/server/clock";
 import type { ServerConfig } from "@/lib/server/config";
@@ -196,6 +198,17 @@ export function dataHandlers({ config, store, log, now, actions, guarded, visito
           undoable: activeChanges(world).map((change) => ({ change, runId: startOf(world, change)!.runId })),
           canSkipMonth: isExample(id) && world.months.length < MAX_MONTHS,
         } satisfies MonitorView);
+      }),
+
+    /** What the agent has to say before anybody asks. */
+    briefing: (request: Request) =>
+      guarded(async () => {
+        const id = queryId(request);
+        const worry = parse(z.enum(WORRIES).nullable(), new URL(request.url).searchParams.get("worry"));
+        const { owner } = visitorOf(request);
+        const business = await loadBusiness({ store, log }, owner, id);
+        const world = await actions.world(owner, id);
+        return jsonResponse(briefingOf(business, newLevers(world, business.measured), worry));
       }),
 
     /** MIRROR and MORPH without a run, for the cards in the Decision Room. */
