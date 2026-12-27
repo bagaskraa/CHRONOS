@@ -109,7 +109,7 @@ export function Decisions() {
         <aside id="usulan" className="stack spaced">
           {hasProposal && run && <ProposalCard key={run.id} />}
           {result.status === "butuh_jawaban" && <GoalForm />}
-          {!outdated && <Conversation key={"conversation-" + latest?.run.id} />}
+          {!outdated && view?.status !== "superseded" && <Conversation key={"conversation-" + latest?.run.id} />}
         </aside>
       </div>
       <Ideas {...result} />

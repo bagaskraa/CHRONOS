@@ -23,6 +23,7 @@ type Contact = Extract<DecisionAnswer, { status: "approved" }>["contact"];
 type Entry = {
   id: string; title: string; at: string; source?: string; snapshot?: string;
   approval?: Approval | null; contact?: Contact;
+  cancellation?: Extract<DecisionAnswer, { status: "dibatalkan_aturan" }>;
 };
 type Flow = (onEvent: (e: StreamEvent) => void, signal: AbortSignal) => Promise<Done>;
 
@@ -139,6 +140,9 @@ function useControls(scope: Scope, initial: Startup) {
       await fn();
       return true;
     } catch (e) {
+      if (e instanceof ChronosError && ["sudah_diputuskan", "sudah_diganti", "data_berubah", "kedaluwarsa"].includes(e.code)) {
+        await refresh().catch(() => undefined);
+      }
       setError(e instanceof DOMException && e.name === "AbortError" ? "Analisis dihentikan." : errorText(e));
       return false;
     } finally {
@@ -155,7 +159,10 @@ function useControls(scope: Scope, initial: Startup) {
   }
 
   async function refresh(runId = latest?.run.id) {
-    const [next] = await Promise.all([businessData(id), runId && read(runId)]);
+    const [next, selected] = await Promise.all([businessData(id), runId ? read(runId) : null]);
+    if (selected && selected.view.status !== "pending_approval" && entries.some(e => e.id === selected.view.run.id && e.approval)) {
+      save(entries.map(e => e.id === selected.view.run.id ? { ...e, approval: null } : e));
+    }
     setData(next);
   }
 
@@ -220,6 +227,7 @@ function useControls(scope: Scope, initial: Startup) {
         setMessage("Harga berubah. Periksa lagi biaya baru sebelum menyetujui. Belum ada pesanan.");
         break;
       case "dibatalkan_aturan":
+        contact = answer.contact ?? null;
         setMessage("Tindakan dibatalkan karena melanggar aturan. " + answer.violations.join(" "));
         break;
       case "approved":
@@ -229,8 +237,11 @@ function useControls(scope: Scope, initial: Startup) {
       case "rejected":
         setMessage("Usulan ditolak. Kamu bisa meminta alternatif.");
     }
-    save(entries.map(e => e.id === runId ? { ...e, approval: token, contact } : e));
-    await refresh(latest?.run.id ?? runId);
+    const cancellation = answer.status === "dibatalkan_aturan" ? answer : undefined;
+    const next = entries.map(e => e.id === runId ? { ...e, approval: token, contact, cancellation } : e);
+    save(next);
+    const [updated] = await Promise.all([businessData(id), read(latest?.run.id ?? runId, next)]);
+    setData(updated);
   }
 
   function review(runId: string, destination?: string) {

@@ -39,21 +39,28 @@ function Execution() {
     const timer = setTimeout(() => setRetry(true), 60_000);
     return () => clearTimeout(timer);
   }, [e?.status]);
-  if (!view || (view.status !== "approved" && view.status !== "reverted")) return null;
+  const cancelled = entry?.cancellation;
+  if (!view || (!cancelled && view.status !== "approved" && view.status !== "reverted")) return null;
   const id = view.run.id;
-  const mayRetry = !e || (!e.problem && (e.status === "failed" || e.status === "unknown" || (e.status === "executing" && retry)));
+  const mayRetry = view.status === "approved" && !e?.order && !e?.problem && (!e || e.status === "failed" || e.status === "unknown" || (e.status === "executing" && retry));
   return <div className="stack tight breakdown">
     <h3>Hasil eksekusi</h3>
-    <p>{e?.problem ? "Sudah aktif. Tidak ada perubahan tambahan." : e ? label(e.status) : "Sudah disetujui. Penyimpanan belum merespons."}</p>
+    {cancelled ? <>
+      <Notice>Tindakan dibatalkan. {cancelled.violations.join(" ")}</Notice>
+      {!!cancelled.alternatives?.length && <p>Alternatif · {cancelled.alternatives.join(", ")}. Pemasok lain perlu usulan dan persetujuan baru.</p>}
+      <Link href="/twin#target" className="textlink">Uji strategi baru</Link>
+    </> : <p>{e?.problem ? "Sudah aktif. Tidak ada perubahan tambahan." : e ? label(e.status) : "Sudah disetujui. Penyimpanan belum merespons."}</p>}
     {e?.order && <div className="facts">
       <Fact title="Pemasok tiruan">{e.order.number}</Fact>
       <Fact title={label(e.order.status)}>{money(e.order.cost)}</Fact>
+      {!e.email && <small>Hasil pengiriman email belum tersedia. Gunakan Perbarui status untuk memeriksa lagi.</small>}
     </div>}
     {e?.task && <p>{label(e.task.status)} · Tenggat {time(e.task.dueAt)}</p>}
     {e?.catalogVersion != null && <Link href="/etalase" className="textlink">Lihat katalog versi {e.catalogVersion}<Icon name="next" /></Link>}
     {e?.email && <div className="facts">
       <Fact title="Email ke tim">{e.email.status === "tidak_diatur" ? "Layanan belum diatur" : label(e.email.status)}</Fact>
       {e.email.id && <small>ID email · {e.email.id}</small>}
+      {e.email.status === "tidak_pasti" && <p>Tunggu konfirmasi layanan dan periksa kotak masuk tim. Jangan kirim ulang secara manual.</p>}
       {e.email.delivery && <p>{e.email.delivery.status === "terpental" ? "Email tidak sampai" : label(e.email.delivery.status)} · {time(e.email.delivery.at)}</p>}
     </div>}
     {canWrite && e?.status !== "reverted" && entry?.contact && (["whatsapp","email"] as const).map(channel => {
@@ -63,7 +70,15 @@ function Execution() {
         onClick={() => void task(async () => { await chronos.contactOpened(id, channel); await refresh(); })}>
         Buka draf {channel === "email" ? "email" : "WhatsApp"}<Icon name="launch" size={14} /></a>;
     })}
-    {canWrite && mayRetry && <button className="secondary" disabled={busy} onClick={() => void task(async () => decision(id, await chronos.execute(id)))}>Coba eksekusi lagi</button>}
+    {canWrite && mayRetry && <button className="secondary" disabled={busy} onClick={() => void task(async () => {
+      const current = await chronos.read(id);
+      const result = current.execution;
+      if (current.status !== "approved" || result?.order || result?.problem || result?.status === "executed" || result?.status === "reverted") {
+        await refresh();
+        return;
+      }
+      await decision(id, await chronos.execute(id));
+    })}>Periksa dan coba eksekusi lagi</button>}
   </div>;
 }
 
@@ -71,6 +86,7 @@ function SampleControls({ action }: { action: Extract<ProposedAction, { type: "p
   const { view, task, busy, remember, notify, twin } = useDesk();
   if (!view) return null;
   const { id, rules } = view.run;
+  const simulated = "seed" in twin.dataCard && !view.run.result.offers.find(o => o.id === action.supplierId)?.source;
   return <>
     <details><summary>Ubah batas biaya</summary>
       <form className="stack tight" onSubmit={event => {
@@ -86,7 +102,23 @@ function SampleControls({ action }: { action: Extract<ProposedAction, { type: "p
         <button className="secondary" disabled={busy}>Perbarui usulan</button>
       </form>
     </details>
-    {"seed" in twin.dataCard && <details><summary>Uji perubahan harga pemasok</summary>
+    {simulated && <details><summary>Uji stok pemasok</summary>
+      <form className="stack tight" onSubmit={event => {
+        event.preventDefault();
+        const form = new FormData(event.currentTarget);
+        const stock = form.get("stock");
+        void task(async () => {
+          const result = await chronos.moveSupplierStock(id, form.has("active"), stock ? Number(stock) : null);
+          notify(!result.active ? "Pemasok demo dinonaktifkan." : result.availableMl === null ? "Stok demo belum diketahui." : "Stok demo diatur ke " + num(result.availableMl) + " ml.");
+        });
+      }}>
+        <label className="check"><input name="active" type="checkbox" defaultChecked />Pemasok aktif</label>
+        <label>Stok simulasi (ml)<input name="stock" type="number" min={0} placeholder="Belum diketahui" /></label>
+        <small>Kosongkan jika stok belum diketahui. Persetujuan akan memeriksa ketersediaan sampel.</small>
+        <button className="secondary" disabled={busy}>Ubah stok demo</button>
+      </form>
+    </details>}
+    {simulated && <details><summary>Uji perubahan harga pemasok</summary>
       <form className="stack tight" onSubmit={event => {
         event.preventDefault();
         const pct = Number(new FormData(event.currentTarget).get("percent"));
