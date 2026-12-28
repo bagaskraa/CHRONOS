@@ -137,7 +137,7 @@ export function Shell({ path, children }: { path?: string; children: ReactNode }
 }
 
 function Frame({ children }: { children: ReactNode }) {
-  const { twin, account, quota, canWrite, newcomer, message, error, running, dismiss, busy, task, open } = useDesk();
+  const { twin, account, quota, canWrite, newcomer, message, error, running, chatting, dismiss, busy, task, open } = useDesk();
   const path = usePathname();
   const replay = useSearchParams().has("sambutan");
   const router = useRouter();
@@ -170,7 +170,8 @@ function Frame({ children }: { children: ReactNode }) {
       {!auth && (error || message) && <div className={"flash between " + (error ? "error" : "")} role={error ? "alert" : "status"}>
         <span>{error || message}</span><button className="icon" aria-label="Tutup pesan" onClick={dismiss}><Icon name="close" /></button>
       </div>}
-      {running && <Progress />}
+      {/* A room page hides Chlono, so it shows his work itself. */}
+      {(running || (chatting && path.startsWith("/ruang/"))) && <Progress />}
       {children}
       {!auth && <footer className="between">
         <span>{empty ? "Belum ada data usaha" : canWrite ? ("seed" in twin.dataCard ? "Data contoh sintetis · " + twin.scenario.id : "Data unggahan pemilik") : "Akses hanya lihat"}</span>

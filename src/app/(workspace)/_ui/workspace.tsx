@@ -29,8 +29,10 @@ type Entry = {
   cancellation?: Extract<DecisionAnswer, { status: "dibatalkan_aturan" }>;
 };
 type Flow = (onEvent: (e: StreamEvent) => void, signal: AbortSignal) => Promise<Done>;
+/** Who shows a run: the page that started it, or Chlono, who comes along to every page. */
+type Place = "page" | "chat";
 
-const storageKey = (id: string, account: Directory["account"]) =>
+export const storageKey = (id: string, account: Directory["account"]) =>
   ["chronos", "runs", account.email ?? "demo", account.role, id].join(":");
 export function clearRuns(id: string, account: Directory["account"]) {
   sessionStorage.removeItem(storageKey(id, account));
@@ -138,9 +140,11 @@ function useControls(scope: Scope, initial: Startup) {
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
   const lock = useRef(false);
-  const abort = useRef<AbortController | null>(null);
-  useEffect(() => () => abort.current?.abort(), [path]);
-  const [running, setRunning] = useState(false);
+  const abort = useRef<{ controller: AbortController; place: Place } | null>(null);
+  // A page takes its run with it. Chlono's run goes on until the owner stops it or opens another shop.
+  useEffect(() => () => { if (abort.current?.place === "page") abort.current.controller.abort(); }, [path]);
+  useEffect(() => () => abort.current?.controller.abort(), []);
+  const [running, setRunning] = useState<Place | null>(null);
   const canWrite = account.role === "owner";
   const newcomer = shouldWelcome({ sample: "seed" in data.twin.dataCard, canWrite, started: data.profile.started,
     activity: data.sessions.length + data.shop.history.length });
@@ -175,11 +179,11 @@ function useControls(scope: Scope, initial: Startup) {
   }
 
   // A synchronous lock also catches a second click before React disables the button.
-  async function task(fn: () => Promise<void>) {
+  async function task(fn: () => Promise<void>, place: Place = "page") {
     if (lock.current) return;
     lock.current = true;
     setBusy(true);
-    setNoticePath(path);
+    setNoticePath(place === "page" ? path : place);
     setMessage("");
     setError("");
     try {
@@ -217,9 +221,10 @@ function useControls(scope: Scope, initial: Startup) {
       const current = await chronos.me();
       if (signal.aborted) return;
       if (!sameAccount(account, current)) {
-        abort.current?.abort();
+        abort.current?.controller.abort();
         clearRuns(id, account);
         clearRuns("intro", account);
+        clearRuns("kabar-" + id, account);
         scope.open();
         router.replace("/beranda");
         return;
@@ -267,38 +272,43 @@ function useControls(scope: Scope, initial: Startup) {
     await reloadSessions();
   }
 
-  function stream(flow: Flow, kind: "start" | "revise" | "ask", destination?: (runId: string) => string) {
+  /** Resolves to the outcome, or to nothing when it failed. A page moves on to `destination`, and "chat" leaves the owner where they are. */
+  async function stream(flow: Flow, kind: "start" | "revise" | "ask", destination?: "chat" | ((runId: string) => string)) {
     const origin = location.href;
-    return task(async () => {
+    const place = destination === "chat" ? "chat" : "page";
+    let done: Done | undefined;
+    const ok = await task(async () => {
       const controller = new AbortController();
-      abort.current = controller;
+      abort.current = { controller, place };
       setEvents([]);
-      setRunning(true);
+      setRunning(place);
       try {
-        const done = await flow(event => {
+        done = await flow(event => {
           if (event.type === "mode" || event.type === "run") setEvents([event]);
           else if (event.type !== "done") setEvents(old => [...old, event]);
         }, controller.signal);
         if (!done.saved) {
-          setUnsaved(done);
-          setSelection(null);
+          if (place === "page") { setUnsaved(done); setSelection(null); }
         } else {
           const result = done.result;
           const title = result.status === "usulan_siap" ? actionName(result.proposal.action) : kind === "ask" ? "Pesan lanjutan" : "Analisis laba";
           await remember(done.runId, done.approval, title);
         }
-        if (location.href === origin) {
-          if (destination && done.saved) router.replace(destination(done.runId));
-          else router.push("/keputusan");
+        if (destination !== "chat") {
+          if (location.href === origin) {
+            if (destination && done.saved) router.replace(destination(done.runId));
+            else router.push("/keputusan");
+          }
+          if (path === "/keputusan") window.scrollTo({ top: 0 });
         }
-        if (path === "/keputusan") window.scrollTo({ top: 0 });
         const quota = await chronos.quota();
         setData(old => ({ ...old, quota }));
       } finally {
         abort.current = null;
-        setRunning(false);
+        setRunning(null);
       }
-    });
+    }, place);
+    return ok ? done : undefined;
   }
 
   async function decision(runId: string, answer: DecisionAnswer) {
@@ -359,8 +369,9 @@ function useControls(scope: Scope, initial: Startup) {
 
   return {
     ...scope, ...data, newcomer, intro, meet, uploads, savedUpload, entry, entries, view, latest, record: record ?? latest, approval, now, outdated, evidence: selection?.evidence,
-    expired, waiting, reminders, events, busy, running, unsaved, canWrite, error: noticePath === path ? error : "", message: noticePath === path ? message : "",
-    task, stream, decision, remember, review, openRecord, refresh, reset, saveProfile, reloadSessions, stop: () => abort.current?.abort(),
+    expired, waiting, reminders, events, busy, running: running === "page", unsaved, canWrite, error: noticePath === path ? error : "", message: noticePath === path ? message : "",
+    chatting: running === "chat", chatError: noticePath === "chat" ? error : "",
+    task, stream, decision, remember, review, openRecord, refresh, reset, saveProfile, reloadSessions, stop: () => abort.current?.controller.abort(),
     notify: (text: string) => { setNoticePath(path); setMessage(text); }, dismiss: () => { setError(""); setMessage(""); },
   };
 }
