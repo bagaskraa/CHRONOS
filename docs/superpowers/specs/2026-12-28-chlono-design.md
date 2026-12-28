@@ -1,6 +1,6 @@
 # CHRONOS | Chlono, agen personal di setiap halaman
 
-28 Desember 2026 · Menunggu tinjauan tim · Melanjutkan [empat ruang kerja](2026-12-27-ruang-kerja-design.md) · Acuan [PRD](../../PRD.md) §4, §6 dan §13, [Design.md](../../Design.md) §6, [API-AGEN](../../API-AGEN.md)
+28 Desember 2026 · Sudah dipasang di `feat/ui-ux` · Melanjutkan [empat ruang kerja](2026-12-27-ruang-kerja-design.md) · Acuan [PRD](../../PRD.md) §4, §6 dan §13, [Design.md](../../Design.md) §6, [API-AGEN](../../API-AGEN.md)
 
 ## Masalah
 
@@ -40,7 +40,7 @@ Wajah tidak tampil di `/masuk`, `/daftar`, `/ruang/[modul]`, dan Beranda penggun
 | Uji risiko | DOMINO | Hasil simulasi yang sudah diuji. Terisi yang terbaru | Bandingkan dampak kenaikan harga bahan dan perubahan permintaan. |
 
 - Percakapan baru dibuka dengan "Perlu apa kali ini?" dan pertanyaan ruang itu. Contoh hanya mengisi kolom pesan. Analisis berjalan setelah pemilik mengirimnya.
-- Setiap ruang melanjutkan percakapan terbaru yang memakai data sekarang. Percakapan dari data lama, atau yang usulannya sudah diganti, hanya bisa dibaca.
+- Setiap ruang melanjutkan percakapan terbaru yang memakai data sekarang. Percakapan dari data lama, atau yang usulannya sudah diganti, hanya bisa dibaca. Pesan yang gagal tetap di percakapan asalnya.
 - Selama Chlono bekerja, tampilkan langkah nyata dari aliran kejadian dan tombol **Hentikan**. Jika gagal atau dihentikan, pesan kembali ke kolomnya dan penyebabnya tertulis di percakapan.
 - **Tinjau usulan** membuka Ruang Keputusan. Pesan tidak memberi izin.
 - Mode terbatas selalu disebut di bawah kolom pesan.
@@ -94,6 +94,6 @@ Pola kabarnya mengacu pada [Muse](https://about.fb.com/news/2026/09/introducing-
 
 ## Yang sudah dan belum dicoba
 
-Prototipe dicoba pada 28 Desember di salinan terpisah, dengan server lokal dalam mode terbatas dan data S1. Keempat ruang diterima server tanpa perubahan. Analisis dari panel tetap selesai setelah pindah halaman, dan usulannya bisa disetujui di Ruang Keputusan. Tata letak diperiksa pada 320, 390, 768, 1024, 1161, 1440, 1920, dan 2323 px.
+Dicoba pada 28 Desember dengan server lokal dalam mode terbatas dan data S1 serta S3. Keempat ruang diterima server tanpa perubahan. Analisis dari panel tetap selesai setelah pindah halaman, dan usulannya bisa disetujui di Ruang Keputusan. Tata letak diperiksa pada 320, 390, 768, 1024, 1161, 1440, 1920, dan 2323 px.
 
 Mode AI, akun dengan login asli, akun yang hanya bisa melihat, dan layar sentuh sungguhan belum dicoba.
