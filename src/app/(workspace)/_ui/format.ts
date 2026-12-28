@@ -1,5 +1,5 @@
 import type { ProposedAction } from "@/lib/agent/types";
-import type { PeriodView, ScenarioItem } from "@/lib/agent/events";
+import type { PeriodView, ScenarioItem, TwinView } from "@/lib/agent/events";
 import type { Range } from "@/lib/domain/types";
 
 const amount = new Intl.NumberFormat("id-ID", { maximumFractionDigits: 2 });
@@ -21,12 +21,14 @@ export function groupAmount(text: string, caret = text.length) {
 export const amountIn = (form: FormData, name: string) => Number(digitsIn(String(form.get(name) ?? "")));
 
 /** The engine writes a hyphen, which lets a line break between the sign and the amount. */
-export const minus = (amount: string) => amount.replace(/^-/, "−");
+export const minus = (text: string) => text.replace(/-(?=Rp)/g, "−");
 export const signed = (value: number) => (value > 0 ? "+" : "") + money(value);
 export const range = (r: Range) => r.low === r.high ? money(r.base) : money(r.low) + " – " + money(r.high);
 export const day = (iso: string) => new Date(iso).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
 export const time = (iso: string) => new Date(iso).toLocaleString("id-ID", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Jakarta" }) + " WIB";
 export const period = (p: {start: string; end: string}) => day(p.start) + " – " + day(p.end);
+/** Sample figures are never shown without saying so. */
+export const shopName = ({ scenario, dataCard }: Pick<TwinView, "scenario" | "dataCard">) => ("seed" in dataCard ? "Contoh · " : "") + business(scenario);
 export const business = (s: Pick<ScenarioItem, "name" | "id">) => s.name.startsWith(s.id + " ") ? s.name.slice(s.id.length + 1) : s.name;
 export const human = (s: string) => s.charAt(0).toUpperCase() + s.slice(1).replaceAll("_", " ");
 

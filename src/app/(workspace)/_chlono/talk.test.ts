@@ -1,5 +1,5 @@
 import { expect, it } from "vitest";
-import { nextPanel, opening, openSession, requestFor, type Panel } from "./talk";
+import { nextPanel, opening, openSession, requestFor, turnIn, type Panel } from "./talk";
 
 const after = (...events: Parameters<typeof nextPanel>[1][]) => events.reduce<Panel>(nextPanel, "closed");
 
@@ -45,4 +45,15 @@ it("suggests the target from the report, or else the room's own example", () => 
   expect(opening("chronos", { goal })).toBe(goal.text);
   expect(opening("chronos", { goal: null })).toBe("Naikkan laba tanpa menaikkan harga jual.");
   expect(opening("blackbox", { goal })).toBe("Kenapa laba saya berubah dibanding periode sebelumnya?");
+});
+
+it("keeps an unfinished message in its own talk, and drops an unsaved answer once the data changes", () => {
+  const turn = { room: "blackbox" as const, question: "Kenapa?", talk: null, snapshot: "v1" };
+  expect(turnIn(turn, "blackbox", null, "v1")).toBe(turn);
+  expect(turnIn(turn, "chronos", null, "v1")).toBeUndefined();
+  expect(turnIn(turn, "blackbox", "older", "v1")).toBeUndefined();
+  // The server may refuse a message because the data changed. The owner still has to read why.
+  expect(turnIn(turn, "blackbox", null, "v2")).toBe(turn);
+  expect(turnIn({ ...turn, lost: "Laba turun." }, "blackbox", null, "v2")).toBeUndefined();
+  expect(turnIn(undefined, "blackbox", null, "v1")).toBeUndefined();
 });

@@ -6,7 +6,7 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { startTransition, useEffect, useRef, useState, type ReactNode } from "react";
 import { chronos } from "@/lib/client/chronos";
 import { useNight } from "../../_theme";
-import { business } from "./format";
+import { business, shopName } from "./format";
 import { Icon, Modal, Notice } from "./parts";
 import { currentWork, liveCalls, toSteps } from "./trace";
 import { Plan, Trail } from "./trail";
@@ -144,13 +144,13 @@ function Frame({ children }: { children: ReactNode }) {
   const [picker, setPicker] = useState(false);
   const [profile, setProfile] = useState(false);
   const auth = isDoor(path);
-  const shopName = ("seed" in twin.dataCard ? "Contoh · " : "") + business(twin.scenario);
+  const shop = shopName(twin);
   // The home page of a new owner is about their own shop, so it does not name the sample behind the other pages.
   const empty = path === "/beranda" && (newcomer || replay);
   return <>
     <Mast path={path}
-      shop={!auth && <button className="selector" disabled={busy} onClick={() => setPicker(true)} aria-label={empty ? undefined : "Pilih usaha, " + shopName}>
-        <Icon name="shop" size={21} /><span>{empty ? "Pilih usaha" : shopName}</span><Icon name="down" size={15} />
+      shop={!auth && <button className="selector" disabled={busy} onClick={() => setPicker(true)} aria-label={empty ? undefined : "Pilih usaha, " + shop}>
+        <Icon name="shop" size={21} /><span>{empty ? "Pilih usaha" : shop}</span><Icon name="down" size={15} />
       </button>}
       account={!auth && (account.loggedIn ? <button className="icon" aria-label="Akun" onClick={() => setProfile(true)}><Icon name="user" /></button>
         : account.canLogIn && <Link href="/masuk" className="textlink">Masuk</Link>)} />

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { amountIn, business, delta, fixed, groupAmount, ingredientPriceMissing, initialProfit, label, minus, money, scale, time } from "./format";
+import { amountIn, business, delta, fixed, groupAmount, ingredientPriceMissing, initialProfit, label, minus, money, scale, shopName, time } from "./format";
 
 describe("workspace figures", () => {
   it("distinguishes an unrecorded cost from a zero expense", () => {
@@ -81,4 +81,11 @@ describe("workspace figures", () => {
     expect(business({ id: "S1", name: "S1 Kedai Kopi Sehat" })).toBe("Kedai Kopi Sehat");
     expect(business({ id: "S1", name: "S10 Kedai Kopi" })).toBe("S10 Kedai Kopi");
   });
+});
+
+it("names a sample as one, and keeps a minus sign next to its amount inside a sentence", () => {
+  const shop = (id: string, name: string, dataCard: object) => shopName({ scenario: { id, name }, dataCard } as Parameters<typeof shopName>[0]);
+  expect(shop("S1", "S1 Kedai Kopi Sehat", { seed: 1 })).toBe("Contoh · Kedai Kopi Sehat");
+  expect(shop("u1", "Kedai Rina", {})).toBe("Kedai Rina");
+  expect(minus("Dampak -Rp1.500.000, lalu -Rp2")).toBe("Dampak −Rp1.500.000, lalu −Rp2");
 });

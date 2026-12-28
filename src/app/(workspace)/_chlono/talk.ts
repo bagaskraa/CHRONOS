@@ -33,3 +33,14 @@ export const roomLink = (room: Room, runId?: string) => "/ruang/" + room + (runI
 
 /** Words the owner can send as they are. Only a strategy needs a target, and the report may know one. */
 export const opening = (room: Room, report?: Pick<Briefing, "goal">) => (room === "chronos" && report?.goal?.text) || rooms[room].example;
+
+/** The message on its way, the one that failed, or the one whose answer was not saved and lives only here. */
+export type Turn = {
+  room: Room; question: string;
+  /** What `openSession` was told when the owner sent it. */
+  talk?: string | null;
+  snapshot: string; lost?: string;
+};
+/** It belongs to one talk. An unsaved answer goes with its figures, but the reason for a failure stays. */
+export const turnIn = (turn: Turn | undefined, room: Room, talk: string | null | undefined, snapshot: string) =>
+  turn?.room === room && turn.talk === talk && (!turn.lost || turn.snapshot === snapshot) ? turn : undefined;
