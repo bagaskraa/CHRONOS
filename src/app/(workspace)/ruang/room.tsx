@@ -9,6 +9,9 @@ import { Currency, Fact, Heading, Icon, Notice, Primary } from "../_ui/parts";
 import { Preferences } from "../_ui/preferences";
 import { errorText, useDesk } from "../_ui/workspace";
 import { assumptionFields, availableSources, belongsTo, changesFrom, ingredientToCompare, originalEvidence, rooms, type Room } from "./session";
+import { Face, NewsCards, Rooms, Thread } from "../_chlono/chat";
+import { useChlono } from "../_chlono/chlono";
+import { newsFor } from "../_chlono/news";
 import { answer, Report } from "./report";
 
 export type RoomResult = RunView & { evidence?: RunView["run"]["steps"] };
@@ -60,6 +63,7 @@ export function RoomView(props: Props) {
       <Link className="textlink" href="/beranda"><Icon name="back"/>Beranda</Link>
       <span>{business(twin.scenario)}</span><span>{"seed" in twin.dataCard ? "Data contoh" : "Data unggahan"}</span>
     </Heading>
+    <Rooms active={room} />
     {error ? <Notice error>{error} <button className="textlink" onClick={() => { setError(""); retry(attempt+1); }}>Coba lagi</button></Notice>
       : lookup && !loaded ? <p role="status">Membuka hasil…</p>
       : <Workspace key={draft} {...props} active={runId ? loaded : undefined} source={runId ? undefined : loaded}/>}
@@ -74,6 +78,7 @@ export function RoomView(props: Props) {
 
 function Workspace({ room, active, source, worry }: Props & { active?:RoomResult; source?:RoomResult }) {
   const { profile, id, twin, busy, canWrite, sessions, stream, quota } = useDesk();
+  const { news } = useChlono();
   const { current } = twin;
   const run = active?.run;
   const parent = source?.run;
@@ -89,7 +94,6 @@ function Workspace({ room, active, source, worry }: Props & { active?:RoomResult
   const sources = availableSources(sessions,twin.snapshotId);
   const needsSource = !run && room === "domino" && !parent;
   const needsIngredient = !run && room === "doppelganger" && !ingredient;
-  const previous = run?.followUp;
   const mode = run?.mode ?? quota.mode;
 
   function send(form:FormData) {
@@ -116,16 +120,13 @@ function Workspace({ room, active, source, worry }: Props & { active?:RoomResult
   return <div className="room-grid">
     <div className="stack spaced">
       <section id="pesan" className="panel stack room-chat">
-        <div className="between"><h2 className="row"><Icon name="cup" size={22}/>CHRONOS</h2>
+        <div className="between"><h2 className="row"><Face size={26}/>Chlono</h2>
           <small>{mode === "ai" ? "Mode AI" : "Mode terbatas · Berbasis aturan"}</small></div>
-        {previous?.history.map((item,i) => <div className="stack tight" key={i}>
-          <p className="owner-message">{item.question}</p><p>{item.answer}</p>
-        </div>)}
         {run ? <>
-          <p className="owner-message">{previous?.question ?? run.goal}</p>
-          <p aria-live="polite">{answer(run)}</p>
+          <Thread run={run} />
           <a className="textlink shortcut" href="#hasil">Ke laporan <Icon name="down"/></a>
         </> : <h3 className="room-question">{config.question}</h3>}
+        <NewsCards items={newsFor(news, room, run?.id)} />
         {parent && <div className="breakdown stack tight">
           <small>Dari {rooms[parent.module!].title} · {time(parent.createdAt)}</small>
           <b>{parent.goal}</b>
