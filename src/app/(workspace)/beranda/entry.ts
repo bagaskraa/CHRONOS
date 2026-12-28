@@ -5,8 +5,9 @@ export function entryMode(account: Pick<AccountView, "canLogIn" | "loggedIn">) {
   return account.loggedIn ? "account" : account.canLogIn ? "login" : "demo";
 }
 
-export function shouldWelcome(state: { sample: boolean; canWrite: boolean; started?: boolean; sessions: number }) {
-  return state.sample && state.canWrite && !state.started && !state.sessions;
+/** `activity` counts saved sessions and recorded actions. Runs from before the rooms only left the latter. */
+export function shouldWelcome(state: { sample: boolean; canWrite: boolean; started?: boolean; activity: number }) {
+  return state.sample && state.canWrite && !state.started && !state.activity;
 }
 
 export function resumeLink(run: { module: Room; id: string }) {

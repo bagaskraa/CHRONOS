@@ -1,0 +1,57 @@
+/* Next sends this page along with every route, so it stays small. */
+.page {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  overflow: hidden;
+  color: var(--ink);
+  background: var(--paper);
+  letter-spacing: -.015em;
+}
+.page :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.sky { position: absolute; inset: 0 0 auto; height: 78%; z-index: -1; mask-image: linear-gradient(#000 45%, transparent); }
+.sky img { object-fit: cover; opacity: .74; }
+.brand { width: 152px; margin: 24px clamp(20px, 5.5vw, 84px); }
+.body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 12px 20px clamp(48px, 12dvh, 120px);
+  text-align: center;
+}
+.body > svg { width: clamp(150px, 17vw, 218px); color: #4b2b20; stroke-width: .95; }
+.body text { font: 600 5.3px var(--font-geist-sans), Arial, sans-serif; letter-spacing: 0; }
+.body h1 { max-width: 15ch; font: 400 clamp(46px, 6.6vw, 92px)/1.02 var(--display); letter-spacing: -.018em; text-wrap: balance; }
+.body p { max-width: 44ch; font-size: 17px; line-height: 1.55; color: color-mix(in srgb, var(--ink) 86%, transparent); text-wrap: balance; }
+.body small { font-size: 13px; color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px; }
+.links > * {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 8px 22px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  background: var(--paper);
+  border: 1px solid color-mix(in srgb, var(--muted) 34%, var(--paper));
+  border-radius: 12px;
+  transition: background .2s, border-color .2s;
+}
+.links > *:hover { border-color: var(--accent); }
+.links > :first-child { color: #fff; background: #201e1c; border-color: #ffffff30; }
+.links > :first-child:hover { background: #060606; }
+:global([data-theme="night"]) .sky img { filter: invert(.92) hue-rotate(5deg) saturate(.65) brightness(1.1); }
+:global([data-theme="night"]) .brand { filter: brightness(0) invert(1); }
+:global([data-theme="night"]) .body > svg { color: #fef0dc; }
+@media (max-width: 480px) {
+  .brand { width: 118px; margin-block: 18px; }
+  .links { width: 100%; }
+  .links > * { flex: 1 1 100%; }
+}

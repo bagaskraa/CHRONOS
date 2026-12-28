@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { amountIn } from "./format";
 import { Currency, Icon, Modal, Primary } from "./parts";
 import { useDesk } from "./workspace";
 
@@ -19,7 +20,7 @@ export function Preferences() {
           await saveProfile({rules: {
             keepPrices: fields.has("keepPrices"), keepStaff: fields.has("keepStaff"),
             sampleBeforeSwitch: fields.has("sampleBeforeSwitch"),
-            maxSpendPerAction: Number(fields.get("perAction")), maxSpendPerMonth: Number(fields.get("perMonth")),
+            maxSpendPerAction: amountIn(fields, "perAction"), maxSpendPerMonth: amountIn(fields, "perMonth"),
           }});
           toggle(false);
           notify("Aturan usaha sudah disimpan.");

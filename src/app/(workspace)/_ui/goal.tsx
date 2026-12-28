@@ -2,38 +2,41 @@
 
 import { useState } from "react";
 import { chronos } from "@/lib/client/chronos";
-import { money } from "./format";
+import { amountIn, money } from "./format";
 import { Currency, Icon, Primary } from "./parts";
+import { isStrategy } from "../ruang/session";
 import { useDesk } from "./workspace";
 
 export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
   const { twin, id, stream, busy, canWrite, quota, latest, profile } = useDesk();
   const rules = profile.rules ?? latest?.run.rules ?? twin.defaultRules;
-  const [target, setTarget] = useState(String(latest?.run.targetProfit ?? twin.scenario.targetProfit ?? ""));
-  const gap = Number(target) - twin.current.profit;
+  // Fixed for as long as the form is open. A newer analysis may not change the field behind the owner's back.
+  const [start] = useState(latest?.run.targetProfit ?? twin.scenario.targetProfit);
+  const [target, setTarget] = useState(start ?? 0);
+  const gap = target - twin.current.profit;
   if (!canWrite) return <section className="panel inspector stack"><h2>Aturan pemilik</h2>
     <p>Kamu memiliki akses baca. Hanya pemilik usaha yang bisa memulai simulasi.</p></section>;
   return <form id={formId} className="panel inspector stack" onSubmit={event => {
     event.preventDefault();
     const values = new FormData(event.currentTarget);
     const suggestion = (event.nativeEvent as SubmitEvent).submitter?.dataset;
-    const amount = suggestion?.goal ? suggestion.target : target;
+    const amount = suggestion?.goal ? Number(suggestion.target) : target;
     const judgeCode = String(values.get("code") || "").trim();
     void stream((emit, signal) => chronos.start({
-      scenarioId: id, goal: suggestion?.goal ?? String(values.get("goal")).trim(), targetProfit: amount ? Number(amount) : undefined,
+      scenarioId: id, module: "chronos", goal: suggestion?.goal ?? String(values.get("goal")).trim(), targetProfit: amount || undefined,
       ...(judgeCode && { judgeCode }),
       rules: {
         keepStaff: values.has("keepStaff"), keepPrices: values.has("keepPrices"),
         sampleBeforeSwitch: values.has("sampleBeforeSwitch"),
-        maxSpendPerAction: Number(values.get("perAction")), maxSpendPerMonth: Number(values.get("perMonth")),
+        maxSpendPerAction: amountIn(values, "perAction"), maxSpendPerMonth: amountIn(values, "perMonth"),
       },
     }, emit, signal), "start");
   }}>
     <h2 className="row"><Icon name="target" size={22} />Target usaha</h2>
-    <label>Tujuan<input required name="goal" maxLength={300} defaultValue={(latest?.run.module ? undefined : latest?.run.goal) ?? "Naikkan laba bulanan"} /></label>
+    <label>Tujuan<input required name="goal" maxLength={300} defaultValue={(latest && isStrategy(latest.run) ? latest.run.goal : undefined) ?? "Naikkan laba bulanan"} /></label>
     <div>
-      <Currency title="Target laba per bulan" name="target" min={1} value={target} onChange={setTarget} />
-      {Number(target) > 0 && <small className="gap-note">{twin.current.dataGaps.length ? "Laba saat ini masih berupa batas atas." :
+      <Currency title="Target laba per bulan" name="target" min={1} value={start ?? ""} onChange={setTarget} />
+      {target > 0 && <small className="gap-note">{twin.current.dataGaps.length ? "Laba saat ini masih berupa batas atas." :
         gap > 0 ? "Butuh tambahan " + money(gap) + " dari laba saat ini." : "Laba saat ini sudah mencapai target."}</small>}
     </div>
     <fieldset className="checks">

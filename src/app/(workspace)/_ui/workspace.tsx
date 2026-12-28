@@ -4,11 +4,12 @@ import { createContext, useCallback, useContext, useEffect, useEffectEvent, useR
 import { usePathname, useRouter } from "next/navigation";
 import type { Approval, StreamEvent } from "@/lib/agent/events";
 import type { Worry } from "@/lib/agent/welcome";
-import { chronos, ChronosError, type DecisionAnswer, type Done, type Profile } from "@/lib/client/chronos";
-import { sameAccount } from "../beranda/entry";
-import { replacedProposal, rooms } from "../ruang/session";
+import { chronos, ChronosError, type DecisionAnswer, type Done, type Profile, type RunView } from "@/lib/client/chronos";
+import type { OwnerRules } from "@/lib/policy/echo";
+import { sameAccount, shouldWelcome } from "../beranda/entry";
+import type { Intro } from "../beranda/intro";
+import { isStrategy, replacedProposal, rooms } from "../ruang/session";
 import { actionName } from "./format";
-import { Notice } from "./parts";
 
 export function errorText(error: unknown) {
   return error instanceof ChronosError ? error.message : "Koneksi terputus. Periksa jaringan lalu coba lagi.";
@@ -20,10 +21,10 @@ async function directory() {
 }
 
 type Directory = Awaited<ReturnType<typeof directory>>;
-type Scope = Directory & { id: string; worry?: Worry; open: (id?: string, worry?: Worry) => void };
+type Scope = Directory & { id: string; worry?: Worry; open: (id?: string, worry?: Worry, rules?: OwnerRules) => void };
 type Contact = Extract<DecisionAnswer, { status: "approved" }>["contact"];
 type Entry = {
-  id: string; title: string; at: string; source?: string; snapshot?: string;
+  id: string; title: string; at: string; module?: string; source?: string; snapshot?: string;
   approval?: Approval | null; contact?: Contact;
   cancellation?: Extract<DecisionAnswer, { status: "dibatalkan_aturan" }>;
 };
@@ -41,6 +42,15 @@ function getEntries(id: string, account: Directory["account"]): Entry[] {
     return Array.isArray(items) ? items : [];
   } catch {
     return [];
+  }
+}
+
+// shortcut: the name, notes and capacity from the greeting last as long as this tab. Move them once Profile has fields for them.
+function getIntro(account: Directory["account"]): Intro | null {
+  try {
+    return JSON.parse(sessionStorage.getItem(storageKey("intro", account)) || "null");
+  } catch {
+    return null;
   }
 }
 
@@ -71,20 +81,29 @@ async function businessData(id: string) {
 
 type Data = Awaited<ReturnType<typeof businessData>>;
 type Selection = Awaited<ReturnType<typeof analysis>>;
-type Startup = { data: Data; selection: Selection | null; entries: Entry[] };
+/** `record` = the run opened in the analysis notes. Reading it leaves the decision in `selection` alone. */
+type Startup = { data: Data; selection: Selection | null; record: RunView | null; entries: Entry[] };
 
 async function loadBusiness(id: string, account: Directory["account"]): Promise<Startup> {
   const data = await businessData(id);
-  const entries = getEntries(id, account);
-  while (entries.length) {
+  let entries = getEntries(id, account);
+  // This tab holds the approval tokens, so its own strategies go first. A new tab continues with the latest saved one.
+  const saved = data.sessions.find(s => isStrategy(s) && s.snapshot === data.twin.snapshotId);
+  let selection: Selection | null = null;
+  for (const runId of [...entries.filter(isStrategy).map(e => e.id), ...(saved ? [saved.id] : [])]) {
     try {
-      return { data, entries, selection: await analysis(entries[0].id, id, entries) };
+      const found = await analysis(runId, id, entries);
+      if (!isStrategy(found.latest.run)) continue;
+      selection = found;
+      break;
     } catch (e) {
       if (!(e instanceof ChronosError && e.status === 404)) throw e;
-      entries.shift();
+      entries = entries.filter(entry => entry.id !== runId);
     }
   }
-  return { data, entries, selection: null };
+  const newest = entries[0]?.id;
+  const record = newest && newest !== selection?.latest.run.id ? await chronos.read(newest).catch(() => null) : null;
+  return { data, entries, selection, record };
 }
 
 function useControls(scope: Scope, initial: Startup) {
@@ -102,7 +121,16 @@ function useControls(scope: Scope, initial: Startup) {
     const { profile } = await chronos.saveProfile(id, changes);
     setData(old => ({...old, profile}));
   }
+  const [intro, setIntro] = useState(() => getIntro(account));
+  /** Ends the greeting. The answers show at once, and the server keeps the worry and the rules. */
+  function meet(answers: Intro, changes: Profile) {
+    setIntro(answers);
+    sessionStorage.setItem(storageKey("intro", account), JSON.stringify(answers));
+    setData(old => ({...old, profile: {...old.profile, ...changes}}));
+    saveProfile(changes).catch(e => { setNoticePath(path); setError(errorText(e)); });
+  }
   const [selection, setSelection] = useState(initial.selection);
+  const [record, setRecord] = useState(initial.record);
   const [entries, setEntries] = useState(initial.entries);
   const [events, setEvents] = useState<StreamEvent[]>([]);
   const [unsaved, setUnsaved] = useState<Done | null>(null);
@@ -114,6 +142,8 @@ function useControls(scope: Scope, initial: Startup) {
   useEffect(() => () => abort.current?.abort(), [path]);
   const [running, setRunning] = useState(false);
   const canWrite = account.role === "owner";
+  const newcomer = shouldWelcome({ sample: "seed" in data.twin.dataCard, canWrite, started: data.profile.started,
+    activity: data.sessions.length + data.shop.history.length });
   const view = selection?.view;
   const latest = selection?.latest;
   const entry = entries.find(item => item.id === view?.run.id);
@@ -189,6 +219,7 @@ function useControls(scope: Scope, initial: Startup) {
       if (!sameAccount(account, current)) {
         abort.current?.abort();
         clearRuns(id, account);
+        clearRuns("intro", account);
         scope.open();
         router.replace("/beranda");
         return;
@@ -209,6 +240,7 @@ function useControls(scope: Scope, initial: Startup) {
     clearRuns(uploadId, account);
     if (uploadId === id) {
       setSelection(null);
+      setRecord(null);
       setEntries([]);
       setUnsaved(null);
       await refresh("");
@@ -225,11 +257,12 @@ function useControls(scope: Scope, initial: Startup) {
     const replaced = replacedProposal(latest.run);
     const source = entries.find(e => e.id === replaced)?.source ?? replaced;
     const heading = latest.run.module && !token ? rooms[latest.run.module].title : title;
-    const next = [{ ...pending, title:heading, source, at:latest.run.createdAt },
+    const next = [{ ...pending, title:heading, source, module:latest.run.module, at:latest.run.createdAt },
       ...previous.map(e => e.id === replaced ? {...e,approval:null} : e)];
     save(next);
-    const result = await analysis(runId, id, next, latest);
-    setSelection(result);
+    // An investigation or a risk test may not push the strategy off the decision page.
+    if (isStrategy(latest.run)) setSelection(await analysis(runId, id, next, latest));
+    setRecord(latest);
     setUnsaved(null);
     await reloadSessions();
   }
@@ -296,7 +329,15 @@ function useControls(scope: Scope, initial: Startup) {
 
   function review(runId: string, destination?: string) {
     return task(async () => {
-      await read(runId);
+      const { latest } = await read(runId);
+      setRecord(latest);
+      if (destination) router.push(destination);
+    });
+  }
+
+  function openRecord(runId: string, destination?: string) {
+    return task(async () => {
+      setRecord(await chronos.read(runId));
       if (destination) router.push(destination);
     });
   }
@@ -305,8 +346,11 @@ function useControls(scope: Scope, initial: Startup) {
     return task(async () => {
       await chronos.reset(id);
       clearRuns(id, account);
+      clearRuns("intro", account);
+      setIntro(null);
       setEntries([]);
       setSelection(null);
+      setRecord(null);
       setUnsaved(null);
       await refresh("");
       setMessage("Riwayat dan perubahan usaha ini sudah diatur ulang.");
@@ -314,9 +358,9 @@ function useControls(scope: Scope, initial: Startup) {
   }
 
   return {
-    ...scope, ...data, uploads, savedUpload, entry, entries, view, latest, approval, outdated, evidence: selection?.evidence,
+    ...scope, ...data, newcomer, intro, meet, uploads, savedUpload, entry, entries, view, latest, record: record ?? latest, approval, now, outdated, evidence: selection?.evidence,
     expired, waiting, reminders, events, busy, running, unsaved, canWrite, error: noticePath === path ? error : "", message: noticePath === path ? message : "",
-    task, stream, decision, remember, review, refresh, reset, saveProfile, reloadSessions, stop: () => abort.current?.abort(),
+    task, stream, decision, remember, review, openRecord, refresh, reset, saveProfile, reloadSessions, stop: () => abort.current?.abort(),
     notify: (text: string) => { setNoticePath(path); setMessage(text); }, dismiss: () => { setError(""); setMessage(""); },
   };
 }
@@ -339,18 +383,15 @@ function Ready({ scope, initial, children }: { scope: Scope; initial: Startup; c
   return <Context.Provider value={controls}>{children}</Context.Provider>;
 }
 
-function Loading({ error, retry }: { error?: string; retry: () => void }) {
-  return <div className="loading stack" role="status">
-    {error ? <><Notice error>{error}</Notice><button className="secondary" onClick={retry}>Coba lagi</button></>
-      : <><span className="spinner" /> Membuka data usaha…</>}
-  </div>;
-}
+/** Why a page has no data yet: it is on its way, or it did not come. */
+const Opening = createContext<{ error: string; retry: () => void }>({ error: "", retry: () => {} });
+export const useOpening = () => useContext(Opening);
 
 export function Workspace({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState<{ scope: Directory; initial: Startup } | null>(null);
   const [error, setError] = useState("");
-  const [request, setRequest] = useState<{ id?: string; worry?: Worry }>({});
-  const open = (id?: string, worry?: Worry) => { setReady(null); setError(""); setRequest({ id, worry }); };
+  const [request, setRequest] = useState<{ id?: string; worry?: Worry; rules?: OwnerRules }>({});
+  const open: Scope["open"] = (id, worry, rules) => { setReady(null); setError(""); setRequest({ id, worry, rules }); };
 
   useEffect(() => {
     let active = true;
@@ -359,7 +400,8 @@ export function Workspace({ children }: { children: ReactNode }) {
       const preferred = request.id || (await chronos.lastScenario()).scenarioId;
       const id = [...scope.uploads, ...scope.scenarios].find(s => s.id === preferred)?.id || "S1";
       if (request.id === id && scope.account.role === "owner" && active) {
-        await chronos.saveProfile(id, { started: true, ...(request.worry && { worry: request.worry }) });
+        const { worry, rules } = request;
+        await chronos.saveProfile(id, { started: true, ...(worry && { worry }), ...(rules && { rules }) });
       }
       const initial = await loadBusiness(id, scope.account);
       if (active) {
@@ -370,8 +412,8 @@ export function Workspace({ children }: { children: ReactNode }) {
     return () => { active = false; };
   }, [request]);
 
-  // Keep every page in the prerendered route tree while its data is loading.
-  if (!ready) return <><Loading error={error} retry={() => open()} />{children}</>;
+  // Keep every page in the prerendered route tree while its data is loading. The shell draws an outline of it.
+  if (!ready) return <Opening.Provider value={{ error, retry: () => open() }}>{children}</Opening.Provider>;
   const id = ready.initial.data.twin.scenario.id;
   return <Ready key={id} scope={{ ...ready.scope, id, open, worry: request.worry ?? ready.initial.data.profile.worry }} initial={ready.initial}>{children}</Ready>;
 }

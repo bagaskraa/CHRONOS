@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { business, delta, fixed, ingredientPriceMissing, initialProfit, money, scale, time } from "./format";
+import { amountIn, business, delta, fixed, groupAmount, ingredientPriceMissing, initialProfit, label, minus, money, scale, time } from "./format";
 
 describe("workspace figures", () => {
   it("distinguishes an unrecorded cost from a zero expense", () => {
@@ -8,6 +8,46 @@ describe("workspace figures", () => {
     expect(money(-500_000)).toBe("−Rp500.000");
     expect(fixed({ fixedCost: 0, dataGaps: [{ code: "biaya_tetap", message: "" }] })).toBeNull();
     expect(fixed({ fixedCost: 0, dataGaps: [] })).toBe(0);
+  });
+
+  it("writes a loss from the engine the same way as its own amounts", () => {
+    expect(minus("-Rp1.485.500")).toBe(money(-1_485_500));
+    expect(minus("Rp15.000.000")).toBe("Rp15.000.000");
+    expect(minus("Rp1 - Rp2")).toBe("Rp1 - Rp2");
+  });
+
+  it("groups an amount while it is typed and keeps the caret behind the same digit", () => {
+    expect(groupAmount("25000000")).toEqual({ value: "25.000.000", caret: 10 });
+    expect(groupAmount("1.2345", 6)).toEqual({ value: "12.345", caret: 6 });
+    // A digit typed after the 2 of 25.000: the caret follows it over the moved dot.
+    expect(groupAmount("295.000", 2)).toEqual({ value: "295.000", caret: 2 });
+    expect(groupAmount("1295.000", 2)).toEqual({ value: "1.295.000", caret: 3 });
+    // One digit deleted at the end. The rest is not cents.
+    expect(groupAmount("25.000.00")).toEqual({ value: "2.500.000", caret: 9 });
+    expect(groupAmount("250.00")).toEqual({ value: "25.000", caret: 6 });
+    expect(groupAmount("")).toEqual({ value: "", caret: 0 });
+    expect(groupAmount("007").value).toBe("7");
+    expect(groupAmount("0").value).toBe("0");
+  });
+
+  it("reads a pasted amount without its currency or cents", () => {
+    for (const text of ["Rp25.000.000,00", "Rp 25.000.000", "25000000.00", "25,000,000", "25000000,5"]) {
+      expect(groupAmount(text).value).toBe("25.000.000");
+    }
+  });
+
+  it("gives the form the amount behind the dots", () => {
+    const form = new FormData();
+    form.set("target", "25.000.000");
+    form.set("kosong", "");
+    expect(amountIn(form, "target")).toBe(25_000_000);
+    expect(amountIn(form, "kosong")).toBe(0);
+    expect(amountIn(form, "tidak_ada")).toBe(0);
+  });
+
+  it("explains a mail service that is not set up instead of showing its code", () => {
+    expect(label("tidak_diatur")).toBe("Layanan belum diatur");
+    expect(label("PO-0001")).toBe("PO-0001");
   });
 
   it("only marks the ingredient that lacks a usable purchase price", () => {

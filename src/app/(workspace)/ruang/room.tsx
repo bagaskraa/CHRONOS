@@ -4,11 +4,11 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { chronos, type Goal, type RunView } from "@/lib/client/chronos";
 import { WELCOME } from "@/lib/agent/welcome";
-import { business, human, ingredientPriceMissing, money, period, time } from "../_ui/format";
+import { amountIn, business, human, ingredientPriceMissing, money, period, time } from "../_ui/format";
 import { Currency, Fact, Heading, Icon, Notice, Primary } from "../_ui/parts";
 import { Preferences } from "../_ui/preferences";
 import { errorText, useDesk } from "../_ui/workspace";
-import { assumptionFields, availableSources, belongsTo, changesFrom, originalEvidence, rooms, type Room } from "./session";
+import { assumptionFields, availableSources, belongsTo, changesFrom, ingredientToCompare, originalEvidence, rooms, type Room } from "./session";
 import { answer, Report } from "./report";
 
 export type RoomResult = RunView & { evidence?: RunView["run"]["steps"] };
@@ -84,7 +84,7 @@ function Workspace({ room, active, source, worry }: Props & { active?:RoomResult
   const finding = (source?.evidence?.length ? source.evidence : parent?.steps)?.find(step => step.tool === "investigate_margin" && step.ok)?.output as
     { penyebab?: {bahan?:string}[] } | undefined;
   const suggested = finding?.penyebab?.find(c => current.ingredients.some(item => item.ingredient === c.bahan))?.bahan;
-  const [ingredient, select] = useState(suggested ?? current.ingredients[0]?.ingredient ?? "");
+  const [ingredient, select] = useState(suggested ?? ingredientToCompare(current.ingredients, twin.previous?.ingredients));
   const fields = parent && room === "domino" ? assumptionFields(parent.assumptions) : [];
   const sources = availableSources(sessions,twin.snapshotId);
   const needsSource = !run && room === "domino" && !parent;
@@ -101,7 +101,7 @@ function Workspace({ room, active, source, worry }: Props & { active?:RoomResult
       return;
     }
     const changes = changesFrom(fields, form);
-    const target = Number(form.get("target"));
+    const target = amountIn(form, "target");
     const request:Goal = {
       scenarioId:id, module:room, goal, rules:profile.rules ?? twin.defaultRules,
       ...(room === "doppelganger" && {ingredient}),
@@ -138,7 +138,7 @@ function Workspace({ room, active, source, worry }: Props & { active?:RoomResult
           !canWrite ? <Notice>Akses baca. Pemilik dapat mengirim permintaan.</Notice> :
           needsSource ? <>
             <p>Pilih simulasi untuk menguji kenaikan biaya, perubahan permintaan, atau pemasok yang mundur.</p>
-            {sources.map(s => <Link key={s.id} className="secondary" href={"/ruang/domino?source="+encodeURIComponent(s.proposalId ?? s.id)}>{s.title} · {time(s.at)} <Icon name="next"/></Link>)}
+            {sources.map(s => <Link key={s.id} className="secondary goto" href={"/ruang/domino?source="+encodeURIComponent(s.proposalId ?? s.id)}>{s.title} · {time(s.at)} <Icon name="next"/></Link>)}
             <Link className="textlink" href="/ruang/chronos">Buat simulasi dulu <Icon name="arrow"/></Link>
           </> : needsIngredient ? <Notice>Belum ada bahan yang dapat dibandingkan. <Link className="textlink" href="/data?module=doppelganger">Lengkapi data</Link></Notice> :
           <form className="stack" onSubmit={event => {event.preventDefault(); send(new FormData(event.currentTarget));}}>
@@ -149,7 +149,7 @@ function Workspace({ room, active, source, worry }: Props & { active?:RoomResult
             </label>}
             {!run && room === "chronos" && <Currency name="target" min={1} title="Target laba per bulan" value={twin.scenario.targetProfit ?? ""}/>}
             {fields.length > 0 && <details>
-              <summary>Sesuaikan asumsi bulanan <Icon name="down"/></summary>
+              <summary>Sesuaikan asumsi bulanan</summary>
               <div className="stack tight">{fields.map(([key,title,value]) => <Currency key={key} name={key} title={title} value={value}/>)}</div>
             </details>}
             <label>{run ? "Pesan lanjutan" : "Permintaanmu"}
@@ -158,7 +158,7 @@ function Workspace({ room, active, source, worry }: Props & { active?:RoomResult
             </label>
             {!run && <div className="between">
               <button type="button" className="textlink" onClick={() => setMessage(config.example)}>Gunakan contoh</button>
-              <details><summary>Kode juri <Icon name="down" size={15}/></summary>
+              <details><summary>Kode juri</summary>
                 <input aria-label="Kode juri" name="code" type="password" maxLength={200} autoComplete="off"/>
               </details>
             </div>}

@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { Shell } from "../../_ui/shell";
-import { isRoom } from "../session";
+import { Outline, Shell } from "../../_ui/shell";
+import { isRoom, rooms } from "../session";
 import { RoomView } from "../room";
 import "../room.css";
 
@@ -9,10 +9,14 @@ type Params = Promise<{ modul: string }>;
 type Props = {
   params: Params; searchParams: Promise<Record<string, string | string[] | undefined>>;
 };
-export const metadata = { title: "Ruang kerja" };
+
+export async function generateMetadata({ params }: Props) {
+  const { modul } = await params;
+  return { title: isRoom(modul) ? rooms[modul].title : "Halaman tidak ditemukan" };
+}
 
 export default function Page(props: Props) {
-  return <Suspense fallback={<p className="loading">Membuka ruang kerja…</p>}><Content {...props}/></Suspense>;
+  return <Suspense fallback={<Shell path="/ruang/"><Outline/></Shell>}><Content {...props}/></Suspense>;
 }
 
 async function Content({ params, searchParams }: Props) {

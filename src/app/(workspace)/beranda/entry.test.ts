@@ -9,10 +9,10 @@ it("shows sign-in only to signed-out visitors with a configured account service"
 
 it("keeps sample figures out of a new owner's welcome and resumes existing work", () => {
 
-  const first = { sample: true, canWrite: true, started: false, sessions: 0 };
+  const first = { sample: true, canWrite: true, started: false, activity: 0 };
   expect(shouldWelcome(first)).toBe(true);
   expect(shouldWelcome({...first, started: true})).toBe(false);
-  expect(shouldWelcome({...first, sessions: 1})).toBe(false);
+  expect(shouldWelcome({...first, activity: 1})).toBe(false);
   expect(shouldWelcome({...first, sample: false})).toBe(false);
   expect(shouldWelcome({...first, canWrite: false})).toBe(false);
 });

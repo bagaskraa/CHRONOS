@@ -31,7 +31,12 @@ const Night = createContext(false);
 export function Theme({ children }: { children: ReactNode }) {
   const night = useSyncExternalStore(subscribe, read, () => false);
   return <Night.Provider value={night}>
-    <div data-theme={night ? "night" : "day"}>{children}</div>
+    <div data-theme={night ? "night" : "day"} suppressHydrationWarning>
+      {/* Runs before the first paint, so a saved night never starts with a white page. React must not run it again. */}
+      <script type={typeof window === "undefined" ? "text/javascript" : "text/plain"} suppressHydrationWarning
+        dangerouslySetInnerHTML={{ __html: `try{if(localStorage.getItem("${key}")==="true")document.currentScript.parentNode.dataset.theme="night"}catch{}` }} />
+      {children}
+    </div>
   </Night.Provider>;
 }
 

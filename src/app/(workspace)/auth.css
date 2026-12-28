@@ -1,0 +1,79 @@
+/* The door between the public page and the workspace. The morning sky comes along from the landing page. */
+.desk {
+  .entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
+    min-height: clamp(600px, calc(100dvh - 178px), 780px);
+    padding: 0;
+    overflow: hidden;
+  }
+  .entry-form {
+    align-self: center;
+    width: 100%;
+    max-width: 480px;
+    margin-inline: auto;
+    padding: clamp(24px, 3vw, 44px);
+  }
+  .entry-form > svg { color: var(--accent); }
+  .entry-form h1 { font-size: clamp(38px, 3.6vw, 52px); text-wrap: balance; }
+  .entry-form h1:focus { outline: none; }
+  .entry-form h1 + p { margin-top: 10px; }
+  .entry-form form { gap: 16px; }
+  .entry-form .primary, .entry-form > .secondary { width: 100%; }
+  .entry-form > .secondary { min-height: 48px; }
+  .entry-form > small { text-align: center; }
+  .entry-form .toggle { align-self: flex-start; }
+  .toggle a { font-size: 14px; font-weight: 500; padding: 8px 18px; border-radius: 7px; color: var(--muted); }
+  .toggle a:hover { color: var(--accent); }
+  .toggle a[aria-current] { background: var(--paper); color: var(--ink); box-shadow: 0 0 0 1px var(--line); }
+  .password { position: relative; display: block; margin-block: 7px 5px; }
+  .password > input:not([type=checkbox]) { padding-right: 52px; }
+  .password > .icon { position: absolute; inset: 0 4px 0 auto; margin-block: auto; }
+  .or { display: flex; align-items: center; gap: 14px; font-size: 13px; color: var(--muted); }
+  .or::before, .or::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
+
+  .scene {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+    overflow: hidden;
+    padding: clamp(28px, 3.4vw, 50px) clamp(28px, 3.4vw, 50px) 0;
+    color: #4b2b20;
+    background: #fde3d2;
+  }
+  .scene img { z-index: -1; object-fit: cover; object-position: 78% center; }
+  .scene h2 { max-width: 12ch; font: 400 clamp(38px, 3.9vw, 58px)/1.04 var(--display); letter-spacing: -.02em; color: #1c1917; text-wrap: balance; }
+  .scene ul { padding: 0; list-style: none; color: #3d2a22; }
+  .scene li { display: flex; align-items: flex-start; gap: 10px; }
+  .scene li svg { margin-top: 2px; color: #b94510; }
+  .scene .birds { position: absolute; width: 27%; right: 7%; top: 46%; }
+  /* The drawing stands on the lower edge of the picture. Its own ground line is at 49 of 56. */
+  .scene > svg:last-child { align-self: center; stroke-width: .64; margin-bottom: -32px; }
+  [data-theme="night"] & {
+    .scene { color: #fef0dc; background: #1f2433; }
+    .scene img { filter: invert(.92) hue-rotate(5deg) saturate(.65) brightness(1.1); }
+    .scene h2, .scene ul { color: #fffaf7; }
+    .scene li svg { color: #ffab71; }
+  }
+}
+@media (max-width: 980px) {
+  .desk {
+    .entry { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+    .scene { order: -1; height: 168px; padding-block: 0; justify-content: flex-end; }
+    .scene > .stack { display: none; }
+    .scene .birds { width: 88px; right: 9%; top: 22%; }
+    .scene > svg:last-child { width: 150px; height: 150px; stroke-width: .95; margin-bottom: -18px; }
+  }
+}
+@media (max-width: 600px) {
+  .desk {
+    .scene { height: 124px; }
+    .scene .birds { width: 64px; right: 6%; }
+    .scene > svg:last-child { width: 112px; height: 112px; stroke-width: 1.15; margin-bottom: -13px; }
+    .entry-form { padding: 22px 18px 24px; }
+    .entry-form h1 { font-size: 36px; }
+  }
+}

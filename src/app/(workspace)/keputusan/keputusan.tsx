@@ -4,13 +4,16 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { chronos } from "@/lib/client/chronos";
 import type { RunResult } from "@/lib/agent/types";
-import { business, fixed, money, period, time } from "../_ui/format";
-import { Fact, Heading, Icon, Notice, Primary } from "../_ui/parts";
+import { business, fixed, label, money, period, time } from "../_ui/format";
+import { Fact, Heading, Icon, Notice, Primary, Tabs, type Tab } from "../_ui/parts";
 import { GoalForm } from "../_ui/goal";
 import { errorText, useDesk } from "../_ui/workspace";
-import { ProposalCard } from "../_ui/proposal";
+import { ProposalCard, Review } from "../_ui/proposal";
+import { liveCalls, savedCalls, toSteps } from "../_ui/trace";
+import { Plan, Point, Trail } from "../_ui/trail";
+import { isStrategy, sessionStatus } from "../ruang/session";
 import { Comparison, Assumptions } from "./comparison";
-import { Evidence, Ideas } from "./evidence";
+import { Causes, comparesSuppliers, Ideas, marginCheck, Recovery, Suppliers } from "./evidence";
 
 function Introduction() {
   const { id, twin, canWrite } = useDesk();
@@ -36,12 +39,12 @@ function Introduction() {
             <Fact title="Biaya tetap">{money(fixed(twin.current))}</Fact>
             <Fact title="Limbah">{money(twin.current.wasteCost)}</Fact>
           </div>
-          <Link className="textlink" href="/kontrol">Lihat riwayat tindakan <Icon name="next" size={15} /></Link>
+          <Link className="textlink start" href="/kontrol">Lihat riwayat tindakan <Icon name="next" size={15} /></Link>
         </section>
       </div>
       <GoalForm />
     </div>
-    {ideas && <Ideas {...ideas} />}
+    {ideas && ideas.personas.length + ideas.offerIdeas.length > 0 && <section className="panel stack"><h2>Pembeli dan ide penawaran</h2><Ideas {...ideas} /></section>}
     {error && <Notice error>{error} <button className="textlink" onClick={() => { setError(""); setAttempt(attempt + 1); }}>Muat ulang ide penawaran</button></Notice>}
   </>;
 }
@@ -56,6 +59,81 @@ function resultText(result: RunResult) {
     case "model_gagal": return "Analisis belum berhasil. Coba lagi dari Ringkasan.";
     case "usulan_siap": return null;
   }
+}
+
+/** Every saved strategy, so a newer one never hides the decision the owner came back for. */
+function Choice() {
+  const { sessions, latest, twin, now, busy, review } = useDesk();
+  const saved = sessions.filter(isStrategy);
+  const current = latest?.run;
+  const listed = saved.some(s => s.id === current?.id);
+  if (!current || (listed && saved.length < 2) || !saved.length) return null;
+  return <label className="choice">Analisis yang dibuka
+    <select disabled={busy} value={current.id} onChange={e => void review(e.target.value)}>
+      {!listed && <option value={current.id}>{current.goal} · {time(current.createdAt)} · Dari riwayat</option>}
+      {saved.map((s, i) => {
+        const status = sessionStatus(s, twin.snapshotId, now);
+        return <option key={s.id} value={s.id}>{saved.length - i}. {s.title} · {time(s.at)}{status && " · " + status}</option>;
+      })}
+    </select>
+  </label>;
+}
+
+function OwnerStep() {
+  const { view, approval, expired, outdated } = useDesk();
+  const title = "Keputusan pemilik";
+  switch (view?.status) {
+    case "pending_approval":
+      return outdated || expired ? <Point title={title} state="failed"><p>Usulan sudah tidak berlaku.</p></Point>
+        : <Point title={title} state="waiting"><p>{approval ? "Menunggu persetujuanmu. Belum ada yang dijalankan." : "Menunggu persetujuan pemilik."}</p><Review /></Point>;
+    case "approved": return <Point title={title} state="done"><p>Usulan disetujui.</p></Point>;
+    case "reverted": return <Point title={title} state="done"><p>Disetujui, lalu dikembalikan.</p></Point>;
+    case "rejected": return <Point title={title} state="failed"><p>Usulan ditolak. Tidak ada yang dijalankan.</p></Point>;
+    case "superseded": return <Point title={title} state="failed"><p>Usulan ini sudah diganti.</p></Point>;
+    default: return null;
+  }
+}
+
+function ExecutionStep() {
+  const { view, entry } = useDesk();
+  const title = "Pelaksanaan";
+  if (entry?.cancellation) return <Point title={title} state="failed"><p>Dibatalkan karena melanggar aturan.</p></Point>;
+  const execution = view?.execution;
+  if (!execution) return null;
+  const { status, order, catalogVersion } = execution;
+  const state = status === "executing" ? "running" : status === "failed" || status === "unknown" ? "failed" : "done";
+  return <Point title={title} state={state}>
+    <p>{label(status)}{order ? " · Pesanan " + order.number : catalogVersion !== null ? " · Katalog versi " + catalogVersion : ""}</p>
+  </Point>;
+}
+
+/** What the agent did, where the owner decides, and what the system carried out afterwards. */
+function Process({ result }: { result: RunResult }) {
+  const { view, evidence, events } = useDesk();
+  const action = result.status === "usulan_siap" ? result.proposal.action : undefined;
+  const steps = toSteps(view ? savedCalls(evidence ?? [], view.run) : liveCalls(events), action);
+  if (!steps.length) return null;
+  return <section className="panel stack process">
+    <div className="between"><h2>Langkah agen</h2><Plan steps={result.plan} /></div>
+    <Trail steps={steps}><OwnerStep /><ExecutionStep /></Trail>
+  </section>;
+}
+
+/** What the figures rest on. The tab that explains the proposal best opens first. */
+function Basis({ result }: { result: RunResult }) {
+  const { view, evidence = [] } = useDesk();
+  const tabs: Tab[] = [];
+  if (result.recovery) tabs.push({ id: "rencana", title: "Rencana bertahap", content: <Recovery plan={result.recovery} /> });
+  if (comparesSuppliers(evidence, result)) tabs.push({ id: "pemasok", title: "Pemasok", content: <Suppliers steps={evidence} result={result} /> });
+  if (marginCheck(evidence)) tabs.push({ id: "laba", title: "Perubahan laba", content: <Causes steps={evidence} /> });
+  if (view && result.tested.length) tabs.push({ id: "asumsi", title: "Asumsi", content: <Assumptions /> });
+  if (result.personas.length || result.offerIdeas.length) tabs.push({ id: "ide", title: "Ide penawaran", content: <Ideas {...result} /> });
+  if (!tabs.length) return null;
+  return <section className="panel stack basis">
+    <h2>Dasar perhitungan</h2>
+    <Tabs label="Dasar perhitungan" tabs={tabs} />
+    {view && <small>Data {view.run.snapshotId} · {view.run.goal}</small>}
+  </section>;
 }
 
 function Conversation() {
@@ -77,12 +155,14 @@ function Conversation() {
       <small>{mode === "terbatas" ? "Mode terbatas memakai jawaban berbasis aturan." : "Pesan dapat menghasilkan usulan baru."} Persetujuan hanya lewat tombol.</small>
       <Primary disabled={busy || !question.trim()}>Kirim pesan</Primary>
     </form>}
+    {latest.run.module && <Link className="textlink" href={"/ruang/" + latest.run.module + "?run=" + encodeURIComponent(id)}>Buka di Simulasi strategi <Icon name="next" size={15} /></Link>}
   </section>;
 }
 
 export function Decisions() {
-  const { twin, latest, view, unsaved, canWrite, evidence, outdated } = useDesk();
+  const { twin, latest, view, unsaved, canWrite, outdated } = useDesk();
   const run = view?.run;
+  const current = run?.id ?? unsaved?.runId;
   const result = run?.result ?? unsaved?.result;
   const hasProposal = result?.status === "usulan_siap";
   return <>
@@ -94,26 +174,23 @@ export function Decisions() {
       {run && <span>{time(run.createdAt)}</span>}
       {result && <span>{(run?.mode ?? unsaved?.mode) === "terbatas" ? "Mode terbatas" : "Mode AI"}</span>}
     </Heading>
+    <Choice />
     {!result ? <Introduction /> : <>
       {unsaved && <Notice error>Hasil belum tersimpan. Persetujuan dan revisi tidak tersedia. Jalankan ulang dari Ringkasan.</Notice>}
       {outdated && <Notice>Data usaha sudah berubah. Hasil ini memakai periode lama. Uji target lagi dari Ringkasan untuk mendapatkan usulan terbaru.</Notice>}
       {latest && latest.run.id !== run?.id && <Notice>{resultText(latest.run.result)} Usulan sebelumnya tetap bisa ditinjau.</Notice>}
       {!hasProposal && <Notice>{resultText(result)}</Notice>}
-      <div className="split">
-        <div className="stack spaced" key={run?.id ?? unsaved?.runId}>
-          {result.tested.length > 0 && <Comparison branches={result.tested} target={run?.targetProfit ?? null} suggested={hasProposal ? result.proposal.branchId : null} />}
-          <Assumptions />
-          <Evidence result={result} steps={evidence ?? []} />
-          {run && <small>Data {run.snapshotId} · {run.goal} · {time(run.createdAt)}</small>}
-        </div>
+      <Process key={"process-" + current} result={result} />
+      <div className="decision">
+        {result.tested.length > 0 && <Comparison key={"simulation-" + current} branches={result.tested} target={run?.targetProfit ?? null} suggested={hasProposal ? result.proposal.branchId : null} />}
         <aside id="usulan" className="stack spaced">
           {hasProposal && run && <ProposalCard key={run.id} />}
           {result.status === "butuh_jawaban" && <GoalForm />}
-          {latest?.run.module ? <Link className="secondary" href={"/ruang/"+latest.run.module+"?run="+encodeURIComponent(latest.run.id)}><Icon name="back"/>Buka percakapan</Link> :
+          {latest && !isStrategy(latest.run) ? <Link className="secondary" href={"/ruang/"+latest.run.module+"?run="+encodeURIComponent(latest.run.id)}><Icon name="back"/>Buka percakapan</Link> :
             !outdated && view?.status !== "superseded" && <Conversation key={"conversation-" + latest?.run.id} />}
         </aside>
+        <Basis key={"basis-" + current} result={result} />
       </div>
-      <Ideas {...result} />
     </>}
   </>;
 }
