@@ -2,68 +2,35 @@
 
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { startTransition, useEffect, useLayoutEffect, useState, ViewTransition } from "react";
-import type { AuditView, Briefing } from "@/lib/agent/events";
+import { startTransition, useLayoutEffect, useState, ViewTransition } from "react";
 import { guideUpload, WELCOME } from "@/lib/agent/welcome";
 import { chronos } from "@/lib/client/chronos";
-import { business, label, money, period, time } from "../_ui/format";
-import { Fact, Heading, Icon, Modal, Notice } from "../_ui/parts";
+import { Face } from "../_chlono/chat";
+import { useChlono } from "../_chlono/chlono";
+import type { News } from "../_chlono/news";
+import { opening } from "../_chlono/talk";
+import { business, money, period, time } from "../_ui/format";
+import { Fact, Heading, Icon, Notice } from "../_ui/parts";
 import { Preferences } from "../_ui/preferences";
-import { errorText, useDesk } from "../_ui/workspace";
-import { rooms, sessionStatus, type Room } from "../ruang/session";
-import { pendingReviews, resumeLink } from "./entry";
+import { useDesk } from "../_ui/workspace";
+import { rooms, sessionStatus } from "../ruang/session";
+import { resumeLink } from "./entry";
 import { Greeting } from "./greeting";
 import { firstRoom, firstTask, gaps, limits } from "./intro";
 import { Sketch } from "./sketch";
-
-const jobs = [
-  ["blackbox", "summary", "Telusuri perubahan penjualan, biaya, dan laba."],
-  ["doppelganger", "shop", "Bandingkan harga bahan, ongkir, dan minimum pembelian."],
-  ["chronos", "choices", "Hitung dampak promo atau pergantian pemasok."],
-  ["domino", "control", "Lihat hasil strategi jika harga atau permintaan berubah."],
-] as const;
-
-function Jobs({ choose, first }: { choose?: (room: Room) => void; first?: Room }) {
-  return <section className="stack home-jobs">
-    <h2>Pilih ruang kerja</h2>
-    <div className="job-list">
-      {jobs.toSorted(([a], [b]) => Number(b === first) - Number(a === first)).map(([room, icon, detail]) => {
-        const body = <>
-          <span className="between"><Icon name={icon} size={28} /><Icon name="launch" /></span>
-          <strong>{rooms[room].title}{room === first && <span className="tag">Disarankan</span>}</strong>
-          <span>{detail}</span>
-        </>;
-        return choose
-          ? <button key={room} className="job" onClick={() => choose(room)}>{body}</button>
-          : <Link key={room} className="job" href={"/ruang/" + room}>{body}</Link>;
-      })}
-    </div>
-  </section>;
-}
 
 const focus = (element: HTMLElement | null) => element?.focus({ preventScroll: true });
 
 /** Home for an owner who met the agent but has no data yet. It shows no figures, because none of them would be theirs. */
 function Start({ arrived, repeat }: { arrived: boolean; repeat: (only?: number) => void }) {
   const { account, twin, open, scenarios, profile, intro } = useDesk();
-  const [choice, choose] = useState<Room>();
   const router = useRouter();
   const { worry = "tidak_tahu", rules = twin.defaultRules } = profile;
   const { name = "", notes = [], capacity } = intro ?? {};
   const guide = guideUpload(worry, notes);
   const next = firstTask(worry, notes);
-  const suggested = firstRoom(worry);
-  const room = choice ?? suggested;
+  const room = firstRoom(worry);
   const example = scenarios.find(item => item.id === guide.exampleId);
-  const actions = <div className="row home-actions">
-    <Link className="primary" href={"/data?module=" + room + "&worry=" + worry}>
-      Unggah data sendiri<span><Icon name="upload" /></span>
-    </Link>
-    <button className="secondary" onClick={() => {
-      open(guide.exampleId, worry, profile.rules);
-      router.push("/ruang/" + room + "?worry=" + worry);
-    }}>Coba data contoh <Icon name="arrow" /></button>
-  </div>;
   return <>
     <Heading title={name || "Kedaimu"} aside={<button className="secondary" onClick={() => repeat()}><Icon name="undo" />Ulangi perkenalan</button>}>
       <span>Belum ada data</span>
@@ -75,7 +42,15 @@ function Start({ arrived, repeat }: { arrived: boolean; repeat: (only?: number) 
           {worry !== "tidak_tahu" && <span className="tag start">{WELCOME.worries.find(item => item.id === worry)!.label}</span>}
           <h2 tabIndex={-1} ref={arrived ? focus : undefined}>{next.title}</h2>
           <p>{next.text}</p>
-          {actions}
+          <div className="row home-actions">
+            <Link className="primary" href={"/data?module=" + room + "&worry=" + worry}>
+              Unggah data sendiri<span><Icon name="upload" /></span>
+            </Link>
+            <button className="secondary" onClick={() => {
+              open(guide.exampleId, worry, profile.rules);
+              router.push("/ruang/" + room + "?worry=" + worry);
+            }}>Coba data contoh <Icon name="arrow" /></button>
+          </div>
           {example && <small>Data contoh dari {business(example)}.</small>}
         </div>
         <Sketch open step={6} name={name} worry={worry} notes={notes} capacity={capacity} rules={rules}>
@@ -84,7 +59,6 @@ function Start({ arrived, repeat }: { arrived: boolean; repeat: (only?: number) 
         </Sketch>
       </section>
     </ViewTransition>
-    <Jobs choose={choose} first={suggested} />
     <div className="split">
       <section className="panel stack">
         <div className="between"><h2>Catatan yang dibutuhkan</h2><small>Kamu punya {guide.files.filter(file => file.required && file.done).length} dari 4 yang wajib</small></div>
@@ -104,10 +78,6 @@ function Start({ arrived, repeat }: { arrived: boolean; repeat: (only?: number) 
         </div>
       </section>
     </div>
-    {choice && <Modal title={rooms[choice].title} close={() => choose(undefined)}>
-      <p>Gunakan catatan kedaimu atau coba dengan data contoh{example && " dari " + business(example)}.</p>
-      {actions}
-    </Modal>}
   </>;
 }
 
@@ -115,45 +85,24 @@ function Start({ arrived, repeat }: { arrived: boolean; repeat: (only?: number) 
 const SHOWN = 2;
 
 function Reminders() {
-  const { id, twin, monitor, shop, canWrite, busy, waiting, reminders, profile, review } = useDesk();
-  const [report, setReport] = useState<Briefing>();
-  const [audit, setAudit] = useState<AuditView>();
-  const [error, setError] = useState("");
-  const [attempt, retry] = useState(0);
-  useEffect(() => {
-    let active = true;
-    Promise.all([chronos.briefing(id, profile.worry), canWrite ? chronos.audit(id) : undefined])
-      .then(([data, log]) => {
-        if (active) { setReport(data); setAudit(log); setError(""); }
-      }).catch(e => { if (active) setError(errorText(e)); });
-    return () => { active = false; };
-  }, [id, profile.worry, twin, canWrite, attempt]);
-  if (error) return <Notice error>{error} <button className="textlink" onClick={() => retry(attempt + 1)}>Coba lagi</button></Notice>;
-  if (!report || report.snapshotId !== twin.snapshotId) return null;
-  const proposals = canWrite && audit ? pendingReviews([...waiting, ...reminders], audit.events) : [];
-  const due = shop.tasks.filter(item => item.status === "jatuh_tempo");
-  const evaluation = monitor.waiting.length > 0 || report.status === "hasil_di_bawah";
-  if (!proposals.length && !due.length && !evaluation && report.status === "aman") return null;
+  const { busy, review, canWrite } = useDesk();
+  const { news, report, error, retry, ask } = useChlono();
+  if (error) return <Notice error>{error} <button className="textlink" onClick={retry}>Coba lagi</button></Notice>;
+  if (!report) return null;
+  const proposals = news.filter(item => item.kind === "usulan");
+  // A calm month is good news as well, so the page never opens empty.
+  const calm = { id: "aman", kind: "laporan", room: "blackbox", label: "Kabar terbaru", title: report.headline, action: "Lihat ringkasan", href: "/twin" } as const;
+  const listed: News[] = [...proposals.slice(0, SHOWN), ...news.filter(item => item.kind !== "usulan"), ...(report.status === "aman" ? [calm] : [])];
   return <section className="panel inspector stack tight reminders" aria-live="polite">
-    {proposals.slice(0, SHOWN).map(item => <div key={item.id} className="between">
-      <div><small>Menunggu persetujuan</small><h3>{item.title}</h3></div>
-      <button className="textlink" disabled={busy} onClick={() => void review(item.id, "/kontrol#persetujuan")}>Tinjau usulan <Icon name="arrow" /></button>
+    {listed.map(item => <div key={item.id} className="between">
+      <div><small>{item.label}</small><h3>{item.title}</h3>{item.text && <p>{item.text}</p>}</div>
+      <div className="row">
+        {canWrite && item.kind === "laporan" && <button className="secondary" onClick={() => ask(item.room, opening(item.room, report))}><Face size={20} />Tanya Chlono</button>}
+        {item.review ? <button className="textlink" disabled={busy} onClick={() => void review(item.review!, item.href)}>{item.action} <Icon name="arrow" /></button>
+          : <Link className="textlink" href={item.href}>{item.action} <Icon name="arrow" /></Link>}
+      </div>
     </div>)}
     {proposals.length > SHOWN && <Link className="textlink start" href="/kontrol#persetujuan">{proposals.length - SHOWN} usulan lain menunggu <Icon name="arrow" /></Link>}
-    {due.map(item => <div key={item.runId} className="between">
-      <div><small>Jatuh tempo · {time(item.dueAt)}</small><h3>{label(item.task)} {item.ingredient}</h3></div>
-      <Link href="/kontrol#tindakan" className="textlink">Tinjau tugas <Icon name="arrow" /></Link>
-    </div>)}
-    {report.status !== "aman" && <div className="between">
-      <div>
-        <small>{evaluation ? "Evaluasi bulanan" : "Temuan terbaru"}</small>
-        <h3>{report.headline}</h3>
-        <p>{report.status === "data_kurang" ? report.dataGaps[0]?.message : report.hunch || report.causes[0]?.message}</p>
-      </div>
-      <Link href={evaluation ? "/kontrol#evaluasi" : "/twin"} className="textlink">
-        {evaluation ? "Lihat evaluasi" : "Lihat ringkasan"} <Icon name="arrow" />
-      </Link>
-    </div>}
   </section>;
 }
 
@@ -185,10 +134,9 @@ export function Home() {
       {!account.loggedIn && <span>Mode demo</span>}
     </Heading>
     <Reminders />
-    <Jobs />
-    {sessions.length > 0 && <section className="panel stack">
+    <section className="panel stack">
       <h2>Pekerjaan terakhir</h2>
-      <div className="facts">
+      {!sessions.length ? <p>Belum ada pekerjaan.{canWrite && " Tanya Chlono untuk memulai, lalu hasilnya tersimpan di sini."}</p> : <div className="facts">
         {sessions.slice(0, 6).map(item => {
           const status = sessionStatus(item, twin.snapshotId, now);
           return <Link href={resumeLink(item)} key={item.sessionId} className="between recent-run">
@@ -199,7 +147,7 @@ export function Home() {
             <span className="row">{status && <span className="tag">{status}</span>}<Icon name="next" /></span>
           </Link>;
         })}
-      </div>
-    </section>}
+      </div>}
+    </section>
   </>;
 }
