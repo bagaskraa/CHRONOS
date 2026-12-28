@@ -1,5 +1,5 @@
 import { gunzipSync, gzipSync } from "node:zlib";
-import type { OutboxJob } from "./store";
+import type { OutboxJob, Profile, Session } from "./store";
 import type { Dataset } from "@/lib/domain/types";
 import type { AgentStore, AuditEvent, ApprovalStatus, Decision, Metrics, QuotaResult, RunRecord, UploadInfo } from "@/lib/server/store";
 import { approvalCost, MAX_UPLOADS } from "@/lib/server/store";
@@ -47,6 +47,18 @@ export function sqlStore(rpc: Rpc): AgentStore {
     },
     async readAudit(owner, scenarioId) {
       return await rpc("agent_read_audit", { p_owner: owner, p_scenario: scenarioId }) as AuditEvent[];
+    },
+    async sessions(owner, scenarioId) {
+      return await rpc("agent_sessions", { p_owner: owner, p_scenario: scenarioId }) as Session[];
+    },
+    async profile(owner, scenarioId) {
+      return await rpc("agent_profile_get", { p_owner: owner, p_scenario: scenarioId }) as Profile;
+    },
+    async saveProfile(owner, scenarioId, patch) {
+      return await rpc("agent_profile_save", { p_owner: owner, p_scenario: scenarioId, p_patch: patch }) as Profile;
+    },
+    async lastScenario(owner) {
+      return await rpc("agent_last_scenario", { p_owner: owner }) as string | null;
     },
     async revisionFailed(owner, id) {
       await rpc("agent_revision_failed", { p_owner: owner, p_id: id });

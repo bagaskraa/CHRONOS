@@ -20,9 +20,16 @@ const instrument = Instrument_Serif({
   subsets: ["latin"],
 });
 
+const title = "Chronos · Uji strategi kedai kopi sebelum dijalankan";
+const description = "Agen AI mencari penyebab laba turun, membandingkan pemasok, dan menguji strategi kedai kopi. Tindakan hanya berjalan setelah kamu setujui.";
+
+/** The picture of a shared link is opengraph-image.jpg. Vercel fills in the address of the site by itself. */
 export const metadata: Metadata = {
-  title: "CHRONOS",
-  description: "Agen AI untuk menguji strategi kedai kopi sebelum dijalankan.",
+  title,
+  description,
+  applicationName: "Chronos",
+  openGraph: { type: "website", locale: "id_ID", siteName: "Chronos", title, description },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

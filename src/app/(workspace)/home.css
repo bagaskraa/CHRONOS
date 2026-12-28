@@ -1,0 +1,38 @@
+/* Entry, home, and guided uploads share the workspace palette. */
+.desk {
+  .mast nav a { flex-shrink: 0; }
+  .mast .textlink { flex-shrink: 0; }
+  .home-actions { justify-content: center; gap: 12px; }
+  .home-actions .secondary { min-height: 48px; }
+  .recent-run:hover h3 { color: var(--accent); }
+  .reminders > * + .between { padding-top: 12px; border-top: 1px solid var(--edge); }
+  .reminders > .between > div:first-child { flex: 1 1 440px; }
+  .reminders h3 { margin-block: 4px; }
+  .recent-run { padding-block: 14px; flex-wrap: nowrap; }
+  .recent-run h3 { margin-top: 4px; }
+  .recent-run > .row { flex: none; flex-wrap: nowrap; }
+  .recent-run:last-child { padding-bottom: 0; }
+  .upload-details[hidden], .upload-guide [hidden] { display: none; }
+  .upload-guide .upload-row:first-of-type { padding-top: 0; }
+  .upload-guide .upload-row:last-of-type { padding-bottom: 0; }
+  .upload-guide .upload-row button { margin-top: 12px; }
+}
+@media (min-width: 981px) and (max-width: 1270px) {
+  .desk .mast nav a { padding-inline: 8px; gap: 6px; }
+  .desk .mast .bar { gap: 10px; }
+}
+@media (min-width: 981px) and (max-width: 1100px) {
+  .desk .mast nav svg { display: none; }
+}
+@media (max-width: 600px) {
+  .desk {
+    .mast nav { gap: 0; padding-inline: 1%; }
+    .mast nav a { min-width: 0; padding-inline: 0; font-size: clamp(10px, 2.95vw, 12px); }
+    .home-actions { width: 100%; gap: 9px; }
+    .home-actions > * { width: 100%; }
+    .recent-run { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 0 12px; }
+    .recent-run > .row { display: contents; }
+    .recent-run .tag { grid-row: 2; justify-self: start; margin-top: 8px; }
+    .recent-run svg { grid-area: 1 / 2 / span 2; align-self: center; }
+  }
+}

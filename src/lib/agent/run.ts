@@ -4,7 +4,7 @@ import { parseTargetProfit, refusesPromo } from "@/lib/agent/goal";
 import { cleanGoal } from "@/lib/agent/guard";
 import { openingMessages } from "@/lib/agent/prompt";
 import { addOffers, describeInput, describeTools, investigate, openTools, recoveryPlan, runTool, testBranches, type RunState } from "@/lib/agent/tools";
-import type { AgentEvent, Ending, FollowUp, InEffect, Message, Model, Revision, RunResult } from "@/lib/agent/types";
+import type { AgentEvent, AgentModule, Ending, FollowUp, InEffect, Message, Model, Revision, RunResult } from "@/lib/agent/types";
 import type { Dataset } from "@/lib/domain/types";
 import { offerIdeas } from "@/lib/engine/offer-ideas";
 import { computePeriodResult } from "@/lib/engine/period-result";
@@ -18,6 +18,10 @@ export const TIMEOUT_MS = 90_000;
 
 export type RunInput = {
   dataset: Dataset;
+  module?: AgentModule;
+  ingredient?: string;
+  /** Offers from a supplier comparison validated by the server. */
+  sourceOffers?: RunResult["offers"];
   /** The owner's own words. */
   goal: string;
   /** Set when the owner has already given a number, for example as the answer to a question. */
@@ -62,7 +66,9 @@ function revisionMessage(state: RunState, revision: Revision): Message {
   return {
     role: "user",
     content: JSON.stringify({
-      revisi: revision.cause === "usulan_ditolak"
+      revisi: state.module === "domino"
+        ? "Bandingkan risiko pada hasil hitung ulang. Uji ini tidak mengubah usulan asal."
+        : revision.cause === "usulan_ditolak"
         ? "Pemilik menolak usulan sebelumnya. Ajukan satu tindakan lain dari cabang yang sudah diuji, atau tutup dengan finish."
         : "Pemilik mengubah asumsi. Nilai ulang apakah usulan sebelumnya masih cocok, lalu ajukan usulan yang sesuai angka baru.",
       usulan_sebelumnya: revision.previousAction,
@@ -75,9 +81,12 @@ function revisionMessage(state: RunState, revision: Revision): Message {
 function followUpMessage(state: RunState, goal: string, followUp: FollowUp): Message {
   const { question, history, branches, offers, previousAction, decision } = followUp;
   if (decision === "ditolak") state.rejected = previousAction;
-  const penyebab = investigate(state);
-  const pemasok = [...new Set(offers.map((o) => o.ingredient))].map((ingredient) => addOffers(state, ingredient, offers));
-  const canTest = state.targetProfit !== null && branches.length > 0;
+  const penyebab = state.module === "chronos" || state.module === "blackbox" ? investigate(state) : undefined;
+  const ingredients = [...new Set(offers.map((o) => o.ingredient))];
+  const pemasok = ingredients
+    .filter((ingredient) => state.module === "chronos" || state.module === "domino" || (state.module === "doppelganger" && ingredient === state.ingredient))
+    .map((ingredient) => addOffers(state, ingredient, offers));
+  const canTest = state.targetProfit !== null && branches.length > 0 && !state.branches.size;
   // Without this the model keeps wondering which of the two amounts counts.
   const isTargetNew = state.targetProfit !== null && state.targetProfit !== parseTargetProfit(goal);
   return {
@@ -85,7 +94,7 @@ function followUpMessage(state: RunState, goal: string, followUp: FollowUp): Mes
     content: JSON.stringify({
       pesan_lanjutan: question,
       ...(isTargetNew && { target_yang_berlaku_sekarang: state.facts.add("goal.profit", state.targetProfit!) }),
-      percakapan_sebelumnya: history.map((h) => ({ pemilik: h.question, chronos: h.answer })),
+      percakapan_sebelumnya: history.slice(-4).map((h) => ({ pemilik: h.question, chronos: h.answer })),
       usulan_sebelumnya: previousAction && { tindakan: previousAction, keputusan_pemilik: decision },
       penyebab,
       pemasok,
@@ -100,7 +109,7 @@ function followUpMessage(state: RunState, goal: string, followUp: FollowUp): Mes
  * never carries out an action.
  */
 export async function runAgent(input: RunInput): Promise<RunResult> {
-  const { dataset, model } = input;
+  const { dataset, model, module = "chronos", ingredient } = input;
   const checked = cleanGoal(input.goal);
   if (!checked.ok) throw new Error(`Goal refused: ${checked.reason}`);
   const { goal } = checked;
@@ -116,11 +125,14 @@ export async function runAgent(input: RunInput): Promise<RunResult> {
   const now = computePeriodResult(dataset, dataset.current);
   const features = input.features ?? ALL_FEATURES;
   const noPromo = refusesPromo([goal, ...(input.followUp ? [...input.followUp.history.map((h) => h.question), input.followUp.question] : [])]);
-  const ideas = features.morph && !noPromo ? offerIdeas(dataset) : [];
+  const strategy = module === "chronos";
+  const ideas = strategy && features.morph && !noPromo ? offerIdeas(dataset) : [];
   const state: RunState = {
     dataset,
+    module,
+    ingredient,
     now,
-    targetProfit: input.targetProfit ?? parseTargetProfit(goal),
+    targetProfit: strategy || module === "domino" ? input.targetProfit ?? parseTargetProfit(goal) : null,
     facts: new FactStore([...dataset.recipes.flatMap((r) => [r.product, r.ingredient]), ...ideas.map((i) => i.name)]),
     searchSuppliers: input.searchSuppliers,
     emit,
@@ -140,12 +152,14 @@ export async function runAgent(input: RunInput): Promise<RunResult> {
     message: input.followUp?.question ?? goal,
     isFollowUp: input.followUp !== undefined,
     noPromo,
-    personas: features.mirror ? personas(dataset) : [],
+    personas: strategy && features.mirror ? personas(dataset) : [],
     offerIdeas: ideas,
     hasSeenIdeas: false,
-    makesRecoveryPlan: features.phoenix,
+    makesRecoveryPlan: strategy && features.phoenix,
   };
-  const messages: Message[] = openingMessages(dataset, goal, state.targetProfit, now, state, input.report ?? null);
+  const comparison = strategy && ingredient && input.sourceOffers?.length && !input.followUp && !input.revision
+    ? addOffers(state, ingredient, input.sourceOffers) : null;
+  const messages = openingMessages(dataset, goal, state.targetProfit, now, state, input.report ?? null, comparison);
   if (input.revision && state.targetProfit !== null) messages.push(revisionMessage(state, input.revision));
   if (input.followUp) messages.push(followUpMessage(state, goal, input.followUp));
   const tested = () => [...state.branches.values()].map(({ result, levers }) => ({ ...result, levers }));
@@ -172,7 +186,7 @@ export async function runAgent(input: RunInput): Promise<RunResult> {
   };
 
   while (calls < MAX_CALLS) {
-    const tools = describeTools(openTools(state, calls === MAX_CALLS - 1));
+    const tools = describeTools(openTools(state, calls === MAX_CALLS - 1), module);
     let turn;
     try {
       turn = await withDeadline(model.next({ messages, tools, signal }), signal);

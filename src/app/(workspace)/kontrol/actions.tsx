@@ -1,8 +1,8 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import { chronos } from "@/lib/client/chronos";
 import { label, money, num, time } from "../_ui/format";
-import { Icon, Modal, Notice } from "../_ui/parts";
+import { Confirm, Icon, Modal, Notice } from "../_ui/parts";
 import { useDesk } from "../_ui/workspace";
 
 type Preview = Awaited<ReturnType<typeof chronos.askUndo>>;
@@ -36,39 +36,62 @@ function Undo({ runId }: { runId: string }) {
   </>;
 }
 
+const tones: Record<string, string> = { jatuh_tempo: " down", selesai: " good", dibatalkan: " quiet" };
+
+function Item({ title, status, children }: { title: string; status: string; children: ReactNode }) {
+  return <div className="stack tight breakdown">
+    <div className="between"><b>{title}</b><span className={"tag" + (tones[status] ?? "")}>{label(status)}</span></div>
+    {children}
+  </div>;
+}
+
 export function Actions() {
   const { shop, monitor, canWrite, busy, task, refresh, notify, review } = useDesk();
+  const [finishing, finish] = useState<typeof shop.tasks[number]>();
+  const name = (item: typeof shop.tasks[number]) => label(item.task) + (item.ingredient ? " " + item.ingredient : "");
+  const isOver = (item: { status: string }) => item.status === "selesai" || item.status === "dibatalkan";
+
+  const orders = (list: typeof shop.orders) => list.map(order => <Item key={order.number} title={order.number + " · Pemasok tiruan"} status={order.status}>
+    <p>{order.supplierName} · {num(order.quantity)} {order.unit} {order.ingredient} · {money(order.cost)}{!order.shippingKnown && " di luar ongkir"}</p>
+    <small>{time(order.createdAt)}{order.status === "diproses" && " · Bisa dibatalkan selama diproses, maksimal 24 jam."}</small>
+    <div className="row links">
+      <button className="textlink" disabled={busy} onClick={() => void review(order.runId, "/keputusan")}>Detail pesanan<Icon name="next" size={15} /></button>
+      {order.status === "diproses" && <Undo runId={order.runId} />}
+    </div>
+  </Item>);
+  const tasks = (list: typeof shop.tasks) => list.map(item => <Item key={item.runId} title={name(item)} status={item.status}>
+    <small>Tenggat {time(item.dueAt)}</small>
+    {canWrite && !isOver(item) && <div className="row links">
+      <button className="secondary" disabled={busy} onClick={() => finish(item)}>Tandai selesai</button>
+      <Undo runId={item.runId} />
+    </div>}
+  </Item>);
+
+  // What needs attention comes first. Finished work stays within reach without taking up the page.
+  const running = shop.tasks.filter(item => !isOver(item)).toSorted((a, b) => a.dueAt.localeCompare(b.dueAt));
+  const past = shop.orders.filter(isOver).length + shop.tasks.filter(isOver).length;
+  const empty = !running.length && !shop.active.length && shop.orders.length === shop.orders.filter(isOver).length;
   return <section className="panel stack" id="tindakan">
     <div className="between"><h2>Pelaksanaan</h2><Link className="textlink" href="/etalase">Lihat etalase <Icon name="next" size={14} /></Link></div>
-    {!shop.tasks.length && !shop.orders.length && !shop.active.length && <p>Belum ada pesanan, tugas, atau perubahan katalog untuk usaha ini.</p>}
+    {empty && <p>Belum ada pesanan, tugas, atau perubahan katalog yang berjalan.</p>}
+    {tasks(running)}
+    {orders(shop.orders.filter(order => !isOver(order)))}
     {shop.active.map(change => {
       const undo = monitor.undoable.find(u => u.change === change);
-      return <div className="between breakdown" key={change}>
-        <div><b>{label(change)}</b><small> · Aktif di katalog versi {shop.version}</small></div>
-        {undo && <Undo runId={undo.runId} />}
-      </div>;
+      const offer = shop.offers[change];
+      return <Item key={change} title={offer?.name ?? label(change)} status="aktif">
+        <p>{[offer && label(change), offer && money(offer.price), offer?.hours && "Pukul " + offer.hours.start + ".00 – " + offer.hours.end + ".00", "Katalog versi " + shop.version].filter(Boolean).join(" · ")}</p>
+        {undo && <div className="row links"><Undo runId={undo.runId} /></div>}
+      </Item>;
     })}
-    {shop.orders.map(order => <div className="stack tight breakdown" key={order.number}>
-      <div className="between"><b>{order.number} · Pemasok tiruan</b><span className="tag">{label(order.status)}</span></div>
-      <p>{order.supplierName} · {num(order.quantity)} {order.unit} {order.ingredient} · {money(order.cost)}{!order.shippingKnown && " di luar ongkir"}</p>
-      <small>{time(order.createdAt)} · Bisa dibatalkan selama diproses, maksimal 24 jam.</small>
-      <div className="between">
-        <button className="textlink" disabled={busy} onClick={() => void review(order.runId, "/keputusan")}>Detail pesanan</button>
-        {order.status === "diproses" && <Undo runId={order.runId} />}
-      </div>
-    </div>)}
-    {shop.tasks.map(item => <div className="stack tight breakdown" key={item.runId}>
-      <div className="between"><b>{label(item.task)} {item.ingredient}</b><span className="tag">{label(item.status)}</span></div>
-      <small>Tenggat {time(item.dueAt)}</small>
-      {canWrite && (item.status === "berjalan" || item.status === "jatuh_tempo") &&
-        <div className="between">
-          <button className="secondary" disabled={busy} onClick={() => {
-            if (window.confirm("Tandai tugas ini selesai? Tugas yang selesai tidak bisa dibatalkan.")) {
-              void task(async () => { await chronos.finishTask(item.runId); await refresh(); notify("Tugas sudah selesai."); });
-            }
-          }}>Tandai selesai</button>
-          <Undo runId={item.runId} />
-        </div>}
-    </div>)}
+    {past > 0 && <details className="breakdown">
+      <summary>Sudah selesai atau dibatalkan ({past})</summary>
+      <div className="stack">{tasks(shop.tasks.filter(isOver))}{orders(shop.orders.filter(isOver))}</div>
+    </details>}
+    {finishing && <Confirm title={name(finishing)} action="Ya, sudah selesai" close={() => finish(undefined)} run={() => void task(async () => {
+      await chronos.finishTask(finishing.runId);
+      await refresh();
+      notify("Tugas sudah selesai.");
+    })}><p>Tandai tugas ini selesai? Tugas yang selesai tidak bisa dibatalkan.</p></Confirm>}
   </section>;
 }

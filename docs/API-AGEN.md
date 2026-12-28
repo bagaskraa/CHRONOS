@@ -13,7 +13,8 @@ const twin = await chronos.twin("S1");
 
 try {
   const done = await chronos.start({ goal, scenarioId: "S1" }, (event) => showStep(event), controller.signal);
-  if (done.approval) await chronos.decide(done.runId, done.approval, true);
+  // Tampilkan usulan untuk ditinjau. Panggil decide hanya setelah pemilik memilih tindakan.
+  if (done.approval) showProposal(done.runId, done.approval);
 } catch (error) {
   if (error instanceof ChronosError) showMessage(error.message); // sudah berbahasa Indonesia
 }
@@ -29,6 +30,27 @@ try {
 | Semua layar | `me`, `logIn`, `signUp`, `logOut` |
 
 Sisa dokumen ini menjelaskan isi jawabannya. Tipenya ada di `src/lib/agent/events.ts`.
+
+## Beranda dan ruang percakapan
+
+Terapkan [migrasi ruang kerja](../supabase/migrations/20270102000000_workspaces.sql) setelah enam migrasi terdahulu untuk penyimpanan Supabase. Mode memori menyimpan data hanya selama proses server berjalan.
+
+| Panggilan klien | Perilaku |
+|---|---|
+| `chronos.lastScenario()` | GET /api/agent/last-scenario mengembalikan scenarioId terakhir milik pengguna atau null. |
+| `chronos.sessions(scenarioId)` | GET /api/agent/sessions?scenarioId=S1 mengembalikan profile dan sesi terbaru per sessionId. id mengarah ke pesan terakhir. proposalId dan expiresAt untuk pengingat tanpa mengirim token. |
+| `chronos.saveProfile(scenarioId, profile)` | POST /api/agent/sessions menggabungkan started, worry dan rules yang dikirim pemilik. |
+| `chronos.start(goal, onEvent, signal)` | POST /api/agent memulai sesi. Parameter module opsional mempertahankan kompatibilitas klien lama. |
+| `chronos.ask(runId, message, onEvent, signal)` | Server menentukan modul dari run milik pengguna. Model menerima maksimal empat pasangan percakapan lama. |
+
+Pada start, kirim **module** berikut dengan goal dan scenarioId. Mode AI dan mode terbatas menggunakan batas alat yang sama.
+
+- `blackbox` menyelidiki margin tanpa target laba.
+- `doppelganger` perlu ingredient yang tersedia dalam data kedai. Bisa menerima sourceId hasil blackbox.
+- `chronos` menyimulasikan strategi. Bisa membawa sourceId investigasi atau perbandingan pemasok yang memiliki kandidat. Hanya ruang ini dan alur strategi lama yang bisa mengajukan tindakan.
+- `domino` perlu sourceId hasil chronos yang memiliki target dan cabang teruji. Jika changes tidak dikirim, uji asumsi simulasi asal. Jika dikirim, gunakan format yang sama dengan changeAssumptions. Pengujian tidak membatalkan usulan. Setelah pemilik mengonfirmasi, panggil changeAssumptions pada simulasi asal untuk menggantinya.
+
+Perpindahan ruang memulai sesi baru dengan referensi hasil yang divalidasi. Server menolak skenario berbeda, data usang dan usulan yang telah diganti. Profil dan sesi dibersihkan saat reset. UI menampilkan peringatan saat penyimpanan gagal. Gunakan hasil tersimpan untuk membuka laporan tanpa menjalankan analisis baru.
 
 ## Alur singkat
 

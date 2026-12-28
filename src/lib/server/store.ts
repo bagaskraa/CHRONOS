@@ -1,5 +1,7 @@
 import type { Mode } from "@/lib/agent/events";
-import type { Exchange, ProposedAction, Revision, RunResult } from "@/lib/agent/types";
+import type { AgentModule, Exchange, ProposedAction, Revision, RunResult } from "@/lib/agent/types";
+import type { Worry } from "@/lib/agent/welcome";
+import type { AssumptionChange } from "@/lib/domain/assumptions";
 import type { Assumptions, Dataset, Period } from "@/lib/domain/types";
 import type { RunningLever } from "@/lib/engine/reality";
 import type { OwnerRules } from "@/lib/policy/echo";
@@ -15,7 +17,31 @@ export type AuditEvent = {
   version: number; parameters: Record<string, unknown>; outcome: string;
 };
 
+export type Profile = { started?: boolean; worry?: Worry; rules?: OwnerRules };
+
+export type Session = {
+  id: string;
+  sessionId: string;
+  module: AgentModule;
+  title: string;
+  at: string;
+  snapshot: string;
+  sourceId?: string;
+  status: ApprovalStatus | null;
+  tested: boolean;
+  proposalId: string | null;
+  expiresAt: string | null;
+};
+
 export type RunRecord = {
+  /** Legacy runs remain readable without assigning a room to them. */
+  sessionId?: string;
+  module?: AgentModule;
+  ingredient?: string;
+  sourceId?: string;
+  changes?: AssumptionChange[];
+  /** Original data before the owner's assumption overrides. */
+  dataSnapshotId?: string;
   generation?: number;
   worldVersion?: number;
   id: string;
@@ -69,6 +95,10 @@ export interface AgentStore {
   releaseLease(lease: Lease): Promise<void>;
   readQuota(day: string, keys: string[]): Promise<number[]>;
   readAudit(owner: string, scenarioId: string): Promise<AuditEvent[]>;
+  sessions(owner: string, scenarioId: string): Promise<Session[]>;
+  profile(owner: string, scenarioId: string): Promise<Profile>;
+  saveProfile(owner: string, scenarioId: string, patch: Profile): Promise<Profile>;
+  lastScenario(owner: string): Promise<string | null>;
   revisionFailed(owner: string, id: string): Promise<void>;
   replaceRun(oldId: string, next: RunRecord, approval: { tokenHash: string; expiresAt: Date }): Promise<boolean>;
   saveRun(record: RunRecord, approval: { tokenHash: string; expiresAt: Date } | null): Promise<void>;

@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useRef, type ReactNode } from "react";
+import { useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { CoffeeShop } from "../../_landing/graphics";
+import { groupAmount, money } from "./format";
 
 const paths = {
   summary: "M3 4h7v7H3zM14 4h7v4h-7zM3 15h7v5H3zM14 12h7v8h-7z",
@@ -20,6 +21,10 @@ const paths = {
   undo: "M3 11a9 9 0 1 1 2 7M3 4v7h7",
   clock: "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 7v5l3 2",
   menu: "M4 5h16M4 12h16M4 19h16",
+  stop: "M7 7h10v10H7z",
+  eye: "M2 12q4-7 10-7t10 7q-4 7-10 7T2 12M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0",
+  eyeoff: "M2 12q4-7 10-7t10 7q-4 7-10 7T2 12M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0M4 20 20 4",
+  mail: "M5 5h14q2 0 2 2v10q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M4 7l8 6 8-6",
   info: "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 11v5m0-9v.15",
   cup: "M3 9h14v4a7 6 0 0 1-14 0ZM17 10h2a3 3 0 0 1-3 5M3 22h16M7 3v2m4-3v3m4-2v2",
 };
@@ -35,7 +40,8 @@ export function Primary({ children, disabled }: { children: ReactNode; disabled?
 
 export function Modal({ title, close, children }: { title: string; close: () => void; children: ReactNode }) {
   const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
+  // A layout effect closes the dialog while it is still on the page, so the focus returns to the button that opened it.
+  useLayoutEffect(() => {
     const dialog = ref.current!;
     dialog.showModal();
     return () => dialog.close();
@@ -49,6 +55,44 @@ export function Modal({ title, close, children }: { title: string; close: () => 
   </dialog>;
 }
 
+/** For steps that cannot be taken back. The browser's own dialog looks like it belongs to another program. */
+export function Confirm({ title, action, danger = false, children, close, run }: {
+  title: string; action: string; danger?: boolean; children: ReactNode; close: () => void; run: () => void;
+}) {
+  return <Modal title={title} close={close}>
+    {children}
+    <button className={"secondary" + (danger ? " danger" : "")} onClick={() => { close(); run(); }}>{action}</button>
+    <button className="secondary" onClick={close}>Batal</button>
+  </Modal>;
+}
+
+export type Tab = { id: string; title: string; content: ReactNode };
+
+/** One group of details at a time. Hidden tabs stay mounted, so a half-filled form survives a look at another tab. */
+export function Tabs({ label, tabs, initial }: { label: string; tabs: Tab[]; initial?: string | null }) {
+  const [chosen, choose] = useState(initial);
+  const prefix = useId();
+  const list = useRef<HTMLDivElement>(null);
+  const active = tabs.find(tab => tab.id === chosen) ?? tabs[0];
+  function move(event: KeyboardEvent) {
+    const at = tabs.indexOf(active);
+    const next = { ArrowRight: at + 1, ArrowLeft: at - 1, Home: 0, End: -1 }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    const index = (next + tabs.length) % tabs.length;
+    choose(tabs[index].id);
+    list.current?.querySelectorAll<HTMLElement>("[role=tab]")[index].focus();
+  }
+  return <>
+    <div ref={list} role="tablist" aria-label={label} className="tabs" onKeyDown={move}>
+      {tabs.map(tab => <button key={tab.id} type="button" role="tab" id={prefix + tab.id} aria-controls={prefix + tab.id + "-isi"}
+        aria-selected={tab === active} tabIndex={tab === active ? 0 : -1} onClick={() => choose(tab.id)}>{tab.title}</button>)}
+    </div>
+    {tabs.map(tab => <div key={tab.id} role="tabpanel" id={prefix + tab.id + "-isi"} aria-labelledby={prefix + tab.id}
+      hidden={tab !== active} className="stack">{tab.content}</div>)}
+  </>;
+}
+
 export function Heading({ title, children, aside }: { title: string; children?: ReactNode; aside?: ReactNode }) {
   return <header className="heading between">
     <div><h1>{title}</h1>{children && <div className="subline row">{children}</div>}</div>
@@ -60,12 +104,24 @@ export function Fact({ title, children }: { title: ReactNode; children: ReactNod
   return <div className="between fact"><span>{title}</span><strong>{children}</strong></div>;
 }
 
+/** `value` is where the field starts. Read it back with `amountIn`, or follow it with `onChange`. */
 export function Currency({ title, name, value, onChange, min = 0, max = 100_000_000_000 }: {
-  title: string; name: string; value: number | string; onChange?: (s: string) => void; min?: number; max?: number;
+  title: string; name: string; value: number | string; onChange?: (amount: number) => void; min?: number; max?: number;
 }) {
+  // The browser only checks limits on number fields, and those cannot show dots.
+  function check(input: HTMLInputElement | null) {
+    const amount = Number(input?.value.replaceAll(".", ""));
+    input?.setCustomValidity(!input.value ? "" : amount < min ? "Paling sedikit " + money(min) + "." : amount > max ? "Paling banyak " + money(max) + "." : "");
+  }
   return <label>{title}<span className="currency"><span>Rp</span>
-    <input required name={name} type="number" inputMode="numeric" min={min} max={max}
-      {...(onChange ? { value, onChange: e => onChange(e.target.value) } : { defaultValue: value })} />
+    <input ref={check} required name={name} type="text" inputMode="numeric" autoComplete="off" defaultValue={groupAmount(String(value)).value} onChange={event => {
+      const input = event.currentTarget;
+      const next = groupAmount(input.value, input.selectionStart ?? undefined);
+      input.value = next.value;
+      input.setSelectionRange(next.caret, next.caret);
+      check(input);
+      onChange?.(Number(next.value.replaceAll(".", "")));
+    }} />
   </span></label>;
 }
 

@@ -42,6 +42,9 @@
   border-bottom: 1px solid color-mix(in srgb, var(--ink) 9%, transparent);
 }
 .brand { width: 152px; margin-left: -4px; }
+/* Finger-sized targets. The negative margin keeps the layout as it was. */
+:is(.brand, .features a, .footer a) { padding-block: 8px; margin-block: -8px; }
+@media (min-width: 761px) { .header nav a { padding-block: 8px; margin-block: -8px; } }
 .header nav { display: flex; gap: clamp(22px, 2.6vw, 46px); font-size: 16px; font-weight: 470; letter-spacing: normal; }
 .header nav a, .footer a { transition: color .2s; }
 .header nav a:hover, .footer a:hover, .features a:hover { color: var(--accent); }

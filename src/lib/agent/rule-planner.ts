@@ -1,11 +1,12 @@
 import { asksForStep, wantsAnswer } from "@/lib/agent/goal";
+import type { addOffers, investigate } from "@/lib/agent/tools";
 import type { Message, Model } from "@/lib/agent/types";
 import type { Lever } from "@/lib/engine/simulate-branches";
 
 type Cause = { jenis: string; bahan?: string };
-type Candidate = { supplierId: string; memenuhi_spesifikasi: boolean; biaya_per_bulan: Fact; harus_beli_lebih_dari_kebutuhan: boolean; belum_terverifikasi: string[] };
-type Fact = { value: string };
-type Branch = { branchId: string; strategi: Lever[]; mencapai_target: boolean; data_lengkap: boolean; laba: Fact };
+type Comparison = NonNullable<ReturnType<typeof addOffers>>;
+type Fact = { value: string; ref: string };
+type Branch = { branchId: string; strategi: Lever[]; mencapai_target: boolean; data_lengkap: boolean; laba: Fact; kasus_terburuk: Fact };
 type Simulation = { tanpa_perubahan: Fact; cabang: Branch[] };
 type Step = [name: string, args: unknown];
 
@@ -75,6 +76,33 @@ const CAUSE_NAMES: Record<string, string> = {
   volume: "pembeli berkurang", bauran_menu: "menu bermargin kecil lebih laku", harga_jual: "diskon lebih besar", harga_bahan: "harga bahan naik", limbah: "bahan terbuang bertambah", biaya_tetap: "biaya tetap naik",
 };
 
+const reply = (answer: string): Step => ["answer_owner", { answer }];
+
+function explainChange(report: ReturnType<typeof investigate>): Step {
+  if (!report.bisa_dibandingkan) return reply("Data belum cukup untuk membandingkan laba. Periksa catatan penjualan dan biaya kedua periode.");
+  const first = report.penyebab?.[0];
+  const cause = first ? ` Tekanan terbesar pada laba berasal dari ${CAUSE_NAMES[first.jenis]}${first.bahan ? ` (${first.bahan})` : ""} dengan dampak ${first.dampak.ref}.` : "";
+  const gap = report.data_kurang.length ? " Biaya bahan terbuang belum tercatat." : "";
+  return reply(`Laba periode lalu {{profit.previous}}, sekarang {{profit.now}}.${cause}${gap}`);
+}
+
+function explainSuppliers(comparison?: Comparison & { sumber?: string }): Step {
+  if (!comparison) return reply("Biaya pemasok belum bisa dibandingkan. Periksa bahan yang dipilih dan coba lagi.");
+  const source = comparison.sumber === "data contoh" ? "katalog contoh" : comparison.sumber ?? "hasil sebelumnya";
+  const [first] = comparison.kandidat;
+  if (!first) return reply(`Belum ada pemasok yang sesuai di ${source}. Periksa nama dan satuan bahan pada data pembelian.`);
+  const current = comparison.biaya_sekarang_per_bulan?.ref ?? "belum diketahui";
+  const gap = first.belum_terverifikasi.length ? " Beberapa rincian biaya masih perlu dikonfirmasi." : "";
+  return reply(`Biaya bulanan saat ini ${current}. Menurut ${source}, perkiraan biaya ${first.nama} ${first.biaya_per_bulan.ref}. Mutu belum diuji.${gap}`);
+}
+
+function explainRisk(simulation?: Simulation): Step {
+  const safest = simulation?.cabang.toSorted((a, b) => amount(b.kasus_terburuk) - amount(a.kasus_terburuk))[0];
+  if (!safest) return reply("Pilih hasil simulasi strategi yang sudah diuji untuk melihat risikonya.");
+  const outcome = safest.mencapai_target ? "mencapai target" : "belum mencapai target";
+  return reply(`Dalam kasus terburuk, perkiraan laba tertinggi di antara strategi yang diuji adalah ${safest.kasus_terburuk.ref}. Pada kondisi biasa, perkiraan laba strategi ini ${safest.laba.ref} dan ${outcome}.`);
+}
+
 /** Limited mode cannot read a question, so it repeats the main numbers and says so. */
 function answer(investigation: { penyebab?: Cause[] }, simulation: Simulation | undefined): Step {
   const [cause] = investigation.penyebab ?? [];
@@ -105,6 +133,17 @@ export function rulePlanner(): Model {
     const [opening] = messages.flatMap((m) => (m.role === "user" && m.content.startsWith("{") && m.content.includes('"kondisi_usaha"') ? [JSON.parse(m.content)] : []));
     const business: Business = opening.kondisi_usaha;
     const investigation = results.find((r) => r.name === "investigate_margin")?.result ?? later?.penyebab ?? {};
+    const comparison: Comparison | undefined = results.findLast((r) => r.name === "search_suppliers" && !r.result.error)?.result
+      ?? opening.kondisi_usaha.perbandingan_pemasok ?? later?.pemasok?.[0];
+    if (opening.ruang === "blackbox") {
+      return tools.includes("investigate_margin") ? ["investigate_margin", {}] : explainChange(investigation);
+    }
+    if (opening.ruang === "doppelganger") {
+      return tools.includes("search_suppliers")
+        ? ["search_suppliers", { ingredient: opening.kondisi_usaha.bahan_pilihan }]
+        : explainSuppliers(comparison);
+    }
+    if (opening.ruang === "domino") return explainRisk(simulation);
     const message: string = later?.pesan_lanjutan ?? opening.tujuan_pemilik;
     if (tools.includes("answer_owner") && (wantsAnswer(message) || (later && !asksForStep(message) && !tools.includes("simulate_branches")))) return answer(investigation, simulation);
 
@@ -130,12 +169,13 @@ export function rulePlanner(): Model {
     if (last?.name === "update_plan" && tools.includes("investigate_margin")) return ["investigate_margin", {}];
 
     const causes: Cause[] = investigation.penyebab ?? [];
-    if ((last?.name === "investigate_margin" || (!last && later)) && causes[0]?.jenis === "harga_bahan" && tools.includes("search_suppliers")) {
+    if (!comparison && (last?.name === "investigate_margin" || (!last && later)) && causes[0]?.jenis === "harga_bahan" && tools.includes("search_suppliers")) {
       return ["search_suppliers", { ingredient: causes[0].bahan }];
     }
     if (tools.includes("simulate_branches")) {
-      const supplier = ((last?.result.kandidat ?? []) as Candidate[]).find(
-        (c) => c.memenuhi_spesifikasi && amount(c.biaya_per_bulan) < amount(last!.result.biaya_sekarang_per_bulan) && !c.harus_beli_lebih_dari_kebutuhan && c.belum_terverifikasi.length === 0,
+      const current = comparison?.biaya_sekarang_per_bulan;
+      const supplier = comparison?.kandidat.find(
+        (c) => current && c.memenuhi_spesifikasi && amount(c.biaya_per_bulan) < amount(current) && !c.harus_beli_lebih_dari_kebutuhan && c.belum_terverifikasi.length === 0,
       );
       const change: Lever[] = supplier ? [{ type: "switch_supplier", supplierId: supplier.supplierId }] : [];
       const discount: Lever[] = causes.some((c) => c.jenis === "harga_jual") ? [{ type: "reduce_discount" }] : [];
