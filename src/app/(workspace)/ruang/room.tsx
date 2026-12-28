@@ -114,7 +114,6 @@ function Workspace({ room, active, source, worry, past }: Props & { active?:Room
       ...(parent && { sourceId:parent.id }),
       ...(target > 0 && {targetProfit:target}),
       ...(changes.length && {changes}),
-      ...(form.get("code") && {judgeCode:String(form.get("code")).trim()}),
     };
     void stream((emit,signal) => chronos.start(request,emit,signal),"start",destination);
   }
@@ -159,12 +158,7 @@ function Workspace({ room, active, source, worry, past }: Props & { active?:Room
               <textarea rows={3} required maxLength={300} placeholder={run ? "Tanyakan hasil atau minta penjelasan…" : config.example}
                 value={message} onChange={event => setMessage(event.target.value)}/>
             </label>
-            {!run && <div className="between">
-              <button type="button" className="textlink" onClick={() => setMessage(config.example)}>Gunakan contoh</button>
-              <details><summary>Kode juri</summary>
-                <input aria-label="Kode juri" name="code" type="password" maxLength={200} autoComplete="off"/>
-              </details>
-            </div>}
+            {!run && <button type="button" className="textlink start" onClick={() => setMessage(config.example)}>Gunakan contoh</button>}
             <Primary disabled={busy || !message.trim()}>{run ? "Kirim pesan" : config.submit}</Primary>
             {run && mode === "terbatas" && <small>Mode terbatas hanya merangkum data. Pertanyaan bebas memerlukan mode AI.</small>}
             {room === "chronos" && <small>Pesan tidak memberi persetujuan. Tinjau tindakan di Ruang Keputusan.</small>}

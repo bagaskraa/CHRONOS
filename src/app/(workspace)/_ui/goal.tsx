@@ -21,10 +21,8 @@ export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
     const values = new FormData(event.currentTarget);
     const suggestion = (event.nativeEvent as SubmitEvent).submitter?.dataset;
     const amount = suggestion?.goal ? Number(suggestion.target) : target;
-    const judgeCode = String(values.get("code") || "").trim();
     void stream((emit, signal) => chronos.start({
       scenarioId: id, module: "chronos", goal: suggestion?.goal ?? String(values.get("goal")).trim(), targetProfit: amount || undefined,
-      ...(judgeCode && { judgeCode }),
       rules: {
         keepStaff: values.has("keepStaff"), keepPrices: values.has("keepPrices"),
         sampleBeforeSwitch: values.has("sampleBeforeSwitch"),
@@ -46,11 +44,10 @@ export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
       <label><input type="checkbox" name="sampleBeforeSwitch" defaultChecked={rules.sampleBeforeSwitch} />Uji sampel sebelum ganti pemasok</label>
     </fieldset>
     <details>
-      <summary>Batas biaya dan kode juri</summary>
+      <summary>Batas biaya</summary>
       <div className="stack">
         <Currency title="Maksimum per tindakan" name="perAction" value={rules.maxSpendPerAction} max={1_000_000_000} />
         <Currency title="Maksimum per bulan" name="perMonth" value={rules.maxSpendPerMonth} max={1_000_000_000} />
-        <label>Kode juri (opsional)<input name="code" type="password" maxLength={200} autoComplete="off" /></label>
       </div>
     </details>
     <div className="bottom">
