@@ -2,16 +2,6 @@
 .desk {
   .mast nav a { flex-shrink: 0; }
   .mast .textlink { flex-shrink: 0; }
-  .welcome {
-    align-items: center;
-    text-align: center;
-    padding: clamp(8px, 2vh, 22px) 0 clamp(20px, 3.8vw, 52px);
-  }
-  .welcome-name { color: var(--accent); font-size: 15px; font-weight: 540; }
-  .welcome h1 { max-width: 23ch; text-wrap: balance; }
-  .welcome p { max-width: 58ch; text-wrap: pretty; }
-  .welcome .worries { justify-content: center; margin-top: 9px; }
-  .worries [aria-pressed=true] { background: var(--wash); border-color: var(--accent); color: var(--accent); }
   .home-actions { justify-content: center; gap: 12px; }
   .home-actions .secondary { min-height: 48px; }
   .home-jobs { gap: 13px; }
@@ -36,12 +26,14 @@
   .job .between { margin-bottom: 20px; }
   .job .between svg:first-child, .job:hover .between, .recent-run:hover h3 { color: var(--accent); }
   .job strong { color: var(--ink); font-size: 19px; letter-spacing: -.03em; }
+  .job strong .tag { margin-left: 9px; letter-spacing: 0; vertical-align: 2px; }
   .job:hover { background: var(--tint); border-color: var(--accent); }
-  .reminders > .between + .between { padding-top: 12px; border-top: 1px solid var(--edge); }
+  .reminders > * + .between { padding-top: 12px; border-top: 1px solid var(--edge); }
   .reminders > .between > div { flex: 1 1 440px; }
   .reminders h3 { margin-block: 4px; }
   .recent-run { padding-block: 14px; flex-wrap: nowrap; }
   .recent-run h3 { margin-top: 4px; }
+  .recent-run > .row { flex: none; flex-wrap: nowrap; }
   .recent-run:last-child { padding-bottom: 0; }
   .upload-details[hidden], .upload-guide [hidden] { display: none; }
   .upload-guide .upload-row:first-of-type { padding-top: 0; }
@@ -63,10 +55,6 @@
   .desk {
     .mast nav { gap: 0; padding-inline: 1%; }
     .mast nav a { min-width: 0; padding-inline: 0; font-size: clamp(10px, 2.95vw, 12px); }
-    .welcome h1 { font-size: clamp(33px,9vw,40px); }
-    .welcome img { width: 48px; }
-    .welcome .worries { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
-    .worries button { padding: 8px; height: 100%; font-size: 13px; }
     .home-actions { width: 100%; gap: 9px; }
     .home-actions > * { width: 100%; }
     .job-list { grid-template-columns: 1fr; gap: 9px; }
@@ -74,5 +62,9 @@
     .job strong { font-size: 17px; }
     .job .between { grid-row: span 2; align-self: start; margin: 0; }
     .job .between svg:last-child { display: none; }
+    .recent-run { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 0 12px; }
+    .recent-run > .row { display: contents; }
+    .recent-run .tag { grid-row: 2; justify-self: start; margin-top: 8px; }
+    .recent-run svg { grid-area: 1 / 2 / span 2; align-self: center; }
   }
 }

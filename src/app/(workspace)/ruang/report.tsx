@@ -1,7 +1,10 @@
+import { useState } from "react";
 import Link from "next/link";
 import { chronos, type RunView } from "@/lib/client/chronos";
 import { actionName, label, money, time } from "../_ui/format";
-import { Icon, Fact, Notice } from "../_ui/parts";
+import { Confirm, Icon, Fact, Notice } from "../_ui/parts";
+import { savedCalls, toSteps } from "../_ui/trace";
+import { Plan, Trail } from "../_ui/trail";
 import { useDesk } from "../_ui/workspace";
 import type { RoomResult } from "./room";
 import { Comparison } from "../keputusan/comparison";
@@ -21,7 +24,8 @@ export function answer({ result }: RunView["run"]) {
 }
 
 export function Report({ data, room, current }: { data: RoomResult; room:Room; current:boolean }) {
-  const { busy, review, stream, canWrite, sessions } = useDesk();
+  const { busy, review, openRecord, stream, canWrite, sessions } = useDesk();
+  const [applying, apply] = useState(false);
   const { run, status, execution } = data;
   const { result, sourceId, changes } = run;
   const proposal = result.status === "usulan_siap" ? result.proposal : null;
@@ -33,6 +37,12 @@ export function Report({ data, room, current }: { data: RoomResult; room:Room; c
   return <>
     {result.tested.length > 0 && <Comparison branches={result.tested} target={run.targetProfit} riskFirst={room === "domino"} suggested={room === "domino" ? safestBranch(result.tested) : proposal?.branchId}/>}
     {room !== "domino" && <Evidence result={result} steps={[...data.evidence ?? [], ...run.steps]}/>}
+    <section className="panel stack process">
+      <div className="between"><h2>Langkah agen</h2><small>Data {run.snapshotId}</small></div>
+      <Plan steps={result.plan}/>
+      <Trail steps={toSteps(savedCalls([...data.evidence ?? [], ...run.steps], run), proposal?.action)}/>
+      <button className="textlink start" disabled={busy} onClick={() => void openRecord(run.id,"/kontrol?riwayat=catatan#riwayat")}>Buka catatan lengkap <Icon name="next" size={15}/></button>
+    </section>
     <section className="panel stack">
       <div className="between"><h2>Laporan analisis</h2><small>{time(run.createdAt)}</small></div>
       <p>{run.followUp?.question ?? run.goal}</p>
@@ -46,12 +56,6 @@ export function Report({ data, room, current }: { data: RoomResult; room:Room; c
         <summary>Asumsi per bulan</summary>
         {assumptionFields(run.assumptions).map(([key,title,value]) => <Fact key={key} title={title}>{money(value)}</Fact>)}
       </details>}
-      <details>
-        <summary>Langkah dan sumber data</summary>
-        <small>Versi {run.snapshotId}</small>
-        {run.steps.map((step,i) => <Fact key={i} title={label(step.tool)}>{step.ok ? "Selesai" : "Gagal"} · {step.ms} ms</Fact>)}
-        <button className="textlink" disabled={busy} onClick={() => void review(run.id,"/kontrol")}>Buka catatan lengkap <Icon name="next"/></button>
-      </details>
       {(proposal || result.tested.length > 0 || run.followUp?.proposalId) &&
         <button className="secondary" disabled={busy} onClick={() => void review(run.id,"/keputusan")}>
           {proposal || run.followUp?.proposalId ? "Tinjau keputusan" : "Lihat perbandingan lengkap"} <Icon name="next"/>
@@ -64,12 +68,12 @@ export function Report({ data, room, current }: { data: RoomResult; room:Room; c
       {room === "domino" && sourceId && <>
         <Notice>Uji ini tidak mengubah usulan awal. <Link className="textlink" href={"/ruang/chronos?run="+encodeURIComponent(sourceId)}>Buka simulasi asal</Link></Notice>
         {current && canWrite && !!changes?.length && source && (!source.status || source.status === "pending_approval") &&
-          <button disabled={busy} className="secondary" onClick={() => {
-            if (window.confirm("Usulan lama tidak bisa disetujui lagi setelah dihitung ulang. Hasil baru memerlukan persetujuan baru. Lanjutkan?")) {
-              void stream((emit,signal) => chronos.changeAssumptions(sourceId,changes,emit,signal), "revise",
-                id => "/ruang/chronos?run="+encodeURIComponent(id));
-            }
-          }}>Terapkan asumsi dan hitung ulang</button>}
+          <button disabled={busy} className="secondary" onClick={() => apply(true)}>Terapkan asumsi dan hitung ulang</button>}
+        {applying && changes && <Confirm title="Terapkan asumsi" action="Ya, hitung ulang" close={() => apply(false)} run={() =>
+          void stream((emit,signal) => chronos.changeAssumptions(sourceId,changes,emit,signal), "revise",
+            id => "/ruang/chronos?run="+encodeURIComponent(id))}>
+          <p>Usulan lama tidak bisa disetujui lagi setelah dihitung ulang. Hasil baru memerlukan persetujuan baru.</p>
+        </Confirm>}
       </>}
     </section>
   </>;

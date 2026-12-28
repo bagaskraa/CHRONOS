@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { assumptionFields, changesFrom } from "../ruang/session";
+import { assumptionFields, changesFrom, isStrategy } from "../ruang/session";
 import type { TestedBranch } from "@/lib/agent/types";
 import { chronos } from "@/lib/client/chronos";
 import { initialProfit, label, money, num, range, scale, signed } from "../_ui/format";
@@ -10,25 +10,25 @@ export function Assumptions() {
   const { view, latest, busy, stream, canWrite, outdated } = useDesk();
   const [changed, setChanged] = useState(false);
   const run = view?.run;
-  if (!run || !run.result.tested.length || !latest) return null;
+  if (!run || !latest) return null;
   const fields = assumptionFields(run.assumptions);
-  const editable = (!run.module || run.module === "chronos") && !outdated && canWrite && (!view.status || view.status === "pending_approval" || view.status === "rejected");
-  return <details className="panel source" id="asumsi">
-    <summary><span className="row"><Icon name="control" />{editable ? "Ubah asumsi per bulan" : "Asumsi per bulan"}</span></summary>
-    {editable ? <form className="stack" onChange={event => {
-      const form = new FormData(event.currentTarget);
-      setChanged(fields.some(([field,, old]) => Number(form.get(field)) !== old));
-    }} onSubmit={event => {
-      event.preventDefault();
-      const form = new FormData(event.currentTarget);
-      const changes = changesFrom(fields, form);
-      if (changes.length) void stream((emit, signal) => chronos.changeAssumptions(latest.run.id, changes, emit, signal), "revise");
-    }}>
-      <p>Ubah satu atau beberapa angka. Hitung ulang akan mengganti usulan lama dan persetujuannya.</p>
-      <div className="pair">{fields.map(([field, title, value]) => <Currency key={field} name={field} title={title} value={value} />)}</div>
-      <Primary disabled={busy || !changed}>Hitung ulang</Primary>
-    </form> : fields.map(([field, title, value]) => <Fact key={field} title={title}>{money(value)}</Fact>)}
-  </details>;
+  const editable = isStrategy(run) && !outdated && canWrite && (!view.status || view.status === "pending_approval" || view.status === "rejected");
+  if (!editable) return <>
+    <div className="facts">{fields.map(([field, title, value]) => <Fact key={field} title={title}>{money(value)}</Fact>)}</div>
+    <small>Asumsi per bulan yang dipakai simulasi ini.</small>
+  </>;
+  return <form className="stack" onChange={event => {
+    const form = new FormData(event.currentTarget);
+    setChanged(changesFrom(fields, form).length > 0);
+  }} onSubmit={event => {
+    event.preventDefault();
+    const changes = changesFrom(fields, new FormData(event.currentTarget));
+    if (changes.length) void stream((emit, signal) => chronos.changeAssumptions(latest.run.id, changes, emit, signal), "revise");
+  }}>
+    <p>Angka per bulan ini asumsi, bukan catatan usahamu. Ubah lalu hitung ulang untuk melihat dampaknya. Usulan lama dan persetujuannya akan diganti.</p>
+    <div className="pair">{fields.map(([field, title, value]) => <Currency key={field} name={field} title={title} value={value} />)}</div>
+    <Primary disabled={busy || !changed}>Hitung ulang</Primary>
+  </form>;
 }
 
 const risks = ["dasar", "harga_bahan_naik", "pemasok_mundur", "permintaan_melonjak", "terburuk"] as const;

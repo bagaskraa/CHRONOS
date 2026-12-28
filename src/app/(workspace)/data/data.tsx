@@ -9,7 +9,7 @@ import { chronos } from "@/lib/client/chronos";
 import { WELCOME, WORRIES, type Worry } from "@/lib/agent/welcome";
 import type { CsvName } from "@/lib/data/csv";
 import { business, period, time } from "../_ui/format";
-import { Fact, Heading, Icon, Notice, Primary } from "../_ui/parts";
+import { Confirm, Fact, Heading, Icon, Notice, Primary } from "../_ui/parts";
 import { clearRuns, useDesk } from "../_ui/workspace";
 import { isRoom, rooms } from "../ruang/session";
 import { afterUpload, uploadStep } from "./guide";
@@ -39,7 +39,7 @@ function Report({ answer, show, destination }: { answer: UploadAnswer; show: () 
 }
 
 export function Data() {
-  const { id, uploads, twin, open, busy, canWrite, task, notify, account, savedUpload, profile } = useDesk();
+  const { id, uploads, twin, open, busy, canWrite, task, notify, account, savedUpload, profile, newcomer, intro } = useDesk();
   const params = useSearchParams();
   const destination = params.get("module") ?? "";
   const [replaces, setReplaces] = useState(uploads.find(item => item.id === id)?.id ?? "");
@@ -50,12 +50,34 @@ export function Data() {
   const [chosen, setChosen] = useState<CsvName[]>([]);
   const [all, setAll] = useState(false);
   const [skipWaste, setSkipWaste] = useState(false);
+  const [replacing, confirmReplace] = useState<FormData>();
+  const [removing, remove] = useState<typeof uploads[number]>();
   const guide = uploadStep(worry, chosen, all, skipWaste);
+  // What the owner told the agent belongs to the first shop they upload.
+  const told = uploads.length ? null : intro;
   const details = all || guide.ready || !!answer;
 
   function show(id: string) {
-    open(id, worry);
+    open(id, worry, newcomer ? profile.rules : undefined);
     router.push(afterUpload(destination, worry));
+  }
+
+  function save(form: FormData) {
+    void task(async () => {
+      const content: UploadFiles = {};
+      for (const [key] of files) {
+        const file = form.get(key) as File;
+        if (file.name) content[key] = await file.text();
+      }
+      const result = await chronos.upload({
+        info: { name: String(form.get("name")).trim(), businessType: String(form.get("type")).trim(),
+          ...(form.get("capacity") && { capacityPerHour: Number(form.get("capacity")) }) },
+        files: content, dropDuplicates: form.has("dedupe"), ...(replaces && { replaces }),
+      });
+      setAnswer(result);
+      window.scrollTo({ top: 0 });
+      if (result.saved && result.scenarioId) await savedUpload(result.scenarioId);
+    });
   }
 
   return <>
@@ -69,24 +91,12 @@ export function Data() {
           event.preventDefault();
           if (!guide.ready || busy) return;
           const form = new FormData(event.currentTarget);
-          const chosen = files.map(([key]) => [key, form.get(key) as File] as const);
-          if (chosen.reduce((size, [,file]) => size + file.size, 0) > 2 * 1024 * 1024) {
+          if (files.reduce((size, [key]) => size + (form.get(key) as File).size, 0) > 2 * 1024 * 1024) {
             notify("Total ukuran file melebihi 2 MB. Kecilkan file lalu coba lagi.");
             return;
           }
-          if (previous && !window.confirm("Ganti data " + previous.name + "? Usulan dari data lama tidak bisa disetujui lagi.")) return;
-          void task(async () => {
-            const content: UploadFiles = {};
-            for (const [key, file] of chosen) if (file.name) content[key] = await file.text();
-            const result = await chronos.upload({
-              info: { name: String(form.get("name")).trim(), businessType: String(form.get("type")).trim(),
-                ...(form.get("capacity") && { capacityPerHour: Number(form.get("capacity")) }) },
-              files: content, dropDuplicates: form.has("dedupe"), ...(replaces && { replaces }),
-            });
-            setAnswer(result);
-            window.scrollTo({ top: 0 });
-            if (result.saved && result.scenarioId) await savedUpload(result.scenarioId);
-          });
+          if (previous) confirmReplace(form);
+          else save(form);
         }}>
           <div className="between"><h2>Unggah CSV</h2><small>{guide.files.filter(f => f.done && f.required).length} dari 4 berkas wajib dipilih</small></div>
           <p>Siapkan penjualan, resep, belanja bahan, dan biaya tetap. Catatan bahan terbuang opsional. Kami periksa semua berkas bersama saat kamu menekan Periksa dan simpan.</p>
@@ -118,10 +128,10 @@ export function Data() {
               {uploads.map(item => <option value={item.id} key={item.id}>Perbarui {item.name}</option>)}
             </select></label>
             <div className="pair" key={replaces}>
-              <label>Nama usaha<input name="name" required={details} maxLength={60} defaultValue={previous?.name} placeholder="Kedai Rina" /></label>
+              <label>Nama usaha<input name="name" required={details} maxLength={60} defaultValue={previous?.name ?? told?.name} placeholder="Kedai Rina" /></label>
               <label>Jenis usaha<input name="type" required={details} maxLength={60} defaultValue={previous?.businessType} placeholder="Kedai kopi" /></label>
             </div>
-            <label>Kapasitas per jam (opsional)<input name="capacity" type="number" inputMode="numeric" min={1} max={10000} placeholder="Porsi yang bisa disajikan" /></label>
+            <label>Kapasitas per jam (opsional)<input name="capacity" type="number" inputMode="numeric" min={1} max={10000} defaultValue={told?.capacity} placeholder="Porsi yang bisa disajikan" /></label>
             <label className="check"><input type="checkbox" name="dedupe" />Abaikan baris kembar</label>
             <Notice>Nama produk, nama bahan, dan ringkasan angka dikirim ke penyedia AI. Nama bahan dipakai untuk mencari pemasok di web. Hindari data pribadi pelanggan.</Notice>
           </div>
@@ -139,19 +149,19 @@ export function Data() {
         {!answer?.saved && uploads.map(item => <section className="panel stack" key={item.id}>
           <h3>{item.name}</h3><p>{period(item.current)}</p><small>Disimpan {time(item.savedAt)}</small>
           <div className="between"><button className="textlink" disabled={busy} onClick={() => show(item.id)}>Buka usaha</button>
-            <button className="textlink danger" disabled={busy} onClick={() => {
-              if (window.confirm("Hapus " + item.name + " beserta data dan seluruh riwayatnya? Tindakan ini tidak bisa dibatalkan.")) {
-                void task(async () => {
-                  await chronos.deleteUpload(item.id);
-                  clearRuns(item.id, account);
-                  open(id === item.id ? "S1" : id);
-                });
-              }
-            }}>Hapus</button>
+            <button className="textlink danger" disabled={busy} onClick={() => remove(item)}>Hapus</button>
           </div>
         </section>)}
       </aside>
     </div>}
     {!canWrite && <Notice>Hanya pemilik yang bisa mengelola berkas.</Notice>}
+    {replacing && previous && <Confirm title={"Ganti data " + previous.name} action="Ya, ganti data" close={() => confirmReplace(undefined)} run={() => save(replacing)}>
+      <p>Data lama diganti dengan berkas yang kamu pilih. Usulan dari data lama tidak bisa disetujui lagi.</p>
+    </Confirm>}
+    {removing && <Confirm title={"Hapus " + removing.name} action="Hapus usaha ini" danger close={() => remove(undefined)} run={() => void task(async () => {
+      await chronos.deleteUpload(removing.id);
+      clearRuns(removing.id, account);
+      open(id === removing.id ? "S1" : id);
+    })}><p>Data dan seluruh riwayat usaha ini akan dihapus. Tindakan ini tidak bisa dibatalkan.</p></Confirm>}
   </>;
 }

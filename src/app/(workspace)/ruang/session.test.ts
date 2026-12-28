@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isRoom, belongsTo, availableSources, changesFrom, replacedProposal, safestBranch, originalEvidence } from "./session";
+import { isRoom, belongsTo, availableSources, changesFrom, replacedProposal, safestBranch, originalEvidence, isStrategy, sessionStatus, ingredientToCompare } from "./session";
 
 describe("ruang per pekerjaan", () => {
   const run = { scenarioId: "S1", id: "abc", module: "blackbox" };
@@ -44,4 +44,27 @@ it("keeps the original investigation and supplier costs only within the same ses
   expect(originalEvidence(later, {...first,snapshotId:"old"})).toEqual([]);
   const cost = {...check,tool:"search_suppliers"};
   expect(originalEvidence({...later,module:"doppelganger"}, {...first,module:"doppelganger",steps:[cost]})).toEqual([cost]);
+});
+
+it("offers the ingredient whose price rose, or else the biggest expense", () => {
+  const now = [{ ingredient: "kopi", usage: 58, cost: 14_700 }, { ingredient: "susu", usage: 500, cost: 12_000 }, { ingredient: "gula", usage: 0, cost: 0 }];
+  const before = [{ ingredient: "kopi", usage: 58, cost: 14_700 }, { ingredient: "susu", usage: 500, cost: 10_500 }];
+  expect(ingredientToCompare(now, before)).toBe("susu");
+  // More milk at the same price is no reason to change supplier.
+  expect(ingredientToCompare(now, [{ ingredient: "susu", usage: 250, cost: 6_000 }])).toBe("kopi");
+  expect(ingredientToCompare(now)).toBe("kopi");
+  expect(ingredientToCompare([])).toBe("");
+});
+it("lets only strategies, including those from before the rooms, become the current decision", () => {
+  expect([{}, { module: "chronos" }, { module: "blackbox" }, { module: "doppelganger" }, { module: "domino" }].map(isStrategy))
+    .toEqual([true, true, false, false, false]);
+});
+it("no longer calls an expired or outdated proposal pending", () => {
+  const now = Date.parse("2026-12-28T00:00:00Z");
+  const pending = { status: "pending_approval" as const, snapshot: "a", expiresAt: "2026-12-28T00:10:00Z" };
+  expect(sessionStatus(pending, "a", now)).toBe("Menunggu persetujuan");
+  expect(sessionStatus(pending, "b", now)).toBe("Tidak berlaku");
+  expect(sessionStatus({ ...pending, expiresAt: "2026-12-28T00:00:00Z" }, "a", now)).toBe("Tidak berlaku");
+  expect(sessionStatus({ ...pending, status: "approved" }, "b", now)).toBe("Disetujui");
+  expect(sessionStatus({ ...pending, status: null }, "a", now)).toBeNull();
 });

@@ -1,0 +1,176 @@
+/* The first conversation, and the drawing that grows with it. The home page keeps the finished drawing. */
+.desk {
+  /* The menu keeps its place, so nothing moves when it appears together with the home page. */
+  .mast:has(+ .canvas .greeting) :is(nav, .selector) { visibility: hidden; }
+  .canvas:has(> .greeting) > footer { display: none; }
+  .greeting { animation: greeting-say .6s ease-out backwards; }
+  .talk { display: flex; flex-direction: column; min-width: 0; padding: clamp(20px, 2.4vw, 34px) clamp(22px, 3vw, 44px); }
+  .talk > .between, .talk > .between > .row { min-height: 46px; flex-wrap: nowrap; }
+  .talk > .between > .textlink { flex: none; }
+  .talk strong { font-size: 15px; font-weight: 540; color: var(--accent); }
+  .dawn > g > g { transform-origin: 160px 160px; animation: greeting-ray .7s cubic-bezier(.3, 1.6, .5, 1) backwards; }
+  .dawn > g > g:nth-child(3) { animation-delay: .09s; }
+  .dawn > g > g:nth-child(4) { animation-delay: .18s; }
+  [data-theme="night"] & .dawn { filter: brightness(0) invert(1); }
+
+  .say { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; width: 100%; max-width: 470px; margin: auto; padding-block: 26px; }
+  .say > * { animation: greeting-say .5s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .say > p { font-size: 16px; animation-delay: 60ms; }
+  .say > .said {
+    align-self: flex-end; max-width: 95%; margin-bottom: 8px; padding: 11px 17px; font-size: 15px; animation: none;
+    color: var(--ink); background: var(--tint); border: 1px solid color-mix(in srgb, var(--accent) 16%, var(--paper)); border-radius: 18px 18px 3px 18px;
+  }
+  .say > h1 { margin-bottom: 10px; font-size: clamp(40px, 3.8vw, 58px); text-wrap: balance; animation-delay: .14s; }
+  .say > h1:focus { outline: none; }
+  .say > h1 ~ * { animation-delay: .26s; }
+  .say > input, .say > .primary { width: 100%; }
+  .say > input, .portions input:not([type=checkbox]) { min-height: 52px; font-size: 17px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .chips > .secondary { min-height: 46px; font-size: 15px; }
+  .chips label { cursor: pointer; transition: background .2s, border-color .2s; }
+  .chips > :is([aria-pressed=true], :has(:checked)) { color: var(--accent); background: var(--wash); border-color: var(--accent); }
+  .chips > :has(:focus-visible) { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .chips input:focus-visible { outline: none; }
+  .portions { display: flex; align-items: center; gap: 14px; font-size: 16px; }
+  .portions input:not([type=checkbox]) { width: 132px; margin: 0; }
+}
+
+/* One colour of line. The accent marks what the owner is answering now, and the sun climbs with every answer. */
+.desk {
+  .sketch {
+    display: flex; align-items: flex-end; min-width: 0; overflow: hidden; color: #4b2b20;
+    background: color-mix(in srgb, var(--wash) calc(34% + var(--rise) * 11%), var(--paper)); transition: background 1.2s;
+  }
+  [data-theme="night"] & .sketch { color: #fef0dc; }
+  .sketch svg { --pen: 3px; display: block; width: 100%; height: auto; stroke-width: var(--pen); }
+  .sketch g { transition: stroke .6s; }
+  .sketch .shop { stroke-width: calc(var(--pen) / 5.6); }
+  .sketch .now { stroke: var(--accent); }
+  .sketch .solid { fill: var(--paper); }
+  .sketch .faint { opacity: .4; }
+  .sketch .street { fill: color-mix(in srgb, var(--orange) 9%, var(--wash)); stroke: none; }
+  .sketch .line { stroke-dasharray: 1.02 1.2; animation: sketch-line .9s var(--wait) cubic-bezier(.6, 0, .3, 1) backwards; }
+  .sketch .solid.line { animation: sketch-line .9s var(--wait) cubic-bezier(.6, 0, .3, 1) backwards, sketch-fill .5s calc(var(--wait) + .4s) backwards; }
+  .sketch .cover { stroke: none; animation: sketch-fill .5s .6s backwards; }
+  .sketch .missing { stroke-dasharray: 4 5; opacity: .55; animation: sketch-fade .5s var(--wait) backwards; }
+  .sketch .swing { animation: sketch-swing .9s cubic-bezier(.3, 1.5, .5, 1); }
+  .sketch .pop { animation: sketch-pop .4s var(--wait) cubic-bezier(.3, 1.6, .5, 1) backwards; }
+  .sketch text { fill: currentColor; stroke: none; font-family: var(--display); animation: sketch-fade .5s 1.3s backwards; }
+  .sketch .blank { opacity: .4; }
+  .sketch tspan { animation: sketch-paint .9s backwards; }
+  .sketch .sun { transform: translateY(calc(var(--rise) * -42px)); transition: transform 1.3s cubic-bezier(.3, .7, .2, 1); }
+  .sketch .sun circle { stroke: none; fill: color-mix(in srgb, var(--orange) 58%, var(--wash)); }
+  .sketch .rays { stroke: color-mix(in srgb, var(--orange) 58%, var(--wash)); }
+  .sketch :is(.light, .stripes) { stroke: none; fill: var(--orange); }
+  .sketch :is(.light, .steam, .rays) { opacity: 0; }
+  .sketch .stripes { transform: scaleY(0); transform-origin: 0 8px; }
+  .sketch .door { transform-origin: 43px 48.7px; }
+  .sketch .ghost { opacity: .16; }
+  .sketch .ghost * { animation: none; }
+  .sketch .ghost .solid { fill: none; }
+  .sketch .ghost .cover { display: none; }
+  .sketch.open :is(.line, .solid, .missing, .swing, .pop, text, tspan) { animation: none; }
+  .sketch.open .light { opacity: .34; }
+  .sketch.open :is(.steam, .rays) { opacity: 1; }
+  .sketch.open .stripes { transform: none; }
+  .sketch.open .door { transform: skewY(8deg) scaleX(-.5); }
+}
+
+/* The home page of a new owner. The greeting shrinks into the first card, then the shop opens. */
+.desk {
+  .first { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); padding: 0; overflow: hidden; }
+  .first > .stack { align-self: center; padding: clamp(24px, 3vw, 46px); }
+  .first h2 { font: 400 clamp(32px, 2.9vw, 44px)/1.1 var(--display); letter-spacing: -.02em; text-wrap: balance; }
+  .first h2:focus { outline: none; }
+  .first .home-actions { justify-content: flex-start; }
+  .first .sketch { height: 370px; }
+  /* Leaves most of the pavement below the edge. */
+  .first .sketch svg { transform: translateY(17%); }
+  /* While the greeting turns into the card, the card also cuts off the drawing that travels with it. */
+  :is(.greeting, .first) { view-transition-group: contain; }
+  .sketch svg { view-transition-group: nearest; }
+  /* What is still open can be filled in from the drawing. The box has the size and place of the drawing itself. */
+  .first .sketch { position: relative; }
+  .spots { position: absolute; bottom: 0; left: 50%; width: 100%; aspect-ratio: 640 / 660; transform: translate(-50%, 17%); pointer-events: none; }
+  .spot { position: absolute; border: 2px dashed transparent; border-radius: 12px; pointer-events: auto; }
+  .spot:is(:hover, :focus-visible) { z-index: 1; border-color: var(--accent); background: color-mix(in srgb, var(--accent) 9%, transparent); }
+  .spot::after { content: ""; position: absolute; top: -7px; right: -7px; width: 13px; height: 13px; border-radius: 50%; background: var(--accent); border: 2px solid var(--paper); animation: spot-ping 2s 3 ease-out; }
+  .spot > span {
+    position: absolute; bottom: calc(100% + 12px); left: 0; width: max-content; max-width: 210px; padding: 10px 13px; text-align: left; font-size: 13px; line-height: 1.4;
+    color: var(--ink); background: var(--paper); border: 1px solid var(--edge); border-radius: 11px; opacity: 0; transform: translateY(5px); transition: opacity .18s, transform .18s; pointer-events: none;
+  }
+  .spot b { display: block; color: var(--accent); }
+  .spot:is(:hover, :focus-visible) > span { opacity: 1; transform: none; }
+  .spot-1 { left: 34.4%; top: 29.2%; width: 35.6%; height: 10%; }
+  .spot-1 > span { top: calc(100% + 12px); bottom: auto; }
+  .spot-2 { left: 18.4%; top: 59.4%; width: 14.4%; height: 16.4%; }
+  .spot-3 { left: 3.4%; top: 44.6%; width: 28%; height: 10.4%; }
+  .spot-4 { left: 71%; top: 63.6%; width: 27%; height: 12.2%; }
+  .spot-4 > span { left: auto; right: 0; }
+  .spot-5 { left: 6.4%; top: 62%; width: 11%; height: 13.8%; }
+  .arrived .spots { animation: sketch-fade .5s 2s backwards; }
+  .need { flex-wrap: nowrap; padding-block: 13px; }
+  .need:last-child { padding-bottom: 0; }
+  .need > :last-child { flex: none; }
+
+  /* The card is shorter than the greeting it comes from. Until the frame has closed, its colour runs on below it. */
+  .first.arrived { animation: first-fill .8s; }
+  .mast:has(+ .canvas .arrived) nav a { animation: greeting-say .5s .5s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .mast:has(+ .canvas .arrived) nav a:nth-child(2) { animation-delay: .57s; }
+  .mast:has(+ .canvas .arrived) nav a:nth-child(3) { animation-delay: .64s; }
+  .mast:has(+ .canvas .arrived) nav a:nth-child(4) { animation-delay: .71s; }
+  .mast:has(+ .canvas .arrived) nav a:nth-child(5) { animation-delay: .78s; }
+  .canvas:has(> .arrived) > :not(.arrived) { animation: greeting-say .6s .25s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .canvas:has(> .arrived) > .home-jobs { animation-delay: .55s; }
+  .canvas:has(> .arrived) > .split { animation-delay: .7s; }
+  .arrived > .stack > * { animation: greeting-say .5s .3s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .arrived .sketch .sun { animation: shop-sun 1.4s .4s cubic-bezier(.3, .7, .2, 1) backwards; }
+  .arrived .sketch .stripes { animation: shop-cloth .7s .8s cubic-bezier(.3, 1.4, .5, 1) backwards; }
+  .arrived .sketch .door { animation: shop-door 1s 1.05s cubic-bezier(.5, 0, .2, 1) backwards; }
+  .arrived .sketch .light { animation: sketch-fade .8s 1.3s backwards; }
+  .arrived .sketch :is(.steam, .rays) { animation: sketch-line .8s 1.5s ease-out backwards; }
+}
+
+@media (min-width: 601px) { .desk .first .primary { width: auto; } }
+@media (max-width: 980px) {
+  .desk {
+    .greeting .sketch, .first .sketch { order: -1; width: 100%; height: auto; aspect-ratio: 640 / 374; max-height: 268px; }
+    /* The frame is wider than the drawing here, so the ground runs on past both sides. The pavement below the frame stays cut off on the move. */
+    .sketch svg { --pen: 3.6px; max-width: 460px; margin-inline: auto; overflow: visible; clip-path: inset(0 -300px 17%); transform: translateY(17%); }
+    .spots { max-width: 460px; }
+    .say { margin-block: 0 auto; padding-block: 18px; }
+    .first { grid-template-columns: minmax(0, 1fr); }
+  }
+}
+@media (max-width: 600px) {
+  .desk {
+    .sketch svg { --pen: 4.4px; }
+    .dawn { width: 36px; height: 36px; }
+    .talk { padding: 10px 18px 12px; }
+    .say > h1 { font-size: 37px; }
+  }
+}
+
+/* The snapshots of a view transition hang on the root of the page, outside .desk. */
+::view-transition-group(.answer) { animation-duration: .45s; animation-timing-function: cubic-bezier(.3, 1.15, .4, 1); }
+::view-transition-group(.card), ::view-transition-group(.carry) { animation-duration: .9s; animation-timing-function: cubic-bezier(.65, 0, .15, 1); }
+::view-transition-group(.card) { overflow: clip; border-radius: 21px; }
+::view-transition-old(.card) { animation-duration: .35s; }
+::view-transition-new(.card) { animation-duration: .5s; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+
+@keyframes first-fill { from, to { box-shadow: 0 40px var(--tint), 0 380px var(--tint); } }
+@keyframes shop-sun { from { transform: translateY(-210px); } }
+@keyframes shop-cloth { from { transform: scaleY(0); } }
+@keyframes shop-door { from { transform: skewY(0) scaleX(1); } }
+@keyframes greeting-say { from { opacity: 0; transform: translateY(16px); } }
+@keyframes greeting-ray { from { opacity: 0; transform: scale(.72); } }
+@keyframes spot-ping { from { box-shadow: 0 0 0 0 var(--accent); } to { box-shadow: 0 0 0 11px transparent; } }
+@keyframes sketch-line { from { stroke-dashoffset: 1.04; } }
+@keyframes sketch-fill { from { fill-opacity: 0; } }
+@keyframes sketch-fade { from { opacity: 0; } }
+@keyframes sketch-paint { from { fill: var(--accent); fill-opacity: 0; } }
+@keyframes sketch-swing { from { transform: rotate(-26deg); } }
+@keyframes sketch-pop { from { opacity: 0; transform: translateY(18px); } }
