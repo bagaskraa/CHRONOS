@@ -6,15 +6,15 @@ import { human, time } from "../_ui/format";
 import { Icon, Notice } from "../_ui/parts";
 import { currentWork, liveCalls, toSteps } from "../_ui/trace";
 import { useDesk } from "../_ui/workspace";
-import { availableSources, ingredientToCompare, rooms, type Room } from "../ruang/session";
-import { NewsCards, Thread } from "./chat";
+import { availableSources, hasReport, ingredientToCompare, rooms, type Room } from "../ruang/session";
+import { NewsCards, suggestion, TakeSuggestion, Thread } from "./chat";
 import type { News } from "./news";
-import { opening, roomLink } from "./talk";
+import { opening, REPORT_REPLY, roomLink } from "./talk";
 
 export type Extra = { ingredient?: string; sourceId?: string };
 
 /** One room in the panel: what was said, what Chlono has to report about it, and the field for the next message. */
-export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news, report, draft, field, on }: {
+export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news, report, refused, draft, field, on }: {
   room: Room; run?: RunView["run"]; loading: boolean; error: string;
   /** The numbers or the proposal behind this talk are no longer current, so the server would refuse a reply. */
   old: boolean;
@@ -22,8 +22,10 @@ export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news
   turn?: { question: string; lost?: string };
   /** The other room Chlono is still working in. */
   elsewhere?: Room;
+  /** The owner already answered the offer of the report. */
+  refused: boolean;
   news: News[]; report?: Briefing; draft: string; field: RefObject<HTMLTextAreaElement | null>;
-  on: { type: (text: string) => void; send: (goal: string, extra: Extra) => void; restart: () => void; enter: (room: Room) => void; leave: () => void };
+  on: { type: (text: string) => void; send: (goal: string, extra: Extra) => void; openReport: () => void; refuse: () => void; restart: () => void; enter: (room: Room) => void; leave: () => void };
 }) {
   const { twin, sessions, busy, chatting, chatError, events, stop, review, canWrite, quota } = useDesk();
   const { ingredients } = twin.current;
@@ -42,6 +44,12 @@ export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news
     : limited ? run ? "Mode terbatas hanya merangkum data. Pertanyaan bebas memerlukan mode AI." : "Mode terbatas · Perhitungan berbasis aturan"
     : run ? "Mode AI · Persetujuan tetap lewat tombol." : "Mode AI · Sisa " + quota.remaining + " percobaan hari ini";
 
+  const reported = !!run && hasReport(run.result);
+  const offered = reported && !old && canWrite && !turn && !refused;
+  const suggested = offered && !draft;
+  const take = () => { on.type(REPORT_REPLY); field.current?.focus(); };
+  const hints = suggested ? suggestion(() => on.type(REPORT_REPLY), on.refuse) : undefined;
+
   function foot() {
     if (!canWrite) return <p className="foot">Akses baca. Pemilik dapat mengirim pesan.</p>;
     if (old) return <div className="foot"><small>Ini hasil terdahulu. Mulai percakapan baru untuk data terkini.</small>
@@ -53,7 +61,8 @@ export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news
     const example = opening(room, report);
     return <form className="foot" onSubmit={event => {
       event.preventDefault();
-      if (!busy && !loading && draft.trim()) on.send(draft.trim(), { ingredient, sourceId });
+      if (reported && draft.trim() === REPORT_REPLY) on.openReport();
+      else if (!busy && !loading && draft.trim()) on.send(draft.trim(), { ingredient, sourceId });
     }}>
       {fresh && !draft && !turn && <button type="button" className="chip" onClick={() => { on.type(example); field.current?.focus(); }}>{example}</button>}
       {fresh && room === "doppelganger" && <label>Bahan<select value={ingredient} onChange={event => compare(event.target.value)}>
@@ -62,11 +71,13 @@ export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news
         {sources.map(s => <option key={s.sessionId} value={s.proposalId ?? s.id}>{s.title} · {time(s.at)}</option>)}</select></label>}
       <div className="say-box">
         <textarea ref={field} rows={1} aria-label="Pesan untuk Chlono" placeholder={run ? "Tulis pesan lanjutan…" : "Tulis pesan…"} maxLength={300} enterKeyHint="send"
-          value={draft} readOnly={working} onChange={event => on.type(event.target.value)} onKeyDown={event => {
+          value={draft} readOnly={working} onChange={event => on.type(event.target.value)} {...hints} onKeyDown={event => {
+            hints?.onKeyDown(event);
             if (event.key !== "Enter" || event.shiftKey || event.nativeEvent.isComposing) return;
             event.preventDefault();
             event.currentTarget.form!.requestSubmit();
           }} />
+        {suggested && <TakeSuggestion take={take} />}
         {working ? <button type="button" aria-label="Hentikan" onClick={stop}><Icon name="stop" /></button>
           : <button type="submit" aria-label="Kirim" disabled={busy || loading || !draft.trim()}><Icon name="arrow" /></button>}
       </div>
@@ -79,6 +90,7 @@ export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news
       {fresh && <><p className="agent-message">Perlu apa kali ini?</p><p className="agent-message">{rooms[room].question}</p></>}
       {loading && (error ? <Notice error>{error}</Notice> : <p role="status">Membuka percakapan…</p>)}
       {run && <Thread run={run} />}
+      {offered && <p className="agent-message">Mau lihat laporan hasil analisisnya?</p>}
       {run && !turn && <div className="row">
         {run.result.status === "usulan_siap" && <button type="button" className="secondary" disabled={busy} onClick={() => { on.leave(); void review(run.id, "/keputusan"); }}>Tinjau usulan</button>}
         <Link className="textlink" href={roomLink(room, run.id)} onClick={on.leave}>Lihat bukti <Icon name="arrow" size={15} /></Link>

@@ -31,6 +31,9 @@ export function requestFor(room: Room, { goal, ingredient, sourceId, ...base }: 
 
 export const roomLink = (room: Room, runId?: string) => "/ruang/" + room + (runId ? "?run=" + encodeURIComponent(runId) : "");
 
+/** The owner's answer when Chlono offers the report. Sent unchanged it opens the report and never reaches the server. */
+export const REPORT_REPLY = "Ya, buka laporannya";
+
 /** Words the owner can send as they are. Only a strategy needs a target, and the report may know one. */
 export const opening = (room: Room, report?: Pick<Briefing, "goal">) => (room === "chronos" && report?.goal?.text) || rooms[room].example;
 

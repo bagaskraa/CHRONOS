@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
+import type { KeyboardEvent, ReactNode } from "react";
 import type { RunView } from "@/lib/client/chronos";
 import { FeatureIcon } from "../../_landing/graphics";
 import { minus } from "../_ui/format";
@@ -8,6 +8,7 @@ import { useDesk } from "../_ui/workspace";
 import { answer } from "../ruang/report";
 import { rooms, type Room } from "../ruang/session";
 import type { News } from "./news";
+import { REPORT_REPLY } from "./talk";
 
 /** What stands next to the curl says what Chlono is doing. */
 const poses = {
@@ -50,6 +51,24 @@ export function Thread({ run }: { run: RunView["run"] }) {
     <p className="owner-message">{followUp?.question ?? goal}</p>
     <p className="agent-message" aria-live="polite">{minus(answer(run))}</p>
   </>;
+}
+
+/** The suggestion is the placeholder of the empty field, so there is nothing to clear when the owner types something else. */
+export function suggestion(take: () => void, refuse: () => void) {
+  return {
+    placeholder: REPORT_REPLY, "aria-description": "Tekan Tab untuk memakai saran, atau Escape untuk menutupnya.",
+    onKeyDown(event: KeyboardEvent<HTMLTextAreaElement>) {
+      if (event.nativeEvent.isComposing || event.shiftKey || (event.key !== "Tab" && event.key !== "Escape")) return;
+      // The panel reads this too, so that Escape does not close it at the same time.
+      event.preventDefault();
+      if (event.key === "Tab") take(); else refuse();
+    },
+  };
+}
+
+/** Shows the key, and is the way to take the suggestion on a screen without one. */
+export function TakeSuggestion({ take }: { take: () => void }) {
+  return <button type="button" className="take" aria-label={"Pakai saran: " + REPORT_REPLY} onClick={take}><kbd>Tab</kbd><span>Pakai</span></button>;
 }
 
 /** What Chlono reports by himself, each with the way to settle it. `leave` closes the panel on the way out. */
