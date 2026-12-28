@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 730" width="1400" height="730" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#1a1a1a">
+  <title>Arsitektur CHRONOS</title>
+  <defs>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1a1a1a"/></marker>
+  </defs>
+  <rect width="1400" height="730" fill="#fff"/>
+  <!-- Frontend -->
+  <rect x="10" y="10" width="1380" height="116" rx="8" fill="#fde8d7" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="700" y="56" text-anchor="middle" font-weight="bold" font-size="30">Frontend (Next.js, React)</text>
+  <text x="700" y="98" text-anchor="middle">Beranda, ruang percakapan, Twin, Decision Room, Control Center, Etalase</text>
+  <!-- Backend -->
+  <rect x="10" y="210" width="1380" height="292" rx="8" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="245" y="252" font-weight="bold" font-size="29">Backend (API Next.js, Node.js)</text>
+  <g fill="#f3f3f3" stroke="#1a1a1a" stroke-width="2">
+    <rect x="35" y="285" width="370" height="189" rx="6"/><rect x="995" y="285" width="370" height="189" rx="6"/>
+  </g>
+  <rect x="525" y="285" width="350" height="189" rx="6" fill="#fde8d7" stroke="#1a1a1a" stroke-width="2"/>
+  <g text-anchor="middle">
+    <text x="220" y="330" font-weight="bold">Data dan mesin hitung</text>
+    <text x="220" y="375">Validasi CSV</text><text x="220" y="412">Laba, simulasi, gangguan</text><text x="220" y="449">Aturan ECHO</text>
+    <text x="700" y="330" font-weight="bold">Agen AI</text>
+    <text x="700" y="375">Memilih alat</text><text x="700" y="412">Menyusun usulan</text><text x="700" y="449">Dijaga FactStore</text>
+    <text x="1180" y="330" font-weight="bold">Gerbang persetujuan</text>
+    <text x="1180" y="375">Token sekali pakai</text><text x="1180" y="412">Cek ulang harga dan stok</text><text x="1180" y="449">Eksekusi dan REWIND</text>
+  </g>
+  <!-- Layanan -->
+  <g fill="#fff" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="9 6">
+    <rect x="35" y="594" width="370" height="125" rx="6"/><rect x="425" y="594" width="265" height="125" rx="6"/>
+    <rect x="710" y="594" width="235" height="125" rx="6"/><rect x="995" y="594" width="370" height="125" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="220" y="642" font-weight="bold">Supabase PostgreSQL</text><text x="220" y="684">10 tabel, RLS deny-all</text>
+    <text x="557" y="642" font-weight="bold">LLM</text><text x="557" y="684">Gemini, DeepSeek</text>
+    <text x="827" y="642" font-weight="bold">Tavily, Exa</text><text x="827" y="684">Cari pemasok</text>
+    <text x="1180" y="642" font-weight="bold">Resend</text><text x="1180" y="684">Email ke inbox tim</text>
+  </g>
+  <!-- Panah -->
+  <g stroke="#1a1a1a" stroke-width="3" fill="none" marker-end="url(#p)">
+    <path d="M220 126V283"/><path d="M700 126V283" marker-start="url(#p)"/>
+    <path d="M1180 126V283"/>
+    <path d="M525 392H407" marker-start="url(#p)"/><path d="M875 392H993"/>
+    <path d="M220 502V592" marker-start="url(#p)"/><path d="M620 474V592" marker-start="url(#p)"/>
+    <path d="M780 474V592" marker-start="url(#p)"/><path d="M1180 474V592"/>
+  </g>
+  <g>
+    <text x="236" y="178">Data CSV</text><text x="716" y="178">Tujuan, langkah, hasil</text><text x="1196" y="178">Persetujuan</text>
+    <text x="466" y="374" text-anchor="middle">11 alat</text><text x="934" y="374" text-anchor="middle">Usulan</text>
+    <text x="236" y="558">Snapshot, audit</text><text x="1196" y="558">Antrean</text>
+  </g>
+</svg>
