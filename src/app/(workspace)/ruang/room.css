@@ -1,5 +1,5 @@
 .desk {
-  .room-grid { display:grid; grid-template-columns:minmax(340px, .9fr) minmax(0,1.1fr); gap:var(--space); }
+  .room-grid { display:grid; grid-template-columns:minmax(0,3fr) minmax(260px,1fr); gap:var(--space); }
   .room-grid .room-chat { background:var(--tint); border-color:color-mix(in srgb,var(--accent) 16%,var(--paper)); }
   .room-chat h2 svg { color:var(--accent); }
   .room-chat .room-question { font:400 clamp(29px,2.45vw,40px)/1.1 var(--display); letter-spacing:-.02em; text-wrap:balance; }
@@ -11,6 +11,38 @@
   #hasil, #pesan { scroll-margin-top:20px; }
   .fact[aria-current] { color:var(--accent); }
 }
+/* The talk comes first. The figures beside it are small enough to check without leaving it. */
+@media(min-width:981px) {
+  .desk {
+    .room-grid .room-chat { min-height:min(600px, calc(100dvh - 120px)); }
+    .room-grid .room-chat > form { margin-top:auto; }
+    .room-grid .room-chat > form > .primary { width:auto; align-self:flex-end; }
+    .room-chat :is(.agent-message, .owner-message) { max-width:68ch; }
+    #hasil { --pad:18px; --space:14px; font-size:13px; }
+    #hasil .panel { gap:12px; border-radius:16px; }
+    #hasil h2 { font-size:16px; }
+    #hasil h3 { font-size:14px; }
+    #hasil :is(p, .fact, .textlink, .secondary, .point b, .notice, summary) { font-size:13px; }
+    #hasil small { font-size:12px; }
+    #hasil .amount { font-size:26px; }
+    #hasil .between { gap:4px 10px; }
+    #hasil .secondary { justify-content:flex-start; min-height:38px; padding:8px 11px; }
+    #hasil .textlink { justify-content:flex-start; }
+    #hasil .stack > .textlink { align-self:flex-start; }
+    /* The steps run downwards, as they do on a phone. */
+    #hasil .trail { grid-template-columns:minmax(0,1fr); gap:0; }
+    #hasil .point { display:grid; grid-template-columns:24px 1fr; gap:10px; padding:0 0 13px; }
+    #hasil .point::before { inset:0 auto 0 12px; border:0; border-left:1px solid var(--edge); }
+    #hasil .point:last-child { padding-bottom:0; }
+    #hasil .point:last-child::before { right:auto; bottom:auto; width:0; height:12px; }
+    #hasil .mark { width:24px; height:24px; margin:0; }
+  }
+}
 @media(max-width:980px) {
-  .desk .room-grid { grid-template-columns:minmax(0,1fr); }
+  .desk {
+    .room-grid { grid-template-columns:minmax(0,1fr); }
+    /* On one column the report comes before the older talks. */
+    .room-grid > .stack:first-child { display:contents; }
+    .room-grid .room-past { order:1; }
+  }
 }

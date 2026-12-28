@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { chronos, type Goal, type RunView } from "@/lib/client/chronos";
 import { WELCOME } from "@/lib/agent/welcome";
 import { amountIn, business, human, ingredientPriceMissing, money, period, time } from "../_ui/format";
@@ -55,6 +55,13 @@ export function RoomView(props: Props) {
     return () => { active = false; };
   },[attempt, lookup, runId, room, id, twin.snapshotId, sessions]);
 
+  const past = history.length > 0 && <section className="panel stack room-past">
+    <h2>Riwayat percakapan</h2>
+    {history.map(s => <Link key={s.id} className="between fact" aria-current={runId === s.id ? "page" : undefined} href={link(room,s.id)}>
+      <b>{s.title}</b><small className="row">{time(s.at)} <Icon name="next"/></small>
+    </Link>)}
+  </section>;
+
   return <>
     <Heading title={rooms[room].title} aside={<div className="row">
       <Preferences/>
@@ -66,17 +73,12 @@ export function RoomView(props: Props) {
     <Rooms active={room} />
     {error ? <Notice error>{error} <button className="textlink" onClick={() => { setError(""); retry(attempt+1); }}>Coba lagi</button></Notice>
       : lookup && !loaded ? <p role="status">Membuka hasil…</p>
-      : <Workspace key={draft} {...props} active={runId ? loaded : undefined} source={runId ? undefined : loaded}/>}
-    {history.length > 0 && <section className="panel stack">
-      <h2>Riwayat percakapan</h2>
-      {history.map(s => <Link key={s.id} className="between fact" aria-current={runId === s.id ? "page" : undefined} href={link(room,s.id)}>
-        <b>{s.title}</b><small className="row">{time(s.at)} <Icon name="next"/></small>
-      </Link>)}
-    </section>}
+      : <Workspace key={draft} {...props} active={runId ? loaded : undefined} source={runId ? undefined : loaded} past={past}/>}
+    {(error || (lookup && !loaded)) && past}
   </>;
 }
 
-function Workspace({ room, active, source, worry }: Props & { active?:RoomResult; source?:RoomResult }) {
+function Workspace({ room, active, source, worry, past }: Props & { active?:RoomResult; source?:RoomResult; past:ReactNode }) {
   const { profile, id, twin, busy, canWrite, sessions, stream, quota } = useDesk();
   const { news } = useChlono();
   const { current } = twin;
@@ -168,6 +170,7 @@ function Workspace({ room, active, source, worry }: Props & { active?:RoomResult
             {room === "chronos" && <small>Pesan tidak memberi persetujuan. Tinjau tindakan di Ruang Keputusan.</small>}
           </form>}
       </section>
+      {past}
     </div>
     <aside className="stack spaced" id="hasil">
       {active ? <Report data={active} room={room} current={isCurrent}/> : <section className="panel stack">
