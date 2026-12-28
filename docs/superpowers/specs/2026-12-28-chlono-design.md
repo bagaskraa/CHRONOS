@@ -8,7 +8,7 @@ Empat kartu "Pilih ruang kerja" di Beranda terbaca sebagai kotak pemberitahuan. 
 
 ## Keputusan
 
-1. Di layar, agen bernama **Chlono** dan berwajah cangkir kopi satu garis. CHRONOS tetap menjadi nama produk dan logo.
+1. Di layar, agen bernama **Chlono** dan memakai logo sendiri berbentuk ikal C, dengan pose siaga, menyimak, bekerja, kabar baru, dan selesai. CHRONOS tetap menjadi nama produk dan logo.
 2. Wajah Chlono mengambang di kiri atas semua halaman ruang usaha. Mengarahkan kursor ke wajah itu menampilkan panel chat. Mengekliknya membuat panel tetap terbuka.
 3. Kartu ruang kerja di Beranda dihapus dan keempat ruang pindah ke panel. Pemilik tetap memilih ruangnya sendiri dan setiap ruang punya riwayat terpisah, jadi keputusan 27 Desember untuk tidak memakai satu chat universal masih berlaku.
 4. `/ruang/[modul]` menjadi layar penuh dari percakapan yang sama, dengan bukti dan laporan di sebelahnya.

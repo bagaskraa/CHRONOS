@@ -9,13 +9,22 @@ import { answer } from "../ruang/report";
 import { rooms, type Room } from "../ruang/session";
 import type { News } from "./news";
 
-/** Chlono is the cup from the icons with a face: one line, one colour. The steam rises while he works. */
-export function Face({ size = 28, working = false }: { size?: number; working?: boolean }) {
-  return <svg className={"face" + (working ? " working" : "")} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"
-    strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d="M4 9h14v4a7 6 0 0 1-14 0ZM18 10h1.5a2.7 2.7 0 0 1-2.6 4.6M6 22h10" />
-    <path d="M8.6 12v.7m4.8-.7v.7M9.3 15.3q1.7 1.4 3.4 0" />
-    <path className="steam" d="M8 3.5v2M11 2.5v3M14 3.5v2" />
+/** What stands next to the curl says what Chlono is doing. */
+const poses = {
+  idle: <path className="lift" d="M22 11l3-5m0 9 5-1" />,
+  listen: <><path className="wave" d="M22 10q3 3 0 6" /><path className="wave" d="M26 7q6 6 0 12" /></>,
+  think: [20, 25, 30].map(x => <circle key={x} className="hop" cx={x} cy="13" r="1.55" stroke="none" fill="currentColor" />),
+  news: <path className="ring" d="M20 9l2-6m2 9 5-4m-4 8 5 1" />,
+  done: <path className="tick" pathLength="1" d="M20 12l3 3 7-8" />,
+};
+export type Pose = keyof typeof poses;
+
+/** Chlono's own logo. The key makes a pose that moves only once start again whenever it comes back. */
+export function Face({ size = 28, pose = "idle" }: { size?: number; pose?: Pose }) {
+  return <svg key={pose} className={"face " + pose} width={size} height={size} viewBox="0 0 32 32" fill="none" stroke="currentColor"
+    strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path className="curl" d="M15.8 4C8 3.4 2.5 9 2.5 16.6C2.5 23.7 8 29 15.3 29C20.7 29 24.6 26.2 26.6 22.5C22 26 12 25 11 19.4C10.2 15 16.2 14 14.1 9.8" />
+    {poses[pose]}
   </svg>;
 }
 

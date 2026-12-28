@@ -186,17 +186,18 @@ function Companion({ children }: { children: ReactNode }) {
 
   const own = sessions.filter(s => s.module === room).slice(0, 5);
   const tip = panel === "closed" ? answers[0] : undefined;
+  const pose = working ? "think" : shown && talk.draft ? "listen" : answers.length ? "done" : unread.length ? "news" : "idle";
   return <Context value={{ ...shared, ask }}>
     {!away && <div className="chlono">
       <div onPointerEnter={event => hover(event, true)} onPointerLeave={event => hover(event, false)}>
         <button ref={face} type="button" className="chlono-face" aria-expanded={!!shown} aria-controls="chlono" onClick={press}
           aria-label={"Chlono" + (working ? ", sedang bekerja" : unread.length ? ", " + unread.length + " kabar baru" : "")}>
-          <span><Face working={!!working} /></span><b>Chlono</b>
-          {working ? <span className="spinner" /> : unread.length > 0 && <span className="count">{unread.length}</span>}
+          <span><Face pose={pose} /></span><b>Chlono</b>
+          {!working && unread.length > 0 && <span className="count">{unread.length}</span>}
         </button>
         {shown && <section ref={box} id="chlono" className="chlono-panel" aria-label="Chlono" onPointerDown={() => move("use")} onFocus={() => move("use")}>
           <header className="between">
-            <Face size={30} working={!!working} />
+            <Face size={30} pose={pose} />
             <div><b>Halo, saya Chlono</b><small>{shopName(twin)}</small></div>
             <div className="row">
               {working !== room && <Link className="icon" href={roomLink(room, runId)} aria-label="Buka layar penuh" title="Buka layar penuh" onClick={close}><Icon name="launch" /></Link>}
