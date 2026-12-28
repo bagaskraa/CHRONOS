@@ -11,7 +11,7 @@ import { Comparison } from "../keputusan/comparison";
 import { Evidence } from "../keputusan/evidence";
 import { assumptionFields, rooms, safestBranch, type Room } from "./session";
 
-export function answer({ result }: RunView["run"]) {
+export function answer({ result }: Pick<RunView["run"], "result">) {
   switch(result.status) {
     case "jawaban": return result.answer;
     case "butuh_jawaban": return result.question;

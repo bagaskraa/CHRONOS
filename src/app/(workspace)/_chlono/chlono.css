@@ -1,0 +1,100 @@
+/* Chlono floats beside the page. On a wide screen the panel fits in the margin, and elsewhere it lies on top. */
+.desk {
+  .chlono { --face: 46px; position: fixed; z-index: 20; top: 100px; left: clamp(6px, calc(5vw - 52px), 20px); }
+  .chlono-face { position: relative; z-index: 2; display: grid; justify-items: center; gap: 3px; width: var(--face); color: var(--accent); }
+  .chlono-face > span:first-child { display: grid; place-items: center; width: var(--face); height: var(--face); background: var(--paper); border: 1.5px solid color-mix(in srgb, var(--accent) 45%, var(--paper)); border-radius: 50%; transition: background .2s; }
+  .chlono-face:is(:hover, [aria-expanded=true]) > span:first-child { background: var(--wash); }
+  .chlono-face > b { font-size: 12px; font-weight: 560; color: inherit; }
+  .chlono-face[aria-expanded=true] > b { visibility: hidden; }
+  .chlono-face > :is(.count, .spinner) { position: absolute; top: -4px; right: -5px; }
+  .chlono-face > .count { min-width: 20px; height: 20px; padding: 0 5px; font-size: 12px; font-weight: 600; line-height: 20px; text-align: center; color: #fff; background: #c2410c; border-radius: 10px; }
+  .chlono-face > .spinner { background: var(--paper); }
+  .face .steam { stroke-dasharray: 3; }
+  .face.working .steam { animation: chlono-steam 1.1s linear infinite; }
+
+  .chlono-panel {
+    position: absolute; z-index: 1; top: -10px; left: -10px; display: grid; grid-template: auto minmax(0, 1fr) / 148px minmax(0, 1fr); width: 496px; height: min(760px, calc(100dvh - 106px));
+    overflow: hidden; background: var(--paper); border: 1px solid var(--edge); border-radius: 26px; box-shadow: 0 18px 50px #1c191726; animation: chlono-open .18s ease-out;
+  }
+  .chlono-panel > header { grid-column: 1/-1; flex-wrap: nowrap; padding: 12px 12px 12px 68px; min-height: 66px; border-bottom: 1px solid var(--line); }
+  .chlono-panel > header > div:not(.row) > * { display: block; }
+  .chlono-panel > header > .face { display: none; }
+  .chlono-panel > header b { font-size: 16px; }
+  .chlono-panel > header .row { flex: none; flex-wrap: nowrap; gap: 2px; }
+  .chlono-panel > aside { display: flex; flex-direction: column; gap: 8px; min-height: 0; padding: 14px 10px; overflow-y: auto; background: var(--soft); border-right: 1px solid var(--line); }
+  .chlono-panel > aside > small, .past > small { padding-inline: 8px; }
+
+  .rooms { display: grid; gap: 4px; }
+  .rooms > * { display: flex; align-items: center; gap: 8px; padding: 9px 8px; font-size: 13px; font-weight: 510; line-height: 1.25; text-align: left; border-radius: 10px; }
+  .rooms > * > span:not(.spinner) { flex: 1; }
+  .rooms > * > svg { width: 18px; height: 18px; }
+  .rooms > :hover { background: var(--faint); }
+  .rooms > [aria-current] { color: var(--accent); background: var(--wash); }
+  /* On the page of a room they stand in a row. */
+  .canvas > .rooms { grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 5px; background: var(--paper); border: 1px solid var(--line); border-radius: 15px; }
+  .canvas > .rooms > * { justify-content: center; min-height: 42px; font-size: 14px; }
+  .canvas > .rooms span { flex: none; }
+  .rooms .spinner { width: 13px; height: 13px; flex: none; }
+  .dot { width: 8px; height: 8px; flex: none; background: var(--orange); border-radius: 50%; }
+  .past { display: grid; gap: 3px; margin-top: 4px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .chlono-panel > aside > .secondary { margin-top: auto; padding: 8px 9px; min-height: 38px; font-size: 13px; }
+  .past > .textlink { justify-content: flex-start; padding: 6px 8px; margin: 0 0 4px; font-size: 13px; }
+  .past > button:not(.textlink) { padding: 6px 8px; font-size: 13px; text-align: left; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border-radius: 8px; }
+  .past > button:not(.textlink):hover { background: var(--faint); }
+  .past > [aria-current] { color: var(--ink); font-weight: 540; }
+
+  .talk-room { display: flex; flex-direction: column; min-height: 0; }
+  .talk-room .log { display: flex; flex-direction: column; flex: 1; gap: 12px; min-height: 0; padding: 16px; overflow-y: auto; overscroll-behavior: contain; }
+  .talk-room .log > .stack { gap: 12px; }
+  .talk-room :is(.owner-message, .agent-message) { max-width: 92%; padding: 10px 14px; font-size: 14.5px; line-height: 1.5; color: var(--ink); }
+  .talk-room .agent-message { align-self: flex-start; background: var(--tint); border-radius: 16px 16px 16px 3px; }
+  .talk-room .owner-message { background: var(--soft); }
+  .room-chat .news, .talk-room .work { display: grid; justify-items: start; gap: 4px; }
+  .room-chat .news { padding: 10px 14px; background: var(--paper); border: 1px solid color-mix(in srgb, var(--accent) 34%, var(--paper)); border-radius: 16px 16px 16px 3px; }
+  .room-chat .news span { color: var(--muted); }
+  .room-chat .news .textlink { margin: 2px 0 -4px; }
+  .talk-room .work > * { display: flex; align-items: center; gap: 8px; }
+  .talk-room .work .spinner { width: 14px; height: 14px; }
+  .talk-room .work > span { font-size: 13px; color: var(--muted); }
+  .talk-room .foot { display: grid; gap: 9px; padding: 12px 14px 14px; border-top: 1px solid var(--line); }
+  .talk-room .foot label { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 10px; }
+  .talk-room .foot select { min-height: 38px; margin: 0; padding-block: 6px; font-size: 14px; }
+  .chip { justify-self: start; padding: 8px 13px; font-size: 13.5px; text-align: left; color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--paper)); border-radius: 14px; }
+  .chip:hover { background: var(--wash); }
+  .say-box { display: flex; align-items: flex-end; gap: 6px; padding: 5px; border: 1px solid var(--edge); border-radius: 16px; }
+  .say-box:focus-within { border-color: var(--accent); }
+  .talk-room .say-box textarea { field-sizing: content; min-height: 38px; max-height: 132px; padding: 8px 9px; resize: none; background: none; border: 0; }
+  .talk-room .say-box textarea:focus-visible { outline: none; }
+  .say-box button { display: grid; place-items: center; flex: none; width: 38px; height: 38px; color: #fff; background: #201e1c; border: 1px solid #ffffff30; border-radius: 11px; }
+  .say-box button:not(:disabled):hover { background: #cf4610; }
+  .say-box:has(textarea:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  .chlono-tip { position: absolute; top: 0; left: calc(var(--face) + 12px); width: 300px; padding: 12px 14px 8px; background: var(--paper); border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--paper)); border-radius: 16px 16px 16px 4px; box-shadow: 0 10px 30px #1c19171f; animation: chlono-open .2s ease-out, chlono-leave .3s 9s ease-in forwards; }
+  .chlono-tip:is(:hover, :focus-within) { animation-play-state: paused; }
+  .chlono-tip p { display: -webkit-box; font-size: 14px; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+}
+@media (max-width: 1160px) {
+  .desk {
+    .chlono { top: auto; right: 18px; bottom: 18px; left: auto; }
+    .chlono-face { grid-template-columns: auto auto; align-items: center; width: auto; padding-right: 15px; gap: 8px; background: var(--paper); border: 1.5px solid color-mix(in srgb, var(--accent) 45%, var(--paper)); border-radius: 26px; box-shadow: 0 8px 24px #1c191724; }
+    .chlono-face > span:first-child { border: 0; background: none; }
+    .chlono-face > b { font-size: 14px; }
+    .chlono-face[aria-expanded=true] { visibility: hidden; }
+    .chlono-panel { top: auto; right: 0; bottom: 0; left: auto; width: min(496px, calc(100vw - 36px)); height: min(700px, calc(100dvh - 130px)); }
+    .chlono-panel > header { padding-left: 16px; }
+    .chlono-panel > header > .face { display: block; color: var(--accent); }
+    .chlono-panel > header > div:nth-child(2) { flex: 1; }
+    .chlono-tip { top: auto; right: 0; bottom: calc(100% + 10px); left: auto; border-radius: 16px 16px 4px; }
+    .chlono ~ .canvas { padding-bottom: 92px; }
+  }
+}
+@media (max-width: 980px) {
+  .desk {
+    .chlono { bottom: calc(80px + env(safe-area-inset-bottom)); }
+    .chlono ~ .canvas { padding-bottom: calc(150px + env(safe-area-inset-bottom)); }
+  }
+}
+@media (max-width: 600px) { .desk .canvas > .rooms { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@keyframes chlono-open { from { opacity: 0; transform: translateY(6px) scale(.985); } }
+@keyframes chlono-leave { to { opacity: 0; visibility: hidden; } }
+@keyframes chlono-steam { from { stroke-dashoffset: 6; } }
