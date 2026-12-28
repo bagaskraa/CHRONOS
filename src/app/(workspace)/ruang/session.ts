@@ -13,6 +13,8 @@ export type Room = keyof typeof rooms;
 export const isRoom = (key: string): key is Room => Object.hasOwn(rooms, key);
 /** Only these runs lead to a decision. Runs from before the rooms have no module and were strategies too. */
 export const isStrategy = (run: { module?: string }) => !run.module || run.module === "chronos";
+/** The other endings are a failure or a question back, so there is nothing to report yet. */
+export const hasReport = (result: { status: string }) => !["model_gagal", "batas_habis", "butuh_jawaban", "di_luar_topik"].includes(result.status);
 /** An approval that ran out or belongs to old data no longer waits for anybody. */
 export function sessionStatus({ status, expiresAt, snapshot }: Pick<Session, "status" | "expiresAt" | "snapshot">, current: string, now: number) {
   const over = status === "pending_approval" && (snapshot !== current || (!!expiresAt && Date.parse(expiresAt) <= now));

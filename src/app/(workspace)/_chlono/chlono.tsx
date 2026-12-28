@@ -22,6 +22,8 @@ type Shared = {
   news: News[]; report?: Briefing; error: string; retry: () => void;
   /** Opens a room with a question that only has to be sent. */
   ask: (room: Room, question: string) => void;
+  /** Runs whose report the owner has opened or does not want. */
+  settled: string[]; settle: (runId: string) => void;
 };
 const Context = createContext<Shared | null>(null);
 /** For the pages: what Chlono has to report, and a way to start talking. */
@@ -37,7 +39,7 @@ export function Chlono({ children }: { children: ReactNode }) {
 }
 
 /** Calculated without AI, so it costs nothing to ask again whenever the numbers change. */
-function useNews(): Omit<Shared, "ask"> {
+function useNews(): Omit<Shared, "ask" | "settled" | "settle"> {
   const { id, twin, shop, monitor, canWrite, profile, waiting, reminders } = useDesk();
   const [loaded, setLoaded] = useState<{ report: Briefing; events: AuditView["events"] }>();
   const [error, setError] = useState("");
@@ -87,6 +89,7 @@ function Companion({ children }: { children: ReactNode }) {
   const key = storageKey("kabar-" + id, account);
   const [seen, setSeen] = useState(() => readSeen(key));
   const [views, setViews] = useState<Record<string, RunView>>({});
+  const [settled, setSettled] = useState<string[]>([]);
   const [readError, setReadError] = useState("");
   const face = useRef<HTMLButtonElement>(null);
   const box = useRef<HTMLElement>(null);
@@ -129,7 +132,7 @@ function Companion({ children }: { children: ReactNode }) {
     move("close");
   }
   const escape = useEffectEvent((event: KeyboardEvent) => {
-    if (event.key === "Escape" && !(event.target as Element).closest("dialog")) close();
+    if (event.key === "Escape" && !event.defaultPrevented && !(event.target as Element).closest("dialog")) close();
   });
   useEffect(() => {
     if (!shown) return;
@@ -163,6 +166,15 @@ function Companion({ children }: { children: ReactNode }) {
     open(at, "use");
   }
 
+  const settle = (run: string) => setSettled(old => [...old, run]);
+  function openReport() {
+    if (!runId) return;
+    settle(runId);
+    change(room, { draft: "" });
+    close();
+    router.push(roomLink(room, runId) + "#hasil");
+  }
+
   function restart() {
     if (!chatting) setTurn(undefined);
     change(room, { session: null, draft: "" });
@@ -187,7 +199,7 @@ function Companion({ children }: { children: ReactNode }) {
   const own = sessions.filter(s => s.module === room).slice(0, 5);
   const tip = panel === "closed" ? answers[0] : undefined;
   const pose = working ? "think" : shown && talk.draft ? "listen" : answers.length ? "done" : unread.length ? "news" : "idle";
-  return <Context value={{ ...shared, ask }}>
+  return <Context value={{ ...shared, ask, settled, settle }}>
     {!away && <div className="chlono">
       <div onPointerEnter={event => hover(event, true)} onPointerLeave={event => hover(event, false)}>
         <button ref={face} type="button" className="chlono-face" aria-expanded={!!shown} aria-controls="chlono" onClick={press}
@@ -218,9 +230,9 @@ function Companion({ children }: { children: ReactNode }) {
           <RoomTalk key={room} room={room} run={view?.run} loading={!!runId && !view} error={readError}
             old={!!session && (session.snapshot !== twin.snapshotId || session.status === "superseded")}
             turn={pending} elsewhere={pending ? undefined : working}
-            news={newsFor(news, room, runId)} report={report}
+            news={newsFor(news, room, runId)} report={report} refused={!!runId && settled.includes(runId)}
             draft={talk.draft ?? ""} field={field}
-            on={{ type: draft => change(room, { draft }), send, restart, enter, leave: close }} />
+            on={{ type: draft => change(room, { draft }), send, openReport, refuse: () => { if (runId) settle(runId); }, restart, enter, leave: close }} />
         </section>}
       </div>
       <div role="status">{tip && <div className="chlono-tip" key={tip.text}>

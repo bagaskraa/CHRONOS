@@ -1,17 +1,18 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { chronos, type Goal, type RunView } from "@/lib/client/chronos";
 import { WELCOME } from "@/lib/agent/welcome";
 import { amountIn, business, human, ingredientPriceMissing, money, period, time } from "../_ui/format";
 import { Currency, Fact, Heading, Icon, Notice, Primary } from "../_ui/parts";
 import { Preferences } from "../_ui/preferences";
 import { errorText, useDesk } from "../_ui/workspace";
-import { assumptionFields, availableSources, belongsTo, changesFrom, ingredientToCompare, originalEvidence, rooms, type Room } from "./session";
-import { Face, NewsCards, Rooms, Thread } from "../_chlono/chat";
+import { assumptionFields, availableSources, belongsTo, changesFrom, hasReport, ingredientToCompare, originalEvidence, rooms, type Room } from "./session";
+import { Face, NewsCards, Rooms, suggestion, TakeSuggestion, Thread } from "../_chlono/chat";
 import { useChlono } from "../_chlono/chlono";
 import { newsFor } from "../_chlono/news";
+import { REPORT_REPLY } from "../_chlono/talk";
 import { answer, Report } from "./report";
 
 export type RoomResult = RunView & { evidence?: RunView["run"]["steps"] };
@@ -80,7 +81,7 @@ export function RoomView(props: Props) {
 
 function Workspace({ room, active, source, worry, past }: Props & { active?:RoomResult; source?:RoomResult; past:ReactNode }) {
   const { profile, id, twin, busy, canWrite, sessions, stream, quota } = useDesk();
-  const { news } = useChlono();
+  const { news, settled, settle } = useChlono();
   const { current } = twin;
   const run = active?.run;
   const parent = source?.run;
@@ -98,10 +99,33 @@ function Workspace({ room, active, source, worry, past }: Props & { active?:Room
   const needsIngredient = !run && room === "doppelganger" && !ingredient;
   const mode = run?.mode ?? quota.mode;
 
+  const reported = !!run && hasReport(run.result);
+  const offered = reported && isCurrent && canWrite && !settled.includes(run.id);
+  const hints = offered && !message ? suggestion(() => setMessage(REPORT_REPLY), () => settle(run.id)) : undefined;
+  const field = useRef<HTMLTextAreaElement>(null);
+  const results = useRef<HTMLElement>(null);
+  const take = () => { setMessage(REPORT_REPLY); field.current?.focus(); };
+  const items = newsFor(news, room, run?.id);
+  const log = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => { if (run) log.current?.scrollTo({ top:log.current.scrollHeight }); }, [run, items.length]);
+  /** Moves the focus along, because beside the talk the report is already in sight. */
+  function showReport() {
+    results.current?.scrollIntoView();
+    results.current?.focus({ preventScroll:true });
+  }
+  // The panel links here, but the report was not on the page yet when the browser looked for it.
+  useEffect(() => { if (location.hash === "#hasil") showReport(); }, []);
+
   function send(form:FormData) {
     const destination = (next:string) => link(room,next);
     const goal = message.trim();
     if (!goal) return;
+    if (reported && goal === REPORT_REPLY) {
+      settle(run.id);
+      setMessage("");
+      showReport();
+      return;
+    }
     if (run) {
       void stream((emit,signal) => chronos.ask(run.id,goal,emit,signal),"ask",destination);
       return;
@@ -120,14 +144,16 @@ function Workspace({ room, active, source, worry, past }: Props & { active?:Room
 
   return <div className="room-grid">
     <div className="stack spaced">
-      <section id="pesan" className="panel stack room-chat">
+      <section id="pesan" className={"panel stack room-chat" + (run ? " talking" : "")}>
         <div className="between"><h2 className="row"><Face size={26}/>Chlono</h2>
           <small>{mode === "ai" ? "Mode AI" : "Mode terbatas · Berbasis aturan"}</small></div>
+        <div className="stack log" ref={log}>
         {run ? <>
           <Thread run={run} />
+          {offered && <p className="agent-message">Mau lihat laporan hasil analisisnya?</p>}
           <a className="textlink shortcut" href="#hasil">Ke laporan <Icon name="down"/></a>
         </> : <h3 className="room-question">{config.question}</h3>}
-        <NewsCards items={newsFor(news, room, run?.id)} />
+        <NewsCards items={items} />
         {parent && <div className="breakdown stack tight">
           <small>Dari {rooms[parent.module!].title} · {time(parent.createdAt)}</small>
           <b>{parent.goal}</b>
@@ -136,6 +162,7 @@ function Workspace({ room, active, source, worry, past }: Props & { active?:Room
           {parent.result.tested.map(b => <Fact key={b.id} title={b.name}>{money(b.profit.base)}</Fact>)}
           <small>Hanya hasil terkait yang digunakan. Percakapan sebelumnya tetap terpisah.</small>
         </div>}
+        </div>
         {!isCurrent ? <Notice>Ini hasil terdahulu. Mulai percakapan baru untuk data terkini.</Notice> :
           !canWrite ? <Notice>Akses baca. Pemilik dapat mengirim permintaan.</Notice> :
           needsSource ? <>
@@ -154,10 +181,16 @@ function Workspace({ room, active, source, worry, past }: Props & { active?:Room
               <summary>Sesuaikan asumsi bulanan</summary>
               <div className="stack tight">{fields.map(([key,title,value]) => <Currency key={key} name={key} title={title} value={value}/>)}</div>
             </details>}
-            <label>{run ? "Pesan lanjutan" : "Permintaanmu"}
-              <textarea rows={3} required maxLength={300} placeholder={run ? "Tanyakan hasil atau minta penjelasan…" : config.example}
-                value={message} onChange={event => setMessage(event.target.value)}/>
-            </label>
+            <div className="with-suggestion"><label>{run ? "Pesan lanjutan" : "Permintaanmu"}
+              <textarea ref={field} rows={run ? 2 : 3} required maxLength={300} placeholder={run ? "Tanyakan hasil atau minta penjelasan…" : config.example}
+                value={message} onChange={event => setMessage(event.target.value)}
+                onKeyDown={event => {
+                  // Enter starts a new line here, but the suggestion is already a whole message.
+                  if (event.key !== "Enter" || event.shiftKey || !reported || message !== REPORT_REPLY) return;
+                  event.preventDefault();
+                  event.currentTarget.form!.requestSubmit();
+                }} {...hints}/>
+            </label>{hints && <TakeSuggestion take={take}/>}</div>
             {!run && <button type="button" className="textlink start" onClick={() => setMessage(config.example)}>Gunakan contoh</button>}
             <Primary disabled={busy || !message.trim()}>{run ? "Kirim pesan" : config.submit}</Primary>
             {run && mode === "terbatas" && <small>Mode terbatas hanya merangkum data. Pertanyaan bebas memerlukan mode AI.</small>}
@@ -166,7 +199,7 @@ function Workspace({ room, active, source, worry, past }: Props & { active?:Room
       </section>
       {past}
     </div>
-    <aside className="stack spaced" id="hasil">
+    <aside className="stack spaced" id="hasil" ref={results} tabIndex={-1} aria-label="Hasil dan laporan">
       {active ? <Report data={active} room={room} current={isCurrent}/> : <section className="panel stack">
         <div className="between"><h2>Data yang digunakan</h2><small>{period(current.period)}</small></div>
         <div className="facts">

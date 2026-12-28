@@ -9,7 +9,7 @@ import { useDesk } from "../_ui/workspace";
 import type { RoomResult } from "./room";
 import { Comparison } from "../keputusan/comparison";
 import { Evidence } from "../keputusan/evidence";
-import { assumptionFields, rooms, safestBranch, type Room } from "./session";
+import { assumptionFields, hasReport, rooms, safestBranch, type Room } from "./session";
 
 export function answer({ result }: Pick<RunView["run"], "result">) {
   switch(result.status) {
@@ -31,8 +31,7 @@ export function Report({ data, room, current }: { data: RoomResult; room:Room; c
   const proposal = result.status === "usulan_siap" ? result.proposal : null;
   const source = sourceId ? sessions.find(s => s.id === sourceId || s.proposalId === sourceId) : undefined;
   const reference = !proposal && run.followUp?.proposalId || run.id;
-  const canTransfer = !["model_gagal","batas_habis","butuh_jawaban","di_luar_topik"].includes(result.status);
-  const next: Room[] = !canTransfer ? [] : room === "blackbox" ? ["doppelganger","chronos"] :
+  const next: Room[] = !hasReport(result) ? [] : room === "blackbox" ? ["doppelganger","chronos"] :
     room === "doppelganger" && result.offers.length ? ["chronos"] : room === "chronos" && result.tested.length ? ["domino"] : [];
   return <>
     {result.tested.length > 0 && <Comparison branches={result.tested} target={run.targetProfit} riskFirst={room === "domino"} suggested={room === "domino" ? safestBranch(result.tested) : proposal?.branchId}/>}

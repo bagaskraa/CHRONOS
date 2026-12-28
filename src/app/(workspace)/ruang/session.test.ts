@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isRoom, belongsTo, availableSources, changesFrom, replacedProposal, safestBranch, originalEvidence, isStrategy, sessionStatus, ingredientToCompare } from "./session";
+import { isRoom, belongsTo, availableSources, changesFrom, replacedProposal, safestBranch, originalEvidence, isStrategy, sessionStatus, ingredientToCompare, hasReport } from "./session";
 
 describe("ruang per pekerjaan", () => {
   const run = { scenarioId: "S1", id: "abc", module: "blackbox" };
@@ -67,4 +67,9 @@ it("no longer calls an expired or outdated proposal pending", () => {
   expect(sessionStatus({ ...pending, expiresAt: "2026-12-28T00:00:00Z" }, "a", now)).toBe("Tidak berlaku");
   expect(sessionStatus({ ...pending, status: "approved" }, "b", now)).toBe("Disetujui");
   expect(sessionStatus({ ...pending, status: null }, "a", now)).toBeNull();
+});
+
+it("offers a report only for an analysis that came to an answer", () => {
+  expect(["usulan_siap", "tanpa_usulan", "jawaban"].every(status => hasReport({ status }))).toBe(true);
+  expect(["butuh_jawaban", "di_luar_topik", "batas_habis", "model_gagal"].some(status => hasReport({ status }))).toBe(false);
 });
