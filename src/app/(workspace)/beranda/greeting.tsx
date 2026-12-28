@@ -3,6 +3,7 @@
 import { startTransition, useId, useLayoutEffect, useRef, useState, ViewTransition, type ReactNode } from "react";
 import { guideUpload, WELCOME } from "@/lib/agent/welcome";
 import type { OwnerRules } from "@/lib/policy/echo";
+import { Face } from "../_chlono/chat";
 import { Icon, Primary } from "../_ui/parts";
 import { useDesk } from "../_ui/workspace";
 import { introOf, limits, moods, script, type Answers, type Mood } from "./intro";
@@ -11,18 +12,6 @@ import "../auth.css";
 import "./greeting.css";
 
 const LAST = 5;
-
-/** The original symbol. Its rays reach out again whenever the agent speaks. */
-function Dawn() {
-  return <svg className="dawn" viewBox="0 0 352 352" width={46} height={46} aria-hidden="true">
-    <g transform="translate(20 16)">
-      <path fill="#C66B42" d="M171.161 0.39A160 160 0 1 0 269.12 277.017A34 34 0 0 0 222.744 227.285A92 92 0 1 1 166.418 68.224A34 34 0 0 0 171.161 0.39Z" />
-      <g><path fill="#F59B5F" transform="translate(160 160) rotate(-52)" d="M59 -14L157 -23A23 23 0 1 1 157 23L59 14A14 14 0 1 1 59 -14Z" /></g>
-      <g><path fill="#C66B42" transform="translate(160 160) rotate(-12)" d="M66 -14L134 -22A22 22 0 1 1 134 22L66 14A14 14 0 1 1 66 -14Z" /></g>
-      <g><path fill="#C66B42" transform="translate(160 160) rotate(25)" d="M54 -13.5L75 -17A17 17 0 1 1 75 17L54 13.5A13.5 13.5 0 1 1 54 -13.5Z" /></g>
-    </g>
-  </svg>;
-}
 
 /** The control that gave an answer turns into the owner's message. */
 function Answer({ from, children }: { from: string; children: ReactNode }) {
@@ -88,7 +77,7 @@ export function Greeting({ done, only }: { done: () => void; only?: number }) {
     }}>
       <div className="talk">
         <div className="between">
-          <div className="row" key={step}><Dawn /><strong>CHRONOS</strong></div>
+          <div className="row" key={step}><Face size={46} /><strong>Chlono</strong></div>
           {!only && <button className="textlink" onClick={() => finish()}>Lewati perkenalan</button>}
         </div>
         <form key={"tanya-" + step} className="say" onSubmit={event => {
