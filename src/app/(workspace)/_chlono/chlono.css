@@ -105,6 +105,19 @@
     .chlono ~ .canvas { padding-bottom: 92px; }
   }
 }
+@media (max-width: 1160px) {
+  .desk {
+    .chlono { transition: transform .25s ease, opacity .2s; }
+    .chlono.aside:not(:focus-within) { transform: translateX(calc(100% + 24px)); opacity: 0; pointer-events: none; }
+  }
+}
+@media (max-width: 600px) {
+  .desk {
+    .chlono { right: 12px; }
+    .chlono-face { padding: 0; }
+    .chlono-face > b { display: none; }
+  }
+}
 @media (max-width: 980px) {
   .desk {
     .chlono { bottom: calc(80px + env(safe-area-inset-bottom)); }
