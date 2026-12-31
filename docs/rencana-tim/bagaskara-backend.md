@@ -27,7 +27,7 @@ Kerjakan berurutan. Centang tugas kalau bukti di "Selesai kalau" sudah ada.
 Jangan mulai sebelum yang ditulis di "Nunggu" sudah beres.
 
 - [ ] **6. Cek akhir versi gabungan**
-  - Nunggu: semua pull request sudah lolos tes Cezar dan digabung.
+  - Nunggu: semua pull request sudah digabung, dan bug berat dari QC Cezar sudah beres.
   - Jalankan `npm run lint`, `npm run typecheck`, `npm test`, dan `npm run build` di `main`.
   - Selesai kalau: keempatnya lolos setelah semua pull request masuk.
 
@@ -38,7 +38,8 @@ Jangan mulai sebelum yang ditulis di "Nunggu" sudah beres.
 
 ## Aturan bersama
 
-- Kerja di branch sendiri dan buka pull request kecil. Kabari Cezar tiap kali membuka pull request.
-- Pull request baru digabung setelah Cezar menulis hasil tesnya lolos.
+- Kerja di branch sendiri dan buka pull request kecil.
+- Sebelum menggabungkan, pastikan `npm run lint`, `npm run typecheck`, `npm test`, dan `npm run build` lolos.
+- Setelah masuk `main`, kabari Cezar apa yang berubah supaya bisa di-QC. Bug yang dia temukan di bagianmu, kamu yang perbaiki.
 - Jangan commit `.env.local` atau kunci rahasia apa pun.
 - Setelah semua tugas selesai, hanya perbaikan bug, tanpa fitur baru.

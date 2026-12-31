@@ -1,14 +1,15 @@
-# Rencana Cezar: dokumen dan tes pull request
+# Rencana Cezar: QC dan dokumen
 
-Hasil akhirnya: proposal, README, lisensi, surat orisinalitas, poster, dan naskah demo siap, dan setiap pull request sudah dites sebelum digabung. Merilis aplikasi dan merekam video final tidak termasuk rencana ini.
+Hasil akhirnya: proposal, README, lisensi, surat orisinalitas, poster, dan naskah demo siap, dan aplikasinya sudah dicoba dari sisi pengguna tanpa bug berat yang tersisa. Merilis aplikasi dan merekam video final tidak termasuk rencana ini.
 
 Kerjakan berurutan. Centang tugas kalau bukti di "Selesai kalau" sudah ada.
 
 ## Bisa dikerjakan sekarang
 
-- [ ] **1. Tes setiap ada pull request baru (rutin)**
-  - Ini berulang sampai semua pull request selesai. Langkahnya ada di bagian "Cara tes pull request".
-  - Selesai kalau: setiap pull request punya komentar hasil tes sebelum digabung.
+- [ ] **1. QC aplikasi setiap ada perubahan (rutin)**
+  - Tiap ada perubahan masuk `main`, coba aplikasinya seperti pemilik kedai. Tidak perlu memeriksa kodenya. Daftar yang dicoba ada di bagian "Cara QC".
+  - Mulai dari sekarang dengan mode terbatas dan data contoh.
+  - Selesai kalau: setiap perubahan sudah dicoba, dan semua bug yang ditemukan sudah dicatat.
 - [ ] **2. Masukkan draf proposal ke `main`**
   - Drafnya masih di branch `feat/proposal-dan-verifikasi`. Isi juga dua nama yang masih `[ISI NAMA]`.
   - Selesai kalau: pull request sudah digabung.
@@ -42,23 +43,42 @@ Jangan mulai sebelum yang ditulis di "Nunggu" sudah beres.
   - Pakai [template sampul](https://ipb.link/cover-proposal-tech-league), masukkan screenshot dan hasil uji terbaru, lalu selesaikan semua catatan `TODO TIM`.
   - Format: A4, Times New Roman 12 (judul 14), spasi 1,5, rata kiri-kanan, margin kiri 4 cm dan sisi lain 3 cm.
   - Selesai kalau: isi maksimal 10 halaman, daftar pustaka maksimal 1, lampiran maksimal 5, ukuran maksimal 10 MB, dan tidak ada klaim uji yang belum dilakukan.
+- [ ] **10. QC akhir**
+  - Nunggu: tugas Paulus, Ghufron, dan Bagaskara selesai, kecuali cek akhir Bagaskara.
+  - Ulangi seluruh daftar di "Cara QC" dengan AI, login, dan email asli, di laptop dan HP.
+  - Selesai kalau: semua poin lolos dan tidak ada bug berat yang tersisa. Kabari Bagaskara supaya cek akhirnya bisa jalan.
 
-## Cara tes pull request
+## Cara QC
 
-1. Ambil branch-nya: `git fetch`, lalu `git switch nama-branch` dan `git pull`.
-2. Jalankan berurutan: `npm ci`, `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`.
-3. Jalankan `npm run dev`, lalu coba bagian yang diubah di browser.
-4. Coba juga alur utamanya: isi target laba, jalankan analisis, lalu setujui usulan. Pastikan tidak ada aksi yang jalan sebelum disetujui.
-5. Tulis hasilnya sebagai komentar di pull request:
+Ambil versi terbaru dengan `git switch main` dan `git pull`, lalu jalankan `npm ci` dan `npm run dev`. Buka http://localhost:3000.
 
-   ```text
-   Hasil tes: LOLOS / GAGAL
-   Lint, typecheck, test, build: lolos / gagal di ...
-   Yang dicoba di browser: ...
-   Masalah yang ditemukan: ... (sertakan langkah dan screenshot)
-   ```
+**Yang dicoba:**
 
-Kalau lolos, pull request boleh digabung. Kalau gagal, pembuat pull request yang memperbaiki, lalu kamu tes ulang. Untuk pull request yang cuma mengubah dokumen, cukup cek isi dan tautannya.
+- [ ] Pengguna baru bisa mulai dari halaman depan sampai melihat data contoh tanpa bingung.
+- [ ] Upload CSV yang benar berhasil, dan CSV yang salah memunculkan pesan yang jelas.
+- [ ] Isi target laba, jalankan analisis, dan hasilnya masuk akal.
+- [ ] Keempat ruang chat menjawab sesuai pertanyaan, dengan angka dan saran pemasok yang sama.
+- [ ] Setuju menjalankan aksi satu kali, meski tombolnya diklik dua kali.
+- [ ] Tolak tidak menjalankan apa pun.
+- [ ] Membatalkan promo mengembalikan keadaan semula.
+- [ ] Refresh, tombol kembali, dan pindah halaman tidak menghilangkan hasil.
+- [ ] Tampilan rapi di HP dan mode malam, dan tulisannya mudah dipahami.
+
+**Kalau ketemu bug,** buat satu Issue di GitHub untuk tiap bug:
+
+```text
+Judul: [Berat/Sedang/Ringan] masalahnya apa
+Langkah: 1. ... 2. ... 3. ...
+Harusnya: ...
+Yang terjadi: ... (sertakan screenshot)
+Perangkat: laptop / HP, browser apa
+```
+
+- **Berat:** aplikasi macet, angka salah, data hilang, atau aksi jalan tanpa persetujuan. Harus beres sebelum siap rilis.
+- **Sedang:** fitur jalan tapi membingungkan.
+- **Ringan:** salah ketik atau tampilan kurang rapi.
+
+**Bug diserahkan ke:** tampilan ke Paulus, jawaban AI dan angka ke Ghufron, data, login, dan email ke Bagaskara. Setelah diperbaiki, coba lagi, dan tutup Issue-nya hanya kalau sudah benar.
 
 ## Nama file berkas lomba
 
@@ -68,11 +88,12 @@ Kalau lolos, pull request boleh digabung. Kalau gagal, pembuat pull request yang
 
 ## Yang ditunggu orang lain darimu
 
-- Semua: hasil tes pull request, supaya bisa digabung.
+- Semua: daftar bug dari QC.
+- Bagaskara: kabar bahwa QC akhir sudah lolos.
 - Paulus: surat yang siap ditandatangani dan poster untuk dicek visualnya.
 
 ## Aturan bersama
 
-- Kerja di branch sendiri dan buka pull request kecil. Untuk pull request buatanmu, minta anggota lain yang mengecek.
+- Kerja di branch sendiri dan buka pull request kecil.
 - Jangan commit kunci rahasia atau data pribadi asli.
 - Setelah semua tugas selesai, hanya perbaikan kesalahan, tanpa isi baru.
