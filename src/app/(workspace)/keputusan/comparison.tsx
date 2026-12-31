@@ -31,8 +31,17 @@ export function Assumptions() {
   </form>;
 }
 
+const conditionName = (risk: Condition) => risk === "dasar" ? "Kondisi normal" : risk === "terburuk" ? "Kasus terburuk" : label(risk);
+const change = (title: string, amount: number) => title + " " + (amount ? signed(amount) : "tetap");
+
 const risks = ["dasar", "harga_bahan_naik", "pemasok_mundur", "permintaan_melonjak", "terburuk"] as const;
 type Condition = typeof risks[number];
+
+function meetsTarget(branch: TestedBranch, risk: Condition, target: number) {
+  if (risk === "dasar") return branch.meetsTarget;
+  const value = estimate(branch, risk);
+  return branch.stress.find(s => s.kind === risk)?.meetsTarget ?? (value !== null && value >= target);
+}
 
 function estimate(branch: TestedBranch, risk: Condition) {
   if (risk === "terburuk") return branch.worstCase;
@@ -49,23 +58,24 @@ export function Comparison({ branches, target, suggested, riskFirst = false }: {
   const plot = scale([baseline, target ?? 0, ...branches.flatMap(b => [b.profit.base, b.worstCase, ...b.stress.map(s => s.profit)])]);
   const value = estimate(selected, risk);
   const stress = selected.stress.find(s => s.kind === risk);
-  const meets = risk === "dasar" ? selected.meetsTarget : stress?.meetsTarget ?? (value !== null && target !== null && value >= target);
+  const meets = target !== null && meetsTarget(selected, risk, target);
   return <section className="panel stack comparison">
-    <div className="between">
-      <h2>Simulasi laba</h2>
-      <select aria-label="Kondisi simulasi" value={risk} onChange={e => setRisk(e.target.value as Condition)}>
-        {risks.map(key => <option value={key} key={key}>{key === "dasar" ? "Kondisi normal" : key === "terburuk" ? "Kasus terburuk" : label(key)}</option>)}
-      </select>
+    <div className="stack tight">
+      <h2>Kembaran kedaimu</h2>
+      <p>Tiap cabang adalah salinan kedaimu dengan strategi berbeda. Kedai aslinya tidak ikut berubah.</p>
     </div>
-    <div className="row"><strong className="amount">{money(value)}</strong>
+    <div className="row" aria-live="polite"><strong className="amount">{money(value)}</strong>
       {target !== null && value !== null && <span className={meets ? "tag good" : "tag"}>{meets ? "Target tercapai" : "Di bawah target"}</span>}
     </div>
-    <div className="between"><small>Laba awal {money(baseline)}</small>{target !== null && <small className="row"><Icon name="target" size={16} />Target {money(target)}</small>}</div>
-    <div className="bars">
+    <div className="between"><small>{selected.name} · {conditionName(risk)}</small>{target !== null && <small className="row"><Icon name="target" size={16} />Target {money(target)}</small>}</div>
+    <div className="root"><span className="node"><Icon name="shop" size={22} /></span><div><b>Kedaimu sekarang</b><small>Laba awal {money(baseline)}</small></div></div>
+    <div className="bars branches" role="group" aria-label="Cabang strategi">
       {branches.map(b => {
         const amount = estimate(b,risk);
         return <button key={b.id} aria-pressed={selected === b} onClick={() => setChoice(b.id)}>
-          <span className="between"><span>{b.name}</span><strong>{money(amount)}</strong></span>
+          <span className="between"><span className="row">{b.name}{b.id === suggested && <span className="tag">{riskFirst ? "Paling tahan" : "Diusulkan"}</span>}</span><strong>{money(amount)}</strong></span>
+          {risk === "dasar" ? <small>{change("Omzet", b.revenueDelta)} · {change("Biaya", b.costDelta)}</small>
+            : b.levers.length > 1 && <small>{b.levers.map(l => label(l.type)).join(" · ")}</small>}
           <span className="rail">
             {amount !== null && <span className="fill" style={plot.bar(0,amount)} />}
             <span className="tick" style={{ left: plot.position(baseline) + "%" }} />
@@ -74,12 +84,23 @@ export function Comparison({ branches, target, suggested, riskFirst = false }: {
         </button>;
       })}
     </div>
-    <div className="keys row"><small>│ Laba awal</small>{target !== null && <small>┊ Target</small>}<small>Pilih strategi untuk melihat hitungannya.</small></div>
+    <div className="keys row"><small>│ Laba awal</small>{target !== null && <small>┊ Target</small>}<small>Pilih cabang untuk melihat hitungannya.</small></div>
+    <div className="stack tight conditions">
+      <h3>Kalau keadaannya berubah</h3>
+      <div role="group" aria-label="Kondisi simulasi">{risks.map(key => {
+        const amount = estimate(selected, key);
+        const reached = target !== null && amount !== null && meetsTarget(selected, key, target);
+        return <button key={key} type="button" aria-pressed={risk === key} onClick={() => setRisk(key)}>
+          <span>{conditionName(key)}</span><strong>{money(amount)}</strong>
+          {target !== null && <small className={reached ? "reached" : ""}>{reached ? "Capai target" : "Di bawah target"}</small>}
+        </button>;
+      })}</div>
+      <small>Laba cabang {selected.name}. Pilih kondisi untuk mengubah semua cabang di atas.</small>
+    </div>
     <div className="stack tight breakdown">
       <h3>{selected.name}</h3>
       <p>{selected.levers.map(l => label(l.type)).join(" · ")}</p>
-      {risk !== "dasar" && <Notice>{label(risk)} · {money(value)}
-        {stress && " · " + num(stress.servedShare * 100) + "% tambahan permintaan terlayani"}</Notice>}
+      {stress && <Fact title={conditionName(risk) + " · tambahan permintaan terlayani"}>{num(stress.servedShare * 100)}%</Fact>}
       <details>
         <summary>Perhitungan kondisi normal</summary>
         <Fact title="Laba awal">{money(baseline)}</Fact>
@@ -89,7 +110,6 @@ export function Comparison({ branches, target, suggested, riskFirst = false }: {
         <small>Asumsi yang dipakai · {selected.assumptionsUsed.map(label).join(", ") || "Harga pemasok"}</small>
       </details>
       <Fact title="Rentang laba normal">{range(selected.profit)}</Fact>
-      <Fact title="Kasus terburuk">{money(selected.worstCase)}</Fact>
       {!selected.certain && <Notice>Data belum lengkap. Penilaian target memakai perkiraan rendah. {selected.dataGaps.map(label).join(", ")}</Notice>}
     </div>
   </section>;

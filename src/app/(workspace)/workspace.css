@@ -269,12 +269,32 @@
 @keyframes desk-grow { from { transform: scaleY(0); } }
 
 .desk {
-  .comparison select, .advance select, .menu-sheet input[type=search] { width: auto; max-width: 100%; font-size: 14px; min-height: 40px; }
+  .advance select, .menu-sheet input[type=search] { width: auto; max-width: 100%; font-size: 14px; min-height: 40px; }
   .bars { display: grid; gap: 2px; margin-inline: -12px; }
   .bars button { display: grid; text-align: left; padding: 12px; border-radius: 12px; gap: 11px; }
   .bars button:hover { background: var(--soft); }
   .bars button[aria-pressed=true] { background: var(--tint); color: var(--accent); }
   .bars button[aria-pressed=true] strong { color: var(--accent); }
+  /* The shop at the top and a copy per strategy below it, joined like branches. */
+  .comparison { container-type: inline-size; }
+  .root { display: flex; align-items: center; gap: 12px; margin-bottom: -14px; }
+  .root .node { position: relative; display: grid; place-items: center; width: 40px; height: 40px; flex: none; border: 1.5px solid var(--ink); border-radius: 12px; }
+  .root small { display: block; }
+  .branches { gap: 4px; margin: 0; padding: 14px 0 0 40px; }
+  .branches > button { position: relative; gap: 7px; padding: 10px 12px; }
+  .branches > button::before, .branches > button:not(:last-child)::after { content: ""; position: absolute; left: -21px; border-left: 1.5px solid var(--edge); pointer-events: none; }
+  .branches > button::before { top: -14px; width: 21px; height: 36px; border-bottom: 1.5px solid var(--edge); border-bottom-left-radius: 11px; }
+  .branches > button:not(:last-child)::after { top: 0; bottom: -4px; }
+  .branches > button[aria-pressed=true]::before { border-color: var(--accent); z-index: 1; }
+  .branches .tag { font-size: 12px; padding-block: 1px; }
+  .conditions { border-top: 1px solid var(--line); padding-top: 16px; }
+  .conditions > div { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  .conditions button { display: flex; flex-direction: column; gap: 3px; padding: 10px; text-align: left; font-size: 13px; line-height: 1.35; border: 1px solid var(--line); border-radius: 11px; }
+  .conditions button > strong { margin-top: auto; font-size: 14px; letter-spacing: -.03em; }
+  .conditions button > small { font-size: 12px; }
+  .conditions .reached { color: var(--positive); }
+  .conditions button:hover { background: var(--soft); }
+  .conditions button[aria-pressed=true] { background: var(--tint); border-color: var(--accent); }
   .retarget .inspector { max-width: 760px; }
   .rail { position: relative; height: 13px; border-radius: 4px; background: var(--faint); }
   .rail .fill { position: absolute; top: 0; height: 100%; background: color-mix(in srgb, var(--ink) 76%, var(--paper)); border-radius: 4px; transition: width .3s, left .3s; }
@@ -316,6 +336,10 @@
   .items .dots { border-bottom: 1px dotted var(--edge); flex: 1; min-width: 14px; }
   .items strong { white-space: nowrap; }
   .menu-sheet > small { display: block; text-align: center; border-top: 1px solid var(--line); padding-top: 20px; }
+}
+@container (max-width: 600px) {
+  .desk .conditions > div { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .desk .conditions button:first-child { grid-column: 1/-1; }
 }
 @media (max-width: 800px) {
   .desk {
