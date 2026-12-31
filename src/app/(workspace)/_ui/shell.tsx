@@ -7,6 +7,7 @@ import { startTransition, useEffect, useRef, useState, type ReactNode } from "re
 import { chronos } from "@/lib/client/chronos";
 import { useNight } from "../../_theme";
 import { business, shopName } from "./format";
+import { Loader, PageLoading } from "./loader";
 import { Icon, Modal, Notice } from "./parts";
 import { currentWork, liveCalls, toSteps } from "./trace";
 import { Plan, Trail } from "./trail";
@@ -63,7 +64,7 @@ function Progress() {
   const mode = events.findLast(e => e.type === "run" || e.type === "mode");
   return <section className="panel stack progress" aria-label="Proses agen">
     <div className="between">
-      <div className="row" role="status"><span className="spinner" /><b>{currentWork(events)}</b></div>
+      <div className="row" role="status"><Loader size={28} /><b>{currentWork(events)}</b></div>
       <button className="secondary" onClick={stop}>Hentikan</button>
     </div>
     {mode && <small>{mode.type === "mode" ? "AI berhenti di tengah jalan. Dilanjutkan dalam mode terbatas berbasis aturan."
@@ -103,18 +104,6 @@ function Mast({ path, shop, account }: { path: string; shop?: ReactNode; account
   </div>;
 }
 
-/** The outline of a page. It has the same header and proportions, so little moves once the figures arrive. */
-export function Outline({ door = false }: { door?: boolean }) {
-  return <div className="stack spaced" role="status">
-    <span className="sr-only">Membuka data usaha…</span>
-    {door ? <span className="bone door" /> : <>
-      <div><span className="bone title" /><span className="bone line" /></div>
-      <span className="bone strip" />
-      <div className="split"><span className="bone wide" /><span className="bone wide" /></div>
-    </>}
-  </div>;
-}
-
 function Opening({ path }: { path: string }) {
   const { error, retry } = useOpening();
   const door = isDoor(path);
@@ -124,7 +113,7 @@ function Opening({ path }: { path: string }) {
       {error ? <section className="panel stack">
         <Notice error>{error}</Notice>
         <button className="secondary start" onClick={retry}>Coba lagi</button>
-      </section> : <Outline door={door} />}
+      </section> : <PageLoading />}
     </main>
   </>;
 }
@@ -173,6 +162,7 @@ function Frame({ children }: { children: ReactNode }) {
       {/* A room page hides Chlono, so it shows his work itself. */}
       {(running || (chatting && path.startsWith("/ruang/"))) && <Progress />}
       {children}
+      {busy && !running && !chatting && <p className="working" role="status"><Loader size={22} />Memproses…</p>}
       {!auth && <footer className="between">
         <span>{empty ? "Belum ada data usaha" : canWrite ? ("seed" in twin.dataCard ? "Data contoh sintetis · " + twin.scenario.id : "Data unggahan pemilik") : "Akses hanya lihat"}</span>
         <span>{quota.mode === "terbatas" ? "Mode terbatas · Perhitungan tanpa AI" : "Mode AI · Sisa " + quota.remaining + " percobaan hari ini"}</span>

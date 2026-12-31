@@ -1,8 +1,9 @@
 "use client";
 
-import { useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { useId, useLayoutEffect, useRef, useState, useSyncExternalStore, type KeyboardEvent, type ReactNode } from "react";
 import { CoffeeShop } from "../../_landing/graphics";
 import { groupAmount, money } from "./format";
+import { Loader } from "./loader";
 
 const paths = {
   summary: "M3 4h7v7H3zM14 4h7v4h-7zM3 15h7v5H3zM14 12h7v8h-7z",
@@ -34,8 +35,17 @@ export function Icon({ name, size = 18 }: { name: keyof typeof paths | "shop"; s
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={paths[name]} /></svg>;
 }
 
-export function Primary({ children, disabled }: { children: ReactNode; disabled?: boolean }) {
-  return <button className="primary" type="submit" disabled={disabled}>{children}<span><Icon name="arrow" /></span></button>;
+/** `busy` covers every task in the workspace, so only the button that started one shows the moving logo. */
+export function Primary({ children, disabled, busy = false }: { children: ReactNode; disabled?: boolean; busy?: boolean }) {
+  const [sent, setSent] = useState(false);
+  const [before, setBefore] = useState(busy);
+  if (before !== busy) {
+    setBefore(busy);
+    if (!busy) setSent(false);
+  }
+  return <button className="primary" type="submit" disabled={disabled || busy} onClick={e => setSent(e.currentTarget.form?.checkValidity() ?? false)}>
+    {children}<span>{busy && sent ? <Loader /> : <Icon name="arrow" />}</span>
+  </button>;
 }
 
 export function Modal({ title, close, children }: { title: string; close: () => void; children: ReactNode }) {
@@ -64,6 +74,20 @@ export function Confirm({ title, action, danger = false, children, close, run }:
     <button className={"secondary" + (danger ? " danger" : "")} onClick={() => { close(); run(); }}>{action}</button>
     <button className="secondary" onClick={close}>Batal</button>
   </Modal>;
+}
+
+const phones = "(max-width: 600px)";
+function watchPhone(changed: () => void) {
+  const query = matchMedia(phones);
+  query.addEventListener("change", changed);
+  return () => query.removeEventListener("change", changed);
+}
+export const usePhone = () => useSyncExternalStore(watchPhone, () => matchMedia(phones).matches, () => false);
+
+/** A panel that starts folded on a phone, unless it holds something the owner has to read. */
+export function Fold({ title, open = false, children }: { title: string; open?: boolean; children: ReactNode }) {
+  return usePhone() ? <details className="panel source" open={open}><summary>{title}</summary><div className="stack">{children}</div></details>
+    : <section className="panel stack"><h2>{title}</h2>{children}</section>;
 }
 
 export type Tab = { id: string; title: string; content: ReactNode };

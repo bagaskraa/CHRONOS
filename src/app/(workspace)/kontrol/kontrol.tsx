@@ -6,6 +6,7 @@ import { Suspense, useEffect, useState, type ReactNode } from "react";
 import { chronos } from "@/lib/client/chronos";
 import type { AuditView } from "@/lib/agent/events";
 import { business, label, money, time } from "../_ui/format";
+import { Loading } from "../_ui/loader";
 import { Confirm, Fact, Heading, Icon, Tabs } from "../_ui/parts";
 import { errorText, useDesk } from "../_ui/workspace";
 import { ProposalCard } from "../_ui/proposal";
@@ -53,7 +54,7 @@ function Decisions() {
     return () => { active = false; };
   }, [id, shop, latest, attempt]);
   if (error) return <p role="alert">{error} <button className="textlink" onClick={() => retry(attempt + 1)}>Coba lagi</button></p>;
-  if (!events) return <p>Memuat audit…</p>;
+  if (!events) return <Loading>Memuat audit…</Loading>;
   return <>
     <Log items={events} empty="Belum ada keputusan tercatat.">
       {event => <Entry key={event.id} title={label(event.kind) + (event.outcome !== event.kind ? " · " + label(event.outcome) : "")}
@@ -145,7 +146,7 @@ export function Control() {
         {!count && <section className="panel stack tight">
           <h2>Menunggu persetujuan</h2>
           <p>Tidak ada usulan yang menunggu keputusan pemilik.</p>
-          {canWrite && <Link className="textlink start" href="/twin#target">Uji strategi baru <Icon name="next" size={15} /></Link>}
+          {canWrite && <Link className="textlink start" href="/keputusan?target">Uji strategi baru <Icon name="next" size={15} /></Link>}
         </section>}
         <ProposalCard key={view?.run.id} control />
         {others.length > 0 && <section className="panel stack">

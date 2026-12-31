@@ -53,7 +53,6 @@
   .inspector .bottom { margin-top: auto; text-align: center; }
   .inspector .bottom small { display: block; margin-top: 10px; }
   .inspector .primary { width: 100%; }
-  .spinner { width: 18px; height: 18px; display: inline-block; border: 2px solid var(--edge); border-top-color: var(--accent); border-radius: 50%; animation: desk-spin 1s linear infinite; }
   .mast { background: var(--paper); border-bottom: 1px solid var(--line); }
   .bar, .canvas { width: min(90%, 1260px); margin-inline: auto; }
   .bar { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
@@ -80,6 +79,7 @@
     padding: 5px 5px 5px 20px; border: 1px solid #ffffff30; min-height: 48px;
   }
   .primary span { background: #ea5a16; padding: 10px; border-radius: 8px; transition: background .2s; }
+  .primary .loader { --loader: #fff; --loader-ray: #ffd9bd; }
   .primary:hover { background: #060606; }
   .primary:hover span { background: #cf4610; }
   .secondary { background: var(--paper); border: 1px solid var(--edge); border-radius: 10px; font-size: 14px; padding: 10px 15px; min-height: 42px; }
@@ -187,7 +187,6 @@
   .point::before { content: ""; position: absolute; top: 14px; left: 0; right: 0; border-top: 1px solid var(--edge); }
   .point:last-child::before { right: auto; width: 28px; }
   .mark { position: relative; display: grid; place-items: center; width: 29px; height: 29px; margin-bottom: 11px; border: 1px solid var(--edge); border-radius: 50%; color: var(--ink); background: var(--paper); }
-  .mark .spinner { width: 14px; height: 14px; }
   .point b { font-size: 15px; line-height: 1.35; }
   .point p { font-size: 13.5px; line-height: 1.5; margin-top: 3px; }
   .point.waiting .mark, .point.running .mark { color: var(--accent); border-color: var(--accent); background: var(--wash); }
@@ -260,37 +259,43 @@
 }
 
 @keyframes desk-step { from { opacity: 0; transform: translateY(6px); } }
-/* The outline of a page while its data is on the way. */
+/* Holds the place of the shop name while the data is on the way. */
 .desk {
   .bone { display: block; border-radius: 21px; background: color-mix(in srgb, var(--muted) 11%, var(--paper)); animation: desk-breathe 1.5s ease-in-out infinite alternate; }
-  .bone.title { width: min(70%, 330px); height: clamp(42px, 4vw, 58px); border-radius: 12px; }
-  .bone.line { width: min(86%, 420px); height: 18px; margin: 16px 0 9px; border-radius: 6px; }
-  .bone:is(.strip, .wide) {
-    height: 200px;
-    border: 1px solid var(--line);
-    background:
-      linear-gradient(var(--faint) 0 0) var(--pad) 32px / 32% 20px no-repeat,
-      linear-gradient(var(--faint) 0 0) var(--pad) 80px / 64% 13px no-repeat,
-      linear-gradient(var(--faint) 0 0) var(--pad) 108px / 50% 13px no-repeat,
-      var(--paper);
-    animation-delay: .15s;
-  }
-  .bone.wide { height: 460px; animation-delay: .3s; }
-  .bone.door { height: clamp(600px, calc(100dvh - 178px), 780px); }
   .bone.shop { width: clamp(96px, 15.5vw, 218px); height: 22px; border-radius: 8px; }
 }
 
 @keyframes desk-breathe { from { opacity: .5; } }
 @keyframes desk-grow { from { transform: scaleY(0); } }
-@keyframes desk-spin { to { transform: rotate(360deg); } }
 
 .desk {
-  .comparison select, .advance select, .menu-sheet input[type=search] { width: auto; max-width: 100%; font-size: 14px; min-height: 40px; }
+  .advance select, .menu-sheet input[type=search] { width: auto; max-width: 100%; font-size: 14px; min-height: 40px; }
   .bars { display: grid; gap: 2px; margin-inline: -12px; }
   .bars button { display: grid; text-align: left; padding: 12px; border-radius: 12px; gap: 11px; }
   .bars button:hover { background: var(--soft); }
   .bars button[aria-pressed=true] { background: var(--tint); color: var(--accent); }
   .bars button[aria-pressed=true] strong { color: var(--accent); }
+  /* The shop at the top and a copy per strategy below it, joined like branches. */
+  .comparison { container-type: inline-size; }
+  .root { display: flex; align-items: center; gap: 12px; margin-bottom: -14px; }
+  .root .node { position: relative; display: grid; place-items: center; width: 40px; height: 40px; flex: none; border: 1.5px solid var(--ink); border-radius: 12px; }
+  .root small { display: block; }
+  .branches { gap: 4px; margin: 0; padding: 14px 0 0 40px; }
+  .branches > button { position: relative; gap: 7px; padding: 10px 12px; }
+  .branches > button::before, .branches > button:not(:last-child)::after { content: ""; position: absolute; left: -21px; border-left: 1.5px solid var(--edge); pointer-events: none; }
+  .branches > button::before { top: -14px; width: 21px; height: 36px; border-bottom: 1.5px solid var(--edge); border-bottom-left-radius: 11px; }
+  .branches > button:not(:last-child)::after { top: 0; bottom: -4px; }
+  .branches > button[aria-pressed=true]::before { border-color: var(--accent); z-index: 1; }
+  .branches .tag { font-size: 12px; padding-block: 1px; }
+  .conditions { border-top: 1px solid var(--line); padding-top: 16px; }
+  .conditions > div { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  .conditions button { display: flex; flex-direction: column; gap: 3px; padding: 10px; text-align: left; font-size: 13px; line-height: 1.35; border: 1px solid var(--line); border-radius: 11px; }
+  .conditions button > strong { margin-top: auto; font-size: 14px; letter-spacing: -.03em; }
+  .conditions button > small { font-size: 12px; }
+  .conditions .reached { color: var(--positive); }
+  .conditions button:hover { background: var(--soft); }
+  .conditions button[aria-pressed=true] { background: var(--tint); border-color: var(--accent); }
+  .retarget .inspector { max-width: 760px; }
   .rail { position: relative; height: 13px; border-radius: 4px; background: var(--faint); }
   .rail .fill { position: absolute; top: 0; height: 100%; background: color-mix(in srgb, var(--ink) 76%, var(--paper)); border-radius: 4px; transition: width .3s, left .3s; }
   [aria-pressed=true] .rail .fill { background: var(--orange); }
@@ -331,6 +336,10 @@
   .items .dots { border-bottom: 1px dotted var(--edge); flex: 1; min-width: 14px; }
   .items strong { white-space: nowrap; }
   .menu-sheet > small { display: block; text-align: center; border-top: 1px solid var(--line); padding-top: 20px; }
+}
+@container (max-width: 600px) {
+  .desk .conditions > div { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .desk .conditions button:first-child { grid-column: 1/-1; }
 }
 @media (max-width: 800px) {
   .desk {

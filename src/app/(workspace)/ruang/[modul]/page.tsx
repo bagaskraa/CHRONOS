@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { Outline, Shell } from "../../_ui/shell";
+import { PageLoading } from "../../_ui/loader";
+import { Shell } from "../../_ui/shell";
 import { isRoom, rooms } from "../session";
 import { RoomView } from "../room";
 import "../room.css";
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: Props) {
 }
 
 export default function Page(props: Props) {
-  return <Suspense fallback={<Shell path="/ruang/"><Outline/></Shell>}><Content {...props}/></Suspense>;
+  return <Suspense fallback={<Shell path="/ruang/"><PageLoading /></Shell>}><Content {...props}/></Suspense>;
 }
 
 async function Content({ params, searchParams }: Props) {

@@ -6,6 +6,7 @@ import { createContext, useContext, useEffect, useEffectEvent, useReducer, useRe
 import type { AuditView, Briefing } from "@/lib/agent/events";
 import { chronos, type RunView } from "@/lib/client/chronos";
 import { minus, shopName, time } from "../_ui/format";
+import { Loader } from "../_ui/loader";
 import { Icon } from "../_ui/parts";
 import { Preferences } from "../_ui/preferences";
 import { errorText, storageKey, useDesk, useReady } from "../_ui/workspace";
@@ -71,6 +72,23 @@ function writeSeen(key: string, ids: string[]) {
 const onPhone = () => matchMedia("(max-width: 600px)").matches;
 const hasPointer = () => matchMedia("(hover: hover)").matches;
 
+/** Below the wide layout the face lies on top of the page. It makes way while the owner reads on and returns on the way up. */
+function useAway() {
+  const [away, setAway] = useState(false);
+  useEffect(() => {
+    let last = window.scrollY;
+    const follow = () => {
+      const at = window.scrollY;
+      if (Math.abs(at - last) < 12) return;
+      setAway(at > last && at > 80);
+      last = at;
+    };
+    window.addEventListener("scroll", follow, { passive: true });
+    return () => window.removeEventListener("scroll", follow);
+  }, []);
+  return away;
+}
+
 type Talk = { draft?: string; /** null = a new talk */ session?: string | null };
 
 function Companion({ children }: { children: ReactNode }) {
@@ -80,6 +98,7 @@ function Companion({ children }: { children: ReactNode }) {
   const path = usePathname();
   const replay = useSearchParams().has("sambutan");
   const router = useRouter();
+  const scrolled = useAway();
   const [panel, move] = useReducer(nextPanel, "closed");
   const [room, enter] = useState<Room>("blackbox");
   const [talks, setTalks] = useState<Partial<Record<Room, Talk>>>({});
@@ -200,7 +219,7 @@ function Companion({ children }: { children: ReactNode }) {
   const tip = panel === "closed" ? answers[0] : undefined;
   const pose = working ? "think" : shown && talk.draft ? "listen" : answers.length ? "done" : unread.length ? "news" : "idle";
   return <Context value={{ ...shared, ask, settled, settle }}>
-    {!away && <div className="chlono">
+    {!away && <div className={"chlono" + (scrolled && !shown && !tip ? " aside" : "")}>
       <div onPointerEnter={event => hover(event, true)} onPointerLeave={event => hover(event, false)}>
         <button ref={face} type="button" className="chlono-face" aria-expanded={!!shown} aria-controls="chlono" onClick={press}
           aria-label={"Chlono" + (working ? ", sedang bekerja" : unread.length ? ", " + unread.length + " kabar baru" : "")}>
@@ -218,7 +237,7 @@ function Companion({ children }: { children: ReactNode }) {
           </header>
           <aside>
             <small>Ruang kerja</small>
-            <Rooms active={room} go={enter} mark={at => working === at ? <span className="spinner" /> : unread.some(item => item.room === at) && <i className="dot" role="img" aria-label="Ada kabar baru" />} />
+            <Rooms active={room} go={enter} mark={at => working === at ? <Loader /> : unread.some(item => item.room === at) && <i className="dot" role="img" aria-label="Ada kabar baru" />} />
             {own.length > 0 && <div className="past">
               <button type="button" className="textlink" onClick={restart}>Percakapan baru</button>
               <small>Riwayat</small>

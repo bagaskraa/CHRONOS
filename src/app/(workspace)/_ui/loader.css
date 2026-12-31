@@ -1,0 +1,59 @@
+.desk {
+  .loader {
+    --time: 2.8s;
+    --bar: path("M-28.5 -15.2Q0 -20.9 28.5 -15.2A18 18 0 1 1 21.3 20.1Q0 15.8 -21.3 20.1A18 18 0 1 1 -28.5 -15.2Z");
+    flex: none;
+    overflow: visible;
+    > g > g { animation: logo-turn var(--time) infinite; }
+    path { fill: none; stroke: var(--loader, #c66b42); stroke-width: 68px; stroke-linecap: round; stroke-dasharray: 227 400; animation: logo-ring var(--time) ease-in-out infinite; }
+    .ray {
+      fill: var(--loader, #c66b42);
+      stroke: none;
+      transform: rotate(var(--from)) translate(var(--out));
+      animation: logo-ray var(--time) ease-in-out infinite both, logo-bend var(--time) ease-in-out infinite both;
+      animation-delay: calc(var(--time) * .03 * var(--n));
+    }
+    .ray:nth-of-type(2) { fill: var(--loader-ray, #f59b5f); }
+  }
+  .loading { display: flex; align-items: center; gap: 10px; }
+  .page-loading { min-height: calc(100dvh - 240px); display: grid; place-content: center; justify-items: center; gap: 20px; }
+  /* Work without a place of its own, such as an approval after its dialog closes. It waits, so quick work does not flash. */
+  .working {
+    position: fixed; z-index: 15; bottom: 24px; left: 50%; translate: -50%;
+    display: flex; align-items: center; gap: 10px; padding: 11px 18px 11px 14px;
+    color: var(--ink); font-weight: 530; background: var(--paper); border: 1px solid var(--edge); border-radius: 14px;
+    animation: logo-wait .2s .4s both;
+    @media (max-width: 1160px) { bottom: calc(92px + env(safe-area-inset-bottom)); }
+  }
+  &:has(.primary .loader) .working { display: none; }
+}
+
+@keyframes logo-wait { from { opacity: 0; } }
+
+@keyframes logo-turn {
+  0%, 8% { transform: none; animation-timing-function: cubic-bezier(.5, 0, .35, 1); }
+  66% { transform: rotate(729deg); animation-timing-function: ease-in-out; }
+  74% { transform: rotate(715deg); animation-timing-function: ease-in-out; }
+  82% { transform: rotate(722deg); animation-timing-function: ease-in-out; }
+  90%, 100% { transform: rotate(720deg); }
+}
+@keyframes logo-ring {
+  0%, 4% { stroke-width: 68px; stroke-dasharray: 227 400; stroke-dashoffset: 0; }
+  18%, 62% { stroke-width: 36px; stroke-dasharray: 190 400; stroke-dashoffset: -23; }
+  74% { stroke-width: 72px; stroke-dasharray: 227 400; stroke-dashoffset: 0; }
+  81% { stroke-width: 65px; }
+  88%, 100% { stroke-width: 68px; stroke-dasharray: 227 400; stroke-dashoffset: 0; }
+}
+@keyframes logo-ray {
+  0%, 4% { transform: rotate(var(--from)) translate(var(--out)) rotate(0deg) scale(1); }
+  18%, 54% { transform: rotate(var(--to)) translate(126px) rotate(90deg) scale(1); }
+  65% { transform: rotate(calc(var(--from) - 2deg)) translate(calc(var(--out) + 9px)) rotate(-7deg) scale(1.06); }
+  72% { transform: rotate(calc(var(--from) + 2deg)) translate(calc(var(--out) - 5px)) rotate(5deg) scale(.95); }
+  79% { transform: rotate(calc(var(--from) - 1deg)) translate(calc(var(--out) + 3px)) rotate(-3deg) scale(1.03); }
+  87%, 100% { transform: rotate(var(--from)) translate(var(--out)) rotate(0deg) scale(1); }
+}
+/* Without support for `d` the rays stay straight, and the circle still reads as one. */
+@keyframes logo-bend {
+  0%, 4%, 65%, 100% { d: var(--wedge); }
+  18%, 54% { d: var(--bar); }
+}

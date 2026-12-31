@@ -60,7 +60,7 @@ export function Review({ primary = false }: { primary?: boolean }) {
         event.preventDefault();
         setOpen(false);
         void task(async () => decision(id, await chronos.decide(id, approval, true)));
-      }}><Primary disabled={busy}>Setujui dan jalankan</Primary></form>
+      }}><Primary busy={busy}>Setujui dan jalankan</Primary></form>
       <button className="secondary" onClick={() => setOpen(false)}>Kembali</button>
     </Modal>}
   </>;
@@ -84,7 +84,7 @@ function Execution() {
     {cancelled ? <>
       <Notice>Tindakan dibatalkan. {cancelled.violations.join(" ")}</Notice>
       {!!cancelled.alternatives?.length && <p>Alternatif · {cancelled.alternatives.join(", ")}. Pemasok lain perlu usulan dan persetujuan baru.</p>}
-      <Link href="/twin#target" className="textlink">Uji strategi baru</Link>
+      <Link href="/keputusan?target" className="textlink">Uji strategi baru</Link>
     </> : !e?.task && <p>{e?.problem ? "Sudah aktif. Tidak ada perubahan tambahan." : e ? label(e.status) : "Sudah disetujui. Penyimpanan belum merespons."}</p>}
     {e?.order && <div className="facts">
       <Fact title="Pemasok tiruan">{e.order.number}</Fact>
@@ -191,7 +191,7 @@ export function ProposalCard({ control = false }: { control?: boolean }) {
       <small>Berlaku sampai {time(approval.expiresAt)}</small>
     </div>}
     {pending && canWrite && !approval && <Notice>{over ? "Waktu atau data usulan ini sudah lewat. " : "Buka tab asal untuk menyetujui atau jalankan simulasi baru. "}
-      <Link className="textlink" href="/twin#target">Uji strategi lagi</Link></Notice>}
+      <Link className="textlink" href="/keputusan?target">Uji strategi lagi</Link></Notice>}
     {!outdated && view.status === "rejected" && canWrite && <button className="secondary" disabled={busy} onClick={() =>
       void stream((emit, signal) => chronos.askForAnother(latest?.run.id ?? id, emit, signal), "revise")}>Minta alternatif</button>}
     {pending && !over && <small>{consequence(p.action.type)}</small>}

@@ -8,7 +8,7 @@ import { errorText, useDesk } from "../_ui/workspace";
 import { Icon, Notice } from "../_ui/parts";
 
 export function BriefingPanel() {
-  const { id, twin, worry, monitor, canWrite, busy } = useDesk();
+  const { id, twin, worry, monitor, canWrite, busy, stream, profile, latest } = useDesk();
   const [report, setReport] = useState<Briefing>();
   const [error, setError] = useState("");
   const [attempt, retry] = useState(0);
@@ -29,9 +29,11 @@ export function BriefingPanel() {
     {status === "data_kurang" && report.dataGaps.map(gap => <p key={gap.code}>{gap.message}</p>)}
     {goal && canWrite && <div className="between">
       <span>{goal.text}</span>
-      <button form="target" type="submit" formNoValidate disabled={busy} className="textlink"
-        data-goal={goal.text} data-target={goal.targetProfit ?? ""}>
-        {status === "hasil_di_bawah" ? "Cari cara lain" : "Carikan jalan keluar"} <Icon name="arrow" />
+      <button type="button" disabled={busy} className="primary" onClick={() => void stream((emit, signal) => chronos.start({
+        scenarioId: id, module: "chronos", goal: goal.text, targetProfit: goal.targetProfit ?? undefined,
+        rules: profile.rules ?? latest?.run.rules ?? twin.defaultRules,
+      }, emit, signal), "start")}>
+        {status === "hasil_di_bawah" ? "Cari cara lain" : "Carikan jalan keluar"}<span><Icon name="arrow" /></span>
       </button>
     </div>}
     {canWrite && status === "hasil_di_bawah" && monitor.undoable.length > 0 &&
