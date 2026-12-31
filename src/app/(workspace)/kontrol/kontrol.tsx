@@ -6,6 +6,7 @@ import { Suspense, useEffect, useState, type ReactNode } from "react";
 import { chronos } from "@/lib/client/chronos";
 import type { AuditView } from "@/lib/agent/events";
 import { business, label, money, time } from "../_ui/format";
+import { Loading } from "../_ui/loader";
 import { Confirm, Fact, Heading, Icon, Tabs } from "../_ui/parts";
 import { errorText, useDesk } from "../_ui/workspace";
 import { ProposalCard } from "../_ui/proposal";
@@ -52,7 +53,7 @@ function Decisions() {
     return () => { active = false; };
   }, [id, shop, latest, attempt]);
   if (error) return <p role="alert">{error} <button className="textlink" onClick={() => retry(attempt + 1)}>Coba lagi</button></p>;
-  if (!events) return <p>Memuat audit…</p>;
+  if (!events) return <Loading>Memuat audit…</Loading>;
   return <>
     <Log items={events} empty="Belum ada keputusan tercatat.">
       {event => <Entry key={event.id} title={label(event.kind) + (event.outcome !== event.kind ? " · " + label(event.outcome) : "")}

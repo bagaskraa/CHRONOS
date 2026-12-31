@@ -5,6 +5,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "re
 import { chronos, type Goal, type RunView } from "@/lib/client/chronos";
 import { WELCOME } from "@/lib/agent/welcome";
 import { amountIn, business, human, ingredientPriceMissing, money, period, time } from "../_ui/format";
+import { Loading } from "../_ui/loader";
 import { Currency, Fact, Heading, Icon, Notice, Primary } from "../_ui/parts";
 import { Preferences } from "../_ui/preferences";
 import { errorText, useDesk } from "../_ui/workspace";
@@ -73,7 +74,7 @@ export function RoomView(props: Props) {
     </Heading>
     <Rooms active={room} />
     {error ? <Notice error>{error} <button className="textlink" onClick={() => { setError(""); retry(attempt+1); }}>Coba lagi</button></Notice>
-      : lookup && !loaded ? <p role="status">Membuka hasil…</p>
+      : lookup && !loaded ? <Loading>Membuka hasil…</Loading>
       : <Workspace key={draft} {...props} active={runId ? loaded : undefined} source={runId ? undefined : loaded} past={past}/>}
     {(error || (lookup && !loaded)) && past}
   </>;
@@ -192,7 +193,7 @@ function Workspace({ room, active, source, worry, past }: Props & { active?:Room
                 }} {...hints}/>
             </label>{hints && <TakeSuggestion take={take}/>}</div>
             {!run && <button type="button" className="textlink start" onClick={() => setMessage(config.example)}>Gunakan contoh</button>}
-            <Primary disabled={busy || !message.trim()}>{run ? "Kirim pesan" : config.submit}</Primary>
+            <Primary busy={busy} disabled={!message.trim()}>{run ? "Kirim pesan" : config.submit}</Primary>
             {run && mode === "terbatas" && <small>Mode terbatas hanya merangkum data. Pertanyaan bebas memerlukan mode AI.</small>}
             {room === "chronos" && <small>Pesan tidak memberi persetujuan. Tinjau tindakan di Ruang Keputusan.</small>}
           </form>}

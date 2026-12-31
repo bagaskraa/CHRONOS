@@ -51,7 +51,7 @@ export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
       </div>
     </details>
     <div className="bottom">
-      <Primary disabled={busy || !target}>Uji strategi</Primary>
+      <Primary busy={busy} disabled={!target}>Uji strategi</Primary>
       <small>{quota.mode === "terbatas" ? "Mode terbatas · Simulasi berbasis aturan" : "Sisa " + quota.remaining + " analisis AI hari ini"}</small>
     </div>
   </form>;

@@ -7,6 +7,7 @@ import { useEffect, useId, useState, type SubmitEvent } from "react";
 import { chronos, ChronosError } from "@/lib/client/chronos";
 import { CoffeeShop } from "../../_landing/graphics";
 import { entryMode } from "../beranda/entry";
+import { Loading } from "./loader";
 import { Icon, Notice, Primary } from "./parts";
 import { useDesk } from "./workspace";
 import "../auth.css";
@@ -68,7 +69,7 @@ export function Auth({ signup = false }: { signup?: boolean }) {
   useEffect(() => {
     if (!visible) router.replace("/beranda");
   }, [visible, router]);
-  if (!visible) return <p role="status">{mode === "demo" ? "Membuka demo…" : "Membuka beranda…"}</p>;
+  if (!visible) return <Loading>{mode === "demo" ? "Membuka demo…" : "Membuka beranda…"}</Loading>;
 
   async function submit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -115,7 +116,7 @@ export function Auth({ signup = false }: { signup?: boolean }) {
           <label>Email<input name="email" type="email" autoComplete="email" required maxLength={254} /></label>
           <Password fresh={signup} />
           {error && <Notice error>{error}</Notice>}
-          <Primary disabled={busy}>{busy ? "Memeriksa…" : action}</Primary>
+          <Primary busy={busy}>{busy ? "Memeriksa…" : action}</Primary>
         </form>
         <div className="or">atau</div>
         <button className="secondary" disabled={busy} onClick={() => {

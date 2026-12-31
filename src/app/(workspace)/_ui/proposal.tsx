@@ -57,7 +57,7 @@ export function Review({ primary = false }: { primary?: boolean }) {
         event.preventDefault();
         setOpen(false);
         void task(async () => decision(id, await chronos.decide(id, approval, true)));
-      }}><Primary disabled={busy}>Setujui dan jalankan</Primary></form>
+      }}><Primary busy={busy}>Setujui dan jalankan</Primary></form>
       <button className="secondary" onClick={() => setOpen(false)}>Kembali</button>
     </Modal>}
   </>;

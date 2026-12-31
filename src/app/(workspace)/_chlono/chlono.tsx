@@ -6,6 +6,7 @@ import { createContext, useContext, useEffect, useEffectEvent, useReducer, useRe
 import type { AuditView, Briefing } from "@/lib/agent/events";
 import { chronos, type RunView } from "@/lib/client/chronos";
 import { minus, shopName, time } from "../_ui/format";
+import { Loader } from "../_ui/loader";
 import { Icon } from "../_ui/parts";
 import { Preferences } from "../_ui/preferences";
 import { errorText, storageKey, useDesk, useReady } from "../_ui/workspace";
@@ -218,7 +219,7 @@ function Companion({ children }: { children: ReactNode }) {
           </header>
           <aside>
             <small>Ruang kerja</small>
-            <Rooms active={room} go={enter} mark={at => working === at ? <span className="spinner" /> : unread.some(item => item.room === at) && <i className="dot" role="img" aria-label="Ada kabar baru" />} />
+            <Rooms active={room} go={enter} mark={at => working === at ? <Loader /> : unread.some(item => item.room === at) && <i className="dot" role="img" aria-label="Ada kabar baru" />} />
             {own.length > 0 && <div className="past">
               <button type="button" className="textlink" onClick={restart}>Percakapan baru</button>
               <small>Riwayat</small>

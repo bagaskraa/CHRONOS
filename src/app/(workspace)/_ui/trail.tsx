@@ -1,5 +1,6 @@
 import type { ReactNode, Ref } from "react";
 import { num } from "./format";
+import { Loader } from "./loader";
 import { Icon } from "./parts";
 import type { Step } from "./trace";
 
@@ -7,7 +8,7 @@ const icons = { done: "check", failed: "info", waiting: "clock" } as const;
 
 export function Point({ title, state, children }: { title: string; state: Step["state"] | "waiting"; children?: ReactNode }) {
   return <li className={"point " + state}>
-    <span className="mark">{state === "running" ? <span className="spinner" /> : <Icon name={icons[state]} size={15} />}</span>
+    <span className="mark">{state === "running" ? <Loader size={19} /> : <Icon name={icons[state]} size={15} />}</span>
     <div><b>{title}</b>{children}</div>
   </li>;
 }

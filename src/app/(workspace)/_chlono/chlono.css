@@ -34,7 +34,7 @@
 
   .rooms { display: grid; gap: 4px; }
   .rooms > * { display: flex; align-items: center; gap: 8px; padding: 9px 8px; font-size: 13px; font-weight: 510; line-height: 1.25; text-align: left; border-radius: 10px; }
-  .rooms > * > span:not(.spinner) { flex: 1; }
+  .rooms > * > span { flex: 1; }
   .rooms > * > svg { width: 18px; height: 18px; }
   .rooms > :hover { background: var(--faint); }
   .rooms > [aria-current] { color: var(--accent); background: var(--wash); }
@@ -42,7 +42,6 @@
   .canvas > .rooms { grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 5px; background: var(--paper); border: 1px solid var(--line); border-radius: 15px; }
   .canvas > .rooms > * { justify-content: center; min-height: 42px; font-size: 14px; }
   .canvas > .rooms span { flex: none; }
-  .rooms .spinner { width: 13px; height: 13px; flex: none; }
   .dot { width: 8px; height: 8px; flex: none; background: var(--orange); border-radius: 50%; }
   .past { display: grid; gap: 3px; margin-top: 4px; padding-top: 12px; border-top: 1px solid var(--line); }
   .chlono-panel > aside > .secondary { margin-top: auto; padding: 8px 9px; min-height: 38px; font-size: 13px; }
@@ -62,7 +61,6 @@
   .room-chat .news span { color: var(--muted); }
   .room-chat .news .textlink { margin: 2px 0 -4px; }
   .talk-room .work > * { display: flex; align-items: center; gap: 8px; }
-  .talk-room .work .spinner { width: 14px; height: 14px; }
   .talk-room .work > span { font-size: 13px; color: var(--muted); }
   .talk-room .foot { display: grid; gap: 9px; padding: 12px 14px 14px; border-top: 1px solid var(--line); }
   .talk-room .foot label { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 10px; }

@@ -136,7 +136,7 @@ export function Data() {
             <Notice>Nama produk, nama bahan, dan ringkasan angka dikirim ke penyedia AI. Nama bahan dipakai untuk mencari pemasok di web. Hindari data pribadi pelanggan.</Notice>
           </div>
           </fieldset>
-          <Primary disabled={busy || !guide.ready}>{busy ? "Memeriksa…" : "Periksa dan simpan"}</Primary>
+          <Primary busy={busy} disabled={!guide.ready}>{busy ? "Memeriksa…" : "Periksa dan simpan"}</Primary>
         </form>}
       </div>
       <aside className="stack spaced">

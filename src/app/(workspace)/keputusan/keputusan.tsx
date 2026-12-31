@@ -153,7 +153,7 @@ function Conversation() {
     }}>
       <label>Pesanmu<textarea required rows={2} maxLength={300} value={question} onChange={e => setQuestion(e.target.value)} placeholder="Kenapa memilih strategi ini?" /></label>
       <small>{mode === "terbatas" ? "Mode terbatas memakai jawaban berbasis aturan." : "Pesan dapat menghasilkan usulan baru."} Persetujuan hanya lewat tombol.</small>
-      <Primary disabled={busy || !question.trim()}>Kirim pesan</Primary>
+      <Primary busy={busy} disabled={!question.trim()}>Kirim pesan</Primary>
     </form>}
     {latest.run.module && <Link className="textlink" href={"/ruang/" + latest.run.module + "?run=" + encodeURIComponent(id)}>Buka di Simulasi strategi <Icon name="next" size={15} /></Link>}
   </section>;

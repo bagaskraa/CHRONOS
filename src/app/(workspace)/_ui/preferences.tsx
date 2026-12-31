@@ -33,7 +33,7 @@ export function Preferences() {
         </fieldset>
         <Currency title="Maksimum per tindakan" name="perAction" value={rules.maxSpendPerAction} max={1e9}/>
         <Currency title="Maksimum per bulan" name="perMonth" value={rules.maxSpendPerMonth} max={1e9}/>
-        <Primary disabled={busy}>Simpan aturan</Primary>
+        <Primary busy={busy}>Simpan aturan</Primary>
       </form>
     </Modal>}
   </>;

@@ -27,7 +27,7 @@ export function Assumptions() {
   }}>
     <p>Angka per bulan ini asumsi, bukan catatan usahamu. Ubah lalu hitung ulang untuk melihat dampaknya. Usulan lama dan persetujuannya akan diganti.</p>
     <div className="pair">{fields.map(([field, title, value]) => <Currency key={field} name={field} title={title} value={value} />)}</div>
-    <Primary disabled={busy || !changed}>Hitung ulang</Primary>
+    <Primary busy={busy} disabled={!changed}>Hitung ulang</Primary>
   </form>;
 }
 

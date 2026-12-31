@@ -3,6 +3,7 @@ import { useLayoutEffect, useRef, useState, type RefObject } from "react";
 import type { Briefing } from "@/lib/agent/events";
 import type { RunView } from "@/lib/client/chronos";
 import { human, time } from "../_ui/format";
+import { Loader, Loading } from "../_ui/loader";
 import { Icon, Notice } from "../_ui/parts";
 import { currentWork, liveCalls, toSteps } from "../_ui/trace";
 import { useDesk } from "../_ui/workspace";
@@ -88,7 +89,7 @@ export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news
   return <div className="talk-room room-chat">
     <div className="log" ref={log}>
       {fresh && <><p className="agent-message">Perlu apa kali ini?</p><p className="agent-message">{rooms[room].question}</p></>}
-      {loading && (error ? <Notice error>{error}</Notice> : <p role="status">Membuka percakapan…</p>)}
+      {loading && (error ? <Notice error>{error}</Notice> : <Loading>Membuka percakapan…</Loading>)}
       {run && <Thread run={run} />}
       {offered && <p className="agent-message">Mau lihat laporan hasil analisisnya?</p>}
       {run && !turn && <div className="row">
@@ -98,7 +99,7 @@ export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news
       <NewsCards items={news} leave={on.leave} />
       {turn && <p className="owner-message">{turn.question}</p>}
       {working && <div className="agent-message work" role="status">
-        <b><span className="spinner" />{currentWork(events)}</b>
+        <b><Loader size={20} />{currentWork(events)}</b>
         {toSteps(liveCalls(events)).filter(step => step.state === "done").map((step, i) => <span key={i}><Icon name="check" size={14} />{step.title}</span>)}
       </div>}
       {turn?.lost && <><p className="agent-message">{turn.lost}</p><Notice>Jawaban ini tidak tersimpan, jadi belum bisa dilanjutkan. Kirim lagi pesanmu.</Notice></>}
