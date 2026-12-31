@@ -1,4 +1,5 @@
 import type { ProposedAction, TaskName } from "@/lib/agent/types";
+import type { OwnerMemory } from "@/lib/agent/memory";
 import { stockAmount, type Supply } from "./supplier-check";
 import type { MonthEffects } from "@/lib/data/next-month";
 import type { OfferIdea } from "@/lib/engine/offer-ideas";
@@ -27,6 +28,8 @@ export type World = {
   months: MonthEffects[];
   /** Reality Monitor, one per month, the newest last. */
   reports: RealityReport[];
+  /** What the owner said and refused. Missing in older worlds. */
+  memory?: OwnerMemory;
 };
 
 export type Order = {

@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { formatRupiah } from "@/lib/agent/facts";
 import type { Approval, ExecutionView, ShopView, UndoImpact } from "@/lib/agent/events";
+import { addRefusal, NO_MEMORY, type OwnerMemory } from "@/lib/agent/memory";
 import type { InEffect, Proposal, ProposedAction } from "@/lib/agent/types";
 import type { Dataset } from "@/lib/domain/types";
 import { evaluatePolicy } from "@/lib/policy/echo";
@@ -120,9 +121,9 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
 
   function inspectSupply(world: World, record: RunRecord, action: SampleAction) {
     const offer = record.result.offers.find((o) => o.id === action.supplierId);
-    const synthetic = isExample(record.scenarioId) && offer && !offer.source;
+    // Every order goes to the demo supplier, also under a name from the web. The owner contacts the real one.
     const stock = stockAmount(action);
-    const supply: Supply = world.supplies?.[action.supplierId] ?? (stock && synthetic
+    const supply: Supply = world.supplies?.[action.supplierId] ?? (stock && offer
       ? { active: true, [stock.field]: 100_000 } : { active: false });
     const available = stock ? supply[stock.field] ?? null : null;
     const price = world.quotes[quoteKey(action)] ?? world.quotes[record.id] ?? action.cost;
@@ -133,9 +134,7 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
   async function unavailable(record: RunRecord, action: SampleAction): Promise<Outcome> {
     const { owner, scenarioId, id } = record;
     const offer = record.result.offers.find((o) => o.id === action.supplierId);
-    const detail = offer?.source
-      ? "Stok web belum terkonfirmasi. Hubungi pemasok secara manual."
-      : "Pemasok tidak aktif atau stok simulasi tidak mencukupi. Pilih pemasok lain.";
+    const detail = "Pemasok tidak aktif atau stok simulasi tidak mencukupi. Pilih pemasok lain.";
     if (!(await store.reopen(record, null))) throw new RequestError("sudah_diputuskan");
     const supplies = await change(owner, scenarioId, (world) => ({
       world: addEvent(drop(world, id), id, "dibatalkan_aturan", now(), detail), result: world.supplies,
@@ -357,6 +356,25 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
         return { world: status === "selesai" ? world : endTask(world, id, "doneAt", now()), result: undefined };
       });
       return viewOf(await read(owner, scenarioId), id, now())!;
+    },
+
+    /** The refusal goes into the log and into the memory. `periodEnd` is null when the numbers could not be read. */
+    async refuse(record: RunRecord, periodEnd: string | null): Promise<void> {
+      const { owner, scenarioId, id, result } = record;
+      await change(owner, scenarioId, (world) => {
+        const logged = addEvent(world, id, "ditolak", now());
+        if (result.status !== "usulan_siap" || periodEnd === null) return { world: logged, result: undefined };
+        const refusal = { runId: id, action: result.proposal.action, periodEnd, at: now().toISOString() };
+        return { world: { ...logged, memory: addRefusal(world.memory ?? NO_MEMORY, refusal) }, result: undefined };
+      });
+    },
+
+    async changeMemory(owner: string, scenarioId: string, step: (memory: OwnerMemory) => OwnerMemory): Promise<OwnerMemory> {
+      return change(owner, scenarioId, (world) => {
+        const known = world.memory ?? NO_MEMORY;
+        const memory = step(known);
+        return { world: memory === known ? world : { ...world, memory }, result: memory };
+      });
     },
 
     /** What the agent should not propose again. A cancelled order may come back. */

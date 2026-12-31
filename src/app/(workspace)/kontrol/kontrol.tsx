@@ -10,6 +10,7 @@ import { Confirm, Fact, Heading, Icon, Tabs } from "../_ui/parts";
 import { errorText, useDesk } from "../_ui/workspace";
 import { ProposalCard } from "../_ui/proposal";
 import { Actions } from "./actions";
+import { Memory } from "./memory";
 import { Monitor } from "./monitor";
 
 const RECENT = 6;
@@ -130,11 +131,12 @@ export function Control() {
       <div className="stack spaced">
         <Actions />
         <Monitor />
+        <Memory />
         <Suspense fallback={null}><Records /></Suspense>
         {canWrite && <details className="panel source">
           <summary>Atur ulang usaha</summary>
           <div className="stack">
-            <p>Semua pesanan, tugas, perubahan katalog, simulasi, persetujuan, periode demo, dan riwayat usaha ini akan dihapus. Data unggahan tetap disimpan. Kuota tidak kembali.</p>
+            <p>Semua pesanan, tugas, perubahan katalog, simulasi, persetujuan, ingatan agen, periode demo, dan riwayat usaha ini akan dihapus. Data unggahan tetap disimpan. Kuota tidak kembali.</p>
             <button className="secondary danger start" disabled={busy} onClick={() => askReset(true)}>Atur ulang usaha ini</button>
           </div>
         </details>}

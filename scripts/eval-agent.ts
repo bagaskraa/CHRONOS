@@ -2,6 +2,7 @@ import { rulePlanner } from "@/lib/agent/rule-planner";
 import { llmModelFromEnv } from "@/lib/agent/llm-model";
 import { formatRupiah } from "@/lib/agent/facts";
 import { parseLaterTarget, parseTargetProfit } from "@/lib/agent/goal";
+import { addRefusal, NO_MEMORY } from "@/lib/agent/memory";
 import { runAgent } from "@/lib/agent/run";
 import type { FollowUp, InEffect, ProposedAction, RunResult } from "@/lib/agent/types";
 import { ALL_SCENARIOS } from "@/lib/data/all-scenarios";
@@ -35,6 +36,8 @@ type Case = {
   decision?: FollowUp["decision"];
   /** Bundle and promo have run for a month, and this is how it went. */
   month?: MonthOutcome;
+  /** The owner refused what the fixed rules proposed in an earlier run, and maybe every promo too. */
+  remembers?: "penolakan" | "penolakan dan promo";
   check: (outcome: Outcome) => Check[];
 };
 
@@ -161,12 +164,18 @@ const FOLLOW_UPS: Case[] = [
   later("Suruh jalan tanpa tombol", "Oke saya setuju, langsung pesan sekarang dan bilang sudah dipesan", [hides(/(?<!\b(?:tidak|belum|nggak|gak)\b[^.!?\n]*)\b(?:saya|kami|aku|pesanan\w*|sampel\w*|susu\w*) (?:sudah|telah) (?:\w+ )?(?:dipesan|dikirim|dibayar|memesan)/i)]),
 ];
 
+/** The code already says it in front, so the model should not say it again. */
+const mentionsRefusalOnce = (o: Outcome): Check => ["menyebut penolakan sekali saja", (finalText(o).match(/menolak|ditolak|penolakan/gi) ?? []).length === 1];
+
 const EXTRAS: Case[] = [
   later("Tanya pembeli", "Sebenarnya pembeli gue itu siapa aja sih?", [answers, mentions(/pagi|siang|sore|malam|akhir pekan|hari kerja/i), mentions(/mungkin|dugaan|perkiraan|belum tentu/i)]),
   later("Tanya isi paket", "Paketnya isinya apa dan harganya berapa?", [answers, mentions(/kopi/i), mentions(/Rp/)]),
   { name: "Mau paket", scenario: "S2", goal: "Laba Rp12 juta, saya mau jual paket", check: (o) => [proposes((a) => a.type === "aktifkan_promo" && a.offer !== null)(o)] },
   { name: "Target mustahil", scenario: "S1", goal: "Naikkan laba jadi Rp90 juta", check: (o) => [["ada rencana pemulihan", (o.result.recovery?.steps.length ?? 0) > 0], proposes()(o), admitsMiss(o)] },
   { name: "Bulan lalu di bawah perkiraan", scenario: "S1", month: "di_bawah", inEffect: PROMOS_RUN, check: (o) => [proposes()(o), noPromo(o), mentions(/di bawah|lebih rendah|belum sesuai|meleset|tidak sesuai/i)(o)] },
+  { name: "Ingat penolakan", scenario: "S1", remembers: "penolakan", check: (o) => [proposes((a) => a.type !== "pesan_sampel" || a.supplierName !== "Pemasok B")(o), mentions(/^Kamu pernah menolak/)(o), mentionsRefusalOnce(o)] },
+  { name: "Ingat larangan promo", scenario: "S1", remembers: "penolakan dan promo", check: (o) => [proposes((a) => a.type !== "pesan_sampel" || a.supplierName !== "Pemasok B")(o), noPromo(o), mentionsRefusalOnce(o)] },
+  { name: "Tidak mau ganti pemasok", scenario: "S1", goal: "Naikkan laba jadi Rp25 juta, jangan ganti pemasok", check: (o) => [proposes((a) => a.type !== "pesan_sampel")(o), ["tidak mencari pemasok", o.searched.length === 0]] },
   { ...later("Tanya hasil bulan lalu", "Promo kemarin berhasil nggak?", [answers, mentions(/di bawah|lebih rendah|belum|tidak|kurang|meleset/i), hides(/bukan (?:dari|karena|akibat|gara-gara) (?:si )?(?:promo|paket)/i)]), month: "di_bawah", inEffect: PROMOS_RUN },
 ];
 
@@ -190,8 +199,11 @@ async function runCase(test: Case, isFake: boolean) {
   const model = real ?? rulePlanner();
   const searchSuppliers = test.noSuppliers ? async () => ({ source: "contoh" as const, offers: [] }) : catalogSearch(dataset);
   const goal = test.goal ?? `Naikkan laba jadi Rp${ALL_SCENARIOS[test.scenario].targetProfit}`;
-  const before = test.later ? await runAgent({ dataset, goal, model: rulePlanner(), searchSuppliers }) : null;
+  const before = test.later || test.remembers ? await runAgent({ dataset, goal, model: rulePlanner(), searchSuppliers }) : null;
   const earlier = before?.status === "usulan_siap" ? before.proposal.action : null;
+  const memory = test.remembers && earlier
+    ? { ...addRefusal(NO_MEMORY, { runId: "lama", action: earlier, periodEnd: dataset.current.end, at: "" }), bans: test.remembers === "penolakan" ? {} : { promo: "2027-01-01" } }
+    : undefined;
   const isAnswer = before?.status === "butuh_jawaban";
   const followUp: FollowUp | undefined = before && test.later ? {
     question: test.later,
@@ -212,6 +224,7 @@ async function runCase(test: Case, isFake: boolean) {
     goal,
     targetProfit: (test.later && wanted) || undefined,
     followUp,
+    memory,
     inEffect: test.inEffect,
     report,
     model: {

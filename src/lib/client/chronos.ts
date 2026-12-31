@@ -1,4 +1,4 @@
-import type { AccountView, Approval, AuditView, Briefing, ExecutionView, LimitedReason, Mode, MonitorView, ScenarioItem, ShopView, StreamEvent, TwinView, UndoImpact, UploadAnswer, UploadItem } from "@/lib/agent/events";
+import type { AccountView, Approval, AuditView, Briefing, ExecutionView, LimitedReason, MemoryView, Mode, MonitorView, ScenarioItem, ShopView, StreamEvent, TwinView, UndoImpact, UploadAnswer, UploadItem } from "@/lib/agent/events";
 import type { AgentModule, Proposal, ProposedAction } from "@/lib/agent/types";
 import type { Worry } from "@/lib/agent/welcome";
 import type { CsvName } from "@/lib/data/csv";
@@ -128,6 +128,9 @@ export const chronos = {
 
   monitor: (scenarioId: string) => call<MonitorView>("GET", about("monitor", scenarioId)),
   nextMonth: (scenarioId: string, outcome: MonthOutcome) => call<{ report: RealityReport }>("POST", "/api/agent/monitor/next-month", { scenarioId, outcome }),
+  memory: (scenarioId: string) => call<MemoryView>("GET", about("memory", scenarioId)),
+  /** `id` comes from `memory`. */
+  forget: (scenarioId: string, id: string) => call<{ ok: true }>("DELETE", "/api/agent/memory", { scenarioId, id }),
   ideas: (scenarioId: string) => call<{ personas: Persona[]; offerIdeas: OfferIdea[] }>("GET", about("ideas", scenarioId)),
 
   me: () => call<AccountView>("GET", "/api/auth/me"),

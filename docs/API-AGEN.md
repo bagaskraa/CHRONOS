@@ -25,7 +25,7 @@ try {
 | **Halaman awal** | `WELCOME` dan `guideUpload` dari `@/lib/agent/welcome` |
 | **Twin** | `briefing` (laporan awal agen), `scenarios`, `twin`, `reset`, dan unggahan: `uploads`, `templateUrl`, `upload`, `deleteUpload` |
 | **Decision Room** | `decide`, `changeBudget`, `changeAssumptions`, `askForAnother`, `ask`, `ideas` (kartu MIRROR dan MORPH), `moveSupplierPrice` (khusus demo) |
-| **Control Center** | `quota`, `start`, `read`, `execute`, `finishTask`, `contactOpened`, `monitor`, `nextMonth`, `askUndo`, `decideUndo` |
+| **Control Center** | `quota`, `start`, `read`, `execute`, `finishTask`, `contactOpened`, `monitor`, `nextMonth`, `askUndo`, `decideUndo`, `memory` dan `forget` (ingatan agen) |
 | **Etalase demo** | `shop` |
 | Semua layar | `me`, `logIn`, `signUp`, `logOut` |
 
@@ -64,7 +64,7 @@ Perpindahan ruang memulai sesi baru dengan referensi hasil yang divalidasi. Serv
 
 - `GET /api/agent/audit?scenarioId=S1` melalui `chronos.audit("S1")` mengembalikan maksimum 100 kejadian terbaru untuk pemilik pada generasi demo aktif. Viewer ditolak.
 - Khusus keputusan, tanpa sesi mendapat 401. Sesi lain dan ID valid yang sudah hilang sama-sama mendapat 403. Token salah atau usang mendapat 409. Konflik penggantian usulan menghentikan stream tanpa memberikan token baru.
-- `chronos.moveSupplierStock(runId, true, 1500)` mengirim `{ "active": true, "availableMl": 1500 }` ke endpoint supplier-price. Untuk berat gunakan `chronos.moveSupplierInventory(runId, true, { availableG: 2000 })`. Untuk jumlah pakai `{ availablePcs: 2 }`. Kirim tepat satu satuan yang sesuai dengan usulan. Liter dikonversi ke mililiter dan kilogram ke gram. Nilai null berarti belum diketahui. Jika hasilnya `dibatalkan_aturan`, tampilkan alasan, `alternatives` dan `contact` bila tersedia. Persetujuan lama tidak berlaku untuk pemasok lain.
+- `chronos.moveSupplierStock(runId, true, 1500)` mengirim `{ "active": true, "availableMl": 1500 }` ke endpoint supplier-price. Untuk berat gunakan `chronos.moveSupplierInventory(runId, true, { availableG: 2000 })`. Untuk jumlah pakai `{ availablePcs: 2 }`. Kirim tepat satu satuan yang sesuai dengan usulan. Liter dikonversi ke mililiter dan kilogram ke gram. Nilai null berarti belum diketahui. Jika hasilnya `dibatalkan_aturan`, tampilkan alasan, `alternatives` dan `contact` bila tersedia. Persetujuan lama tidak berlaku untuk pemasok lain. Pemasok dari web juga dipesan di pemasok tiruan dengan stok simulasi. Stok aslinya tidak dicek, jadi pemilik menghubungi pemasoknya sendiri lewat `contact`.
 - Pengiriman aktif dan masa tunggu webhook menahan reset dan REWIND terkait. Setelah 15 menit tanpa konfirmasi, worker menandai pekerjaan sebagai `held` dan melepas blokir. Tampilkan `execution.email.ownerMessage` jika `needsOwnerReview` aktif. Status tetap `tidak_pasti` sampai ada konfirmasi. REWIND tidak menarik email. Setelah reset, antrean yang belum dikirim dibatalkan dan catatan audit generasi sebelumnya tetap tersimpan, terpisah dari tampilan baru.
 - Status pesanan terpisah dari email. `executed` menyatakan aksi bisnis selesai. Untuk sampel, email kosong berarti hasil pengiriman belum tersedia. Untuk `tidak_pasti`, tunggu webhook dan minta pemilik memeriksa inbox. Jangan mengirim ulang secara manual. Gangguan sementara yang pasti mengikuti jadwal 1, 5 dan 15 menit dalam batas 23 jam. Satu pekerjaan memakai satu kuota pada percobaan pertama.
 
@@ -95,6 +95,8 @@ Perpindahan ruang memulai sesi baru dengan referensi hasil yang divalidasi. Serv
 | `GET /api/agent/uploads/templates/{nama}` | | File CSV contoh: `penjualan`, `produk_bahan`, `pembelian`, `biaya`, atau `limbah` |
 | `GET /api/agent/monitor?scenarioId=S1` | | Data untuk [Reality Monitor](#reality-monitor) |
 | `POST /api/agent/monitor/next-month` | `{ "scenarioId": "S1", "outcome": "sesuai" }` atau `"di_bawah"` | `report` |
+| `GET /api/agent/memory?scenarioId=S1` | | `items`: [ingatan agen](#ingatan-agen) |
+| `DELETE /api/agent/memory` | `{ "scenarioId": "S1", "id" }` | `{ "ok": true }`. Menghapus satu ingatan |
 | `GET /api/agent/ideas?scenarioId=S1` | | `personas` dan `offerIdeas`, tanpa menjalankan agen |
 | `GET /api/auth/me` | | `AccountView`. Lihat [Akun](#akun) |
 | `POST /api/auth/login`, `POST /api/auth/signup` | `{ "email", "password" }` | `AccountView` |
@@ -160,6 +162,30 @@ if (briefing.goal) {
 - `goal: null` berarti tidak ada tujuan yang disarankan. Kalau `targetProfit` bernilai `null`, agen akan menanyakan angkanya.
 - Tampilkan `goal.text` di dekat tombol. Agen baru bekerja setelah pemilik menekannya, dan pemilik tetap bisa menulis tujuan sendiri.
 - Laporan ini dihitung saat dipanggil. Belum ada pemantauan di belakang layar atau pemberitahuan.
+
+## Ingatan agen
+
+Agen mengingat dua hal per usaha, dan hanya yang dikatakan atau diputuskan pemilik. Tidak ada kebiasaan yang ditebak.
+
+| `kind` | Kapan diingat | Kapan tidak berlaku lagi |
+|---|---|---|
+| `penolakan` | Pemilik menolak usulan | Data bulan berikutnya masuk, sampelnya lebih murah minimal 5%, atau pemilik menyetujui tindakan yang sama |
+| `larangan` | Pemilik menulis tidak mau promo, ganti pemasok, atau pengurangan diskon | Pemilik menulis bahwa hal itu boleh |
+
+```ts
+const { items } = await chronos.memory("S1");
+// items[0].message: "Kamu menolak sampel susu dari Pemasok B. Tidak diajukan lagi sampai ..."
+await chronos.forget("S1", items[0].id);
+```
+
+- Daftarnya tampil di Pusat Kendali (`kontrol/memory.tsx`) dengan tombol "Lupakan" di setiap baris. `message` siap ditampilkan.
+- Pertanyaan dan pengandaian tidak pernah diingat. "Kenapa harus pakai promo?" tidak mencabut larangan, dan "Kalau tanpa promo gimana?" hanya berlaku untuk analisis itu. Kalimat yang dikenali ada di `src/lib/agent/bans.test.ts`.
+- Larangan yang menyebut satu bahan atau satu pemasok, seperti "jangan ganti pemasok susu", belum diingat. Pemilik bisa menolak usulannya lewat tombol.
+- Tanpa akun, ingatan hanya ada di browser itu.
+- Alasan usulan sudah menyebut ingatan yang dipakai, misalnya "Kamu pernah menolak sampel susu dari Pemasok B, jadi ini langkah lain." Layar tidak perlu menambahkannya.
+- Batas belanja tidak termasuk ingatan. Batas itu disimpan di profil lewat **Aturan usaha** (`saveProfile`).
+- Hanya ruang Simulasi strategi yang memakai dan mengubah ingatan. Membandingkan pemasok di ruang Cari pemasok tidak mencabut larangan ganti pemasok.
+- `reset` menghapus semua ingatan. Akun viewer hanya bisa melihat.
 
 ## Twin
 
@@ -257,7 +283,7 @@ Semua orang bisa memakai demo tanpa akun. Kalau `me().canLogIn` bernilai `false`
 
 ## Reset
 
-Mengosongkan satu usaha untuk pengunjung itu: pesanan, promo, tugas, riwayat, bulan yang dilewati, run, dan persetujuan. Data unggahannya sendiri tetap ada. Tidak bisa dibatalkan, jadi minta konfirmasi dulu. Setelah berhasil, hapus juga token di `sessionStorage`.
+Mengosongkan satu usaha untuk pengunjung itu: pesanan, promo, tugas, riwayat, ingatan agen, bulan yang dilewati, run, dan persetujuan. Data unggahannya sendiri tetap ada. Tidak bisa dibatalkan, jadi minta konfirmasi dulu. Setelah berhasil, hapus juga token di `sessionStorage`.
 
 - Jatah percobaan dan jatah email hari itu tidak kembali.
 - Usaha contoh lain dan perangkat lain tidak berubah.

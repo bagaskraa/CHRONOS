@@ -1,3 +1,5 @@
+import { BAN_NAMES } from "@/lib/agent/bans";
+import { actionText } from "@/lib/agent/memory";
 import type { addOffers, RunState } from "@/lib/agent/tools";
 import type { Message } from "@/lib/agent/types";
 import type { Dataset } from "@/lib/domain/types";
@@ -54,7 +56,7 @@ const STRATEGY_RULES = `- sudah_berjalan berisi langkah yang sudah disetujui pem
 
 const WORK = {
   blackbox: "Investigasi bisnis. Jalankan investigate_margin jika penyebab belum tersedia. Urutkan dugaan menurut dampak, jelaskan bukti dan data yang kurang. Bila periode belum sebanding, katakan itu.",
-  doppelganger: "Cari pemasok. Gunakan search_suppliers hanya untuk bahan_pilihan bila belum ada hasil. Bandingkan biaya bulanan, sumber dan biaya yang belum diketahui. Mutu belum diuji. Jika tidak ada kandidat, sarankan periksa nama dan satuan bahan.",
+  doppelganger: "Cari pemasok. Gunakan search_suppliers hanya untuk bahan_pilihan bila belum ada hasil. Bandingkan biaya bulanan, sumber dan biaya yang belum diketahui. Sarankan kandidat termurah yang memenuhi_spesifikasi dan harus_beli_lebih_dari_kebutuhan bernilai false. Kalau ada yang lebih murah tetapi harus dibeli melebihi kebutuhan, sebutkan alasan itu dan jangan menyarankannya. Mutu belum diuji. Jika tidak ada kandidat, sarankan periksa nama dan satuan bahan.",
   domino: "Uji risiko. Gunakan hasil_hitung_ulang dari cabang tersimpan. Jelaskan dampak gangguan terhadap perkiraan laba, target dan kapasitas. Uji ini tidak mengubah usulan asal.",
 };
 
@@ -64,11 +66,11 @@ export function openingMessages(
   goal: string,
   targetProfit: number | null,
   now: PeriodResult,
-  { facts, rules, inEffect, noPromo, module, ingredient }: RunState,
+  { facts, rules, inEffect, bans, refusals, recalledBans, module, ingredient }: RunState,
   report: RealityReport | null,
   comparison: ReturnType<typeof addOffers>,
 ): Message[] {
-  facts.addNames(inEffect.samples.map((s) => s.supplierName));
+  facts.addNames([...inEffect.samples.map((s) => s.supplierName), ...refusals.flatMap((r) => (r.action.type === "pesan_sampel" ? [r.action.supplierName] : []))]);
   const snapshot = {
     jenis_usaha: dataset.businessType,
     ...(module === "doppelganger" && { bahan_pilihan: ingredient }),
@@ -83,7 +85,15 @@ export function openingMessages(
       ? "belum dicatat"
       : wasteByIngredient(dataset, dataset.current).slice(0, 3).map((w, i) => ({ bahan: w.ingredient, biaya: facts.add(`waste_${i + 1}.cost`, w.cost) })),
     data_kurang: now.dataGaps,
-    pemilik_menolak_promo: noPromo,
+    pemilik_menolak_promo: bans.includes("promo"),
+    ...(bans.some((b) => b !== "promo") && { pemilik_juga_menolak: bans.filter((b) => b !== "promo").map((b) => BAN_NAMES[b]) }),
+    // Not in the fixed rules: there it made the model hesitate for owners who never refused anything.
+    ...((refusals.length > 0 || recalledBans.length > 0) && {
+      ingatan: {
+        pernah_ditolak_pemilik: [...refusals.map((r) => actionText(r.action)), ...recalledBans.map((ban) => BAN_NAMES[ban])],
+        aturan: "Jangan mengusulkan ini lagi atau memasukkannya ke cabang. Layar sudah menyebut penolakan ini di depan usulan, jadi jangan mengulangnya.",
+      },
+    }),
     ...(report && {
       hasil_bulan_lalu: {
         tindakan: report.levers,

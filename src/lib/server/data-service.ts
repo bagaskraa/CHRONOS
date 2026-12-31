@@ -1,6 +1,8 @@
 import { randomUUID } from "node:crypto";
 import { z } from "zod";
-import type { MonitorView, UploadAnswer } from "@/lib/agent/events";
+import type { MemoryView, MonitorView, UploadAnswer } from "@/lib/agent/events";
+import { BANS, type Ban } from "@/lib/agent/bans";
+import { actionText, forget, NO_MEMORY, refusalsFor } from "@/lib/agent/memory";
 import { WORRIES } from "@/lib/agent/welcome";
 import type { CsvName } from "@/lib/data/csv";
 import { drawEffects, monthsLater, type MonthEffects } from "@/lib/data/next-month";
@@ -39,6 +41,10 @@ const uploadSchema = z.strictObject({
   dropDuplicates: z.boolean().optional(),
 });
 const nextMonthSchema = z.strictObject({ scenarioId: SCENARIO, outcome: z.enum(["sesuai", "di_bawah"]) });
+const BAN_MESSAGES: Record<Ban, string> = {
+  promo: "Kamu tidak mau promo atau paket.", pemasok: "Kamu tidak mau ganti pemasok.", diskon: "Kamu tidak mau diskonnya dikurangi.",
+};
+const forgetSchema = z.strictObject({ scenarioId: SCENARIO, id: z.string().max(60) });
 const nothing = z.strictObject({});
 
 const CHANGE_OF: Partial<Record<RunningLever, CatalogChange>> = { bundle: "bundle", promo: "promo", reduce_discount: "kurangi_diskon" };
@@ -209,6 +215,31 @@ export function dataHandlers({ config, store, log, now, actions, guarded, visito
         const business = await loadBusiness({ store, log }, owner, id);
         const world = await actions.world(owner, id);
         return jsonResponse(briefingOf(business, newLevers(world, business.measured), worry));
+      }),
+
+    /** Everything the agent remembers and still uses. */
+    memory: (request: Request) =>
+      guarded(async () => {
+        const id = queryId(request);
+        const { owner } = visitorOf(request);
+        const { dataset } = await loadBusiness({ store, log }, owner, id);
+        const memory = (await actions.world(owner, id)).memory ?? NO_MEMORY;
+        return jsonResponse({
+          items: [
+            ...refusalsFor(memory, dataset.current.end).map((r) => ({ id: r.runId, kind: "penolakan" as const, message: `Kamu menolak ${actionText(r.action)}. Tidak diajukan lagi sampai data bulan berikutnya masuk${r.action.type === "pesan_sampel" ? ", atau harganya turun" : ""}.`, since: r.at })),
+            ...BANS.flatMap((ban) => (memory.bans[ban] ? [{ id: ban, kind: "larangan" as const, message: BAN_MESSAGES[ban], since: memory.bans[ban] }] : [])),
+          ],
+        } satisfies MemoryView);
+      }),
+
+    forget: (request: Request) =>
+      guarded(async () => {
+        const body = parse(forgetSchema, await readJson(request));
+        const visitor = writerOf(request);
+        await loadBusiness({ store, log }, visitor.owner, body.scenarioId);
+        await countAction(visitor);
+        await actions.changeMemory(visitor.owner, body.scenarioId, (memory) => forget(memory, body.id));
+        return jsonResponse({ ok: true });
       }),
 
     /** MIRROR and MORPH without a run, for the cards in the Decision Room. */

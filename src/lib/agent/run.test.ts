@@ -421,9 +421,9 @@ describe("a revision", () => {
 
   it("does not bring back the action the owner refused", async () => {
     const revision = { cause: "usulan_ditolak" as const, branches, offers, previousAction };
-    const other: ScriptStep = ["propose_action", { branchId: "A", action: { type: "aktifkan_promo", promo: "bundle" }, reason: "Laba bisa {{branch_a.profit}}." }];
+    const other: ScriptStep = ["propose_action", { branchId: "A", action: { type: "aktifkan_promo", promo: "bundle" }, reason: "Target belum tercapai. Laba bisa {{branch_a.profit}}." }];
     const { result, errors } = await run(scriptedModel([PROPOSE, other]), { revision });
-    expect(errors).toHaveLength(1);
+    expect(errors).toEqual([expect.stringContaining("sudah menolak")]);
     expect(result).toMatchObject({ status: "usulan_siap", proposal: { action: { type: "aktifkan_promo", promo: "bundle" } } });
     const planned = await run(rulePlanner(), { revision });
     expect(planned.result).toMatchObject({ status: "usulan_siap", proposal: { action: { type: "aktifkan_promo" } } });
@@ -598,7 +598,7 @@ describe("always something to do", () => {
   it("does not offer a promo to an owner who wrote that they want none", async () => {
     const goal = "Laba Rp25 juta, tapi jangan pakai promo atau diskon";
     const { errors } = await run(scriptedModel([INVESTIGATE, simulate({ type: "bundle" }), PROPOSE_BUNDLE, ...GIVE_UP]), { goal });
-    expect(errors[0]).toContain("tidak mau promo");
+    expect(errors[0]).toContain("menolak semua strategi");
     const planned = await run(rulePlanner(), { goal });
     expect(planned.result).toMatchObject({ status: "usulan_siap" });
     expect(JSON.stringify(planned.result)).not.toContain("aktifkan_promo");
@@ -644,7 +644,7 @@ describe("the owner writes again", () => {
   });
 
   it("does not bring back a refused step", async () => {
-    const { errors } = await run(scriptedModel([PROPOSE, OTHER]), { followUp: followUp("Cari yang lain", { decision: "ditolak" }) });
+    const { errors } = await run(scriptedModel([PROPOSE, PROPOSE_BUNDLE]), { followUp: followUp("Cari yang lain", { decision: "ditolak" }) });
     expect(errors).toEqual([expect.stringContaining("sudah menolak")]);
   });
 

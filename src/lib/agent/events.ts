@@ -94,6 +94,11 @@ export type TwinView = {
   dataCard: ReturnType<typeof dataCard> | ReturnType<typeof uploadCard>;
 };
 
+/** What the agent keeps between runs. Send `id` to forget one part. */
+export type MemoryView = {
+  items: { id: string; kind: "penolakan" | "larangan"; message: string; since: string | null }[];
+};
+
 /** What the agent reports by itself when the page opens. `headline` and every `message` are ready to show. */
 export type Briefing = {
   scenarioId: string;

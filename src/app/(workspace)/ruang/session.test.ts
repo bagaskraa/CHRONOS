@@ -31,7 +31,8 @@ it("only invalidates an approval that is explicitly replaced by this run", () =>
   expect(replacedProposal({...answer, revisedFrom:{id:"revised"}})).toBe("revised");
 });
 it("initially highlights the strongest downside in risk comparisons", () => {
-  expect(safestBranch([{id:"A",worstCase:10},{id:"B",worstCase:20}])).toBe("B");
+  expect(safestBranch([{id:"A",worstCase:10,profit:{base:90}},{id:"B",worstCase:20,profit:{base:50}}])).toBe("B");
+  expect(safestBranch([{id:"A",worstCase:20,profit:{base:50}},{id:"B",worstCase:20,profit:{base:90}}])).toBe("B");
   expect(safestBranch([])).toBeUndefined();
 });
 it("keeps the original investigation and supplier costs only within the same session", () => {

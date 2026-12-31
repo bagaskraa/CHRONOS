@@ -59,8 +59,8 @@ export function replacedProposal(run: {
   return run.revisedFrom?.id ?? (run.result.status === "usulan_siap" ? run.followUp?.proposalId ?? undefined : undefined);
 }
 
-export function safestBranch(branches: {id:string; worstCase:number}[]) {
-  return branches.toSorted((a,b) => b.worstCase - a.worstCase)[0]?.id;
+export function safestBranch(branches: {id:string; worstCase:number; profit:{base:number}}[]) {
+  return branches.toSorted((a,b) => b.worstCase - a.worstCase || b.profit.base - a.profit.base)[0]?.id;
 }
 
 type EvidenceRun = {
