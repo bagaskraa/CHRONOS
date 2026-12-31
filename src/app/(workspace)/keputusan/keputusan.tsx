@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { chronos } from "@/lib/client/chronos";
 import type { RunResult } from "@/lib/agent/types";
@@ -42,7 +43,7 @@ function Introduction() {
           <Link className="textlink start" href="/kontrol">Lihat riwayat tindakan <Icon name="next" size={15} /></Link>
         </section>
       </div>
-      <GoalForm />
+      <GoalForm id="target" />
     </div>
     {ideas && ideas.personas.length + ideas.offerIdeas.length > 0 && <section className="panel stack"><h2>Pembeli dan ide penawaran</h2><Ideas {...ideas} /></section>}
     {error && <Notice error>{error} <button className="textlink" onClick={() => { setError(""); setAttempt(attempt + 1); }}>Muat ulang ide penawaran</button></Notice>}
@@ -55,8 +56,8 @@ function resultText(result: RunResult) {
     case "butuh_jawaban": return result.question;
     case "tanpa_usulan": return result.reason;
     case "di_luar_topik": return result.message;
-    case "batas_habis": return "Analisis terhenti sebelum selesai. Jalankan kembali dari Ringkasan.";
-    case "model_gagal": return "Analisis belum berhasil. Coba lagi dari Ringkasan.";
+    case "batas_habis": return "Analisis terhenti sebelum selesai. Coba lagi lewat Uji target lain.";
+    case "model_gagal": return "Analisis belum berhasil. Coba lagi lewat Uji target lain.";
     case "usulan_siap": return null;
   }
 }
@@ -159,25 +160,33 @@ function Conversation() {
   </section>;
 }
 
+/** Outside the component, so it runs once when the form opens and not on every render. */
+const show = (element: HTMLElement | null) => element?.scrollIntoView({ block: "nearest" });
+
 export function Decisions() {
   const { twin, latest, view, unsaved, canWrite, outdated } = useDesk();
   const run = view?.run;
   const current = run?.id ?? unsaved?.runId;
   const result = run?.result ?? unsaved?.result;
   const hasProposal = result?.status === "usulan_siap";
+  const retarget = useSearchParams().has("target") && canWrite;
   return <>
     <Heading title="Ruang keputusan" aside={result && canWrite && <div className="row">
-      <Link className="secondary" href="/twin#target"><Icon name="target" />Uji target lain</Link>
+      <Link className="secondary" href="/keputusan?target"><Icon name="target" />Uji target lain</Link>
       {hasProposal && run && <a className="secondary shortcut" href="#usulan">Lihat usulan<Icon name="down" size={15} /></a>}
     </div>}>
       <span>{business(twin.scenario)}</span>
       {run && <span>{time(run.createdAt)}</span>}
       {result && <span>{(run?.mode ?? unsaved?.mode) === "terbatas" ? "Mode terbatas" : "Mode AI"}</span>}
     </Heading>
+    {result && retarget && <section className="stack tight retarget" aria-label="Uji target lain" ref={show}>
+      <GoalForm id="target" />
+      <Link className="textlink start" href="/keputusan"><Icon name="close" size={15} />Tutup tanpa menguji</Link>
+    </section>}
     <Choice />
     {!result ? <Introduction /> : <>
-      {unsaved && <Notice error>Hasil belum tersimpan. Persetujuan dan revisi tidak tersedia. Jalankan ulang dari Ringkasan.</Notice>}
-      {outdated && <Notice>Data usaha sudah berubah. Hasil ini memakai periode lama. Uji target lagi dari Ringkasan untuk mendapatkan usulan terbaru.</Notice>}
+      {unsaved && <Notice error>Hasil belum tersimpan. Persetujuan dan revisi tidak tersedia. Jalankan ulang lewat Uji target lain.</Notice>}
+      {outdated && <Notice>Data usaha sudah berubah. Hasil ini memakai periode lama. Pilih Uji target lain untuk mendapatkan usulan terbaru.</Notice>}
       {latest && latest.run.id !== run?.id && <Notice>{resultText(latest.run.result)} Usulan sebelumnya tetap bisa ditinjau.</Notice>}
       {!hasProposal && <Notice>{resultText(result)}</Notice>}
       <Process key={"process-" + current} result={result} />

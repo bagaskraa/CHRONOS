@@ -13,16 +13,16 @@ export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
   // Fixed for as long as the form is open. A newer analysis may not change the field behind the owner's back.
   const [start] = useState(latest?.run.targetProfit ?? twin.scenario.targetProfit);
   const [target, setTarget] = useState(start ?? 0);
+  // A goal that names an amount would contradict the new target.
+  const [goal] = useState(latest && isStrategy(latest.run) && !/\d/.test(latest.run.goal) ? latest.run.goal : "Naikkan laba bulanan");
   const gap = target - twin.current.profit;
   if (!canWrite) return <section className="panel inspector stack"><h2>Aturan pemilik</h2>
     <p>Kamu memiliki akses baca. Hanya pemilik usaha yang bisa memulai simulasi.</p></section>;
   return <form id={formId} className="panel inspector stack" onSubmit={event => {
     event.preventDefault();
     const values = new FormData(event.currentTarget);
-    const suggestion = (event.nativeEvent as SubmitEvent).submitter?.dataset;
-    const amount = suggestion?.goal ? Number(suggestion.target) : target;
     void stream((emit, signal) => chronos.start({
-      scenarioId: id, module: "chronos", goal: suggestion?.goal ?? String(values.get("goal")).trim(), targetProfit: amount || undefined,
+      scenarioId: id, module: "chronos", goal: String(values.get("goal")).trim(), targetProfit: target || undefined,
       rules: {
         keepStaff: values.has("keepStaff"), keepPrices: values.has("keepPrices"),
         sampleBeforeSwitch: values.has("sampleBeforeSwitch"),
@@ -31,7 +31,7 @@ export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
     }, emit, signal), "start");
   }}>
     <h2 className="row"><Icon name="target" size={22} />Target usaha</h2>
-    <label>Tujuan<input required name="goal" maxLength={300} defaultValue={(latest && isStrategy(latest.run) ? latest.run.goal : undefined) ?? "Naikkan laba bulanan"} /></label>
+    <label>Tujuan<input required name="goal" maxLength={300} defaultValue={goal} /></label>
     <div>
       <Currency title="Target laba per bulan" name="target" min={1} value={start ?? ""} onChange={setTarget} />
       {target > 0 && <small className="gap-note">{twin.current.dataGaps.length ? "Laba saat ini masih berupa batas atas." :

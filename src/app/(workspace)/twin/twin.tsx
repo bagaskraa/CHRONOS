@@ -6,7 +6,6 @@ import Link from "next/link";
 import { useState } from "react";
 import type { PeriodView } from "@/lib/agent/events";
 import { business, delta, fixed, human, ingredientPriceMissing, money, num, period, scale, time } from "../_ui/format";
-import { GoalForm } from "../_ui/goal";
 import { Fact, Heading, Icon, Notice } from "../_ui/parts";
 import { useDesk } from "../_ui/workspace";
 import { BriefingPanel } from "./briefing";
@@ -100,15 +99,37 @@ function Profit({ data, current, select }: { data: PeriodView; current: boolean;
   </section>;
 }
 
+/** Only a summary. The target is set on the decision page, so there is one place to start a test. */
+function Target() {
+  const { twin, canWrite, profile, latest } = useDesk();
+  const rules = profile.rules ?? latest?.run.rules ?? twin.defaultRules;
+  const target = latest?.run.targetProfit ?? twin.scenario.targetProfit;
+  const gap = (target ?? 0) - twin.current.profit;
+  return <section className="panel inspector stack">
+    <h2 className="row"><Icon name="target" size={22} />Target usaha</h2>
+    {target ? <div><strong className="amount">{money(target)}</strong>
+      <small className="gap-note">{twin.current.dataGaps.length ? "Laba saat ini masih berupa batas atas." :
+        gap > 0 ? "Butuh tambahan " + money(gap) + " dari laba saat ini." : "Laba saat ini sudah mencapai target."}</small></div>
+      : <p>Belum ada target laba.</p>}
+    <div className="facts">
+      <Fact title="Pertahankan harga jual">{rules.keepPrices ? "Ya" : "Tidak"}</Fact>
+      <Fact title="Pertahankan jumlah karyawan">{rules.keepStaff ? "Ya" : "Tidak"}</Fact>
+      <Fact title="Uji sampel sebelum ganti pemasok">{rules.sampleBeforeSwitch ? "Ya" : "Tidak"}</Fact>
+      <Fact title="Maksimum per tindakan">{money(rules.maxSpendPerAction)}</Fact>
+      <Fact title="Maksimum per bulan">{money(rules.maxSpendPerMonth)}</Fact>
+    </div>
+    {canWrite && <Link className="secondary" href="/keputusan?target">{target ? "Ubah target di Keputusan" : "Tentukan target"}<Icon name="next" size={15} /></Link>}
+  </section>;
+}
+
 export function Twin() {
-  const { twin, canWrite, sessions, profile } = useDesk();
+  const { twin, canWrite, sessions } = useDesk();
   const [current, select] = useState(true);
   const data = current || !twin.previous ? twin.current : twin.previous;
   const { scenario } = twin;
   return <>
     <Heading title={business(scenario)} aside={canWrite && <div className="row">
       <Preferences/><Link href="/data" className="secondary"><Icon name="upload" />Kelola data</Link>
-      <a className="secondary shortcut" href="#target"><Icon name="target" />Atur target</a>
     </div>}>
       <span className="row"><Icon name="calendar" size={16} />{period(data.period)}</span>
       <span>{"seed" in twin.dataCard ? "Data contoh · " + scenario.id + (scenario.owner ? " · " + scenario.owner : "") : "Data unggahan"}</span>
@@ -116,7 +137,7 @@ export function Twin() {
     <BriefingPanel />
     <div className="split">
       <Profit data={data} current={current} select={select} />
-      <GoalForm key={JSON.stringify(profile.rules)} id="target" />
+      <Target />
     </div>
     <div className="pair">
       <section className="panel stack">

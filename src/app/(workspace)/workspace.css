@@ -275,6 +275,7 @@
   .bars button:hover { background: var(--soft); }
   .bars button[aria-pressed=true] { background: var(--tint); color: var(--accent); }
   .bars button[aria-pressed=true] strong { color: var(--accent); }
+  .retarget .inspector { max-width: 760px; }
   .rail { position: relative; height: 13px; border-radius: 4px; background: var(--faint); }
   .rail .fill { position: absolute; top: 0; height: 100%; background: color-mix(in srgb, var(--ink) 76%, var(--paper)); border-radius: 4px; transition: width .3s, left .3s; }
   [aria-pressed=true] .rail .fill { background: var(--orange); }

@@ -144,7 +144,7 @@ export function Control() {
         {!count && <section className="panel stack tight">
           <h2>Menunggu persetujuan</h2>
           <p>Tidak ada usulan yang menunggu keputusan pemilik.</p>
-          {canWrite && <Link className="textlink start" href="/twin#target">Uji strategi baru <Icon name="next" size={15} /></Link>}
+          {canWrite && <Link className="textlink start" href="/keputusan?target">Uji strategi baru <Icon name="next" size={15} /></Link>}
         </section>}
         <ProposalCard key={view?.run.id} control />
         {others.length > 0 && <section className="panel stack">
