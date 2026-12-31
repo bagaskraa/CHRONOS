@@ -43,6 +43,14 @@ function meetsTarget(branch: TestedBranch, risk: Condition, target: number) {
   return branch.stress.find(s => s.kind === risk)?.meetsTarget ?? (value !== null && value >= target);
 }
 
+/** Reached by the middle estimate alone is no promise, so the owner reads that in the same place. */
+function verdict(branch: TestedBranch, risk: Condition, target: number) {
+  if (!meetsTarget(branch, risk, target)) return { sure: false, title: "Di bawah target", short: "Di bawah target" };
+  // Only the worst case starts from the low estimates. The other conditions carry a middle estimate and no range.
+  if (risk !== "terburuk" && branch.profit.low < target) return { sure: false, title: "Target tercapai di perkiraan tengah", short: "Capai target di perkiraan tengah" };
+  return { sure: true, title: "Target tercapai", short: "Capai target" };
+}
+
 function estimate(branch: TestedBranch, risk: Condition) {
   if (risk === "terburuk") return branch.worstCase;
   if (risk === "dasar") return branch.profit.base;
@@ -58,15 +66,16 @@ export function Comparison({ branches, target, suggested, riskFirst = false }: {
   const plot = scale([baseline, target ?? 0, ...branches.flatMap(b => [b.profit.base, b.worstCase, ...b.stress.map(s => s.profit)])]);
   const value = estimate(selected, risk);
   const stress = selected.stress.find(s => s.kind === risk);
-  const meets = target !== null && meetsTarget(selected, risk, target);
+  const outcome = target !== null && value !== null ? verdict(selected, risk, target) : null;
   return <section className="panel stack comparison">
     <div className="stack tight">
       <h2>Kembaran kedaimu</h2>
       <p>Tiap cabang adalah salinan kedaimu dengan strategi berbeda. Kedai aslinya tidak ikut berubah.</p>
     </div>
     <div className="row" aria-live="polite"><strong className="amount">{money(value)}</strong>
-      {target !== null && value !== null && <span className={meets ? "tag good" : "tag"}>{meets ? "Target tercapai" : "Di bawah target"}</span>}
+      {outcome && <span className={outcome.sure ? "tag good" : "tag"}>{outcome.title}</span>}
     </div>
+    {risk === "dasar" && selected.profit.low !== selected.profit.high && <p>Bisa antara <b>{range(selected.profit)}</b></p>}
     <div className="between"><small>{selected.name} · {conditionName(risk)}</small>{target !== null && <small className="row"><Icon name="target" size={16} />Target {money(target)}</small>}</div>
     <div className="root"><span className="node"><Icon name="shop" size={22} /></span><div><b>Kedaimu sekarang</b><small>Laba awal {money(baseline)}</small></div></div>
     <div className="bars branches" role="group" aria-label="Cabang strategi">
@@ -89,10 +98,10 @@ export function Comparison({ branches, target, suggested, riskFirst = false }: {
       <h3>Kalau keadaannya berubah</h3>
       <div role="group" aria-label="Kondisi simulasi">{risks.map(key => {
         const amount = estimate(selected, key);
-        const reached = target !== null && amount !== null && meetsTarget(selected, key, target);
+        const outcome = target !== null && amount !== null ? verdict(selected, key, target) : null;
         return <button key={key} type="button" aria-pressed={risk === key} onClick={() => setRisk(key)}>
           <span>{conditionName(key)}</span><strong>{money(amount)}</strong>
-          {target !== null && <small className={reached ? "reached" : ""}>{reached ? "Capai target" : "Di bawah target"}</small>}
+          {outcome && <small className={outcome.sure ? "reached" : ""}>{outcome.short}</small>}
         </button>;
       })}</div>
       <small>Laba cabang {selected.name}. Pilih kondisi untuk mengubah semua cabang di atas.</small>
@@ -109,7 +118,6 @@ export function Comparison({ branches, target, suggested, riskFirst = false }: {
         <Fact title="Laba awal + perubahan omzet − perubahan biaya">{money(selected.profit.base)}</Fact>
         <small>Asumsi yang dipakai · {selected.assumptionsUsed.map(label).join(", ") || "Harga pemasok"}</small>
       </details>
-      <Fact title="Rentang laba normal">{range(selected.profit)}</Fact>
       {!selected.certain && <Notice>Data belum lengkap. Penilaian target memakai perkiraan rendah. {selected.dataGaps.map(label).join(", ")}</Notice>}
     </div>
   </section>;
