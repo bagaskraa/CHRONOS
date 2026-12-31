@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { useId, useLayoutEffect, useRef, useState, useSyncExternalStore, type KeyboardEvent, type ReactNode } from "react";
 import { CoffeeShop } from "../../_landing/graphics";
 import { groupAmount, money } from "./format";
 import { Loader } from "./loader";
@@ -74,6 +74,20 @@ export function Confirm({ title, action, danger = false, children, close, run }:
     <button className={"secondary" + (danger ? " danger" : "")} onClick={() => { close(); run(); }}>{action}</button>
     <button className="secondary" onClick={close}>Batal</button>
   </Modal>;
+}
+
+const phones = "(max-width: 600px)";
+function watchPhone(changed: () => void) {
+  const query = matchMedia(phones);
+  query.addEventListener("change", changed);
+  return () => query.removeEventListener("change", changed);
+}
+export const usePhone = () => useSyncExternalStore(watchPhone, () => matchMedia(phones).matches, () => false);
+
+/** A panel that starts folded on a phone, unless it holds something the owner has to read. */
+export function Fold({ title, open = false, children }: { title: string; open?: boolean; children: ReactNode }) {
+  return usePhone() ? <details className="panel source" open={open}><summary>{title}</summary><div className="stack">{children}</div></details>
+    : <section className="panel stack"><h2>{title}</h2>{children}</section>;
 }
 
 export type Tab = { id: string; title: string; content: ReactNode };

@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { chronos } from "@/lib/client/chronos";
 import type { RunResult } from "@/lib/agent/types";
 import { business, fixed, label, money, period, time } from "../_ui/format";
-import { Fact, Heading, Icon, Notice, Primary, Tabs, type Tab } from "../_ui/parts";
+import { Fact, Fold, Heading, Icon, Notice, Primary, Tabs, usePhone, type Tab } from "../_ui/parts";
 import { GoalForm } from "../_ui/goal";
 import { errorText, useDesk } from "../_ui/workspace";
 import { ProposalCard, Review } from "../_ui/proposal";
@@ -111,9 +111,17 @@ function ExecutionStep() {
 /** What the agent did, where the owner decides, and what the system carried out afterwards. */
 function Process({ result }: { result: RunResult }) {
   const { view, evidence, events } = useDesk();
+  const phone = usePhone();
   const action = result.status === "usulan_siap" ? result.proposal.action : undefined;
   const steps = toSteps(view ? savedCalls(evidence ?? [], view.run) : liveCalls(events), action);
   if (!steps.length) return null;
+  // On a phone the finished steps would push the decision off the first screens.
+  if (phone) return <section className="panel stack process">
+    <details><summary>Langkah agen · {steps.filter(s => s.state === "done").length} selesai</summary>
+      <div className="stack"><Plan steps={result.plan} /><Trail steps={steps} /></div>
+    </details>
+    {view?.status && <ol className="trail"><OwnerStep /><ExecutionStep /></ol>}
+  </section>;
   return <section className="panel stack process">
     <div className="between"><h2>Langkah agen</h2><Plan steps={result.plan} /></div>
     <Trail steps={steps}><OwnerStep /><ExecutionStep /></Trail>
@@ -130,11 +138,10 @@ function Basis({ result }: { result: RunResult }) {
   if (view && result.tested.length) tabs.push({ id: "asumsi", title: "Asumsi", content: <Assumptions /> });
   if (result.personas.length || result.offerIdeas.length) tabs.push({ id: "ide", title: "Ide penawaran", content: <Ideas {...result} /> });
   if (!tabs.length) return null;
-  return <section className="panel stack basis">
-    <h2>Dasar perhitungan</h2>
+  return <Fold title="Dasar perhitungan">
     <Tabs label="Dasar perhitungan" tabs={tabs} />
     {view && <small>Data {view.run.snapshotId} · {view.run.goal}</small>}
-  </section>;
+  </Fold>;
 }
 
 function Conversation() {
@@ -143,8 +150,7 @@ function Conversation() {
   if (!latest) return null;
   const { followUp, result, mode, id } = latest.run;
   const reply = resultText(result);
-  return <section className="panel stack">
-    <h2>Pesan lanjutan</h2>
+  return <Fold title="Pesan lanjutan" open={!!reply}>
     {followUp?.history.map((item, i) => <div key={i}><b>{item.question}</b><p>{item.answer}</p></div>)}
     {followUp && <b>{followUp.question}</b>}
     {reply && <p>{reply}</p>}
@@ -157,7 +163,7 @@ function Conversation() {
       <Primary busy={busy} disabled={!question.trim()}>Kirim pesan</Primary>
     </form>}
     {latest.run.module && <Link className="textlink" href={"/ruang/" + latest.run.module + "?run=" + encodeURIComponent(id)}>Buka di Simulasi strategi <Icon name="next" size={15} /></Link>}
-  </section>;
+  </Fold>;
 }
 
 /** Outside the component, so it runs once when the form opens and not on every render. */
