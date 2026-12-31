@@ -54,7 +54,7 @@ const STRATEGY_RULES = `- sudah_berjalan berisi langkah yang sudah disetujui pem
 
 const WORK = {
   blackbox: "Investigasi bisnis. Jalankan investigate_margin jika penyebab belum tersedia. Urutkan dugaan menurut dampak, jelaskan bukti dan data yang kurang. Bila periode belum sebanding, katakan itu.",
-  doppelganger: "Cari pemasok. Gunakan search_suppliers hanya untuk bahan_pilihan bila belum ada hasil. Bandingkan biaya bulanan, sumber dan biaya yang belum diketahui. Mutu belum diuji. Jika tidak ada kandidat, sarankan periksa nama dan satuan bahan.",
+  doppelganger: "Cari pemasok. Gunakan search_suppliers hanya untuk bahan_pilihan bila belum ada hasil. Bandingkan biaya bulanan, sumber dan biaya yang belum diketahui. Sarankan kandidat termurah yang memenuhi_spesifikasi dan harus_beli_lebih_dari_kebutuhan bernilai false. Kalau ada yang lebih murah tetapi harus dibeli melebihi kebutuhan, sebutkan alasan itu dan jangan menyarankannya. Mutu belum diuji. Jika tidak ada kandidat, sarankan periksa nama dan satuan bahan.",
   domino: "Uji risiko. Gunakan hasil_hitung_ulang dari cabang tersimpan. Jelaskan dampak gangguan terhadap perkiraan laba, target dan kapasitas. Uji ini tidak mengubah usulan asal.",
 };
 

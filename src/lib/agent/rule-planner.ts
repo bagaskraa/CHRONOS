@@ -86,18 +86,29 @@ function explainChange(report: ReturnType<typeof investigate>): Step {
   return reply(`Laba periode lalu {{profit.previous}}, sekarang {{profit.now}}.${cause}${gap}`);
 }
 
+/** The strategy room only switches to a supplier like this, so the supplier room may not recommend another one. */
+const isSuitable = (c: Comparison["kandidat"][number], current: Fact | null | undefined) =>
+  !!current && c.memenuhi_spesifikasi && amount(c.biaya_per_bulan) < amount(current) && !c.harus_beli_lebih_dari_kebutuhan && c.belum_terverifikasi.length === 0;
+
 function explainSuppliers(comparison?: Comparison & { sumber?: string }): Step {
   if (!comparison) return reply("Biaya pemasok belum bisa dibandingkan. Periksa bahan yang dipilih dan coba lagi.");
   const source = comparison.sumber === "data contoh" ? "katalog contoh" : comparison.sumber ?? "hasil sebelumnya";
   const [first] = comparison.kandidat;
   if (!first) return reply(`Belum ada pemasok yang sesuai di ${source}. Periksa nama dan satuan bahan pada data pembelian.`);
-  const current = comparison.biaya_sekarang_per_bulan?.ref ?? "belum diketahui";
-  const gap = first.belum_terverifikasi.length ? " Beberapa rincian biaya masih perlu dikonfirmasi." : "";
-  return reply(`Biaya bulanan saat ini ${current}. Menurut ${source}, perkiraan biaya ${first.nama} ${first.biaya_per_bulan.ref}. Mutu belum diuji.${gap}`);
+  const now = `Biaya bulanan saat ini ${comparison.biaya_sekarang_per_bulan?.ref ?? "belum diketahui"}. Menurut ${source}, `;
+  const best = comparison.kandidat.find((c) => isSuitable(c, comparison.biaya_sekarang_per_bulan));
+  if (!best) {
+    const gap = first.belum_terverifikasi.length ? " Beberapa rincian biaya masih perlu dikonfirmasi." : "";
+    const excess = first.harus_beli_lebih_dari_kebutuhan ? ", tapi minimal pembeliannya melebihi kebutuhanmu" : "";
+    return reply(`${now}perkiraan biaya ${first.nama} ${first.biaya_per_bulan.ref}${excess}. Mutu belum diuji.${gap}`);
+  }
+  const cheaper = first !== best && first.harus_beli_lebih_dari_kebutuhan && amount(first.biaya_per_bulan) < amount(best.biaya_per_bulan)
+    ? ` ${first.nama} lebih murah per bulan (${first.biaya_per_bulan.ref}), tapi minimal pembeliannya melebihi kebutuhanmu.` : "";
+  return reply(`${now}${best.nama} paling cocok, dengan perkiraan biaya ${best.biaya_per_bulan.ref}.${cheaper} Mutu belum diuji.`);
 }
 
 function explainRisk(simulation?: Simulation): Step {
-  const safest = simulation?.cabang.toSorted((a, b) => amount(b.kasus_terburuk) - amount(a.kasus_terburuk))[0];
+  const safest = simulation?.cabang.toSorted((a, b) => amount(b.kasus_terburuk) - amount(a.kasus_terburuk) || amount(b.laba) - amount(a.laba))[0];
   if (!safest) return reply("Pilih hasil simulasi strategi yang sudah diuji untuk melihat risikonya.");
   const outcome = safest.mencapai_target ? "mencapai target" : "belum mencapai target";
   return reply(`Dalam kasus terburuk, perkiraan laba tertinggi di antara strategi yang diuji adalah ${safest.kasus_terburuk.ref}. Pada kondisi biasa, perkiraan laba strategi ini ${safest.laba.ref} dan ${outcome}.`);
@@ -175,7 +186,7 @@ export function rulePlanner(): Model {
     if (tools.includes("simulate_branches")) {
       const current = comparison?.biaya_sekarang_per_bulan;
       const supplier = comparison?.kandidat.find(
-        (c) => current && c.memenuhi_spesifikasi && amount(c.biaya_per_bulan) < amount(current) && !c.harus_beli_lebih_dari_kebutuhan && c.belum_terverifikasi.length === 0,
+        (c) => isSuitable(c, current),
       );
       const change: Lever[] = supplier ? [{ type: "switch_supplier", supplierId: supplier.supplierId }] : [];
       const discount: Lever[] = causes.some((c) => c.jenis === "harga_jual") ? [{ type: "reduce_discount" }] : [];
