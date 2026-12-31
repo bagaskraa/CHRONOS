@@ -186,7 +186,7 @@ export function rulePlanner(): Model {
     if (tools.includes("simulate_branches")) {
       const current = comparison?.biaya_sekarang_per_bulan;
       const supplier = comparison?.kandidat.find(
-        (c) => isSuitable(c, current),
+        (c) => !c.pernah_ditolak_pemilik && isSuitable(c, current),
       );
       const change: Lever[] = supplier ? [{ type: "switch_supplier", supplierId: supplier.supplierId }] : [];
       const discount: Lever[] = causes.some((c) => c.jenis === "harga_jual") ? [{ type: "reduce_discount" }] : [];

@@ -24,6 +24,8 @@ const ROUTES: [method: string, path: RegExp, handler: (s: Service, r: Request, i
   ["GET", /^\/api\/agent\/monitor$/, (s, r) => s.monitor(r)],
   ["POST", /^\/api\/agent\/monitor\/next-month$/, (s, r) => s.nextMonth(r)],
   ["GET", /^\/api\/agent\/briefing$/, (s, r) => s.briefing(r)],
+  ["GET", /^\/api\/agent\/memory$/, (s, r) => s.memory(r)],
+  ["DELETE", /^\/api\/agent\/memory$/, (s, r) => s.forget(r)],
   ["GET", /^\/api\/agent\/ideas$/, (s, r) => s.ideas(r)],
   ["GET", /^\/api\/auth\/me$/, (s, r) => s.me(r)],
   ["POST", /^\/api\/auth\/login$/, (s, r) => s.logIn(r)],
@@ -92,6 +94,10 @@ describe("the client", () => {
 
     const second = await chronos.start({ goal: "Naikkan laba jadi Rp25 juta", scenarioId: "S1" }, () => {});
     expect(await chronos.decide(second.runId, second.approval!, false)).toEqual({ status: "rejected" });
+    const [refused] = (await chronos.memory("S1")).items;
+    expect(refused).toMatchObject({ id: second.runId, kind: "penolakan" });
+    await chronos.forget("S1", refused.id);
+    expect((await chronos.memory("S1")).items).toEqual([]);
     const other = await chronos.askForAnother(second.runId, () => {});
     expect(other.result.status).toBe("usulan_siap");
     expect((await chronos.ask(other.runId, "Kenapa itu?", () => {})).result.status).toBe("jawaban");

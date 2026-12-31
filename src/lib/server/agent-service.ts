@@ -4,6 +4,7 @@ import type { Approval, LimitedReason, Mode, StreamEvent } from "@/lib/agent/eve
 import { parseLaterTarget, parseTargetProfit } from "@/lib/agent/goal";
 import { cleanGoal } from "@/lib/agent/guard";
 import { llmModel, llmReader } from "@/lib/agent/llm-model";
+import { dropRefusal, learn } from "@/lib/agent/memory";
 import { rulePlanner } from "@/lib/agent/rule-planner";
 import { runAgent, TIMEOUT_MS } from "@/lib/agent/run";
 import { TOOL_NAMES } from "@/lib/agent/tools";
@@ -319,6 +320,7 @@ export function agentService(deps: ServiceDeps) {
           inEffect,
           report,
           features: config.features,
+          memory: state?.world.memory,
           model,
           searchSuppliers,
           signal,
@@ -415,6 +417,11 @@ export function agentService(deps: ServiceDeps) {
       await store.addMetrics(jakartaDay(now()), metrics).catch((error) => log("Metrics were not saved", error));
     }
   }
+
+  /** Keeps what the owner just ruled out or allowed. A run goes on without it when the storage does not answer. */
+  const learnFrom = (owner: string, scenarioId: string, message: string) =>
+    actions.changeMemory(owner, scenarioId, (memory) => learn(memory, message, now().toISOString()))
+      .catch((error) => log("Memory was not saved", error));
 
   const stream = (request: Request, job: Job) =>
     streamEvents({
@@ -524,6 +531,8 @@ export function agentService(deps: ServiceDeps) {
         const rules = risk?.rules ?? body.rules ?? (module && (await store.profile(visitor.owner, scenarioId)).rules) ?? DEFAULT_RULES;
         const strategy = !module || module === "chronos";
         const admission = await admit(visitor, body.judgeCode);
+        // Comparing suppliers is not a yes to switching, so only the strategy room changes the memory.
+        if (strategy) await learnFrom(visitor.owner, scenarioId, checked.goal);
         return stream(request, {
           visitor,
           admission,
@@ -610,6 +619,7 @@ export function agentService(deps: ServiceDeps) {
         // A run that only answered may have tested nothing, and then the numbers of the proposal still count.
         const known = record.result.tested.length > 0 ? record : about.record;
         const admission = await admit(visitor, body.judgeCode, followUpQuotas);
+        if (!record.module || record.module === "chronos") await learnFrom(visitor.owner, record.scenarioId, question);
         return stream(request, {
           visitor,
           admission,
@@ -674,9 +684,11 @@ export function agentService(deps: ServiceDeps) {
         if (decision !== "approved" && decision !== "rejected") throw new RequestError(DECISION_ERRORS[decision]);
         const { result } = record;
         if (decision === "rejected" || result.status !== "usulan_siap") {
-          await actions.note(record, "ditolak").catch((error) => log("Refusal is missing from the history", error));
+          const periodEnd = await business(visitor.owner, record.scenarioId).then((b) => b.dataset.current.end, () => null);
+          await actions.refuse(record, periodEnd).catch((error) => log("Refusal is missing from the history", error));
           return jsonResponse({ status: decision });
         }
+        await actions.changeMemory(visitor.owner, record.scenarioId, (memory) => dropRefusal(memory, result.proposal.action)).catch((error) => log("Memory was not saved", error));
         // The decision stands even when carrying it out fails. `execution: null` tells the screen to call /execute.
         const outcome = await ownRun(id, visitor).then(actions.carryOut).catch((error) => (log("Execution stopped", error), null));
         if (outcome && outcome.status !== "approved") return jsonResponse(outcome);

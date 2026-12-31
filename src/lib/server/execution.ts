@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { formatRupiah } from "@/lib/agent/facts";
 import type { Approval, ExecutionView, ShopView, UndoImpact } from "@/lib/agent/events";
+import { addRefusal, NO_MEMORY, type OwnerMemory } from "@/lib/agent/memory";
 import type { InEffect, Proposal, ProposedAction } from "@/lib/agent/types";
 import type { Dataset } from "@/lib/domain/types";
 import { evaluatePolicy } from "@/lib/policy/echo";
@@ -355,6 +356,25 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
         return { world: status === "selesai" ? world : endTask(world, id, "doneAt", now()), result: undefined };
       });
       return viewOf(await read(owner, scenarioId), id, now())!;
+    },
+
+    /** The refusal goes into the log and into the memory. `periodEnd` is null when the numbers could not be read. */
+    async refuse(record: RunRecord, periodEnd: string | null): Promise<void> {
+      const { owner, scenarioId, id, result } = record;
+      await change(owner, scenarioId, (world) => {
+        const logged = addEvent(world, id, "ditolak", now());
+        if (result.status !== "usulan_siap" || periodEnd === null) return { world: logged, result: undefined };
+        const refusal = { runId: id, action: result.proposal.action, periodEnd, at: now().toISOString() };
+        return { world: { ...logged, memory: addRefusal(world.memory ?? NO_MEMORY, refusal) }, result: undefined };
+      });
+    },
+
+    async changeMemory(owner: string, scenarioId: string, step: (memory: OwnerMemory) => OwnerMemory): Promise<OwnerMemory> {
+      return change(owner, scenarioId, (world) => {
+        const known = world.memory ?? NO_MEMORY;
+        const memory = step(known);
+        return { world: memory === known ? world : { ...world, memory }, result: memory };
+      });
     },
 
     /** What the agent should not propose again. A cancelled order may come back. */

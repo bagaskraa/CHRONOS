@@ -1,6 +1,6 @@
 import { createHmac } from "node:crypto";
 import { beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
-import type { Briefing, MonitorView, ShopView, StreamEvent, TwinView, UploadAnswer } from "@/lib/agent/events";
+import type { Briefing, MemoryView, MonitorView, ShopView, StreamEvent, TwinView, UploadAnswer } from "@/lib/agent/events";
 import type { RealityReport } from "@/lib/engine/reality";
 import { agentService } from "@/lib/server/agent-service";
 import { readConfig } from "@/lib/server/config";
@@ -340,6 +340,82 @@ describe.each<[string, () => AgentStore]>([
     });
   });
 
+  describe("what the agent remembers", () => {
+    const refuse = (service: Service, { runId, approval }: Done, cookie: string) => service.decide(post({ token: approval!.token, proposalHash: approval!.proposalHash, approve: false }, cookie), runId);
+    const items = async (service: Service, cookie: string, id = "S1") => ((await (await service.memory(get(id, cookie))).json()) as MemoryView).items;
+    const forget = (service: Service, id: string, cookie: string, scenarioId = "S1") => service.forget(post({ scenarioId, id }, cookie));
+    const actionOf = ({ result }: Done) => (result.status === "usulan_siap" ? result.proposal.action : null);
+
+    it("does not propose a refused action in a new run, until the owner deletes the refusal", async () => {
+      const { service, log } = setup();
+      const { done: first, cookie } = await start(service, "S1");
+      expect(actionOf(first)?.type).toBe("pesan_sampel");
+      expect((await refuse(service, first, cookie)).status).toBe(200);
+      const { done: second } = await start(service, "S1", cookie);
+      expect(actionOf(second)?.type).not.toBe("pesan_sampel");
+      expect(await items(service, cookie)).toEqual([{ id: first.runId, kind: "penolakan", message: expect.stringContaining("sampel susu dari Pemasok B"), since: expect.any(String) }]);
+      expect(await items(service, cookie, "S2")).toEqual([]);
+      expect((await forget(service, first.runId, cookie)).status).toBe(200);
+      expect(actionOf((await start(service, "S1", cookie)).done)?.type).toBe("pesan_sampel");
+      expect(log).not.toHaveBeenCalled();
+    });
+    it("keeps a ban on promos for the next run, until the owner deletes it", async () => {
+      const { service } = setup();
+      const response = await service.start(post({ goal: `${S1} tanpa promo`, scenarioId: "S1" }));
+      const cookie = cookieOf(response);
+      await response.text();
+      expect((await items(service, cookie)).map((i) => i.id)).toEqual(["promo"]);
+      const { done } = await start(service, "S1", cookie);
+      expect(JSON.stringify(done.result)).not.toContain("aktifkan_promo");
+      await forget(service, "promo", cookie);
+      expect(await items(service, cookie)).toEqual([]);
+    });
+    it("does not take comparing suppliers for a yes to switching", async () => {
+      const { service } = setup();
+      const response = await service.start(post({ goal: `${S1}. Jangan ganti pemasok`, scenarioId: "S1" }));
+      const cookie = cookieOf(response);
+      await response.text();
+      const room = await service.start(post({ goal: "Cari pemasok yang lebih murah", scenarioId: "S1", module: "doppelganger", ingredient: "susu" }, cookie));
+      const { result } = (await room.text()).trim().split("\n").map((line) => JSON.parse(line)).find((e) => e.type === "done");
+      expect(result.offers.length).toBeGreaterThan(0);
+      expect((await items(service, cookie)).map((i) => i.id)).toEqual(["pemasok"]);
+    });
+    it("learns from a later message, and forgets everything on a reset", async () => {
+      const { service } = setup();
+      const { done, cookie } = await start(service, "S1");
+      await (await service.ask(post({ message: "Cari cara lain, jangan pakai promo" }, cookie), done.runId)).text();
+      expect((await items(service, cookie)).map((i) => i.id)).toEqual(["promo"]);
+      await service.reset(post({ scenarioId: "S1" }, cookie));
+      expect(await items(service, cookie)).toEqual([]);
+    });
+    it("remembers other bans, and a question changes nothing", async () => {
+      const { service } = setup();
+      const response = await service.start(post({ goal: `${S1}. Jangan ganti pemasok, tanpa promo`, scenarioId: "S1" }));
+      const cookie = cookieOf(response);
+      const { runId } = (await response.text()).trim().split("\n").map((line) => JSON.parse(line)).find((e) => e.type === "done");
+      await (await service.ask(post({ message: "Kenapa harus pakai promo?" }, cookie), runId)).text();
+      expect((await items(service, cookie)).map((i) => [i.id, i.kind])).toEqual([["promo", "larangan"], ["pemasok", "larangan"]]);
+      await forget(service, "pemasok", cookie);
+      expect((await items(service, cookie)).map((i) => i.id)).toEqual(["promo"]);
+    });
+    it("asks again when a new month is in", async () => {
+      const { service } = setup();
+      const { done, cookie } = await start(service, "S1");
+      await refuse(service, done, cookie);
+      await service.nextMonth(post({ scenarioId: "S1", outcome: "sesuai" }, cookie));
+      expect(await items(service, cookie)).toEqual([]);
+    });
+    it("belongs to one visitor", async () => {
+      const { service } = setup();
+      const { done, cookie } = await start(service, "S1");
+      await refuse(service, done, cookie);
+      const stranger = (await start(service, "S2")).cookie;
+      expect(await items(service, stranger)).toEqual([]);
+      await forget(service, done.runId, stranger);
+      expect(await items(service, cookie)).toHaveLength(1);
+    });
+  });
+
   describe("customer groups and offers", () => {
     it("come without a run", async () => {
       const ideas = await (await setup().service.ideas(get("S1"))).json();
@@ -497,6 +573,7 @@ describe.each<[string, () => AgentStore]>([
         ["price", service.movePrice(post({ percent: 10 }, viewer), done.runId)],
         ["contact", service.contactOpened(post({ channel: "email" }, viewer), done.runId)],
         ["reset", service.reset(post({ scenarioId: id }, viewer))],
+        ["forget", service.forget(post({ scenarioId: id, id: "promo" }, viewer))],
         ["upload", service.upload(post({ info: INFO, files: files(TWO_MONTHS) }, viewer))],
         ["delete", service.deleteUpload(post({}, viewer), id)],
         ["month", service.nextMonth(post({ scenarioId: "S1", outcome: "sesuai" }, viewer))],

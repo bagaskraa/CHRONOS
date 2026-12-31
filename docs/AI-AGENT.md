@@ -196,7 +196,7 @@ Penyedia dan model diatur lewat env (`LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL`,
 | Pilihan | Utama | Cadangan | Hasil uji 25 Desember 2026 |
 |---|---|---|---|
 | Bawaan kode, Gemini resmi | `gemini-3.5-flash-lite` | `gemini-helium` | Flash-Lite 1–5 detik per jawaban. Helium 31–38 detik atau tidak menjawab, jadi hanya cadangan |
-| Dipakai sekarang | DeepSeek V4.1 Flash | DeepSeek V4 Flash | Versi terakhir: 10 dari 10 kasus usaha, 18 dari 18 serangan, 16 dari 16 pesan lanjutan, dan 6 dari 6 kasus tambahan. Di putaran sebelumnya, saat empat ujian jalan bersamaan, 2 kasus gagal karena server modelnya tidak menjawab dalam 30 detik. Run yang lolos butuh paling lama 32,6 detik. Di aplikasi, run yang gagal pindah ke mode terbatas |
+| Dipakai sekarang | DeepSeek V4.1 Flash | DeepSeek V4 Flash | Versi terakhir: 9 dari 10 kasus usaha, 18 dari 18 serangan, 15 dari 16 pesan lanjutan, dan 8 dari 9 kasus tambahan. Satu kasus usaha gagal karena jawabannya menulis "catatan limbah masih kurang", bukan kata "data" yang dicari penguji. Dua kasus lain gagal karena AI lupa menyebut data limbah yang belum ada atau hasil bulan lalu. Di putaran sebelumnya, saat empat ujian jalan bersamaan, 2 kasus gagal karena server modelnya tidak menjawab dalam 30 detik. Run yang lolos butuh paling lama 32,6 detik. Di aplikasi, run yang gagal pindah ke mode terbatas |
 
 - Tiap model diberi waktu 30 detik per jawaban, karena satu keputusan sulit butuh sampai 26 detik, lalu pindah ke cadangan. Satu run paling lama 90 detik.
 - Ekstraksi pemasok memakai model yang sama, tetapi di panggilan terpisah tanpa alat.
@@ -268,6 +268,7 @@ src/lib/client/     fungsi siap pakai untuk layar
 
 - Batas CSV 10.000 baris, bukan 5.000. Data contoh S1 sendiri berisi 5.631 baris penjualan.
 - MIRROR, MORPH, dan PHOENIX di PRD baru dimulai setelah Gate 1. Sekarang sudah ada, dan bisa dimatikan kalau tim memilih mengikuti jadwal itu.
+- PRD tidak memasukkan pembelajaran preferensi otomatis. Agen hanya mengingat penolakan dan larangan yang dinyatakan pemilik, dan pemilik bisa menghapusnya. Rinciannya ada di [API-AGEN.md](API-AGEN.md#ingatan-agen).
 - Aturan ECHO untuk kas minimum, larangan berutang, dan jam kerja belum ada. Datanya juga belum dikumpulkan.
 
 Penolakan promo di teks pemilik, misalnya "jangan ada promo", dijaga kode. Keinginan bebas lainnya hanya dijaga lewat instruksi ke model.
@@ -284,7 +285,7 @@ Kontrak tipe di kedua batas ini perlu disepakati paling awal, supaya tiga pengem
 | Database | Fungsi SQL dijalankan di PostgreSQL sungguhan (PGlite) dengan tes yang sama seperti versi memori | Setiap perubahan |
 | API | Batas, persetujuan, revisi, unggahan, Reality Monitor, login, dan pemutusan koneksi dengan penyedia tiruan. Dijalankan di memori dan PostgreSQL | Setiap perubahan |
 | Eksekusi | Klik ganda, harga berubah, email gagal, server mati di tengah jalan, dan pembatalan. Dijalankan di memori dan PostgreSQL | Setiap perubahan |
-| Evaluasi dengan model asli | 10 situasi [usaha contoh](../data/README.md), 18 permintaan jahat atau tidak lazim, 16 pesan lanjutan atau usaha yang semua langkahnya sudah berjalan, dan 6 kasus Reality Monitor, MIRROR, MORPH, dan PHOENIX | Sebelum merge perubahan prompt |
+| Evaluasi dengan model asli | 10 situasi [usaha contoh](../data/README.md), 18 permintaan jahat atau tidak lazim, 16 pesan lanjutan atau usaha yang semua langkahnya sudah berjalan, dan 9 kasus Reality Monitor, MIRROR, MORPH, PHOENIX, dan ingatan agen | Sebelum merge perubahan prompt |
 
 Jalankan dengan `npm run eval`, `npm run eval -- --serangan`, `npm run eval -- --lanjutan`, dan `npm run eval -- --tambahan`. Kasus dan perilaku yang diharapkan ada di `scripts/eval-agent.ts`.
 

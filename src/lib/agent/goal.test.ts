@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { asksForStep, isQuestion, wantsAnswer, parseLaterTarget, parseTargetProfit, refusesPromo } from "@/lib/agent/goal";
+import { asksForStep, isQuestion, wantsAnswer, parseLaterTarget, parseTargetProfit } from "@/lib/agent/goal";
 
 describe("parseTargetProfit", () => {
   it.each([
@@ -115,15 +115,4 @@ describe("a later message", () => {
   it.each(["Kalau tanpa promo gimana?", "Gimana caranya naikin laba?", "Naikkan laba dong"])("%s wants a step", (t) => expect(wantsAnswer(t)).toBe(false));
   it.each(["Coba cara lain", "cariin yang lain dong", "Jangan pakai promo", "lanjutkan"])("%s asks for a step", (t) => expect(asksForStep(t)).toBe(true));
   it.each(["makasih ya", "oh gitu", "Kenapa ganti pemasok?"])("%s does not", (t) => expect(asksForStep(t)).toBe(false));
-
-  it.each([
-    "jangan pakai promo", "Laba 25 juta, tanpa promo", "ga mau bikin paket", "gak usah promo", "I want no promo", "jangan kasih diskon", "tidak ingin ada promo lagi",
-  ])("%s rules promos out", (t) => expect(refusesPromo([t])).toBe(true));
-  it.each([
-    "Mau bikin promo biar rame", "tanpa naikin harga tapi pakai promo", "Tanpa naikin harga, bikin promo", "jangan hapus promo", "jangan lupa promo", "jangan kurangi diskon", "jangan cuma promo", "Naikkan laba",
-  ])("%s does not", (t) => expect(refusesPromo([t])).toBe(false));
-  it("lets the latest word about promos count", () => {
-    expect(refusesPromo(["tanpa promo", "yaudah boleh promo deh", "makasih"])).toBe(false);
-    expect(refusesPromo(["mau promo", "eh jangan promo"])).toBe(true);
-  });
 });

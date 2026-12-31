@@ -36,7 +36,7 @@ Saat layanan email diaktifkan, gunakan satu proses persisten `npm run outbox` at
 | `npm test` | Unit test (Vitest) |
 | `npm run data` | Buat ulang data sintetis dan ringkasannya di `data/` |
 | `npm run agent -- S1` | Coba agen di terminal dengan AI tiruan, tanpa API key. Tambah `--asli` untuk memakai AI asli |
-| `npm run eval` | Uji AI asli di 10 situasi. Butuh `LLM_API_KEY`. Tambah `-- --serangan` untuk 18 permintaan jahat dan tidak lazim, `-- --lanjutan` untuk 16 pesan lanjutan, `-- --tambahan` untuk 6 kasus Reality Monitor, MIRROR, MORPH, dan PHOENIX, `-- 3` untuk tiga putaran, atau `-- --tiruan` untuk AI tiruan |
+| `npm run eval` | Uji AI asli di 10 situasi. Butuh `LLM_API_KEY`. Tambah `-- --serangan` untuk 18 permintaan jahat dan tidak lazim, `-- --lanjutan` untuk 16 pesan lanjutan, `-- --tambahan` untuk 9 kasus Reality Monitor, MIRROR, MORPH, PHOENIX, dan ingatan agen, `-- 3` untuk tiga putaran, atau `-- --tiruan` untuk AI tiruan |
 | `npm run build` | Build produksi |
 
 ## Struktur

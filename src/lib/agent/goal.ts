@@ -89,13 +89,3 @@ export const asksForStep = (text: string) => STEP.test(text) && !isQuestion(text
 const ASKS_WHY = /\b(?:kenapa|knp|mengapa|napa|kok|berapa|dari mana|why)\b/i;
 /** "Kenapa laba turun?" wants an answer, and "kalau tanpa promo gimana?" wants something tested. */
 export const wantsAnswer = (text: string) => isQuestion(text) && (ASKS_WHY.test(text) || !STEP.test(text));
-
-const REFUSAL = "jangan|tanpa|no|without|(?:ga|gak|nggak|ngga|enggak|tidak|tak)\\s+(?:usah|mau|ingin|pengen|pengin|boleh|perlu|suka)";
-/** These start another thought: "tanpa naikin harga tapi pakai promo". */
-const OTHER_THOUGHT = "tapi|tetapi|dan|pakai|pake|bikin|buat|harga|karyawan|pecat|matikan|hentikan|hapus|stop|kurangi|cuma|hanya|lupa";
-const NO_PROMO = new RegExp(`\\b(?:${REFUSAL})\\b(?:\\s+(?:pakai|pake|bikin|buat)(?:in|kan)?\\b)?(?:(?!\\b(?:${OTHER_THOUGHT})\\b)[^,.;!?]){0,25}\\b(?:promo|promosi|paket|bundling|diskon)`, "i");
-const PROMO = /\b(?:promo|promosi|paket|bundling|diskon)/i;
-/** The owner's own words can rule promos out. The latest message about promos counts. */
-export function refusesPromo(messages: string[]): boolean {
-  return NO_PROMO.test(messages.findLast((m) => PROMO.test(m)) ?? "");
-}

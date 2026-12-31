@@ -1,7 +1,8 @@
 import { ALL_FEATURES, type Features } from "@/lib/agent/features";
 import { FactStore } from "@/lib/agent/facts";
-import { parseTargetProfit, refusesPromo } from "@/lib/agent/goal";
+import { parseTargetProfit } from "@/lib/agent/goal";
 import { cleanGoal } from "@/lib/agent/guard";
+import { bansFor, NO_MEMORY, refusalsFor, type OwnerMemory } from "@/lib/agent/memory";
 import { openingMessages } from "@/lib/agent/prompt";
 import { addOffers, describeInput, describeTools, investigate, openTools, recoveryPlan, runTool, testBranches, type RunState } from "@/lib/agent/tools";
 import type { AgentEvent, AgentModule, Ending, FollowUp, InEffect, Message, Model, Revision, RunResult } from "@/lib/agent/types";
@@ -42,6 +43,8 @@ export type RunInput = {
   /** How the approved actions turned out this month. */
   report?: RealityReport | null;
   features?: Features;
+  /** What the owner said and decided in earlier runs. */
+  memory?: OwnerMemory;
 };
 
 /** Rejects as soon as time is up, even when the work itself ignores the signal. */
@@ -124,9 +127,13 @@ export async function runAgent(input: RunInput): Promise<RunResult> {
 
   const now = computePeriodResult(dataset, dataset.current);
   const features = input.features ?? ALL_FEATURES;
-  const noPromo = refusesPromo([goal, ...(input.followUp ? [...input.followUp.history.map((h) => h.question), input.followUp.question] : [])]);
   const strategy = module === "chronos";
-  const ideas = strategy && features.morph && !noPromo ? offerIdeas(dataset) : [];
+  const memory = input.memory ?? NO_MEMORY;
+  // The other rooms explain or compare. A refusal must not hide a supplier or change a saved strategy there.
+  const { bans, recalled } = strategy
+    ? bansFor(memory, [goal, ...(input.followUp ? [...input.followUp.history.map((h) => h.question), input.followUp.question] : [])])
+    : { bans: [], recalled: [] };
+  const ideas = strategy && features.morph && !bans.includes("promo") ? offerIdeas(dataset) : [];
   const state: RunState = {
     dataset,
     module,
@@ -151,7 +158,9 @@ export async function runAgent(input: RunInput): Promise<RunResult> {
     inEffect: input.inEffect ?? { changes: [], samples: [], tasks: [] },
     message: input.followUp?.question ?? goal,
     isFollowUp: input.followUp !== undefined,
-    noPromo,
+    bans,
+    refusals: strategy ? refusalsFor(memory, dataset.current.end) : [],
+    recalledBans: recalled,
     personas: strategy && features.mirror ? personas(dataset) : [],
     offerIdeas: ideas,
     hasSeenIdeas: false,

@@ -1,5 +1,7 @@
 import { z } from "zod";
 import { formatRupiah, type FactStore } from "@/lib/agent/facts";
+import { BAN_NAMES, isBanned, type Ban } from "@/lib/agent/bans";
+import { actionText, refusalOf, unitPrice, type Refusal } from "@/lib/agent/memory";
 import { checkClaims, checkOwnerText, claimsTarget } from "@/lib/agent/guard";
 import { asksForStep, isQuestion, wantsAnswer } from "@/lib/agent/goal";
 import type { AgentEvent, AgentModule, InEffect, Proposal, ProposedAction, RecoveryPlan, TaskName, ToolDefinition, ToolEnding } from "@/lib/agent/types";
@@ -42,8 +44,12 @@ export type RunState = {
   /** The owner's latest words: the goal, or what they wrote after a result. */
   message: string;
   isFollowUp: boolean;
-  /** The owner wrote that they want no promo. */
-  noPromo: boolean;
+  /** What the owner wrote that they do not want. */
+  bans: Ban[];
+  /** Proposals that the owner turned down in earlier runs on the same numbers. */
+  refusals: Refusal[];
+  /** The bans that come from an earlier run. */
+  recalledBans: Ban[];
   /** Empty when MIRROR or MORPH is switched off. */
   personas: Persona[];
   offerIdeas: OfferIdea[];
@@ -168,9 +174,30 @@ function simulateAll(state: RunState, inputs: BranchInput[]): BranchResult[] {
   return results;
 }
 
+const LEVER_NAMES: Record<Lever["type"], string> = {
+  switch_supplier: "Ganti pemasok", reduce_waste: "Kurangi bahan terbuang", bundle: "Paket hemat", promo: "Promo jam sepi", reduce_discount: "Kurangi diskon",
+};
+
+/** What the owner turned down may not raise an estimate either. A branch that loses a part gets a name that fits what is left. */
+function withoutRefused(state: RunState, given: BranchDraft[]): { drafts: BranchDraft[]; dropped: string[] } {
+  const dropped = new Set<string>();
+  const drafts = given.flatMap(({ name, levers }) => {
+    const left = levers.filter((lever) => {
+      const action = stepOf(state, lever);
+      if (!action || !isRefused(state, action)) return true;
+      dropped.add(LEVER_NAMES[lever.type]);
+      return false;
+    });
+    if (left.length === levers.length) return [{ name, levers }];
+    return left.length > 0 ? [{ name: left.map((l) => LEVER_NAMES[l.type]).join(", "), levers: left }] : [];
+  });
+  return { drafts, dropped: [...dropped] };
+}
+
 /** Calculates the branches, stores them for the proposal, and returns what the model may see. */
-export function testBranches(state: RunState, drafts: BranchDraft[]) {
+export function testBranches(state: RunState, given: BranchDraft[]) {
   const { facts } = state;
+  const { drafts, dropped } = withoutRefused(state, given);
   // A, B, C, ... across the whole run, so an id never points to two branches.
   const inputs = drafts.map((draft, i) => ({ ...draft, id: String.fromCharCode(65 + state.branches.size + i) }));
   const branches = simulateAll(state, inputs);
@@ -184,6 +211,7 @@ export function testBranches(state: RunState, drafts: BranchDraft[]) {
         langkah: recovery.steps.map(({ action }) => (action.type === "aktifkan_promo" ? action.promo : action.type === "jadwalkan_tugas" ? action.task : action.type)),
       },
     }),
+    ...(dropped.length > 0 && { dikeluarkan_karena_ditolak_pemilik: dropped }),
     tanpa_perubahan: facts.add("baseline.profit", state.now.profit),
     cabang: branches.map((b, i) => {
       const ref = `branch_${b.id.toLowerCase()}`;
@@ -262,11 +290,28 @@ function stepOf(state: RunState, lever: Lever, offerId?: string): ProposedAction
   }
 }
 
+/** The owner said no to this, now or in an earlier run. */
+const isRefused = (state: RunState, action: ProposedAction) =>
+  (state.rejected !== null && isSameAction(state.rejected, action)) || isBanned(state.bans, action) || (refusalOf(state.refusals, action)?.counts ?? false);
+
+const listed = new Intl.ListFormat("id-ID");
+/** Says what the agent still knows from earlier runs. The code writes this, so it is never forgotten and never made up. */
+function recall(state: RunState, proposed: ProposedAction | null): string {
+  if (state.isFollowUp || state.rejected) return "";
+  const earlier = proposed && refusalOf(state.refusals, proposed);
+  if (earlier && proposed.type === "pesan_sampel" && earlier.refusal.action.type === "pesan_sampel") {
+    return `Kamu pernah menolak ${actionText(proposed)}, tapi harganya turun dari ${formatRupiah(unitPrice(earlier.refusal.action))} ke ${formatRupiah(unitPrice(proposed))} per ${proposed.unit}. `;
+  }
+  const said = [...state.refusals.filter((r) => isRefused(state, r.action) && !isBanned(state.recalledBans, r.action)).slice(0, 2).map((r) => actionText(r.action)), ...state.recalledBans.map((ban) => BAN_NAMES[ban])];
+  return said.length > 0 ? `Kamu pernah menolak ${listed.format(said)}${proposed ? ", jadi ini langkah lain" : ""}. ` : "";
+}
+
 /** Why this step may not be proposed, or null. `lever` is the strategy it starts. */
 function refusal(state: RunState, action: ProposedAction, lever: Lever | null): ToolError | null {
   if (state.rejected && isSameAction(state.rejected, action)) return new ToolError("Pemilik sudah menolak tindakan ini. Pilih tindakan lain.");
   if (isInEffect(state.inEffect, action)) return new ToolError("Tindakan ini sudah berjalan. Pilih tindakan lain.");
-  if (state.noPromo && action.type === "aktifkan_promo") return new ToolError("Pemilik menulis bahwa ia tidak mau promo. Pilih tindakan lain.");
+  if (refusalOf(state.refusals, action)?.counts) return new ToolError("Pemilik pernah menolak tindakan ini. Pilih tindakan lain.");
+  if (isBanned(state.bans, action)) return new ToolError("Pemilik menulis bahwa ia tidak mau tindakan ini. Pilih tindakan lain.");
   // The rest of the branch can hide a step that brings nothing, such as a sample from a more expensive supplier.
   if (lever && simulate(state, [{ id: "X", name: "x", levers: [lever] }]).branches[0].profit.base <= state.now.profit) {
     return new ToolError("Tindakan ini sendirian tidak menambah laba. Pilih tindakan lain dari cabang ini.");
@@ -346,6 +391,11 @@ export function investigate(state: RunState) {
   };
 }
 
+function isOfferRefused(state: RunState, offer: SupplierOffer): boolean {
+  const action = stepOf(state, { type: "switch_supplier", supplierId: offer.id });
+  return action !== null && isRefused(state, action);
+}
+
 /** Stores the best offers for an ingredient and describes them for the model. */
 export function addOffers(state: RunState, ingredient: string, offers: SupplierOffer[]) {
   const used = state.now.ingredients.find((i) => i.ingredient === ingredient);
@@ -376,6 +426,7 @@ export function addOffers(state: RunState, ingredient: string, offers: SupplierO
         harus_beli_lebih_dari_kebutuhan: cost.leftover > 0,
         sisa_keburu_rusak: !cost.leftoverUsable,
         belum_terverifikasi: cost.unverified,
+        ...(isOfferRefused(state, offer) && { pernah_ditolak_pemilik: true }),
       };
     }),
   };
@@ -409,7 +460,7 @@ const TOOLS: Record<string, Tool> = {
     description: "Cari pemasok lain untuk satu bahan dan hitung biaya sampai tempat usaha. Satu kali per bahan, paling banyak dua bahan, jadi pilih yang paling berpengaruh.",
     isOpen: (state) => state.module === "doppelganger"
       ? state.searched.size === 0 && state.now.ingredients.some((i) => i.ingredient === state.ingredient)
-      : state.targetProfit !== null && state.searched.size < MAX_SEARCHES && state.now.ingredients.some((i) => !state.searched.has(i.ingredient)),
+      : state.targetProfit !== null && !state.bans.includes("pemasok") && state.searched.size < MAX_SEARCHES && state.now.ingredients.some((i) => !state.searched.has(i.ingredient)),
     parameters: z.strictObject({ ingredient: z.string().min(1) }),
     async run(state, { ingredient }, signal) {
       if (state.module === "doppelganger" && ingredient !== state.ingredient) throw new ToolError("Cari hanya bahan_pilihan dari pemilik.");
@@ -454,7 +505,9 @@ const TOOLS: Record<string, Tool> = {
         const fallback = `Strategi ${String.fromCharCode(65 + state.branches.size + i)}`;
         return { name: ownerText(state, "simulate_branches", name, fallback), levers };
       });
-      return { result: testBranches(state, drafts) };
+      const result = testBranches(state, drafts);
+      if (result.cabang.length === 0) throw new ToolError("Pemilik menolak semua strategi di cabang ini. Uji strategi lain, atau ajukan tugas dengan propose_task.");
+      return { result };
     },
   }),
 
@@ -510,10 +563,14 @@ const TOOLS: Record<string, Tool> = {
       const { result, levers } = branch;
       if (result.profit.base <= state.now.profit) throw new ToolError(`Cabang ${branchId} tidak lebih baik dari tanpa perubahan.`);
 
-      const lever = levers.find((l) =>
-        action.type === "pesan_sampel" ? l.type === "switch_supplier" && l.supplierId === action.supplierId : l.type === LEVER_OF[action.type === "aktifkan_promo" ? action.promo : action.type],
-      );
-      if (!lever) throw new ToolError(`Tindakan ini bukan bagian dari cabang ${branchId}.`);
+      const asked: Lever = action.type === "pesan_sampel"
+        ? { type: "switch_supplier", supplierId: action.supplierId }
+        : { type: LEVER_OF[action.type === "aktifkan_promo" ? action.promo : action.type] };
+      const lever = levers.find((l) => l.type === asked.type && (l.type !== "switch_supplier" || l.supplierId === (asked as typeof l).supplierId));
+      if (!lever) {
+        const step = stepOf(state, asked);
+        throw new ToolError(step && isRefused(state, step) ? "Pemilik sudah menolak tindakan ini. Pilih tindakan lain." : `Tindakan ini bukan bagian dari cabang ${branchId}.`);
+      }
       const ideaId = action.type === "aktifkan_promo" ? action.ideaId : undefined;
       if (ideaId !== undefined && !state.offerIdeas.some((i) => i.id === ideaId && i.kind === lever.type)) throw new ToolError(`Ide tidak dikenal untuk ${lever.type}: ${ideaId}`);
       const proposed = stepOf(state, lever, ideaId);
@@ -530,7 +587,7 @@ const TOOLS: Record<string, Tool> = {
       const needsLow = !result.meetsTarget && result.profit.base >= state.targetProfit!;
       const admitsGap = result.certain || (/\b(?:data|catatan)\b/i.test(explanation) && (!needsLow || explanation.includes(formatRupiah(result.profit.low))));
       const isThereAlready = hasReachedTarget(state) && !/\bsudah\b/i.test(explanation);
-      const intro = isThereAlready ? `Laba sekarang ${formatRupiah(state.now.profit)} sudah mencapai target. ` : "";
+      const intro = recall(state, proposed) + (isThereAlready ? `Laba sekarang ${formatRupiah(state.now.profit)} sudah mencapai target. ` : "");
       const proposal: Proposal = {
         status: "menunggu_persetujuan",
         branchId,
@@ -569,7 +626,7 @@ const TOOLS: Record<string, Tool> = {
       const proposal: Proposal = {
         status: "menunggu_persetujuan",
         action: taskAction(state, task),
-        reason: ownerText(state, "propose_task", reason, fallback, { topic: ABOUT_BUSINESS, isTargetMissed: isTargetMissed(state) }),
+        reason: recall(state, taskAction(state, task)) + ownerText(state, "propose_task", reason, fallback, { topic: ABOUT_BUSINESS, isTargetMissed: isTargetMissed(state) }),
         branchId: null,
         branchName: null,
         profit: null,
@@ -653,7 +710,7 @@ const TOOLS: Record<string, Tool> = {
         }
       }
       const fallback = "Belum ada tindakan yang cukup aman untuk diusulkan dari data yang ada.";
-      return { result: { ok: true }, ending: { status: "tanpa_usulan", reason: ownerText(state, "finish", reason, fallback, { topic: ABOUT_BUSINESS }) } };
+      return { result: { ok: true }, ending: { status: "tanpa_usulan", reason: recall(state, null) + ownerText(state, "finish", reason, fallback, { topic: ABOUT_BUSINESS }) } };
     },
   }),
 };
