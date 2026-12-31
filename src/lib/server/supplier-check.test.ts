@@ -74,9 +74,19 @@ it("rejects stock in a different dimension", async () => {
   await expect(actions.moveSupply(run.record, { active: true, availableMl: 2000 })).rejects.toThrow("tidak_valid");
 });
 
-it("holds an unverified web offer for manual contact", async () => {
+it("orders a sample of a web offer at the demo supplier and writes to the team only", async () => {
+  const { approve, actions, fetch, store } = fixture();
+  expect(await actions.carryOut(await approve(true))).toMatchObject({ status: "approved", execution: { order: { cost: 40_000 } } });
+  expect((await store.readWorld("rina", "S1"))!.world.orders).toHaveLength(1);
+  const [, init] = fetch.mock.calls[0] as unknown as [string, RequestInit];
+  expect(JSON.parse(String(init.body)).to).toEqual(["team@example.test"]);
+});
+
+it("still holds a web offer when its demo stock runs out, and leaves the contact to the owner", async () => {
   const { approve, actions, fetch } = fixture();
-  expect(await actions.carryOut(await approve(true))).toMatchObject({ status: "dibatalkan_aturan", contact: { whatsapp: expect.any(String) } });
+  const run = await approve(true);
+  await actions.moveSupply(run.record, { active: true, availableMl: 1000 });
+  expect(await actions.carryOut(run)).toMatchObject({ status: "dibatalkan_aturan", contact: { whatsapp: expect.any(String) } });
   expect(fetch).not.toHaveBeenCalled();
 });
 

@@ -120,9 +120,9 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
 
   function inspectSupply(world: World, record: RunRecord, action: SampleAction) {
     const offer = record.result.offers.find((o) => o.id === action.supplierId);
-    const synthetic = isExample(record.scenarioId) && offer && !offer.source;
+    // Every order goes to the demo supplier, also under a name from the web. The owner contacts the real one.
     const stock = stockAmount(action);
-    const supply: Supply = world.supplies?.[action.supplierId] ?? (stock && synthetic
+    const supply: Supply = world.supplies?.[action.supplierId] ?? (stock && offer
       ? { active: true, [stock.field]: 100_000 } : { active: false });
     const available = stock ? supply[stock.field] ?? null : null;
     const price = world.quotes[quoteKey(action)] ?? world.quotes[record.id] ?? action.cost;
@@ -133,9 +133,7 @@ export function executor({ config, store, log, now, fetch }: ExecutorDeps) {
   async function unavailable(record: RunRecord, action: SampleAction): Promise<Outcome> {
     const { owner, scenarioId, id } = record;
     const offer = record.result.offers.find((o) => o.id === action.supplierId);
-    const detail = offer?.source
-      ? "Stok web belum terkonfirmasi. Hubungi pemasok secara manual."
-      : "Pemasok tidak aktif atau stok simulasi tidak mencukupi. Pilih pemasok lain.";
+    const detail = "Pemasok tidak aktif atau stok simulasi tidak mencukupi. Pilih pemasok lain.";
     if (!(await store.reopen(record, null))) throw new RequestError("sudah_diputuskan");
     const supplies = await change(owner, scenarioId, (world) => ({
       world: addEvent(drop(world, id), id, "dibatalkan_aturan", now(), detail), result: world.supplies,

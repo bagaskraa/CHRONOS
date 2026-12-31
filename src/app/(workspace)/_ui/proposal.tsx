@@ -10,14 +10,17 @@ import { Currency, Fact, Icon, Modal, Notice, Primary } from "./parts";
 import { useDesk } from "./workspace";
 
 function Impact({ action: a }: { action: ProposedAction }) {
+  const { view } = useDesk();
+  const fromWeb = a.type === "pesan_sampel" && !!view?.run.result.offers.find(o => o.id === a.supplierId)?.source;
   if (a.type === "pesan_sampel") return <>
     <div className="facts">
-      <Fact title="Pemasok tiruan">{a.supplierName}</Fact>
+      <Fact title={fromWeb ? "Pemasok dari web" : "Pemasok tiruan"}>{a.supplierName}</Fact>
       <Fact title="Jumlah">{num(a.quantity)} {a.unit} {a.ingredient}</Fact>
       <Fact title={a.shippingKnown ? "Biaya termasuk ongkir" : "Biaya di luar ongkir"}>{money(a.cost)}</Fact>
       <Fact title="Batas termasuk ongkir">{money(a.maxCost)}</Fact>
     </div>
     {!a.shippingKnown && <Notice>Ongkir belum diketahui.</Notice>}
+    {fromWeb && <Notice>Stok asli belum dicek. Pesanan dicatat di sistem demo dan tidak dikirim ke {a.supplierName}. Hubungi mereka sendiri setelah kamu setuju.</Notice>}
   </>;
   if (a.type === "jadwalkan_tugas") return <p>Tugas untuk tim selama {a.days} hari. Tanpa biaya.</p>;
   if (a.type === "aktifkan_promo" && a.offer) return <div className="facts">
