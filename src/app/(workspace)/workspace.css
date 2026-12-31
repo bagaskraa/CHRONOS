@@ -115,7 +115,7 @@
   legend { padding-bottom: 11px; }
   .checks label, .check { display: flex; align-items: center; gap: 10px; font-weight: 420; cursor: pointer; }
   input[type=checkbox] { width: 17px; height: 17px; accent-color: var(--accent); cursor: pointer; flex: none; }
-  dialog { margin: auto; width: min(92%,510px); border-radius: 20px; max-height: 87dvh; color: var(--ink); background: var(--paper); border: 1px solid var(--line); }
+  dialog { margin: auto; text-align: left; width: min(92%,510px); border-radius: 20px; max-height: 87dvh; color: var(--ink); background: var(--paper); border: 1px solid var(--line); }
   dialog > div { padding: var(--pad); }
   dialog::backdrop { background: #1c191758; }
   .options { max-height: 46dvh; overflow-y: auto; overscroll-behavior: contain; }

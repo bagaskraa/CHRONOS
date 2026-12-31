@@ -5,6 +5,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "re
 import { chronos, type Goal, type RunView } from "@/lib/client/chronos";
 import { WELCOME } from "@/lib/agent/welcome";
 import { amountIn, business, human, ingredientPriceMissing, money, period, time } from "../_ui/format";
+import { JudgeCode } from "../_ui/judge";
 import { Loading } from "../_ui/loader";
 import { Currency, Fact, Heading, Icon, Notice, Primary } from "../_ui/parts";
 import { Preferences } from "../_ui/preferences";
@@ -196,6 +197,7 @@ function Workspace({ room, active, source, worry, past }: Props & { active?:Room
             <Primary busy={busy} disabled={!message.trim()}>{run ? "Kirim pesan" : config.submit}</Primary>
             {run && mode === "terbatas" && <small>Mode terbatas hanya merangkum data. Pertanyaan bebas memerlukan mode AI.</small>}
             {room === "chronos" && <small>Pesan tidak memberi persetujuan. Tinjau tindakan di Ruang Keputusan.</small>}
+            <JudgeCode />
           </form>}
       </section>
       {past}

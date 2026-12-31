@@ -10,6 +10,7 @@ import { sameAccount, shouldWelcome } from "../beranda/entry";
 import type { Intro } from "../beranda/intro";
 import { isStrategy, replacedProposal, rooms } from "../ruang/session";
 import { actionName } from "./format";
+import { useJudge } from "./judge";
 
 export function errorText(error: unknown) {
   return error instanceof ChronosError ? error.message : "Koneksi terputus. Periksa jaringan lalu coba lagi.";
@@ -146,6 +147,10 @@ function useControls(scope: Scope, initial: Startup) {
   useEffect(() => () => abort.current?.controller.abort(), []);
   const [running, setRunning] = useState<Place | null>(null);
   const canWrite = account.role === "owner";
+  const judging = useJudge() !== "";
+  // The server counts the public tries here, and those do not stop a judge.
+  const quota = judging && (data.quota.reason === "jatah_habis" || data.quota.reason === "jatah_demo_habis")
+    ? { ...data.quota, mode: "ai" as const } : data.quota;
   const newcomer = shouldWelcome({ sample: "seed" in data.twin.dataCard, canWrite, started: data.profile.started,
     activity: data.sessions.length + data.shop.history.length });
   const view = selection?.view;
@@ -368,7 +373,7 @@ function useControls(scope: Scope, initial: Startup) {
   }
 
   return {
-    ...scope, ...data, newcomer, intro, meet, uploads, savedUpload, entry, entries, view, latest, record: record ?? latest, approval, now, outdated, evidence: selection?.evidence,
+    ...scope, ...data, quota, judging, newcomer, intro, meet, uploads, savedUpload, entry, entries, view, latest, record: record ?? latest, approval, now, outdated, evidence: selection?.evidence,
     expired, waiting, reminders, events, busy, running: running === "page", unsaved, canWrite, error: noticePath === path ? error : "", message: noticePath === path ? message : "",
     chatting: running === "chat", chatError: noticePath === "chat" ? error : "",
     task, stream, decision, remember, review, openRecord, refresh, reset, saveProfile, reloadSessions, stop: () => abort.current?.controller.abort(),

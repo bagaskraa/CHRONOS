@@ -41,10 +41,34 @@ async function call<T>(method: string, path: string, body?: unknown): Promise<T>
   return response.json();
 }
 
+const JUDGE = "chronos:judge";
+const judgeListeners = new Set<() => void>();
+
+/** The code that lets a judge use the quota kept for judges. It stays in this tab, and goes along with every analysis. */
+export const judgeCode = {
+  read: () => typeof sessionStorage === "undefined" ? "" : sessionStorage.getItem(JUDGE) ?? "",
+  save(code: string) {
+    if (code) sessionStorage.setItem(JUDGE, code);
+    else sessionStorage.removeItem(JUDGE);
+    judgeListeners.forEach(changed => changed());
+  },
+  watch(changed: () => void) {
+    judgeListeners.add(changed);
+    return () => { judgeListeners.delete(changed); };
+  },
+};
+
 /** Calls `onEvent` for every step while the agent works, and ends with the last one. Aborting the signal stops the agent. */
-async function stream(path: string, body: unknown, onEvent: (event: StreamEvent) => void, signal?: AbortSignal): Promise<Done> {
-  const response = await send("POST", path, body, signal);
-  if (!response.ok) throw await errorFrom(response);
+async function stream(path: string, body: object, onEvent: (event: StreamEvent) => void, signal?: AbortSignal): Promise<Done> {
+  // The server takes an empty code for a wrong one.
+  const code = judgeCode.read();
+  const response = await send("POST", path, code ? { ...body, judgeCode: code } : body, signal);
+  if (!response.ok) {
+    const error = await errorFrom(response);
+    // A wrong code would stop every next analysis too.
+    if (error.code === "kode_salah") judgeCode.save("");
+    throw error;
+  }
   const reader = response.body!.pipeThrough(new TextDecoderStream()).getReader();
   let rest = "";
   let result: Done | null = null;
@@ -69,7 +93,7 @@ const about = (path: string, scenarioId: string) => `/api/agent/${path}?scenario
 
 export type Done = Extract<StreamEvent, { type: "done" }>;
 export type Goal = {
-  goal: string; scenarioId: string; targetProfit?: number; rules?: OwnerRules; judgeCode?: string;
+  goal: string; scenarioId: string; targetProfit?: number; rules?: OwnerRules;
   module?: AgentModule; ingredient?: string; sourceId?: string; changes?: AssumptionChange[];
 };
 export type DecisionAnswer =

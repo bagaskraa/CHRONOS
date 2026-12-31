@@ -126,7 +126,7 @@ export function Shell({ path, children }: { path?: string; children: ReactNode }
 }
 
 function Frame({ children }: { children: ReactNode }) {
-  const { twin, account, quota, canWrite, newcomer, message, error, running, chatting, dismiss, busy, task, open } = useDesk();
+  const { twin, account, quota, judging, canWrite, newcomer, message, error, running, chatting, dismiss, busy, task, open } = useDesk();
   const path = usePathname();
   const replay = useSearchParams().has("sambutan");
   const router = useRouter();
@@ -165,7 +165,7 @@ function Frame({ children }: { children: ReactNode }) {
       {busy && !running && !chatting && <p className="working" role="status"><Loader size={22} />Memproses…</p>}
       {!auth && <footer className="between">
         <span>{empty ? "Belum ada data usaha" : canWrite ? ("seed" in twin.dataCard ? "Data contoh sintetis · " + twin.scenario.id : "Data unggahan pemilik") : "Akses hanya lihat"}</span>
-        <span>{quota.mode === "terbatas" ? "Mode terbatas · Perhitungan tanpa AI" : "Mode AI · Sisa " + quota.remaining + " percobaan hari ini"}</span>
+        <span>{quota.mode === "terbatas" ? "Mode terbatas · Perhitungan tanpa AI" : "Mode AI · " + (judging ? "Memakai jatah juri" : "Sisa " + quota.remaining + " percobaan hari ini")}</span>
       </footer>}
     </main>
   </>;

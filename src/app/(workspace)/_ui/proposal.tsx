@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import type { ProposedAction } from "@/lib/agent/types";
 import type { Range } from "@/lib/domain/types";
 import { chronos } from "@/lib/client/chronos";
-import { actionName, amountIn, label, money, num, time } from "./format";
+import { actionName, amountIn, label, money, num, range, time } from "./format";
 import { Currency, Fact, Icon, Modal, Notice, Primary } from "./parts";
 import { useDesk } from "./workspace";
 
@@ -40,7 +40,7 @@ function consequence(type: ProposedAction["type"]) {
   }
 }
 
-const scope = (profit: Range) => "Proyeksi " + money(profit.base) + " berlaku untuk seluruh strategi. Persetujuan ini hanya menjalankan satu tindakan.";
+const scope = (profit: Range) => "Proyeksi " + money(profit.base) + (profit.low === profit.high ? "" : " (bisa antara " + range(profit) + ")") + " berlaku untuk seluruh strategi. Persetujuan ini hanya menjalankan satu tindakan.";
 
 /** The last look before anything runs. The card and the agent's steps both open it. */
 export function Review({ primary = false }: { primary?: boolean }) {

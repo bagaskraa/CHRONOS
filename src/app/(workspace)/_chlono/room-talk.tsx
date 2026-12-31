@@ -3,6 +3,7 @@ import { useLayoutEffect, useRef, useState, type RefObject } from "react";
 import type { Briefing } from "@/lib/agent/events";
 import type { RunView } from "@/lib/client/chronos";
 import { human, time } from "../_ui/format";
+import { JudgeCode } from "../_ui/judge";
 import { Loader, Loading } from "../_ui/loader";
 import { Icon, Notice } from "../_ui/parts";
 import { currentWork, liveCalls, toSteps } from "../_ui/trace";
@@ -28,7 +29,7 @@ export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news
   news: News[]; report?: Briefing; draft: string; field: RefObject<HTMLTextAreaElement | null>;
   on: { type: (text: string) => void; send: (goal: string, extra: Extra) => void; openReport: () => void; refuse: () => void; restart: () => void; enter: (room: Room) => void; leave: () => void };
 }) {
-  const { twin, sessions, busy, chatting, chatError, events, stop, review, canWrite, quota } = useDesk();
+  const { twin, sessions, busy, chatting, chatError, events, stop, review, canWrite, quota, judging } = useDesk();
   const { ingredients } = twin.current;
   const sources = availableSources(sessions, twin.snapshotId);
   const [ingredient, compare] = useState(() => ingredientToCompare(ingredients, twin.previous?.ingredients));
@@ -43,7 +44,7 @@ export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news
   const hint = elsewhere ? "Saya masih bekerja di " + rooms[elsewhere].title + "."
     : draft.length === 300 ? "Pesan paling banyak 300 karakter."
     : limited ? run ? "Mode terbatas hanya merangkum data. Pertanyaan bebas memerlukan mode AI." : "Mode terbatas · Perhitungan berbasis aturan"
-    : run ? "Mode AI · Persetujuan tetap lewat tombol." : "Mode AI · Sisa " + quota.remaining + " percobaan hari ini";
+    : run ? "Mode AI · Persetujuan tetap lewat tombol." : "Mode AI · " + (judging ? "Memakai jatah juri" : "Sisa " + quota.remaining + " percobaan hari ini");
 
   const reported = !!run && hasReport(run.result);
   const offered = reported && !old && canWrite && !turn && !refused;
@@ -82,7 +83,7 @@ export function RoomTalk({ room, run, loading, error, old, turn, elsewhere, news
         {working ? <button type="button" aria-label="Hentikan" onClick={stop}><Icon name="stop" /></button>
           : <button type="submit" aria-label="Kirim" disabled={busy || loading || !draft.trim()}><Icon name="arrow" /></button>}
       </div>
-      <small>{hint}</small>
+      <div className="between"><small>{hint}</small><JudgeCode /></div>
     </form>;
   }
 

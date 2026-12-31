@@ -59,7 +59,7 @@ export function Modal({ title, close, children }: { title: string; close: () => 
   return <dialog ref={ref} aria-label={title} onCancel={event => { event.preventDefault(); close(); }}
     onClick={event => { if (event.target === event.currentTarget) close(); }}>
     <div className="stack">
-      <div className="between"><h2>{title}</h2><button className="icon" aria-label="Tutup" onClick={close}><Icon name="close" /></button></div>
+      <div className="between"><h2>{title}</h2><button type="button" className="icon" aria-label="Tutup" onClick={close}><Icon name="close" /></button></div>
       {children}
     </div>
   </dialog>;
