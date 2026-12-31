@@ -3,12 +3,13 @@
 import { useState } from "react";
 import { chronos } from "@/lib/client/chronos";
 import { amountIn, money } from "./format";
+import { JudgeCode } from "./judge";
 import { Currency, Icon, Primary } from "./parts";
 import { isStrategy } from "../ruang/session";
 import { useDesk } from "./workspace";
 
 export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
-  const { twin, id, stream, busy, canWrite, quota, latest, profile } = useDesk();
+  const { twin, id, stream, busy, canWrite, quota, judging, latest, profile } = useDesk();
   const rules = profile.rules ?? latest?.run.rules ?? twin.defaultRules;
   // Fixed for as long as the form is open. A newer analysis may not change the field behind the owner's back.
   const [start] = useState(latest?.run.targetProfit ?? twin.scenario.targetProfit);
@@ -52,7 +53,8 @@ export function GoalForm({ id: formId = "decision-goal" }: { id?: string }) {
     </details>
     <div className="bottom">
       <Primary busy={busy} disabled={!target}>Uji strategi</Primary>
-      <small>{quota.mode === "terbatas" ? "Mode terbatas · Simulasi berbasis aturan" : "Sisa " + quota.remaining + " analisis AI hari ini"}</small>
+      <small>{quota.mode === "terbatas" ? "Mode terbatas · Simulasi berbasis aturan" : judging ? "Memakai jatah juri" : "Sisa " + quota.remaining + " analisis AI hari ini"}</small>
+      <JudgeCode />
     </div>
   </form>;
 }

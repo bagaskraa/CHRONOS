@@ -125,6 +125,8 @@ Masalah dan aturan tersimpan di profil server. Nama, catatan, dan kapasitas meng
 
 **Rentang dan target.** Satu angka laba terlihat lebih pasti daripada hitungannya. Di kondisi normal, [pembanding strategi](../src/app/(workspace)/keputusan/comparison.tsx) menulis rentangnya tepat di bawah angka besar. Label hijau “Target tercapai” hanya dipakai jika perkiraan rendahnya juga mencapai target. Jika baru perkiraan tengah yang sampai, labelnya “Target tercapai di perkiraan tengah” dengan warna biasa. Aturan label ini juga berlaku saat harga bahan naik, pemasok mundur, atau permintaan melonjak, karena angkanya perkiraan tengah. Rentangnya tidak ditulis di sana, karena server hanya mengirim satu angka.
 
+**Kode juri.** Tautan kecil [Punya kode juri?](../src/app/(workspace)/_ui/judge.tsx) ada di setiap formulir yang memulai analisis, tidak sebagai isian tetap, karena pemilik kedai tidak memerlukannya. Kode disimpan selama tab terbuka, ikut di semua analisis dan pesan lanjutan, lalu dihapus jika server menolaknya. Selama terpasang, sisa percobaan umum diganti “Memakai jatah juri”.
+
 **Nominal.** Isian uang menampilkan pemisah ribuan saat diketik. Baca nilainya dengan `amountIn` dari [format.ts](../src/app/(workspace)/_ui/format.ts), karena formulir mengirim teks “25.000.000”. Sen dari nota yang ditempel dibuang.
 
 **Pratinjau tautan.** [Gambar 1200 × 630](../src/app/opengraph-image.jpg) tampil ketika tautan dibagikan. Angkanya mengikuti tabel S1 di bagian 5, jadi buat ulang gambarnya jika skenario berubah. Di Vercel alamat situs terisi otomatis. Di hosting lain, isi `metadataBase` pada [layout.tsx](../src/app/layout.tsx).

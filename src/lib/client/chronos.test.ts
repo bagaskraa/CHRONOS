@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { chronos, ChronosError } from "@/lib/client/chronos";
+import { chronos, ChronosError, judgeCode } from "@/lib/client/chronos";
 import type { StreamEvent } from "@/lib/agent/events";
 import { datasetToCsv } from "@/lib/data/csv";
 import { generateDataset } from "@/lib/data/generate";
@@ -65,6 +65,33 @@ describe("the client", () => {
     vi.stubGlobal("fetch", async () => new Response('{"type":"error","code":"sudah_diputuskan"}\n'));
     await expect(chronos.start({ goal: "Laba Rp25 juta", scenarioId: "S1" }, () => {}))
       .rejects.toMatchObject({ status: 409, code: "sudah_diputuskan" });
+  });
+
+  it("sends the judge code with every analysis, and drops one the server refuses", async () => {
+    const kept = new Map<string, string>();
+    vi.stubGlobal("sessionStorage", {
+      getItem: (key: string) => kept.get(key) ?? null,
+      setItem: (key: string, value: string) => void kept.set(key, value),
+      removeItem: (key: string) => void kept.delete(key),
+    });
+    const bodies: Record<string, unknown>[] = [];
+    vi.stubGlobal("fetch", async (_: string, init: RequestInit) => {
+      bodies.push(JSON.parse(init.body as string));
+      return Response.json({ error: { code: bodies.length > 4 ? "kode_salah" : "terlalu_sering", message: "" } }, { status: 403 });
+    });
+    const goal = { goal: "Laba Rp25 juta", scenarioId: "S1" };
+    judgeCode.save("kode-juri");
+    await expect(chronos.start(goal, () => {})).rejects.toThrow();
+    await expect(chronos.ask("r", "Kenapa?", () => {})).rejects.toThrow();
+    await expect(chronos.changeAssumptions("r", [], () => {})).rejects.toThrow();
+    await expect(chronos.askForAnother("r", () => {})).rejects.toThrow();
+    expect(bodies.map((b) => b.judgeCode)).toEqual(Array(4).fill("kode-juri"));
+    expect(judgeCode.read()).toBe("kode-juri");
+
+    await expect(chronos.start(goal, () => {})).rejects.toMatchObject({ code: "kode_salah" });
+    expect(judgeCode.read()).toBe("");
+    await expect(chronos.start(goal, () => {})).rejects.toThrow();
+    expect(bodies.at(-1)).toEqual(goal);
   });
 
   it("goes through a whole month with an example", async () => {
